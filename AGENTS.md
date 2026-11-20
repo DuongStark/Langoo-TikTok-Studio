@@ -77,6 +77,7 @@ Trước khi làm video mới, xác định tập đó thuộc 1 trong 3 templat
   * `voice_id`: **`vc_5abead58e00ea85acb401c7609b804a9`** (*Giọng của tôi 1*)
   * `model`: `"tts-1-hd"`, `response_format`: `"wav"`, **`speed`: `1.0`**
   * Trong `audio_manifest.json`: luôn để **`"tempo": 1.0`** (tuyệt đối không nhân tốc độ `atempo` để tránh giọng bị vội hoặc nuốt chữ).
+  * **BẮT BUỘC phiên âm tên miền cho TTS tiếng Việt:** Trên màn hình hiển thị **`langoo.org`**, nhưng trong chuỗi `text` gửi cho SaydiVoice tiếng Việt phải viết là **`"lan gu chấm o rờ gờ"`** (tuyệt đối không viết `"langoo.org"` hay `"langoo chấm org"` vì TTS tiếng Việt sẽ đọc méo đuôi `org` thành `"ooosooc"`).
 * **Giọng tiếng Nhật bản xứ:**
   * `voice_id`: **`ja-hirokoji-accurate-japanese`** (*Hirokoji*)
   * `model`: `"tts-1-hd"`, `response_format`: `"wav"`, `speed`: `0.95`

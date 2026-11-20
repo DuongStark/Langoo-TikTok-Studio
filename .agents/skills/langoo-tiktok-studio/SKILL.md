@@ -20,7 +20,7 @@ description: Use this skill whenever planning, scripting, generating voiceover, 
   - `07_happy_celebrate.webm` — Both paws celebrating
   - `08_cta_logo_outro.webm` — Patting Langoo infinity logo patch on belly (Stealth CTA)
 - **Voices (SaydiVoice MCP):**
-  - Primary Vietnamese cloned voice: `vc_5abead58e00ea85acb401c7609b804a9` (`Giọng của tôi 1`, model `tts-1-hd`, format `wav`, **`speed: 1.0` natural cadence — NEVER double-speed with `atempo`!**)
+  - Primary Vietnamese cloned voice: `vc_5abead58e00ea85acb401c7609b804a9` (`Giọng của tôi 1`, model `tts-1-hd`, format `wav`, **`speed: 1.0` natural cadence — NEVER double-speed with `atempo`!**). **Domain phonetic rule:** Display `langoo.org` on screen, but in Vietnamese TTS `text` ALWAYS write **`"lan gu chấm o rờ gờ"`** (never `"langoo.org"` or `"langoo chấm org"`, otherwise Vietnamese TTS mangles `org` into `"ooosooc"`).
   - Native Japanese voice: `ja-hirokoji-accurate-japanese` (use hiragana for tricky kanji words so pronunciation is 100% accurate). **Always boost Japanese clips with `gain_db: 7.0–7.5`, repeat `2` times (`repeat: 2`, `repeat_gap: 0.42–0.48s`), and leave a `0.50s` absorption pause (`gap_after: 0.50`) before continuing in Vietnamese!** Keep on-screen labels natural (`VÍ DỤ THỰC TẾ`, never write mechanical notes like `(Đọc 2 lần)` or `(Nghe lặp 2 lần)` on screen).
 - **Visual Background Standard:**
   - Prefer `bgType: "motion_canvas"` (`midnight_snack`, `peach_sunset`, `warm_cream`, `sage_matcha`, `langoo_blue`) which matches Mèo Pô's 2D hand-drawn illustration style cleanly, OR real filmed vertical B-roll (`bgType: "video"`). Avoid dark/muddy AI still-photo slideshows.
