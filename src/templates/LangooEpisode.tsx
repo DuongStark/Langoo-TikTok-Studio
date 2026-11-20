@@ -10,45 +10,51 @@ import {
   useVideoConfig,
 } from 'remotion';
 import { EpisodeScene, EpisodeSpec } from '../types';
-import { BgMedia, isLightTheme } from '../components/BgMedia';
-import { PoMascot } from '../components/PoMascot';
+import {
+  CARD_PAPER,
+  INK,
+  LANGOO_BLUE,
+  NotebookPaperBg,
+  NotebookSpeechBubble,
+  NotebookStealthOutro,
+  PaperSheetSlide,
+  PaperTint,
+  PoNotebookSprite,
+  SteadyCaption,
+  TRANSITION_FRAMES,
+} from '../components/NotebookTheme';
 import { LangooFlashcard3D } from '../components/LangooFlashcard3D';
-import { KineticCaption } from '../components/KineticCaption';
-import { StealthOutro } from '../components/StealthOutro';
 
-const SceneContent: React.FC<{ scene: EpisodeScene }> = ({ scene }) => {
+const sceneTint = (scene: EpisodeScene): PaperTint => {
+  if (scene.canvasTheme === 'midnight_snack') return 'midnight';
+  if (scene.canvasTheme === 'peach_sunset') return 'peach';
+  if (scene.canvasTheme === 'sage_matcha') return 'sage';
+  return 'cream';
+};
+
+const EpisodeSceneLayer: React.FC<{ scene: EpisodeScene }> = ({ scene }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const light = isLightTheme(scene.bgType, scene.canvasTheme);
+  const tint = sceneTint(scene);
+  const dark = tint === 'midnight';
 
   if (scene.kind === 'hook') {
-    // Frame 0 rule: Hook text is IMMEDIATELY visible at frame 0 (no fade-in from blank!)
-    const pop = spring({ frame, fps, config: { damping: 14, stiffness: 200, mass: 0.6 } });
     return (
-      <div style={{ position: 'absolute', inset: 0 }}>
+      <AbsoluteFill>
+        <NotebookPaperBg tint={tint} />
         {scene.badge && (
-          <div
-            style={{
-              position: 'absolute',
-              top: 265,
-              left: 0,
-              right: 0,
-              display: 'flex',
-              justifyContent: 'center',
-            }}
-          >
+          <div style={{ position: 'absolute', top: 230, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
             <div
               style={{
-                backgroundColor: '#FFD666',
-                border: '3px solid #FFF5D1',
+                backgroundColor: '#FFE388',
+                border: `3.5px solid ${INK}`,
+                boxShadow: `5px 5px 0 ${INK}`,
                 borderRadius: 999,
-                padding: '12px 42px',
+                padding: '10px 40px',
                 fontFamily: '"Noto Sans", sans-serif',
                 fontWeight: 900,
-                fontSize: 34,
-                color: '#161A28',
-                boxShadow: '0 10px 26px rgba(0,0,0,0.35)',
-                transform: `scale(${interpolate(pop, [0, 1], [0.92, 1])})`,
+                fontSize: 33,
+                color: INK,
               }}
             >
               {scene.badge}
@@ -60,18 +66,19 @@ const SceneContent: React.FC<{ scene: EpisodeScene }> = ({ scene }) => {
           <div
             style={{
               position: 'absolute',
-              top: 390,
+              top: 350,
               left: 64,
               right: 64,
-              backgroundColor: 'rgba(12, 18, 32, 0.78)',
-              border: '3px solid rgba(255, 214, 102, 0.58)',
-              borderRadius: 36,
-              padding: '44px 36px',
-              boxShadow: '0 24px 54px rgba(0,0,0,0.45)',
+              backgroundColor: CARD_PAPER,
+              border: `4px solid ${INK}`,
+              boxShadow: `8px 8px 0 ${INK}`,
+              borderRadius: 34,
+              padding: '48px 36px',
               display: 'flex',
               flexDirection: 'column',
               alignItems: 'center',
               gap: 12,
+              zIndex: 8,
             }}
           >
             {scene.hookLines.map((line, i) => (
@@ -82,9 +89,8 @@ const SceneContent: React.FC<{ scene: EpisodeScene }> = ({ scene }) => {
                   fontWeight: 900,
                   fontSize: 60,
                   lineHeight: 1.24,
-                  color: line.accent ? '#FFD666' : '#FFFFFF',
+                  color: line.accent ? '#B8501A' : INK,
                   textAlign: 'center',
-                  textShadow: '0 4px 14px rgba(0,0,0,0.65)',
                 }}
               >
                 {line.text}
@@ -92,170 +98,131 @@ const SceneContent: React.FC<{ scene: EpisodeScene }> = ({ scene }) => {
             ))}
           </div>
         )}
-      </div>
+
+        <PoNotebookSprite emotion={scene.po.emotion} left={38} top={1046} size={425} />
+        {scene.po.bubble && (
+          <NotebookSpeechBubble
+            lines={scene.po.bubble}
+            left={465}
+            top={1145}
+            appearAtFrame={Math.round((scene.po.bubbleDelaySec ?? 0.6) * fps)}
+          />
+        )}
+      </AbsoluteFill>
     );
   }
 
   if (scene.kind === 'reveal_flashcard') {
+    const flipFrame = Math.round((scene.flipAtSec ?? 2.2) * fps);
+    const flipped = frame >= flipFrame;
     return (
-      <div style={{ position: 'absolute', inset: 0 }}>
+      <AbsoluteFill>
+        <NotebookPaperBg tint={tint} />
         {scene.leadText && (
           <div
             style={{
               position: 'absolute',
-              top: 290,
+              top: 265,
               left: 60,
               right: 60,
               textAlign: 'center',
               fontFamily: '"Noto Sans", sans-serif',
               fontWeight: 800,
-              fontStyle: 'italic',
-              fontSize: 42,
-              color: light ? '#2A231E' : '#EAEFF8',
-              textShadow: light ? 'none' : '0 4px 16px rgba(0,0,0,0.65)',
+              fontSize: 40,
+              color: dark ? '#FFFDF7' : INK,
             }}
           >
             {scene.leadText}
           </div>
         )}
+
         <LangooFlashcard3D
           kanji={scene.kanji ?? ''}
           furigana={scene.furigana ?? ''}
           romaji={scene.romaji ?? ''}
           meaning={scene.meaning ?? ''}
           meaningSub={scene.meaningSub}
-          flipAtSec={scene.flipAtSec ?? 2.0}
-          appearAtSec={0.2}
+          flipAtSec={scene.flipAtSec ?? 2.2}
+          appearAtSec={0.1}
         />
-      </div>
+
+        {/* Beat-synced Pô: curious before flip -> sparkling star eyes at exact flipFrame! */}
+        <PoNotebookSprite
+          emotion={flipped ? scene.po.emotion : '05_thinking_confused'}
+          left={325}
+          top={1035}
+          size={430}
+          beatPopFrame={flipFrame}
+        />
+      </AbsoluteFill>
     );
   }
 
   if (scene.kind === 'breakdown') {
     return (
-      <div style={{ position: 'absolute', inset: 0 }}>
-        <div
-          style={{
-            position: 'absolute',
-            top: 235,
-            left: 60,
-            right: 60,
-            textAlign: 'center',
-          }}
-        >
+      <AbsoluteFill>
+        <NotebookPaperBg tint={tint} />
+        <div style={{ position: 'absolute', top: 205, left: 60, right: 60, textAlign: 'center' }}>
           {scene.badge && (
-            <div
-              style={{
-                fontFamily: '"Noto Sans", sans-serif',
-                fontWeight: 900,
-                fontSize: 34,
-                color: light ? '#B8501A' : '#FFD666',
-                letterSpacing: 1,
-              }}
-            >
+            <div style={{ fontFamily: '"Noto Sans", sans-serif', fontWeight: 900, fontSize: 32, color: '#B8501A', letterSpacing: 1 }}>
               {scene.badge}
             </div>
           )}
           {scene.leadText && (
-            <div
-              style={{
-                marginTop: 10,
-                fontFamily: '"Noto Serif CJK JP", serif',
-                fontWeight: 700,
-                fontSize: 68,
-                color: light ? '#1F2538' : '#FFFFFF',
-                textShadow: light ? 'none' : '0 4px 16px rgba(0,0,0,0.6)',
-              }}
-            >
+            <div style={{ marginTop: 8, fontFamily: '"Noto Serif CJK JP", serif', fontWeight: 700, fontSize: 70, color: INK }}>
               {scene.leadText}
             </div>
           )}
         </div>
 
-        <div
-          style={{
-            position: 'absolute',
-            top: 435,
-            left: 68,
-            right: 68,
-            display: 'flex',
-            flexDirection: 'column',
-            gap: 28,
-          }}
-        >
+        <div style={{ position: 'absolute', top: 410, left: 64, right: 64, display: 'flex', flexDirection: 'column', gap: 24, zIndex: 8 }}>
           {(scene.cards ?? []).map((card, i) => {
             const delayFrames = Math.round(card.delaySec * fps);
             if (frame < delayFrames) return null;
-            const s = spring({
-              frame: frame - delayFrames,
-              fps,
-              config: { damping: 14, stiffness: 180, mass: 0.7 },
-            });
+            const s = spring({ frame: frame - delayFrames, fps, config: { damping: 14, stiffness: 185, mass: 0.7 } });
             return (
               <div
                 key={i}
                 style={{
                   display: 'flex',
                   alignItems: 'center',
-                  gap: 30,
-                  backgroundColor: 'rgba(14, 22, 36, 0.86)',
-                  border: '2.5px solid rgba(255, 214, 102, 0.65)',
-                  borderRadius: 32,
-                  padding: '24px 30px',
-                  boxShadow: '0 18px 40px rgba(0,0,0,0.4)',
-                  transform: `translateX(${interpolate(s, [0, 1], [80, 0])}px)`,
-                  opacity: interpolate(s, [0, 0.35], [0, 1], { extrapolateRight: 'clamp' }),
+                  gap: 28,
+                  backgroundColor: CARD_PAPER,
+                  border: `4px solid ${INK}`,
+                  borderRadius: 28,
+                  padding: '22px 28px',
+                  boxShadow: `6px 6px 0 ${INK}`,
+                  transform: `translateX(${interpolate(s, [0, 1], [65, 0])}px)`,
+                  opacity: interpolate(s, [0, 0.3], [0, 1], { extrapolateRight: 'clamp' }),
                 }}
               >
                 <div
                   style={{
-                    width: 180,
-                    height: 168,
+                    width: 174,
+                    height: 162,
                     flexShrink: 0,
-                    borderRadius: 24,
-                    backgroundColor: 'rgba(255, 214, 102, 0.16)',
-                    border: '2px solid rgba(255, 214, 102, 0.78)',
+                    borderRadius: 22,
+                    backgroundColor: '#FFE388',
+                    border: `3.5px solid ${INK}`,
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
                     fontFamily: '"Noto Serif CJK JP", serif',
                     fontWeight: 700,
-                    fontSize: card.kanji.length > 2 ? 52 : 76,
-                    color: '#FFF0C2',
+                    fontSize: card.kanji.length > 2 ? 52 : 78,
+                    color: INK,
                   }}
                 >
                   {card.kanji}
                 </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-                  <div
-                    style={{
-                      fontFamily: '"Noto Sans", sans-serif',
-                      fontWeight: 800,
-                      fontSize: 28,
-                      color: '#FFD666',
-                      letterSpacing: 1.5,
-                    }}
-                  >
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+                  <div style={{ fontFamily: '"Noto Sans", sans-serif', fontWeight: 900, fontSize: 27, color: '#B8501A', letterSpacing: 1.5 }}>
                     {card.reading}
                   </div>
-                  <div
-                    style={{
-                      fontFamily: '"Noto Sans", sans-serif',
-                      fontWeight: 800,
-                      fontSize: 44,
-                      color: '#FFFFFF',
-                    }}
-                  >
+                  <div style={{ fontFamily: '"Noto Sans", sans-serif', fontWeight: 900, fontSize: 44, color: INK }}>
                     {card.meaning}
                   </div>
-                  <div
-                    style={{
-                      fontFamily: '"Noto Sans", sans-serif',
-                      fontWeight: 500,
-                      fontSize: 30,
-                      color: '#CEDBF0',
-                    }}
-                  >
+                  <div style={{ fontFamily: '"Noto Sans", sans-serif', fontWeight: 600, fontSize: 29, color: '#5E4B3E' }}>
                     {card.subtext}
                   </div>
                 </div>
@@ -263,123 +230,94 @@ const SceneContent: React.FC<{ scene: EpisodeScene }> = ({ scene }) => {
             );
           })}
         </div>
-      </div>
+
+        <PoNotebookSprite emotion={scene.po.emotion} left={36} top={1046} size={425} />
+        {scene.po.bubble && (
+          <NotebookSpeechBubble
+            lines={scene.po.bubble}
+            left={465}
+            top={1145}
+            appearAtFrame={Math.round((scene.po.bubbleDelaySec ?? 1.0) * fps)}
+          />
+        )}
+      </AbsoluteFill>
     );
   }
 
-  if (scene.kind === 'example') {
-    const enter = spring({ frame, fps, config: { damping: 14, stiffness: 160, mass: 0.7 } });
-    return (
-      <div style={{ position: 'absolute', inset: 0 }}>
+  // Example scene
+  return (
+    <AbsoluteFill>
+      <NotebookPaperBg tint={tint} />
+      <div style={{ position: 'absolute', top: 220, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
         <div
           style={{
-            position: 'absolute',
-            top: 260,
-            left: 0,
-            right: 0,
-            display: 'flex',
-            justifyContent: 'center',
+            backgroundColor: LANGOO_BLUE,
+            border: `3.5px solid ${INK}`,
+            boxShadow: `5px 5px 0 ${INK}`,
+            borderRadius: 999,
+            padding: '10px 38px',
+            fontFamily: '"Noto Sans", sans-serif',
+            fontWeight: 900,
+            fontSize: 31,
+            color: '#FFFFFF',
           }}
         >
-          <div
-            style={{
-              backgroundColor: light ? '#1C3A8C' : 'rgba(255, 209, 102, 0.2)',
-              border: light ? '3px solid #FFFFFF' : '2px solid #FFD666',
-              borderRadius: 999,
-              padding: '10px 38px',
-              fontFamily: '"Noto Sans", sans-serif',
-              fontWeight: 800,
-              fontSize: 32,
-              color: light ? '#FFFFFF' : '#FFE9A8',
-              boxShadow: light ? '0 8px 20px rgba(28, 58, 140, 0.25)' : 'none',
-            }}
-          >
-            {scene.badge ?? 'CÂU NÓI THỰC TẾ'}
-          </div>
+          {scene.badge ?? 'VÍ DỤ THỰC TẾ'}
+        </div>
+      </div>
+
+      <div style={{ position: 'absolute', top: 345, left: 64, right: 64, display: 'flex', flexDirection: 'column', gap: 24, zIndex: 8 }}>
+        <div
+          style={{
+            backgroundColor: CARD_PAPER,
+            border: `4px solid ${INK}`,
+            borderRadius: 32,
+            padding: '38px 32px',
+            boxShadow: `7px 7px 0 ${INK}`,
+            textAlign: 'center',
+          }}
+        >
+          {(scene.exampleJp ?? []).map((line, i) => (
+            <div key={i} style={{ fontFamily: '"Noto Serif CJK JP", serif', fontWeight: 700, fontSize: 64, lineHeight: 1.28, color: INK }}>
+              {line}
+            </div>
+          ))}
+          {scene.exampleRomaji && (
+            <div style={{ marginTop: 14, fontFamily: '"Noto Sans", sans-serif', fontStyle: 'italic', fontWeight: 700, fontSize: 33, color: '#6E5A4C' }}>
+              {scene.exampleRomaji}
+            </div>
+          )}
         </div>
 
         <div
           style={{
-            position: 'absolute',
-            top: 375,
-            left: 64,
-            right: 64,
-            display: 'flex',
-            flexDirection: 'column',
-            gap: 28,
-            transform: `translateY(${interpolate(enter, [0, 1], [40, 0])}px)`,
-            opacity: interpolate(enter, [0, 0.35], [0, 1], { extrapolateRight: 'clamp' }),
+            backgroundColor: LANGOO_BLUE,
+            border: `4px solid ${INK}`,
+            borderRadius: 28,
+            padding: '28px 32px',
+            boxShadow: `6px 6px 0 ${INK}`,
+            textAlign: 'center',
           }}
         >
-          <div
-            style={{
-              backgroundColor: 'rgba(14, 22, 36, 0.88)',
-              border: '2.5px solid rgba(255,255,255,0.28)',
-              borderRadius: 34,
-              padding: '40px 32px',
-              textAlign: 'center',
-              boxShadow: '0 20px 44px rgba(0,0,0,0.4)',
-            }}
-          >
-            {(scene.exampleJp ?? []).map((line, i) => (
-              <div
-                key={i}
-                style={{
-                  fontFamily: '"Noto Serif CJK JP", serif',
-                  fontWeight: 700,
-                  fontSize: 64,
-                  lineHeight: 1.3,
-                  color: i === 0 ? '#FFD666' : '#FFFFFF',
-                }}
-              >
-                {line}
-              </div>
-            ))}
-            {scene.exampleRomaji && (
-              <div
-                style={{
-                  marginTop: 18,
-                  fontFamily: '"Noto Sans", sans-serif',
-                  fontStyle: 'italic',
-                  fontSize: 34,
-                  color: '#C2D6F4',
-                }}
-              >
-                {scene.exampleRomaji}
-              </div>
-            )}
-          </div>
-
-          <div
-            style={{
-              backgroundColor: 'rgba(28, 58, 140, 0.9)',
-              border: '2.5px solid rgba(145, 190, 255, 0.72)',
-              borderRadius: 30,
-              padding: '32px 32px',
-              textAlign: 'center',
-            }}
-          >
-            {(scene.exampleVi ?? []).map((line, i) => (
-              <div
-                key={i}
-                style={{
-                  fontFamily: '"Noto Sans", sans-serif',
-                  fontWeight: 800,
-                  fontSize: 44,
-                  lineHeight: 1.32,
-                  color: i === 1 ? '#FFD666' : '#FFFFFF',
-                }}
-              >
-                {line}
-              </div>
-            ))}
-          </div>
+          {(scene.exampleVi ?? []).map((line, i) => (
+            <div key={i} style={{ fontFamily: '"Noto Sans", sans-serif', fontWeight: 900, fontSize: 44, lineHeight: 1.3, color: i === 1 ? '#FFD666' : '#FFFFFF' }}>
+              {line}
+            </div>
+          ))}
         </div>
       </div>
-    );
-  }
 
-  return <StealthOutro scene={scene} />;
+      <PoNotebookSprite emotion={scene.po.emotion} left={36} top={1046} size={420} />
+      {scene.po.bubble && (
+        <NotebookSpeechBubble
+          lines={scene.po.bubble}
+          left={465}
+          top={1145}
+          appearAtFrame={Math.round((scene.po.bubbleDelaySec ?? 0.9) * fps)}
+        />
+      )}
+    </AbsoluteFill>
+  );
 };
 
 export const LangooEpisode: React.FC<{ episode: EpisodeSpec }> = ({ episode }) => {
@@ -387,49 +325,54 @@ export const LangooEpisode: React.FC<{ episode: EpisodeSpec }> = ({ episode }) =
   const { fps, durationInFrames } = useVideoConfig();
   const progressPct = Math.min(100, (frame / Math.max(1, durationInFrames)) * 100);
 
+  const ctaScene = episode.scenes.find((s) => s.kind === 'stealth_cta');
+  const mainScenes = episode.scenes.filter((s) => s.kind !== 'stealth_cta');
+
+  const ctaStartFrame = ctaScene ? Math.round(ctaScene.startSec * fps) : durationInFrames;
+  const ctaDurFrames = Math.max(1, durationInFrames - ctaStartFrame);
+  const mainEndFrame = Math.min(durationInFrames, ctaStartFrame + TRANSITION_FRAMES);
+
+  // Integer frame boundaries across mainScenes with zero gap
+  const boundaries = mainScenes.map((s) => Math.round(s.startSec * fps));
+  boundaries.push(mainEndFrame);
+
   return (
-    <AbsoluteFill style={{ backgroundColor: '#0A0F1A' }}>
+    <AbsoluteFill style={{ backgroundColor: '#17317B' }}>
       {episode.masterAudioSrc && <Audio src={staticFile(episode.masterAudioSrc)} />}
 
-      {episode.scenes.map((scene) => {
-        const from = Math.round(scene.startSec * fps);
-        const dur = Math.max(1, Math.round((scene.endSec - scene.startSec) * fps));
-        return (
-          <Sequence key={scene.id} from={from} durationInFrames={dur}>
-            <BgMedia
-              bgType={scene.bgType}
-              canvasTheme={scene.canvasTheme}
-              bgSrc={scene.bgSrc}
-              durationFrames={dur}
-              punchInAtSec={scene.punchInAtSec}
-            />
-            <SceneContent scene={scene} />
-            <PoMascot po={scene.po} />
-          </Sequence>
-        );
-      })}
+      {/* LAYER 1: OUTRO UNDERNEATH (0-frame gap guarantee) */}
+      {ctaScene && (
+        <Sequence from={ctaStartFrame} durationInFrames={ctaDurFrames}>
+          <NotebookStealthOutro
+            kanji={ctaScene.kanji}
+            furigana={ctaScene.furigana}
+            meaning={ctaScene.meaning}
+            ctaUrl={ctaScene.ctaUrl}
+            ctaSub={ctaScene.ctaSub}
+            poBubble={ctaScene.po.bubble}
+          />
+        </Sequence>
+      )}
 
-      {/* Minimalist Keyword-Highlighted Captions */}
-      <KineticCaption captions={episode.captions} />
+      {/* LAYER 2: NOTEBOOK CONTENT SCENES WITH 10-FRAME PAPER SLIDE OUTRO TRANSITION */}
+      <Sequence from={0} durationInFrames={mainEndFrame}>
+        <PaperSheetSlide slideStartFrame={ctaStartFrame}>
+          {mainScenes.map((scene, idx) => {
+            const from = boundaries[idx];
+            const dur = Math.max(1, boundaries[idx + 1] - from);
+            return (
+              <Sequence key={scene.id} from={from} durationInFrames={dur}>
+                <EpisodeSceneLayer scene={scene} />
+              </Sequence>
+            );
+          })}
+        </PaperSheetSlide>
+      </Sequence>
 
-      {/* Top progress bar */}
-      <div
-        style={{
-          position: 'absolute',
-          top: 0,
-          left: 0,
-          right: 0,
-          height: 8,
-          backgroundColor: 'rgba(20, 28, 44, 0.7)',
-        }}
-      >
-        <div
-          style={{
-            height: '100%',
-            width: `${progressPct}%`,
-            backgroundColor: '#FFD666',
-          }}
-        />
+      <SteadyCaption captions={episode.captions} />
+
+      <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 8, backgroundColor: 'rgba(48, 28, 18, 0.25)', zIndex: 40 }}>
+        <div style={{ height: '100%', width: `${progressPct}%`, backgroundColor: '#FFD666' }} />
       </div>
     </AbsoluteFill>
   );

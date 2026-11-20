@@ -10,98 +10,19 @@ import {
   useVideoConfig,
 } from 'remotion';
 import { CompareSpec } from '../types';
-import { BgMedia } from '../components/BgMedia';
-import { PoMascot } from '../components/PoMascot';
-import { KineticCaption } from '../components/KineticCaption';
-import { StealthOutro } from '../components/StealthOutro';
+import {
+  CARD_PAPER,
+  INK,
+  NotebookPaperBg,
+  NotebookSpeechBubble,
+  NotebookStealthOutro,
+  PaperSheetSlide,
+  PoNotebookSprite,
+  SteadyCaption,
+  TRANSITION_FRAMES,
+} from '../components/NotebookTheme';
 
-export const LangooCompare: React.FC<{ compare: CompareSpec }> = ({ compare }) => {
-  const frame = useCurrentFrame();
-  const { fps, durationInFrames } = useVideoConfig();
-
-  const switchFrame = Math.round(compare.switchToRightSec * fps);
-  const ctaFromFrame = Math.round(compare.ctaStartSec * fps);
-  const rightDurFrames = Math.max(1, ctaFromFrame - switchFrame);
-  const ctaDurFrames = Math.max(1, durationInFrames - ctaFromFrame);
-
-  const progressPct = Math.min(100, (frame / Math.max(1, durationInFrames)) * 100);
-
-  return (
-    <AbsoluteFill style={{ backgroundColor: '#0A0F1A' }}>
-      {compare.masterAudioSrc && <Audio src={staticFile(compare.masterAudioSrc)} />}
-
-      {/* SCENE 1: TEXTBOOK / TRAP WARNING (Frame 0 visible!) */}
-      <Sequence from={0} durationInFrames={switchFrame}>
-        <TrapScene compare={compare} durationFrames={switchFrame} />
-      </Sequence>
-
-      {/* SCENE 2: SPLIT COMPARISON — REAL JAPANESE */}
-      <Sequence from={switchFrame} durationInFrames={rightDurFrames}>
-        <RealJapaneseScene compare={compare} durationFrames={rightDurFrames} />
-      </Sequence>
-
-      {/* SCENE 3: STEALTH CTA */}
-      <Sequence from={ctaFromFrame} durationInFrames={ctaDurFrames}>
-        <BgMedia bgType="motion_canvas" canvasTheme="langoo_blue" durationFrames={ctaDurFrames} />
-        <StealthOutro
-          scene={{
-            id: 'compare_cta',
-            kind: 'stealth_cta',
-            startSec: compare.ctaStartSec,
-            endSec: compare.totalDurationSec,
-            bgType: 'motion_canvas',
-            canvasTheme: 'langoo_blue',
-            kanji: compare.rightJp,
-            meaning: compare.rightMeaning,
-            ctaUrl: compare.ctaUrl ?? 'langoo.org',
-            ctaSub: compare.ctaSub ?? 'Học tiếng Nhật tự nhiên • Flashcard SRS • Miễn phí',
-            po: {
-              emotion: '08_cta_logo_outro',
-              position: 'bottom-left',
-              size: 400,
-            },
-          }}
-        />
-        <PoMascot
-          po={{
-            emotion: '08_cta_logo_outro',
-            position: 'bottom-left',
-            size: 400,
-            bubble: compare.poCtaBubble ?? ['Lưu cụm này', 'vô Langoo nha!'],
-            bubbleDelaySec: 0.4,
-          }}
-        />
-      </Sequence>
-
-      <KineticCaption captions={compare.captions} />
-
-      {/* Top progress bar */}
-      <div
-        style={{
-          position: 'absolute',
-          top: 0,
-          left: 0,
-          right: 0,
-          height: 8,
-          backgroundColor: 'rgba(20, 28, 44, 0.7)',
-        }}
-      >
-        <div
-          style={{
-            height: '100%',
-            width: `${progressPct}%`,
-            backgroundColor: '#FFD666',
-          }}
-        />
-      </div>
-    </AbsoluteFill>
-  );
-};
-
-const TrapScene: React.FC<{ compare: CompareSpec; durationFrames: number }> = ({
-  compare,
-  durationFrames,
-}) => {
+const TrapNotebookScene: React.FC<{ compare: CompareSpec }> = ({ compare }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -113,62 +34,52 @@ const TrapScene: React.FC<{ compare: CompareSpec; durationFrames: number }> = ({
 
   return (
     <AbsoluteFill>
-      <BgMedia bgType="motion_canvas" canvasTheme="peach_sunset" durationFrames={durationFrames} />
+      <NotebookPaperBg tint="peach" />
 
-      {/* Top Warning Pill — visible immediately at Frame 0 */}
-      <div
-        style={{
-          position: 'absolute',
-          top: 210,
-          left: 0,
-          right: 0,
-          display: 'flex',
-          justifyContent: 'center',
-        }}
-      >
+      <div style={{ position: 'absolute', top: 195, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
         <div
           style={{
             backgroundColor: '#DC2626',
-            border: '3px solid #FFFFFF',
+            border: `3.5px solid ${INK}`,
+            boxShadow: `5px 5px 0 ${INK}`,
             borderRadius: 999,
-            padding: '12px 42px',
+            padding: '10px 40px',
             fontFamily: '"Noto Sans", sans-serif',
             fontWeight: 900,
-            fontSize: 33,
+            fontSize: 32,
             color: '#FFFFFF',
-            boxShadow: '0 12px 28px rgba(220, 38, 38, 0.34)',
           }}
         >
           ⚠ {compare.hookBadge}
         </div>
       </div>
 
-      {/* Big Red Trap Card */}
       <div
         style={{
           position: 'absolute',
-          top: 345,
-          left: 66,
-          right: 66,
+          top: 325,
+          left: 64,
+          right: 64,
           backgroundColor: '#FFF5F5',
-          border: '4px solid #EF4444',
-          borderRadius: 38,
-          padding: '38px 36px 46px',
-          boxShadow: '0 24px 52px rgba(185, 28, 28, 0.20)',
+          border: `4px solid ${INK}`,
+          borderRadius: 34,
+          padding: '36px 36px 44px',
+          boxShadow: `8px 8px 0 ${INK}`,
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
+          zIndex: 8,
         }}
       >
         <div
           style={{
             backgroundColor: '#FEE2E2',
-            border: '2px solid #F87171',
+            border: `2.5px solid ${INK}`,
             borderRadius: 999,
-            padding: '8px 30px',
+            padding: '6px 28px',
             fontFamily: '"Noto Sans", sans-serif',
             fontWeight: 900,
-            fontSize: 28,
+            fontSize: 27,
             color: '#B91C1C',
           }}
         >
@@ -177,12 +88,12 @@ const TrapScene: React.FC<{ compare: CompareSpec; durationFrames: number }> = ({
 
         <div
           style={{
-            marginTop: 28,
+            marginTop: 26,
             fontFamily: '"Noto Serif CJK JP", serif',
             fontWeight: 700,
-            fontSize: compare.wrongJp.length > 5 ? 86 : 112,
-            color: '#1E293B',
-            lineHeight: 1.15,
+            fontSize: compare.wrongJp.length > 5 ? 88 : 118,
+            color: INK,
+            lineHeight: 1.12,
             textAlign: 'center',
           }}
         >
@@ -191,10 +102,10 @@ const TrapScene: React.FC<{ compare: CompareSpec; durationFrames: number }> = ({
 
         <div
           style={{
-            marginTop: 12,
+            marginTop: 10,
             fontFamily: '"Noto Sans", sans-serif',
-            fontWeight: 800,
-            fontSize: 36,
+            fontWeight: 900,
+            fontSize: 34,
             letterSpacing: 4,
             color: '#DC2626',
           }}
@@ -204,14 +115,14 @@ const TrapScene: React.FC<{ compare: CompareSpec; durationFrames: number }> = ({
 
         <div
           style={{
-            marginTop: 28,
-            backgroundColor: '#1E293B',
-            borderRadius: 24,
-            padding: '22px 32px',
+            marginTop: 26,
+            backgroundColor: INK,
+            borderRadius: 22,
+            padding: '22px 30px',
             width: '100%',
             fontFamily: '"Noto Sans", sans-serif',
             fontWeight: 800,
-            fontSize: 36,
+            fontSize: 35,
             lineHeight: 1.35,
             color: '#FFE4E6',
             textAlign: 'center',
@@ -220,7 +131,6 @@ const TrapScene: React.FC<{ compare: CompareSpec; durationFrames: number }> = ({
           {compare.wrongWarning}
         </div>
 
-        {/* Slammed Red X Stamp */}
         <div
           style={{
             position: 'absolute',
@@ -230,16 +140,16 @@ const TrapScene: React.FC<{ compare: CompareSpec; durationFrames: number }> = ({
             height: 96,
             borderRadius: '50%',
             backgroundColor: '#DC2626',
-            border: '5px solid #FFFFFF',
+            border: `4px solid ${INK}`,
+            boxShadow: `4px 4px 0 ${INK}`,
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             fontFamily: '"Noto Sans", sans-serif',
             fontWeight: 900,
-            fontSize: 56,
+            fontSize: 54,
             color: '#FFFFFF',
-            boxShadow: '0 10px 24px rgba(220, 38, 38, 0.4)',
-            transform: `scale(${interpolate(stampPop, [0, 1], [2.0, 1])}) rotate(-10deg)`,
+            transform: `scale(${interpolate(stampPop, [0, 1], [1.9, 1])}) rotate(-10deg)`,
             opacity: interpolate(stampPop, [0, 0.3], [0, 1], { extrapolateRight: 'clamp' }),
           }}
         >
@@ -247,124 +157,101 @@ const TrapScene: React.FC<{ compare: CompareSpec; durationFrames: number }> = ({
         </div>
       </div>
 
-      <PoMascot
-        po={{
-          emotion: '03_wake_up_hook',
-          position: 'bottom-left',
-          size: 425,
-          bubble: compare.poWrongBubble ?? ['Ơ chia tay', 'luôn hả?!'],
-          bubbleDelaySec: 0.7,
-        }}
+      <PoNotebookSprite emotion="03_wake_up_hook" left={36} top={1046} size={425} />
+      <NotebookSpeechBubble
+        lines={compare.poWrongBubble ?? ['Ơ chia tay', 'luôn hả?!']}
+        left={465}
+        top={1145}
+        appearAtFrame={Math.round(0.7 * fps)}
       />
     </AbsoluteFill>
   );
 };
 
-const RealJapaneseScene: React.FC<{ compare: CompareSpec; durationFrames: number }> = ({
-  compare,
-  durationFrames,
-}) => {
+const RealNotebookScene: React.FC<{ compare: CompareSpec }> = ({ compare }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  const cardPop = spring({
-    frame,
-    fps,
-    config: { damping: 13, stiffness: 170, mass: 0.75 },
-  });
+  const cardPop = spring({ frame, fps, config: { damping: 14, stiffness: 180, mass: 0.7 } });
 
   return (
     <AbsoluteFill>
-      <BgMedia bgType="motion_canvas" canvasTheme="sage_matcha" durationFrames={durationFrames} />
+      <NotebookPaperBg tint="sage" />
 
-      {/* Top Dimmed Compact "Don't Say" Reminder */}
+      {/* Compact crossed-out reminder */}
       <div
         style={{
           position: 'absolute',
-          top: 205,
-          left: 72,
-          right: 72,
-          backgroundColor: 'rgba(255, 241, 242, 0.85)',
-          border: '2.5px solid rgba(239, 68, 68, 0.45)',
-          borderRadius: 26,
-          padding: '18px 30px',
+          top: 192,
+          left: 68,
+          right: 68,
+          backgroundColor: '#FFF5F5',
+          border: `3px solid ${INK}`,
+          borderRadius: 24,
+          padding: '16px 28px',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
           opacity: 0.72,
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
           <div
             style={{
-              width: 48,
-              height: 48,
+              width: 46,
+              height: 46,
               borderRadius: '50%',
-              backgroundColor: '#EF4444',
+              backgroundColor: '#DC2626',
+              border: `2.5px solid ${INK}`,
               color: '#FFFFFF',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
               fontFamily: '"Noto Sans", sans-serif',
               fontWeight: 900,
-              fontSize: 28,
+              fontSize: 26,
             }}
           >
             ✕
           </div>
-          <div>
-            <div
-              style={{
-                fontFamily: '"Noto Serif CJK JP", serif',
-                fontWeight: 700,
-                fontSize: 42,
-                color: '#7F1D1D',
-                textDecoration: 'line-through',
-              }}
-            >
-              {compare.wrongJp}
-            </div>
+          <div style={{ fontFamily: '"Noto Serif CJK JP", serif', fontWeight: 700, fontSize: 42, color: '#7F1D1D', textDecoration: 'line-through' }}>
+            {compare.wrongJp}
           </div>
         </div>
-        <div
-          style={{
-            fontFamily: '"Noto Sans", sans-serif',
-            fontWeight: 800,
-            fontSize: 26,
-            color: '#B91C1C',
-          }}
-        >
+        <div style={{ fontFamily: '"Noto Sans", sans-serif', fontWeight: 900, fontSize: 25, color: '#B91C1C' }}>
           Hạn chế dùng
         </div>
       </div>
 
-      {/* Main Vibrant Green "Real Japanese" Card */}
+      {/* Main Emerald Notebook Real Japanese Card */}
       <div
         style={{
           position: 'absolute',
-          top: 345,
+          top: 325,
           left: 64,
           right: 64,
-          background: 'linear-gradient(145deg, #14532D 0%, #166534 55%, #15803D 100%)',
-          border: '4px solid #86EFAC',
-          borderRadius: 40,
-          padding: '38px 36px 44px',
-          boxShadow: '0 26px 56px rgba(21, 128, 61, 0.34)',
+          backgroundColor: '#16A34A',
+          border: `4px solid ${INK}`,
+          borderRadius: 36,
+          padding: '36px 36px 42px',
+          boxShadow: `8px 8px 0 ${INK}`,
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
-          transform: `translateY(${interpolate(cardPop, [0, 1], [65, 0])}px) scale(${interpolate(cardPop, [0, 1], [0.9, 1])})`,
+          transform: `translateY(${interpolate(cardPop, [0, 1], [48, 0])}px)`,
           opacity: interpolate(cardPop, [0, 0.3], [0, 1], { extrapolateRight: 'clamp' }),
+          zIndex: 8,
         }}
       >
         <div
           style={{
-            backgroundColor: '#DCFCE7',
+            backgroundColor: CARD_PAPER,
+            border: `3px solid ${INK}`,
             borderRadius: 999,
-            padding: '8px 34px',
+            padding: '7px 32px',
             fontFamily: '"Noto Sans", sans-serif',
             fontWeight: 900,
-            fontSize: 28,
+            fontSize: 27,
             color: '#15803D',
           }}
         >
@@ -373,14 +260,13 @@ const RealJapaneseScene: React.FC<{ compare: CompareSpec; durationFrames: number
 
         <div
           style={{
-            marginTop: 28,
+            marginTop: 26,
             fontFamily: '"Noto Serif CJK JP", serif',
             fontWeight: 700,
-            fontSize: compare.rightJp.length > 8 ? 68 : 94,
+            fontSize: compare.rightJp.length > 8 ? 68 : 96,
             color: '#FFFFFF',
             textAlign: 'center',
             lineHeight: 1.18,
-            textShadow: '0 4px 20px rgba(0,0,0,0.3)',
           }}
         >
           {compare.rightJp}
@@ -389,59 +275,86 @@ const RealJapaneseScene: React.FC<{ compare: CompareSpec; durationFrames: number
         <div
           style={{
             marginTop: 18,
-            padding: '10px 34px',
+            padding: '8px 32px',
             borderRadius: 999,
-            backgroundColor: 'rgba(255, 255, 255, 0.16)',
-            border: '2px solid rgba(187, 247, 208, 0.7)',
+            backgroundColor: '#FFE388',
+            border: `3px solid ${INK}`,
             fontFamily: '"Noto Sans", sans-serif',
-            fontWeight: 800,
-            fontSize: 32,
+            fontWeight: 900,
+            fontSize: 30,
             letterSpacing: 3,
-            color: '#FEF08A',
+            color: INK,
             textAlign: 'center',
           }}
         >
           {compare.rightRomaji.toUpperCase()}
         </div>
 
-        <div
-          style={{
-            marginTop: 28,
-            fontFamily: '"Noto Sans", sans-serif',
-            fontWeight: 900,
-            fontSize: 46,
-            color: '#FFFFFF',
-            textAlign: 'center',
-          }}
-        >
+        <div style={{ marginTop: 24, fontFamily: '"Noto Sans", sans-serif', fontWeight: 900, fontSize: 46, color: '#FFFFFF', textAlign: 'center' }}>
           “{compare.rightMeaning}”
         </div>
 
         {compare.rightSub && (
-          <div
-            style={{
-              marginTop: 10,
-              fontFamily: '"Noto Sans", sans-serif',
-              fontWeight: 600,
-              fontSize: 30,
-              color: '#DCFCE7',
-              textAlign: 'center',
-            }}
-          >
+          <div style={{ marginTop: 10, fontFamily: '"Noto Sans", sans-serif', fontWeight: 700, fontSize: 29, color: '#DCFCE7', textAlign: 'center' }}>
             {compare.rightSub}
           </div>
         )}
       </div>
 
-      <PoMascot
-        po={{
-          emotion: '06_eureka_excited',
-          position: 'bottom-left',
-          size: 420,
-          bubble: compare.poRightBubble ?? ['Nói vầy mới', 'chuẩn Nhật nha!'],
-          bubbleDelaySec: 0.5,
-        }}
+      <PoNotebookSprite emotion="06_eureka_excited" left={36} top={1046} size={425} beatPopFrame={0} />
+      <NotebookSpeechBubble
+        lines={compare.poRightBubble ?? ['Nói vầy mới', 'chuẩn Nhật nha!']}
+        left={465}
+        top={1145}
+        appearAtFrame={Math.round(0.45 * fps)}
       />
+    </AbsoluteFill>
+  );
+};
+
+export const LangooCompare: React.FC<{ compare: CompareSpec }> = ({ compare }) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+
+  const switchFrame = Math.round(compare.switchToRightSec * fps);
+  const ctaStartFrame = Math.round(compare.ctaStartSec * fps);
+  const contentEndFrame = Math.min(durationInFrames, ctaStartFrame + TRANSITION_FRAMES);
+  const rightDurFrames = Math.max(1, contentEndFrame - switchFrame);
+  const ctaDurFrames = Math.max(1, durationInFrames - ctaStartFrame);
+  const progressPct = Math.min(100, (frame / Math.max(1, durationInFrames)) * 100);
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: '#17317B' }}>
+      {compare.masterAudioSrc && <Audio src={staticFile(compare.masterAudioSrc)} />}
+
+      {/* LAYER 1: OUTRO UNDERNEATH */}
+      <Sequence from={ctaStartFrame} durationInFrames={ctaDurFrames}>
+        <NotebookStealthOutro
+          kanji={compare.rightJp}
+          meaning={compare.rightMeaning}
+          ctaUrl={compare.ctaUrl}
+          ctaSub={compare.ctaSub ?? 'Giao tiếp chuẩn Nhật • Flashcard SRS • Miễn phí 100%'}
+          poBubble={compare.poCtaBubble ?? ['Học thêm câu hay', 'trên Langoo nha!']}
+        />
+      </Sequence>
+
+      {/* LAYER 2: COMPARE NOTEBOOK PAGES WITH 10-FRAME PAPER SLIDE */}
+      <Sequence from={0} durationInFrames={contentEndFrame}>
+        <PaperSheetSlide slideStartFrame={ctaStartFrame}>
+          <Sequence from={0} durationInFrames={switchFrame}>
+            <TrapNotebookScene compare={compare} />
+          </Sequence>
+          <Sequence from={switchFrame} durationInFrames={rightDurFrames}>
+            <RealNotebookScene compare={compare} />
+          </Sequence>
+        </PaperSheetSlide>
+      </Sequence>
+
+      <SteadyCaption captions={compare.captions} />
+
+      <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 8, backgroundColor: 'rgba(48, 28, 18, 0.25)', zIndex: 40 }}>
+        <div style={{ height: '100%', width: `${progressPct}%`, backgroundColor: '#FFD666' }} />
+      </div>
     </AbsoluteFill>
   );
 };

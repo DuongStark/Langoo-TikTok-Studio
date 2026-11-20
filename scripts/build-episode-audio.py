@@ -176,12 +176,12 @@ def main():
         sfx_filters.append(f"[{s_idx}:a]adelay={delay_ms}|{delay_ms},volume={vol}[sx{s_idx}]")
         sfx_labels.append(f"[sx{s_idx}]")
 
-    # Gentle musical BGM level (clearly audible warm music bed, mild sidechain ratio=2.0)
-    bgm_vol = cfg.get("bgm_volume", 0.28)
+    # Gentle musical BGM level optimized for phone speakers (mild sidechain ratio=1.45)
+    bgm_vol = cfg.get("bgm_volume", 0.23)
     fc_parts = [
         f"[0:a]volume={bgm_vol}[bgm_raw]",
         "[1:a]asplit=2[voc_main][voc_sc]",
-        "[bgm_raw][voc_sc]sidechaincompress=threshold=0.06:ratio=2.0:attack=25:release=350:makeup=1[bgm_ducked]",
+        "[bgm_raw][voc_sc]sidechaincompress=threshold=0.07:ratio=1.45:attack=30:release=320:makeup=1[bgm_ducked]",
     ] + sfx_filters
 
     final_inputs = ["[bgm_ducked]", "[voc_main]"] + sfx_labels

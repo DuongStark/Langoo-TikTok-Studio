@@ -22,10 +22,13 @@ description: Use this skill whenever planning, scripting, generating voiceover, 
 - **Voices (SaydiVoice MCP):**
   - Primary Vietnamese cloned voice: `vc_5abead58e00ea85acb401c7609b804a9` (`Giọng của tôi 1`, model `tts-1-hd`, format `wav`, **`speed: 1.0` natural cadence — NEVER double-speed with `atempo`!**). **Domain phonetic rule:** Display `langoo.org` on screen, but in Vietnamese TTS `text` ALWAYS write **`"lan gu chấm o rờ gờ"`** (never `"langoo.org"` or `"langoo chấm org"`, otherwise Vietnamese TTS mangles `org` into `"ooosooc"`).
   - Native Japanese voice: `ja-hirokoji-accurate-japanese` (use hiragana for tricky kanji words so pronunciation is 100% accurate). **Always boost Japanese clips with `gain_db: 7.0–7.5`, repeat `2` times (`repeat: 2`, `repeat_gap: 0.42–0.48s`), and leave a `0.50s` absorption pause (`gap_after: 0.50`) before continuing in Vietnamese!** Keep on-screen labels natural (`VÍ DỤ THỰC TẾ`, never write mechanical notes like `(Đọc 2 lần)` or `(Nghe lặp 2 lần)` on screen).
-- **Visual Background Standard:**
-  - Prefer `bgType: "motion_canvas"` (`midnight_snack`, `peach_sunset`, `warm_cream`, `sage_matcha`, `langoo_blue`) which matches Mèo Pô's 2D hand-drawn illustration style cleanly, OR real filmed vertical B-roll (`bgType: "video"`). Avoid dark/muddy AI still-photo slideshows.
-- **Audio Standard:**
-  - Use real curated gentle royalty-free BGM from `public/audio-kit/bgm/` (`study_and_relax.mp3`, `lobby_time.mp3`, `local_forecast.mp3`), normalized to `-16 LUFS` at `bgm_volume: 0.28` with mild sidechain ducking (`ratio=2.0`) so music stays warmly audible.
+- **Visual & Motion Standard (v3 Illustrated Notebook — `src/components/NotebookTheme.tsx`):**
+  - All 3 templates (`LangooEpisode`, `LangooQuiz`, `LangooCompare`) share the unified **Illustrated Notebook** system matching Mèo Pô's hand-drawn ink lines (`#301C12` `3.5–4px` borders, hard flat offset shadows, calm stationery paper backgrounds with zero distracting floating glyphs).
+  - **Steady Centered Captions (`SteadyCaption`):** Symmetrically centered with `left/right: 130px` (`maxWidth: 820px`, `bottom: 335px`) so captions stay centered AND clear of TikTok/Reels/Shorts right-side buttons, with zero per-line scale bounce.
+  - **10-Frame Paper Slide Outro (`PaperSheetSlide`):** Integer-aligned `ctaStartFrame` overlap (10 frames) revealing `NotebookStealthOutro` seamlessly with zero black gap frames, synced to soft warm `page_turn.wav` (`volume: 0.30`).
+- **Audio & Foley Standard:**
+  - Use real curated gentle royalty-free BGM (`study_and_relax.mp3`, `lobby_time.mp3`, `local_forecast.mp3`), normalized to `-16 LUFS` at `bgm_volume: 0.23` with mild phone-safe sidechain ducking (`ratio=1.45`).
+  - Use the Langoo Foley SFX kit (`tick_wood.wav`, `answer_chime.wav`, `page_turn.wav` low-passed `180–1400 Hz` at `0.30` volume).
   - Trim silence gently (`-52dB`, keep `60ms` tail padding) so final Vietnamese syllables and tones are NEVER swallowed.
 
 ## Mandatory Anti-AI-Slop Rules

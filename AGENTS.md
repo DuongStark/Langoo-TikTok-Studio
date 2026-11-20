@@ -95,20 +95,26 @@ Trước khi làm video mới, xác định tập đó thuộc 1 trong 3 templat
     *(Giúp âm lượng tiếng Nhật to rõ ngang giọng Việt, đọc lặp 2 lần cho người xem nhẩm theo, và nghỉ `0.50s` trước khi giọng Việt nói tiếp).*
 
 ### 3.3. Nhạc nền (BGM) & Hiệu ứng (SFX)
+* **Bộ âm thanh Foley chuẩn của Langoo (`public/audio-kit/sfx/`):**
+  * `tick_wood.wav` — Tiếng đồng hồ gỗ đếm ngược 3–2–1 (`volume: 0.58–0.66`).
+  * `answer_chime.wav` — Tiếng chuông mở đáp án / lật thẻ đúng mốc beat (`volume: 0.50`).
+  * `page_turn.wav` — Tiếng trượt giấy sổ trầm ấm (`180–1400 Hz`, không chói tai, `volume: 0.30`) khớp đúng frame đầu của cú trượt trang 10 frames sang Outro.
 * Sử dụng nhạc thật bản quyền sạch trong `public/audio-kit/bgm/`:
   * `study_and_relax.mp3` — Nhạc piano/chill nhẹ nhàng (hợp tập Từ vựng & So sánh giao tiếp).
   * `lobby_time.mp3` — Nhạc jazz/lounge vui tươi (hợp tập Quiz đếm ngược).
   * `local_forecast.mp3` — Nhạc hóm hỉnh (hợp tập meme Pô).
-* Đặt `"bgm_volume": 0.25–0.28` trong `audio_manifest.json`. Script `build-episode-audio.py` tự động chuẩn hóa BGM về `-16 LUFS` và áp dụng `sidechaincompress` nhẹ (`ratio=2.0`) để nhạc nền luôn nghe rõ êm tai mà không lấn giọng.
+* Đặt `"bgm_volume": 0.23–0.25` trong `audio_manifest.json`. Script `build-episode-audio.py` tự động chuẩn hóa BGM về `-16 LUFS` và áp dụng `sidechaincompress` nhẹ (`ratio=1.45`) để nhạc nền đều êm trên loa điện thoại mà không lấn phát âm tiếng Nhật.
 
 ---
 
-## 4. Quy Tắc Chống “AI Slop” & Chống Lỗi Hình Ảnh
+## 4. Quy Tắc Chống “AI Slop”, Đồ Họa Sổ Tay Minh Họa (v3) & Chống Chớp Đen
 
 1. **Cấm tuyệt đối câu mở đầu sáo rỗng kiểu AI:** Không dùng *"Bạn có biết..."*, *"Có một từ tiếng Nhật đẹp đến mức..."*, *"Hôm nay hãy cùng khám phá..."*, *"Đừng quên like và đăng ký kênh..."*. (`scripts/lint-script.mjs` sẽ chặn tự động).
 2. **Không ghi chú máy móc lên màn hình:** Tuyệt đối không viết chữ `(Đọc 2 lần)` hay `(Nghe lặp 2 lần)` vào badge hoặc phụ đề hiển thị.
-3. **Sử dụng nền đồ họa 2D chuyển động (`bgType: "motion_canvas"`):**
-   * Dùng 5 bảng màu đồng bộ phong cách vẽ tay của Pô: `midnight_snack`, `peach_sunset`, `warm_cream`, `sage_matcha`, `langoo_blue` (hoặc video B-roll quay thật `bgType: "video"`). Không dùng nền ảnh tĩnh AI tối/lạc quẻ.
+3. **Hệ đồ họa chuẩn v3 — “Sổ tay minh họa của Pô” (`src/components/NotebookTheme.tsx`):**
+   * Toàn bộ 3 template (`LangooEpisode`, `LangooQuiz`, `LangooCompare`) dùng chung thư viện `NotebookTheme.tsx`: nền giấy kem/đào/matcha tĩnh có chấm bi mờ (không chữ trôi gây rối), thẻ viền mực nâu `#301C12` dày `3.5–4px` + bóng cứng lệch phẳng đồng chất với nét vẽ tay của Pô.
+   * **Phụ đề đứng yên, căn giữa đối xứng (`SteadyCaption`):** Cố định trong vùng an toàn chung của TikTok/Reels/Shorts (`bottom: 335px`, `left/right: 130px`, `maxWidth: 820px`) — vừa cân giữa trục tâm thẻ vừa né sạch cột icon bên phải, không giật nảy mỗi câu.
+   * **Chuyển trang 10 frames chồng mốc (`PaperSheetSlide`):** Chuyển từ nội dung sang `NotebookStealthOutro` bằng cú trượt tờ giấy phẳng `10 frames` (`0.33s`) trùng mốc số nguyên `ctaStartFrame`, đảm bảo **0 khung hình hở đen** và khớp tiếng `page_turn.wav`.
 4. **Quy tắc 0% Chớp đen (Zero Black-Frame Flicker):**
    * **Không bao giờ** dùng `/usr/bin/google-chrome` hệ thống để render Remotion (bị lỗi GPU ANGLE rớt tile chớp đen). `remotion.config.ts` đã khóa cứng vào **Playwright Chromium** (`/home/duongstark/.cache/ms-playwright/chromium-1148/chrome-linux/chrome`) với `concurrency: 4`.
    * **Không bao giờ** render Pô bằng thẻ `<Video>` `.webm` trong Remotion. Luôn dùng component `PoMascot.tsx` (đọc chuỗi ảnh `public/po_frames/<emotion>/f_%04d.webp` qua `<Img>`).
