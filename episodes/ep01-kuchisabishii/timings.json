@@ -1,0 +1,81 @@
+{
+  "totalDurationSec": 32.585,
+  "masterAudioSrc": "episodes/ep01-kuchisabishii/master_audio.m4a",
+  "scenes": [
+    {
+      "id": "scene1_hook",
+      "startSec": 0.0,
+      "endSec": 4.245
+    },
+    {
+      "id": "scene2_flashcard",
+      "startSec": 4.245,
+      "endSec": 12.658
+    },
+    {
+      "id": "scene3_breakdown",
+      "startSec": 12.658,
+      "endSec": 19.788
+    },
+    {
+      "id": "scene4_example",
+      "startSec": 19.788,
+      "endSec": 26.05
+    },
+    {
+      "id": "scene5_cta",
+      "startSec": 26.05,
+      "endSec": 32.585
+    }
+  ],
+  "clips": {
+    "s1": {
+      "scene_id": "scene1_hook",
+      "startSec": 0.16,
+      "endSec": 4.005,
+      "dur": 3.845
+    },
+    "s2a": {
+      "scene_id": "scene2_flashcard",
+      "startSec": 4.245,
+      "endSec": 6.546,
+      "dur": 2.301
+    },
+    "s2b": {
+      "scene_id": "scene2_flashcard",
+      "startSec": 6.706,
+      "endSec": 8.634,
+      "dur": 1.928
+    },
+    "s2c": {
+      "scene_id": "scene2_flashcard",
+      "startSec": 9.134,
+      "endSec": 12.398,
+      "dur": 3.264
+    },
+    "s3": {
+      "scene_id": "scene3_breakdown",
+      "startSec": 12.658,
+      "endSec": 19.528,
+      "dur": 6.87
+    },
+    "s4a": {
+      "scene_id": "scene4_example",
+      "startSec": 19.788,
+      "endSec": 23.328,
+      "dur": 3.54
+    },
+    "s4b": {
+      "scene_id": "scene4_example",
+      "startSec": 23.848,
+      "endSec": 25.79,
+      "dur": 1.942
+    },
+    "s5": {
+      "scene_id": "scene5_cta",
+      "startSec": 26.05,
+      "endSec": 31.985,
+      "dur": 5.935
+    }
+  }
+}

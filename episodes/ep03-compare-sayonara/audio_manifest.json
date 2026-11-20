@@ -1,0 +1,54 @@
+{
+  "episode_id": "ep03-compare-sayonara",
+  "bgm_src": "audio-kit/bgm/study_and_relax.mp3",
+  "bgm_start_sec": 35.0,
+  "bgm_volume": 0.27,
+  "lead_in_sec": 0.15,
+  "tail_sec": 0.40,
+  "clips": [
+    {
+      "id": "c1_wrong",
+      "scene_id": "trap_scene",
+      "tempo": 1.0,
+      "gap_after": 0.26,
+      "source": "https://voice.saydi.ai/api/mcp/audio/74c86e4479034380be5e61d7b80c1b04.wav?t=MTc5NTY5Nzg5NQ.cae080a56d19205ead2484b779c21b735e273f7c705812de895de9c8157c2cb2&download=1"
+    },
+    {
+      "id": "c2_right_lead",
+      "scene_id": "real_scene",
+      "tempo": 1.0,
+      "gap_after": 0.18,
+      "source": "https://voice.saydi.ai/api/mcp/audio/c7a8161458a14fc2aaedc11d192635b4.wav?t=MTc5NTY5NzkxNQ.e4edb622e3aac8b49cb1751cbf0b3d6cdac8a2063a83d9e5cea4b2b2a78dd2b1&download=1"
+    },
+    {
+      "id": "c2_right_ja",
+      "scene_id": "real_scene",
+      "tempo": 1.0,
+      "gain_db": 7.5,
+      "repeat": 2,
+      "repeat_gap": 0.48,
+      "gap_after": 0.52,
+      "source": "https://voice.saydi.ai/api/mcp/audio/87377e0f81684fea9863b890aace95bc.wav?t=MTc5NTY5NzkzNw.021abc1b3394a9ef2db36a01e4731b6493d59e4c9de6bacf5c93a7181dad2f1a&download=1"
+    },
+    {
+      "id": "c2_right_vi",
+      "scene_id": "real_scene",
+      "tempo": 1.0,
+      "gap_after": 0.28,
+      "source": "https://voice.saydi.ai/api/mcp/audio/b260bf2ee24740d0b8692dca00fef50d.wav?t=MTc5NTY5Nzk2Mw.131e1307f0f63605ad59cc2578012c72589683412ebff040fa700641dadc4e10&download=1"
+    },
+    {
+      "id": "c3_cta",
+      "scene_id": "cta_scene",
+      "tempo": 1.0,
+      "gap_after": 0.15,
+      "source": "https://voice.saydi.ai/api/mcp/audio/8ecca03a6ba8482f8464feb47ce48a10.wav?t=MTc5NTY5Nzk4OA.890fd12b639ccb5f6ccedd79c5be47a28db5149126ab0191e3c260f0fe0c05dc&download=1"
+    }
+  ],
+  "sfx": [
+    { "kind": "pop", "clip_id": "c1_wrong", "offset_sec": 0.15, "volume": 0.36 },
+    { "kind": "whoosh", "clip_id": "c2_right_lead", "offset_sec": -0.05, "volume": 0.35 },
+    { "kind": "correct", "clip_id": "c2_right_ja", "offset_sec": -0.10, "volume": 0.45 },
+    { "kind": "sparkle", "clip_id": "c3_cta", "offset_sec": 0.0, "volume": 0.34 }
+  ]
+}

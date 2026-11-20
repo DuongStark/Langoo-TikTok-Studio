@@ -1,0 +1,47 @@
+{
+  "totalDurationSec": 27.751,
+  "masterAudioSrc": "episodes/ep02-quiz-tegami/master_audio.m4a",
+  "scenes": [
+    {
+      "id": "quiz_question",
+      "startSec": 0.0,
+      "endSec": 12.636
+    },
+    {
+      "id": "quiz_reveal",
+      "startSec": 12.636,
+      "endSec": 22.066
+    },
+    {
+      "id": "quiz_cta",
+      "startSec": 22.066,
+      "endSec": 27.751
+    }
+  ],
+  "clips": {
+    "q1": {
+      "scene_id": "quiz_question",
+      "startSec": 0.15,
+      "endSec": 9.386,
+      "dur": 9.236
+    },
+    "ans_ja": {
+      "scene_id": "quiz_reveal",
+      "startSec": 12.636,
+      "endSec": 13.698,
+      "dur": 1.062
+    },
+    "ans_vi": {
+      "scene_id": "quiz_reveal",
+      "startSec": 14.198,
+      "endSec": 21.766,
+      "dur": 7.568
+    },
+    "cta": {
+      "scene_id": "quiz_cta",
+      "startSec": 22.066,
+      "endSec": 27.201,
+      "dur": 5.135
+    }
+  }
+}

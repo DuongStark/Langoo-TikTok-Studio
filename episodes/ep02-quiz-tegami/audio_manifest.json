@@ -1,0 +1,49 @@
+{
+  "episode_id": "ep02-quiz-tegami",
+  "bgm_src": "audio-kit/bgm/lobby_time.mp3",
+  "bgm_start_sec": 6.0,
+  "bgm_volume": 0.25,
+  "lead_in_sec": 0.15,
+  "tail_sec": 0.40,
+  "clips": [
+    {
+      "id": "q1",
+      "scene_id": "quiz_question",
+      "tempo": 1.0,
+      "gap_after": 3.25,
+      "source": "https://voice.saydi.ai/api/mcp/audio/714eb13934b346298f0512292a370449.wav?t=MTc5NTY5NTc5OQ.70ce593f66ace8e0b104ef1dde7a2f33657a16281be6c2f95838a09fc054483d&download=1"
+    },
+    {
+      "id": "ans_ja",
+      "scene_id": "quiz_reveal",
+      "tempo": 1.0,
+      "gain_db": 7.5,
+      "repeat": 2,
+      "repeat_gap": 0.42,
+      "gap_after": 0.50,
+      "source": "https://voice.saydi.ai/api/mcp/audio/34fe18ee0ec34a88bb5755e7f5fed8e4.wav?t=MTc5NTY5NTgyOQ.e225952974be9d2c3a049fba9d9304f78f76dc2e6331c5c7ae6bf5b0aa25196b&download=1"
+    },
+    {
+      "id": "ans_vi",
+      "scene_id": "quiz_reveal",
+      "tempo": 1.0,
+      "gap_after": 0.30,
+      "source": "https://voice.saydi.ai/api/mcp/audio/0896abbfeb7b4aa79a9a79c633a59237.wav?t=MTc5NTY5NTg1Mw.535a49fcd5caad4c2b9b43f8bb3e689ca45bbd67fd8108a4cb47453ca2c754e8&download=1"
+    },
+    {
+      "id": "cta",
+      "scene_id": "quiz_cta",
+      "tempo": 1.0,
+      "gap_after": 0.15,
+      "source": "https://voice.saydi.ai/api/mcp/audio/c1dccc25e24548a2863b734625d759b4.wav?t=MTc5NTY5NTg3NA.d2a621b7898b1695495481f600125cf2128d565e0f98f86e09aea827445ea836&download=1"
+    }
+  ],
+  "sfx": [
+    { "kind": "pop", "clip_id": "q1", "offset_sec": 0.0, "volume": 0.35 },
+    { "kind": "tick", "clip_id": "q1", "anchor": "end", "offset_sec": 0.10, "volume": 0.65 },
+    { "kind": "tick", "clip_id": "q1", "anchor": "end", "offset_sec": 1.10, "volume": 0.65 },
+    { "kind": "tick", "clip_id": "q1", "anchor": "end", "offset_sec": 2.10, "volume": 0.72 },
+    { "kind": "correct", "clip_id": "q1", "anchor": "end", "offset_sec": 3.08, "volume": 0.58 },
+    { "kind": "sparkle", "clip_id": "cta", "offset_sec": 0.0, "volume": 0.34 }
+  ]
+}

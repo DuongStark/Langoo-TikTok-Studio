@@ -1,0 +1,80 @@
+{
+  "episode_id": "ep01-kuchisabishii",
+  "bgm_src": "audio-kit/bgm/study_and_relax.mp3",
+  "bgm_start_sec": 12.0,
+  "bgm_volume": 0.28,
+  "lead_in_sec": 0.16,
+  "tail_sec": 0.45,
+  "clips": [
+    {
+      "id": "s1",
+      "scene_id": "scene1_hook",
+      "tempo": 1.0,
+      "gap_after": 0.24,
+      "source": "https://voice.saydi.ai/api/mcp/audio/84afe327119649ada929917ae05cecb6.wav?t=MTc5NTY5MjczNg.b8aad8cad607d22c0967019d884c6b70e83129bcc7922ebb7e9fa636c0d656de&download=1"
+    },
+    {
+      "id": "s2a",
+      "scene_id": "scene2_flashcard",
+      "tempo": 1.0,
+      "gap_after": 0.16,
+      "source": "https://voice.saydi.ai/api/mcp/audio/d8e2dcea29bf4b25b7e8bd75b6b561f0.wav?t=MTc5NTY5Mjc0MA.fefb084085926f8d06dee8bb045cd8eba2ae6b77a8849d11ebcc2accf1b4df9a&download=1"
+    },
+    {
+      "id": "s2b",
+      "scene_id": "scene2_flashcard",
+      "tempo": 1.0,
+      "gain_db": 7.5,
+      "repeat": 2,
+      "repeat_gap": 0.42,
+      "gap_after": 0.50,
+      "source": "https://voice.saydi.ai/api/mcp/audio/6145038cd8b7430fbe65a59034f0e40d.wav?t=MTc5NTY5MTc4MA.fa38d1d9df26c9f3b7278488f391bda6976da496cf5f19a32dd90b4b34c1fe59&download=1"
+    },
+    {
+      "id": "s2c",
+      "scene_id": "scene2_flashcard",
+      "tempo": 1.0,
+      "gap_after": 0.26,
+      "source": "https://voice.saydi.ai/api/mcp/audio/286c3101e4de4acf8eacc0853a49c310.wav?t=MTc5NTY5Mjc0NA.db63f1b814d5ce223d6858cf9b5ed690639f95236c2bb3788eabd62eff3c6f99&download=1"
+    },
+    {
+      "id": "s3",
+      "scene_id": "scene3_breakdown",
+      "tempo": 1.0,
+      "gap_after": 0.26,
+      "source": "https://voice.saydi.ai/api/mcp/audio/9b2d62d1dbc3445aa474b807a57ab1d0.wav?t=MTc5NTY5Mjc0OQ.74bf6d37df86290a38b156d02fe3e9973a08bc6fef9ffa920372c3863b7ae68a&download=1"
+    },
+    {
+      "id": "s4a",
+      "scene_id": "scene4_example",
+      "tempo": 1.0,
+      "gain_db": 7.0,
+      "repeat": 2,
+      "repeat_gap": 0.48,
+      "gap_after": 0.52,
+      "source": "https://voice.saydi.ai/api/mcp/audio/5d46c8cac23247dd929dac971c730d39.wav?t=MTc5NTY5MTc5NA.507c7478424e09a7c65d74d6821982259ab3aa17aa39e14da1bf435b8bb7da5a&download=1"
+    },
+    {
+      "id": "s4b",
+      "scene_id": "scene4_example",
+      "tempo": 1.0,
+      "gap_after": 0.26,
+      "source": "https://voice.saydi.ai/api/mcp/audio/332209b7a1be48b4836afc160454c3f1.wav?t=MTc5NTY5Mjc1Mw.d544a25fee332014d5dd700caa41e98cd1aeefe88d8e18cacb0a24d63c94f6dc&download=1"
+    },
+    {
+      "id": "s5",
+      "scene_id": "scene5_cta",
+      "tempo": 1.03,
+      "gap_after": 0.15,
+      "source": "https://voice.saydi.ai/api/mcp/audio/8574e51e21504c479656c21eaa45dd27.wav?t=MTc5NTY5Mjc1OQ.25157b92fe17e22b9069409a6dc7f71d0ed6a7f3b6436fb5d5840dc8c2921519&download=1"
+    }
+  ],
+  "sfx": [
+    { "kind": "pop", "clip_id": "s1", "offset_sec": 0.0, "volume": 0.34 },
+    { "kind": "sparkle", "clip_id": "s2b", "offset_sec": -0.05, "volume": 0.36 },
+    { "kind": "flip", "clip_id": "s2c", "offset_sec": -0.05, "volume": 0.44 },
+    { "kind": "whoosh", "clip_id": "s3", "offset_sec": -0.06, "volume": 0.32 },
+    { "kind": "pop", "clip_id": "s4a", "offset_sec": -0.05, "volume": 0.30 },
+    { "kind": "sparkle", "clip_id": "s5", "offset_sec": 0.0, "volume": 0.34 }
+  ]
+}

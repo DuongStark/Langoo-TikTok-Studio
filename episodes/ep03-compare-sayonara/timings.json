@@ -1,0 +1,53 @@
+{
+  "totalDurationSec": 26.542,
+  "masterAudioSrc": "episodes/ep03-compare-sayonara/master_audio.m4a",
+  "scenes": [
+    {
+      "id": "trap_scene",
+      "startSec": 0.0,
+      "endSec": 9.804
+    },
+    {
+      "id": "real_scene",
+      "startSec": 9.804,
+      "endSec": 19.926
+    },
+    {
+      "id": "cta_scene",
+      "startSec": 19.926,
+      "endSec": 26.542
+    }
+  ],
+  "clips": {
+    "c1_wrong": {
+      "scene_id": "trap_scene",
+      "startSec": 0.15,
+      "endSec": 9.544,
+      "dur": 9.394
+    },
+    "c2_right_lead": {
+      "scene_id": "real_scene",
+      "startSec": 9.804,
+      "endSec": 11.57,
+      "dur": 1.766
+    },
+    "c2_right_ja": {
+      "scene_id": "real_scene",
+      "startSec": 11.75,
+      "endSec": 15.17,
+      "dur": 3.42
+    },
+    "c2_right_vi": {
+      "scene_id": "real_scene",
+      "startSec": 15.69,
+      "endSec": 19.646,
+      "dur": 3.956
+    },
+    "c3_cta": {
+      "scene_id": "cta_scene",
+      "startSec": 19.926,
+      "endSec": 25.992,
+      "dur": 6.066
+    }
+  }
+}

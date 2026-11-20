@@ -1,0 +1,39 @@
+{
+  "id": "ep02-quiz-tegami",
+  "template": "LangooQuiz",
+  "title": "Quiz tiếng Nhật 3 giây — 手紙 nghĩa là gì?",
+  "fps": 30,
+  "totalDurationSec": 27.751,
+  "masterAudioSrc": "episodes/ep02-quiz-tegami/master_audio.m4a",
+  "canvasTheme": "warm_cream",
+  "badge": "ĐỐ NHANH TIẾNG NHẬT • 3 GIÂY",
+  "questionPrompt": "Từ này trong tiếng Nhật nghĩa là gì?",
+  "kanji": "手紙",
+  "kanjiHint": "手 (Tay)   +   紙 (Giấy)",
+  "furigana": "て が み",
+  "romaji": "Tegami",
+  "meaningShort": "Bức thư",
+  "options": [
+    { "label": "A", "text": "Giấy vệ sinh", "isCorrect": false },
+    { "label": "B", "text": "Bức thư", "isCorrect": true },
+    { "label": "C", "text": "Khăn giấy lau tay", "isCorrect": false }
+  ],
+  "countdownStartSec": 9.486,
+  "countdownDurationSec": 3.0,
+  "ctaStartSec": 22.066,
+  "poRevealBubble": ["Ông nào chọn A", "khai mau đi!!"],
+  "poCtaBubble": ["Luyện thêm quiz", "miễn phí nha!"],
+  "ctaUrl": "langoo.org",
+  "ctaSub": "Luyện Quiz JLPT • Flashcard SRS • Miễn phí 100%",
+  "captions": [
+    { "startSec": 0.15, "endSec": 3.40, "text": "Đố nhanh 3 giây: Chữ ghép từ Tay và Giấy", "highlight": "Tay và Giấy" },
+    { "startSec": 3.40, "endSec": 5.65, "text": "vậy nghĩa thật của nó là gì?", "highlight": "nghĩa thật" },
+    { "startSec": 5.65, "endSec": 9.40, "text": "A giấy vệ sinh, B bức thư, hay C khăn lau tay?", "highlight": "B bức thư" },
+    { "startSec": 12.60, "endSec": 13.95, "text": "てがみ (Tegami)", "highlight": "Tegami" },
+    { "startSec": 14.20, "endSec": 16.55, "text": "Đáp án đúng là B, bức thư!", "highlight": "B, bức thư!" },
+    { "startSec": 16.55, "endSec": 19.30, "text": "Nhìn mặt chữ dễ dính bẫy lắm nha", "highlight": "dễ dính bẫy" },
+    { "startSec": 19.30, "endSec": 21.85, "text": "ông nào chọn A thì comment thú nhận đi!", "highlight": "comment" },
+    { "startSec": 22.07, "endSec": 24.75, "text": "Luyện thêm trăm câu quiz tiếng Nhật", "highlight": "quiz tiếng Nhật" },
+    { "startSec": 24.75, "endSec": 27.35, "text": "miễn phí tại langoo.org nhé!", "highlight": "langoo.org" }
+  ]
+}

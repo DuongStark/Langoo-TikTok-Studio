@@ -1,0 +1,135 @@
+{
+  "id": "ep01-kuchisabishii",
+  "format": "A_relatable_word",
+  "title": "口寂しい (Kuchisabishii) — Bệnh buồn mồm lúc nửa đêm",
+  "fps": 30,
+  "totalDurationSec": 32.585,
+  "masterAudioSrc": "episodes/ep01-kuchisabishii/master_audio.m4a",
+  "scenes": [
+    {
+      "id": "scene1_hook",
+      "kind": "hook",
+      "startSec": 0.0,
+      "endSec": 4.245,
+      "bgType": "motion_canvas",
+      "canvasTheme": "midnight_snack",
+      "badge": "KHÔNG ĐÓI MÀ CỨ ĂN VẶT?",
+      "hookLines": [
+        { "text": "Mở tủ lạnh suốt đêm" },
+        { "text": "là bệnh gì đây?", "accent": true }
+      ],
+      "po": {
+        "emotion": "03_wake_up_hook",
+        "position": "bottom-left",
+        "size": 450,
+        "bubble": ["Ủa sao nói", "đúng tui vậy!!"],
+        "bubbleDelaySec": 0.8
+      }
+    },
+    {
+      "id": "scene2_flashcard",
+      "kind": "reveal_flashcard",
+      "startSec": 4.245,
+      "endSec": 12.658,
+      "bgType": "motion_canvas",
+      "canvasTheme": "peach_sunset",
+      "leadText": "Tiếng Nhật gọi đúng 1 từ...",
+      "kanji": "口寂しい",
+      "furigana": "くちさびしい",
+      "romaji": "Kuchisabishii",
+      "meaning": "Cái miệng bị cô đơn",
+      "meaningSub": "Không đói nhưng vẫn muốn nhai cho đỡ buồn mồm",
+      "flipAtSec": 4.82,
+      "po": {
+        "emotion": "06_eureka_excited",
+        "position": "bottom-center",
+        "size": 435
+      }
+    },
+    {
+      "id": "scene3_breakdown",
+      "kind": "breakdown",
+      "startSec": 12.658,
+      "endSec": 19.788,
+      "bgType": "motion_canvas",
+      "canvasTheme": "warm_cream",
+      "badge": "GHÉP CỰC KỲ THẲNG THẮN",
+      "leadText": "口   +   寂しい",
+      "cards": [
+        {
+          "kanji": "口",
+          "reading": "KUCHI",
+          "meaning": "Cái miệng",
+          "subtext": "Đang rảnh rỗi không có gì nhai",
+          "delaySec": 1.35
+        },
+        {
+          "kanji": "寂しい",
+          "reading": "SABISHII",
+          "meaning": "Cô đơn / Trống trải",
+          "subtext": "Tâm trạng lúc 11 giờ đêm...",
+          "delaySec": 3.05
+        }
+      ],
+      "po": {
+        "emotion": "04_point_explain",
+        "position": "bottom-left",
+        "size": 440,
+        "bubble": ["Nôm na là...", "buồn mồm đó!!"],
+        "bubbleDelaySec": 4.85
+      }
+    },
+    {
+      "id": "scene4_example",
+      "kind": "example",
+      "startSec": 19.788,
+      "endSec": 26.05,
+      "bgType": "motion_canvas",
+      "canvasTheme": "sage_matcha",
+      "badge": "VÍ DỤ THỰC TẾ",
+      "exampleJp": ["なんか、口寂しいな。"],
+      "exampleRomaji": "Nanka, kuchisabishii na.",
+      "exampleVi": ["“Tự nhiên thấy", "buồn mồm quá.”"],
+      "po": {
+        "emotion": "01_idle_drool",
+        "position": "bottom-left",
+        "size": 420,
+        "bubble": ["Thèm trà sữa", "quá đi mất..."],
+        "bubbleDelaySec": 1.2
+      }
+    },
+    {
+      "id": "scene5_cta",
+      "kind": "stealth_cta",
+      "startSec": 26.05,
+      "endSec": 32.585,
+      "bgType": "motion_canvas",
+      "canvasTheme": "langoo_blue",
+      "kanji": "口寂しい",
+      "meaning": "Buồn mồm • Cái miệng cô đơn",
+      "ctaUrl": "langoo.org",
+      "ctaSub": "Tra từ Nhật–Việt • Flashcard SRS • Miễn phí 100%",
+      "po": {
+        "emotion": "08_cta_logo_outro",
+        "position": "bottom-left",
+        "size": 410,
+        "bubble": ["Lưu kẻo mai", "quên nha!"],
+        "bubbleDelaySec": 0.6
+      }
+    }
+  ],
+  "captions": [
+    { "startSec": 0.16, "endSec": 2.05, "text": "Không hề đói, nhưng cứ mở tủ lạnh", "highlight": "mở tủ lạnh" },
+    { "startSec": 2.05, "endSec": 4.10, "text": "suốt đêm là bệnh gì?", "highlight": "bệnh gì?" },
+    { "startSec": 4.25, "endSec": 6.60, "text": "Tiếng Nhật có đúng một từ để gọi nó:", "highlight": "đúng một từ" },
+    { "startSec": 6.70, "endSec": 8.80, "text": "くちさびしい (Kuchisabishii)", "highlight": "Kuchisabishii" },
+    { "startSec": 9.10, "endSec": 12.45, "text": "Nghĩa đen là cái miệng bị cô đơn", "highlight": "cái miệng bị cô đơn" },
+    { "startSec": 12.66, "endSec": 15.40, "text": "Ghép thẳng thắn: Kuchi là cái miệng", "highlight": "Kuchi" },
+    { "startSec": 15.40, "endSec": 17.50, "text": "còn Sabishii là cô đơn", "highlight": "Sabishii" },
+    { "startSec": 17.50, "endSec": 19.60, "text": "Nôm na là... buồn mồm đó!", "highlight": "buồn mồm" },
+    { "startSec": 19.80, "endSec": 23.45, "text": "なんか、口寂しいな。", "highlight": "口寂しいな" },
+    { "startSec": 23.80, "endSec": 25.85, "text": "Tự nhiên thấy buồn mồm quá.", "highlight": "buồn mồm" },
+    { "startSec": 26.05, "endSec": 29.20, "text": "Lưu ngay vào bộ flashcard miễn phí", "highlight": "miễn phí" },
+    { "startSec": 29.20, "endSec": 32.15, "text": "trên langoo.org kẻo mai lại quên nhé!", "highlight": "langoo.org" }
+  ]
+}
