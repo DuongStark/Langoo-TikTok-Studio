@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
 """
-Langoo TikTok Studio — Audio Mastering Engine v2.1
-- Downloads SaydiVoice HD WAV clips (keeps natural speed=1.0, ZERO double speedup!)
-- Gentle silence trimming (-52dB with 70ms safety tail so NO Vietnamese tone/consonant is clipped!)
-- Normalizes vocals to -14 LUFS broadcast standard
-- Mixes real curated gentle BGM normalized to -16 LUFS with warm, musical sidechain ducking
-- Layers subtle tactile SFX and prints exact scene/clip timings
+Langoo TikTok Studio — Audio Mastering Engine v3
+- Downloads SaydiVoice HD WAV clips for Vietnamese narration (speed=1.0, ZERO double speedup)
+- Supports native VOICEVOX Duo (`voicevox_duo`) for Japanese pronunciation:
+    Turn 1: Shikoku Metan (speaker=2, anime female) -> 0.45s gap -> Turn 2: Aoyama Ryusei (speaker=13, anime male)
+- Gentle silence trimming (-52dB with 60ms safety tail so NO Vietnamese tone/consonant is swallowed)
+- Normalizes vocals cleanly to -14 LUFS broadcast standard
+- Mixes real curated gentle BGM (-16 LUFS, bgm_volume=0.23) with phone-friendly sidechain ducking (ratio=1.45)
+- Layers Langoo Foley SFX (tick_wood, answer_chime, soft page_turn) and prints exact frame-accurate timings.json
 """
 import json
 import os
 import subprocess
 import sys
+import time
+import urllib.parse
 import urllib.request
 
 def get_duration(path: str) -> float:
@@ -21,6 +25,63 @@ def get_duration(path: str) -> float:
         path
     ]).decode().strip()
     return float(out)
+
+def fetch_voicevox_wav(text: str, speaker: int, out_path: str):
+    if os.path.exists(out_path) and os.path.getsize(out_path) > 1000:
+        return
+    url = f"https://api.tts.quest/v3/voicevox/synthesis?speaker={speaker}&text={urllib.parse.quote(text)}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        data = json.loads(r.read().decode())
+    if not data.get("success"):
+        raise RuntimeError(f"VOICEVOX synthesis failed for speaker={speaker}: {data}")
+    status_url = data["audioStatusUrl"]
+    wav_url = data["wavDownloadUrl"]
+    for _ in range(35):
+        with urllib.request.urlopen(urllib.request.Request(status_url, headers={"User-Agent": "Mozilla/5.0"}), timeout=15) as sr:
+            st = json.loads(sr.read().decode())
+        if st.get("isAudioReady"):
+            break
+        time.sleep(0.45)
+    with urllib.request.urlopen(urllib.request.Request(wav_url, headers={"User-Agent": "Mozilla/5.0"}), timeout=25) as wr, open(out_path, "wb") as f:
+        f.write(wr.read())
+
+def clean_single_vocal(raw_path: str, out_wav: str, tempo: float = 1.0, gain_db: float = 0.0):
+    af_parts = []
+    if abs(tempo - 1.0) > 0.005:
+        af_parts.append(f"atempo={tempo}")
+    af_parts.extend([
+        "silenceremove=start_periods=1:start_duration=0.02:start_threshold=-52dB",
+        "areverse,silenceremove=start_periods=1:start_duration=0.06:start_threshold=-52dB,areverse",
+        "apad=pad_dur=0.06",
+        "highpass=f=80",
+        "loudnorm=I=-14:TP=-1.5:LRA=8",
+    ])
+    if abs(gain_db) > 0.01:
+        af_parts.append(f"volume={gain_db}dB")
+        af_parts.append("alimiter=limit=0.95")
+    subprocess.run([
+        "ffmpeg", "-y", "-i", raw_path,
+        "-af", ",".join(af_parts), "-ar", "44100", "-ac", "2", out_wav
+    ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+def concat_with_gaps(wav_paths: list, gap_sec: float, out_wav: str):
+    inputs = []
+    filters = []
+    labels = []
+    t_acc = 0.0
+    for i, wp in enumerate(wav_paths):
+        inputs.extend(["-i", wp])
+        delay_ms = int(round(t_acc * 1000))
+        filters.append(f"[{i}:a]adelay={delay_ms}|{delay_ms}[r{i}]")
+        labels.append(f"[r{i}]")
+        t_acc += get_duration(wp) + (gap_sec if i < len(wav_paths) - 1 else 0.0)
+    fc = ";".join(filters) + ";" + "".join(labels) + f"amix=inputs={len(wav_paths)}:duration=longest:normalize=0,atrim=0:{t_acc:.4f}[rout]"
+    subprocess.run([
+        "ffmpeg", "-y", *inputs,
+        "-filter_complex", fc, "-map", "[rout]",
+        "-ar", "44100", "-ac", "2", out_wav
+    ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 def main():
     if len(sys.argv) < 2:
@@ -51,61 +112,40 @@ def main():
         tempo = item.get("tempo", 1.0)
         gap_after = item.get("gap_after", 0.24)
         gain_db = item.get("gain_db", 0.0)
-        repeat = int(item.get("repeat", 1))
-        repeat_gap = float(item.get("repeat_gap", 0.42))
-
-        raw_path = os.path.join(work_dir, f"{cid}_raw.audio")
         clean_wav = os.path.join(work_dir, f"{cid}.wav")
 
-        if not os.path.exists(raw_path) or os.path.getsize(raw_path) < 1000:
-            if item["source"].startswith("http"):
-                req = urllib.request.Request(item["source"], headers={"User-Agent": "Mozilla/5.0"})
-                with urllib.request.urlopen(req, timeout=30) as resp, open(raw_path, "wb") as out_f:
-                    out_f.write(resp.read())
-            else:
-                subprocess.run(["cp", item["source"], raw_path], check=True)
-
-        # Gentle lead-in trim ONLY at -52dB + preserve trailing 60ms natural tail (never swallow syllables!)
-        af_parts = []
-        if abs(tempo - 1.0) > 0.005:
-            af_parts.append(f"atempo={tempo}")
-        af_parts.extend([
-            "silenceremove=start_periods=1:start_duration=0.02:start_threshold=-52dB",
-            "areverse,silenceremove=start_periods=1:start_duration=0.06:start_threshold=-52dB,areverse",
-            "apad=pad_dur=0.06",
-            "highpass=f=80",
-            "loudnorm=I=-14:TP=-1.5:LRA=8",
-        ])
-        if abs(gain_db) > 0.01:
-            af_parts.append(f"volume={gain_db}dB")
-            af_parts.append("alimiter=limit=0.96")
-
-        single_wav = os.path.join(work_dir, f"{cid}_single.wav")
-        subprocess.run([
-            "ffmpeg", "-y", "-i", raw_path,
-            "-af", ",".join(af_parts), "-ar", "44100", "-ac", "2", single_wav
-        ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-
-        if repeat > 1:
-            # Repeat clip N times cleanly with repeat_gap silence between repetitions
-            s_dur = get_duration(single_wav)
-            rep_inputs = []
-            rep_filters = []
-            rep_labels = []
-            for r_i in range(repeat):
-                rep_inputs.extend(["-i", single_wav])
-                delay_ms = int(round(r_i * (s_dur + repeat_gap) * 1000))
-                rep_filters.append(f"[{r_i}:a]adelay={delay_ms}|{delay_ms}[r{r_i}]")
-                rep_labels.append(f"[r{r_i}]")
-            total_rep_dur = repeat * s_dur + (repeat - 1) * repeat_gap
-            fc_rep = ";".join(rep_filters) + ";" + "".join(rep_labels) + f"amix=inputs={repeat}:duration=longest:normalize=0,atrim=0:{total_rep_dur}[rout]"
-            subprocess.run([
-                "ffmpeg", "-y", *rep_inputs,
-                "-filter_complex", fc_rep, "-map", "[rout]",
-                "-ar", "44100", "-ac", "2", clean_wav
-            ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        if "voicevox_duo" in item:
+            # Native 2-speaker anime Japanese pronunciation (default: Shikoku Metan [2] -> Aoyama Ryusei [13])
+            vv = item["voicevox_duo"]
+            vv_text = vv["text"]
+            speakers = vv.get("speakers", [2, 13])
+            vv_gap = float(vv.get("gap", 0.45))
+            turn_wavs = []
+            for idx_s, spk in enumerate(speakers):
+                raw_s = os.path.join(work_dir, f"{cid}_vv_{spk}.wav")
+                cln_s = os.path.join(work_dir, f"{cid}_vv_{spk}_clean.wav")
+                fetch_voicevox_wav(vv_text, int(spk), raw_s)
+                # Voicevox natural speech is crisp; slight +2.5 dB default boost matches cloned VI narrator cleanly
+                clean_single_vocal(raw_s, cln_s, tempo=tempo, gain_db=item.get("gain_db", 2.5))
+                turn_wavs.append(cln_s)
+            concat_with_gaps(turn_wavs, vv_gap, clean_wav)
         else:
-            subprocess.run(["cp", single_wav, clean_wav], check=True)
+            repeat = int(item.get("repeat", 1))
+            repeat_gap = float(item.get("repeat_gap", 0.42))
+            raw_path = os.path.join(work_dir, f"{cid}_raw.audio")
+            if not os.path.exists(raw_path) or os.path.getsize(raw_path) < 1000:
+                if item["source"].startswith("http"):
+                    req = urllib.request.Request(item["source"], headers={"User-Agent": "Mozilla/5.0"})
+                    with urllib.request.urlopen(req, timeout=30) as resp, open(raw_path, "wb") as out_f:
+                        out_f.write(resp.read())
+                else:
+                    subprocess.run(["cp", item["source"], raw_path], check=True)
+            single_wav = os.path.join(work_dir, f"{cid}_single.wav")
+            clean_single_vocal(raw_path, single_wav, tempo=tempo, gain_db=gain_db)
+            if repeat > 1:
+                concat_with_gaps([single_wav] * repeat, repeat_gap, clean_wav)
+            else:
+                subprocess.run(["cp", single_wav, clean_wav], check=True)
 
         dur = round(get_duration(clean_wav), 3)
 
@@ -149,7 +189,7 @@ def main():
         "-t", str(total_dur), "-ar", "44100", "-ac", "2", voc_bus
     ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
-    # Pre-normalize real BGM so its gentle background level is always warm & audible!
+    # Pre-normalize real BGM
     bgm_src = os.path.join(studio_root, "public", cfg["bgm_src"])
     bgm_start = cfg.get("bgm_start_sec", 0.0)
     bgm_norm = os.path.join(work_dir, "bgm_norm.wav")
@@ -176,7 +216,6 @@ def main():
         sfx_filters.append(f"[{s_idx}:a]adelay={delay_ms}|{delay_ms},volume={vol}[sx{s_idx}]")
         sfx_labels.append(f"[sx{s_idx}]")
 
-    # Gentle musical BGM level optimized for phone speakers (mild sidechain ratio=1.45)
     bgm_vol = cfg.get("bgm_volume", 0.23)
     fc_parts = [
         f"[0:a]volume={bgm_vol}[bgm_raw]",
@@ -207,7 +246,7 @@ def main():
     with open(os.path.join(ep_dir, "timings.json"), "w", encoding="utf-8") as f:
         json.dump(result, f, indent=2, ensure_ascii=False)
 
-    print(f"\n✓ Mastered natural-pace audio ({total_dur}s) -> {master_m4a}")
+    print(f"\n✓ Mastered v3 audio ({total_dur}s) -> {master_m4a}")
     print(json.dumps(scenes_out, indent=2))
 
 if __name__ == "__main__":

@@ -78,21 +78,24 @@ Trước khi làm video mới, xác định tập đó thuộc 1 trong 3 templat
   * `model`: `"tts-1-hd"`, `response_format`: `"wav"`, **`speed`: `1.0`**
   * Trong `audio_manifest.json`: luôn để **`"tempo": 1.0`** (tuyệt đối không nhân tốc độ `atempo` để tránh giọng bị vội hoặc nuốt chữ).
   * **BẮT BUỘC phiên âm tên miền cho TTS tiếng Việt:** Trên màn hình hiển thị **`langoo.org`**, nhưng trong chuỗi `text` gửi cho SaydiVoice tiếng Việt phải viết là **`"lan gu chấm o rờ gờ"`** (tuyệt đối không viết `"langoo.org"` hay `"langoo chấm org"` vì TTS tiếng Việt sẽ đọc méo đuôi `org` thành `"ooosooc"`).
-* **Giọng tiếng Nhật bản xứ:**
-  * `voice_id`: **`ja-hirokoji-accurate-japanese`** (*Hirokoji*)
-  * `model`: `"tts-1-hd"`, `response_format`: `"wav"`, `speed`: `0.95`
-  * Mẹo phát âm chuẩn: Với từ Kanji dễ đọc sai, truyền thẳng **Hiragana** vào trường `text` khi gọi TTS (ví dụ `"てがみ。"` hoặc `"くちさびしい。"`), còn trên màn hình video vẫn hiển thị chữ Kanji đầy đủ.
-  * **Quy chuẩn bắt buộc cho mọi clip tiếng Nhật trong `audio_manifest.json`:**
+* **Giọng tiếng Nhật bản xứ — Bộ đôi VOICEVOX miễn phí (mặc định cho mọi tập):**
+  * **Lượt 1 (Nữ anime rõ chuẩn):** **Shikoku Metan (四国めたん)** — `speaker: 2`
+  * **Lượt 2 (Nam anime trầm ấm):** **Aoyama Ryusei (青山龍星)** — `speaker: 13`
+  * Script `build-episode-audio.py` hỗ trợ trực tiếp trường **`voicevox_duo`** (tự gọi API VOICEVOX miễn phí, không tốn ký tự SaydiVoice):
     ```json
     {
-      "tempo": 1.0,
-      "gain_db": 7.5,
-      "repeat": 2,
-      "repeat_gap": 0.45,
+      "id": "ans_ja",
+      "scene_id": "quiz_reveal",
+      "voicevox_duo": {
+        "text": "てがみ。",
+        "speakers": [2, 13],
+        "gap": 0.45
+      },
+      "gain_db": 2.5,
       "gap_after": 0.50
     }
     ```
-    *(Giúp âm lượng tiếng Nhật to rõ ngang giọng Việt, đọc lặp 2 lần cho người xem nhẩm theo, và nghỉ `0.50s` trước khi giọng Việt nói tiếp).*
+  * *(Khi đăng video TikTok, thêm 1 dòng credit nhỏ ở caption: `VOICEVOX:四国めたん・青山龍星` để tuân thủ giấy phép miễn phí thương mại của VOICEVOX).*
 
 ### 3.3. Nhạc nền (BGM) & Hiệu ứng (SFX)
 * **Bộ âm thanh Foley chuẩn của Langoo (`public/audio-kit/sfx/`):**
