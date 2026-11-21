@@ -1,0 +1,770 @@
+{
+ "id": "d01-nekojita",
+ "day": 1,
+ "fps": 30,
+ "durationInFrames": 827,
+ "audioSrc": "episodes/d01-nekojita/audio.m4a",
+ "tag": "GÓI GỌN MỘT TỪ · NGÀY 1",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "猫舌",
+  "kana": "ねこじた",
+  "romaji": "nekojita",
+  "meaning": "sợ đồ nóng"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "NGÀY 1 · TỚ LÀ MÈO",
+    "lines": [
+     {
+      "t": "Người sợ đồ nóng,"
+     },
+     {
+      "t": "tiếng Nhật gọi là"
+     },
+     {
+      "t": "“LƯỠI MÈO”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 60,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ngày 1. Tiếng Nhật ",
+        "hl": false
+       },
+       {
+        "t": "nói xấu tớ",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        22,
+        13
+       ],
+       [
+        27,
+        18
+       ],
+       [
+        34,
+        22
+       ],
+       [
+        39,
+        26
+       ],
+       [
+        46,
+        30
+       ]
+      ],
+      "doneAt": 53
+     }
+    }
+   ],
+   "to": 60
+  },
+  {
+   "stage": "word",
+   "tint": "peach",
+   "props": {
+    "label": "TỪ NÀY NÈ",
+    "chars": [
+     {
+      "c": "猫",
+      "gloss": "MÈO"
+     },
+     {
+      "c": "舌",
+      "gloss": "LƯỠI"
+     }
+    ],
+    "kana": "ねこじた",
+    "romaji": "nekojita",
+    "meaning": "SỢ ĐỒ NÓNG"
+   },
+   "start": [],
+   "from": 60,
+   "beats": [
+    {
+     "id": "gap",
+     "from": 60,
+     "to": 172,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Lật sách ra, gặp ngay từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        11,
+        8
+       ],
+       [
+        18,
+        12
+       ],
+       [
+        27,
+        16
+       ],
+       [
+        34,
+        21
+       ],
+       [
+        38,
+        24
+       ],
+       [
+        44,
+        29
+       ]
+      ],
+      "doneAt": 51
+     },
+     "ja": {
+      "from": 114,
+      "to": 163
+     }
+    },
+    {
+     "id": "nghiaden",
+     "from": 172,
+     "to": 215,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Nghĩa đen là ",
+        "hl": false
+       },
+       {
+        "t": "lưỡi mèo",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        7,
+        9
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        27,
+        22
+       ]
+      ],
+      "doneAt": 36
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 215,
+     "to": 289,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Chỉ người ",
+        "hl": false
+       },
+       {
+        "t": "sợ đồ nóng",
+        "hl": true
+       },
+       {
+        "t": ". Ủa, tớ mà?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        20,
+        15
+       ],
+       [
+        26,
+        21
+       ],
+       [
+        32,
+        25
+       ],
+       [
+        49,
+        28
+       ],
+       [
+        58,
+        32
+       ]
+      ],
+      "doneAt": 67
+     },
+     "stamp": {
+      "text": "GỌI TÊN TỚ",
+      "tone": "red",
+      "at": 47
+     }
+    }
+   ],
+   "to": 289
+  },
+  {
+   "stage": "list",
+   "tint": "cream",
+   "props": {
+    "label": "HỒ SƠ ĂN NÓNG CỦA TỚ",
+    "rows": [
+     {
+      "l": "Bát phở",
+      "r": "thổi 15 phút"
+     },
+     {
+      "l": "Mì gói",
+      "r": "thổi tới nở"
+     },
+     {
+      "l": "Bánh bao",
+      "r": "chỉ dám ngắm"
+     }
+    ]
+   },
+   "start": [],
+   "from": 289,
+   "beats": [
+    {
+     "id": "pho",
+     "from": 289,
+     "to": 357,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "row0"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ăn phở, tớ ngồi thổi ",
+        "hl": false
+       },
+       {
+        "t": "mười lăm phút",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        31,
+        15
+       ],
+       [
+        38,
+        20
+       ],
+       [
+        43,
+        25
+       ],
+       [
+        47,
+        29
+       ],
+       [
+        52,
+        35
+       ]
+      ],
+      "doneAt": 61
+     }
+    },
+    {
+     "id": "mi",
+     "from": 357,
+     "to": 418,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [
+      "row1"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Mì gói thì thổi tới lúc ",
+        "hl": false
+       },
+       {
+        "t": "nở bung",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        18,
+        15
+       ],
+       [
+        26,
+        19
+       ],
+       [
+        34,
+        23
+       ],
+       [
+        40,
+        26
+       ],
+       [
+        47,
+        32
+       ]
+      ],
+      "doneAt": 54
+     }
+    },
+    {
+     "id": "banhbao",
+     "from": 418,
+     "to": 481,
+     "po": "proud",
+     "zoom": false,
+     "show": [
+      "row2"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bánh bao nóng thì… ",
+        "hl": false
+       },
+       {
+        "t": "chỉ dám ngắm",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        13,
+        13
+       ],
+       [
+        19,
+        18
+       ],
+       [
+        27,
+        22
+       ],
+       [
+        43,
+        26
+       ],
+       [
+        49,
+        32
+       ]
+      ],
+      "doneAt": 56
+     }
+    }
+   ],
+   "to": 481
+  },
+  {
+   "stage": "example",
+   "tint": "sage",
+   "props": {
+    "label": "CÂU CỨU MẠNG Ở QUÁN",
+    "jp": "私、猫舌なんです。",
+    "kana": "わたし、ねこじたなんです",
+    "romaji": "Watashi, nekojita nan desu.",
+    "vi": "Mình sợ đồ nóng lắm."
+   },
+   "start": [],
+   "from": 481,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 481,
+     "to": 612,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ra quán Nhật, tớ chỉ cần câu này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        14,
+        13
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        35,
+        20
+       ],
+       [
+        43,
+        24
+       ],
+       [
+        49,
+        28
+       ],
+       [
+        53,
+        33
+       ]
+      ],
+      "doneAt": 62
+     },
+     "ja": {
+      "from": 547,
+      "to": 603
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 612,
+     "to": 698,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Mình sợ đồ nóng lắm.",
+        "hl": true
+       },
+       {
+        "t": " Nói xong được ăn nguội.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        12,
+        10
+       ],
+       [
+        20,
+        15
+       ],
+       [
+        26,
+        20
+       ],
+       [
+        32,
+        24
+       ],
+       [
+        37,
+        29
+       ],
+       [
+        56,
+        34
+       ],
+       [
+        63,
+        37
+       ],
+       [
+        71,
+        44
+       ]
+      ],
+      "doneAt": 79
+     }
+    }
+   ],
+   "to": 698
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "NGÀY 3 ▸ Tớ định bỏ học"
+   },
+   "start": [],
+   "from": 698,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 698,
+     "to": 827,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ lưu vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi. Đi thổi phở đây!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        12,
+        10
+       ],
+       [
+        20,
+        14
+       ],
+       [
+        28,
+        17
+       ],
+       [
+        34,
+        22
+       ],
+       [
+        40,
+        33
+       ],
+       [
+        74,
+        38
+       ],
+       [
+        80,
+        41
+       ],
+       [
+        99,
+        46
+       ],
+       [
+        108,
+        50
+       ],
+       [
+        113,
+        55
+       ]
+      ],
+      "doneAt": 122
+     }
+    }
+   ],
+   "to": 827
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "study_and_relax"
+ }
+}
