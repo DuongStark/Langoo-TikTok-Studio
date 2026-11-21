@@ -10,7 +10,7 @@
       "stage": "statement", "tint": "midnight",
       "props": {
         "kicker": "NGÀY 5 · TỚ NO RỒI MÀ",
-        "lines": [ { "t": "No căng bụng" }, { "t": "vẫn ăn được bánh?" }, { "t": "“BỤNG RIÊNG”", "accent": true } ]
+        "lines": [ { "t": "No căng bụng" }, { "t": "vẫn ăn được bánh." }, { "t": "“BỤNG RIÊNG”", "accent": true } ]
       },
       "beats": [
         { "id": "hook", "po": "shock", "say": "Ngày 5. Tiếng Nhật *bao che cho tớ*.", "tts": "Ngày năm. Tiếng Nhật bao che cho tớ." }
