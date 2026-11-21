@@ -1,0 +1,664 @@
+{
+ "id": "d07-kufuu",
+ "day": 7,
+ "fps": 30,
+ "durationInFrames": 720,
+ "audioSrc": "episodes/d07-kufuu/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ · NGÀY 7",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "工夫",
+  "kana": "くふう",
+  "romaji": "kufū",
+  "meaning": "nghĩ ra cách hay"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "NGÀY 7 · TỚ THAN HỌC MỆT",
+    "lines": [
+     {
+      "t": "Bạn Nhật bảo tớ"
+     },
+     {
+      "t": "cần thêm"
+     },
+     {
+      "t": "“CÔNG PHU”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 77,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ngày 7. Tớ bị bảo phải ",
+        "hl": false
+       },
+       {
+        "t": "luyện công phu",
+        "hl": true
+       },
+       {
+        "t": "?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        28,
+        13
+       ],
+       [
+        33,
+        17
+       ],
+       [
+        40,
+        22
+       ],
+       [
+        47,
+        28
+       ],
+       [
+        55,
+        33
+       ],
+       [
+        63,
+        38
+       ]
+      ],
+      "doneAt": 70
+     }
+    }
+   ],
+   "to": 77
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "工",
+      "gloss": "CÔNG"
+     },
+     {
+      "c": "夫",
+      "gloss": "PHU"
+     }
+    ],
+    "kana": "くふう",
+    "romaji": "kufū",
+    "meaning": "NGHĨ RA CÁCH HAY"
+   },
+   "start": [],
+   "from": 77,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 77,
+     "to": 174,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ than học mệt, bạn Nhật nói chữ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        21,
+        16
+       ],
+       [
+        26,
+        20
+       ],
+       [
+        42,
+        25
+       ],
+       [
+        49,
+        29
+       ],
+       [
+        55,
+        33
+       ],
+       [
+        61,
+        38
+       ]
+      ],
+      "doneAt": 69
+     },
+     "ja": {
+      "from": 150,
+      "to": 165
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 174,
+     "to": 259,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "công phu",
+        "hl": true
+       },
+       {
+        "t": ". Tớ tưởng phải khổ luyện.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        20,
+        19
+       ],
+       [
+        28,
+        24
+       ],
+       [
+        35,
+        27
+       ],
+       [
+        52,
+        33
+       ],
+       [
+        58,
+        38
+       ],
+       [
+        64,
+        42
+       ],
+       [
+        71,
+        49
+       ]
+      ],
+      "doneAt": 78
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 259,
+     "to": 343,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ai dè nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "nghĩ ra cách hay",
+        "hl": true
+       },
+       {
+        "t": ". Hợp tớ!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        21,
+        19
+       ],
+       [
+        26,
+        22
+       ],
+       [
+        31,
+        27
+       ],
+       [
+        41,
+        32
+       ],
+       [
+        61,
+        36
+       ],
+       [
+        70,
+        40
+       ]
+      ],
+      "doneAt": 77
+     },
+     "stamp": {
+      "text": "KHỎI KHỔ",
+      "tone": "green",
+      "at": 56
+     }
+    }
+   ],
+   "to": 343
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "BẠN ẤY NÓI NGUYÊN CÂU",
+    "jp": "工夫してみて。",
+    "kana": "くふうしてみて",
+    "romaji": "Kufū shite mite.",
+    "vi": "Thử nghĩ cách xem."
+   },
+   "start": [],
+   "from": 343,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 343,
+     "to": 446,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nguyên câu của bạn ấy là thế này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        6
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        23,
+        18
+       ],
+       [
+        31,
+        21
+       ],
+       [
+        37,
+        24
+       ],
+       [
+        46,
+        28
+       ],
+       [
+        54,
+        33
+       ]
+      ],
+      "doneAt": 63
+     },
+     "ja": {
+      "from": 409,
+      "to": 437
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 446,
+     "to": 520,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Thử nghĩ cách xem.",
+        "hl": true
+       },
+       {
+        "t": " Không phải luyện võ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        5,
+        3
+       ],
+       [
+        9,
+        8
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        23,
+        18
+       ],
+       [
+        44,
+        24
+       ],
+       [
+        50,
+        29
+       ],
+       [
+        54,
+        35
+       ],
+       [
+        61,
+        39
+       ]
+      ],
+      "doneAt": 67
+     }
+    },
+    {
+     "id": "tulanh",
+     "from": 520,
+     "to": 597,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cách của tớ: ",
+        "hl": false
+       },
+       {
+        "t": "dán từ vựng lên tủ lạnh",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        9,
+        8
+       ],
+       [
+        16,
+        12
+       ],
+       [
+        21,
+        16
+       ],
+       [
+        40,
+        19
+       ],
+       [
+        46,
+        24
+       ],
+       [
+        51,
+        28
+       ],
+       [
+        56,
+        31
+       ],
+       [
+        62,
+        37
+       ]
+      ],
+      "doneAt": 69
+     }
+    }
+   ],
+   "to": 597
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "NGÀY 8 ▸ Tớ bị gọi là “nhân gian”"
+   },
+   "start": [],
+   "from": 597,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 597,
+     "to": 720,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ lưu vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi. Mở là ôn.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        26,
+        17
+       ],
+       [
+        32,
+        22
+       ],
+       [
+        37,
+        33
+       ],
+       [
+        74,
+        38
+       ],
+       [
+        97,
+        41
+       ],
+       [
+        101,
+        44
+       ],
+       [
+        109,
+        48
+       ]
+      ],
+      "doneAt": 116
+     }
+    }
+   ],
+   "to": 720
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.3,
+  "bgm": "lobby_time"
+ }
+}
