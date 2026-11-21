@@ -1,0 +1,702 @@
+{
+ "id": "d01-benkyou",
+ "day": 1,
+ "fps": 30,
+ "durationInFrames": 779,
+ "audioSrc": "episodes/d01-benkyou/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ · NGÀY 1",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "勉強",
+  "kana": "べんきょう",
+  "romaji": "benkyō",
+  "meaning": "học · (ở chợ) giảm giá"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "NGÀY 1 HỌC TIẾNG NHẬT",
+    "lines": [
+     {
+      "t": "Người Nhật gọi"
+     },
+     {
+      "t": "việc HỌC là"
+     },
+     {
+      "t": "“MIỄN CƯỠNG”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 76,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ngày 1. Tớ mở sách ra và ",
+        "hl": false
+       },
+       {
+        "t": "sốc ngang",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        27,
+        13
+       ],
+       [
+        32,
+        18
+       ],
+       [
+        43,
+        21
+       ],
+       [
+        49,
+        24
+       ],
+       [
+        55,
+        28
+       ],
+       [
+        62,
+        35
+       ]
+      ],
+      "doneAt": 69
+     }
+    }
+   ],
+   "to": 76
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "勉",
+      "gloss": "MIỄN"
+     },
+     {
+      "c": "強",
+      "gloss": "CƯỠNG"
+     }
+    ],
+    "kana": "べんきょう",
+    "romaji": "benkyō",
+    "meaning": "HỌC"
+   },
+   "start": [],
+   "from": 76,
+   "beats": [
+    {
+     "id": "hanviet",
+     "from": 76,
+     "to": 161,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Hai chữ này, đọc âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "miễn cưỡng",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        3,
+        3
+       ],
+       [
+        9,
+        7
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        38,
+        19
+       ],
+       [
+        43,
+        23
+       ],
+       [
+        49,
+        28
+       ],
+       [
+        54,
+        31
+       ],
+       [
+        61,
+        36
+       ],
+       [
+        69,
+        43
+       ]
+      ],
+      "doneAt": 78
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 161,
+     "to": 293,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana",
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Mà trong tiếng Nhật, nó nghĩa là… ",
+        "hl": false
+       },
+       {
+        "t": "học",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        12,
+        14
+       ],
+       [
+        19,
+        20
+       ],
+       [
+        26,
+        23
+       ],
+       [
+        43,
+        29
+       ],
+       [
+        48,
+        33
+       ],
+       [
+        54,
+        38
+       ]
+      ],
+      "doneAt": 74
+     },
+     "ja": {
+      "from": 239,
+      "to": 284
+     }
+    },
+    {
+     "id": "punch",
+     "from": 293,
+     "to": 378,
+     "po": "eureka",
+     "zoom": true,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Hóa ra người xưa biết hết rồi: ",
+        "hl": false
+       },
+       {
+        "t": "học là bị ép",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        20,
+        21
+       ],
+       [
+        26,
+        25
+       ],
+       [
+        31,
+        30
+       ],
+       [
+        40,
+        34
+       ],
+       [
+        44,
+        37
+       ],
+       [
+        65,
+        40
+       ],
+       [
+        70,
+        44
+       ]
+      ],
+      "doneAt": 77
+     },
+     "stamp": {
+      "text": "CHUẨN LUÔN",
+      "tone": "red",
+      "at": 57
+     }
+    }
+   ],
+   "to": 378
+  },
+  {
+   "stage": "example",
+   "tint": "sage",
+   "props": {
+    "label": "CÂU ĐẦU TIÊN TỚ THUỘC",
+    "jp": "勉強したくない。",
+    "kana": "べんきょうしたくない",
+    "romaji": "Benkyō shitakunai.",
+    "vi": "Không muốn học đâu."
+   },
+   "start": [],
+   "from": 378,
+   "beats": [
+    {
+     "id": "vidu",
+     "from": 378,
+     "to": 488,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Nên câu đầu tiên tớ thuộc là câu này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        17,
+        16
+       ],
+       [
+        25,
+        19
+       ],
+       [
+        30,
+        25
+       ],
+       [
+        38,
+        28
+       ],
+       [
+        47,
+        32
+       ],
+       [
+        54,
+        37
+       ]
+      ],
+      "doneAt": 62
+     },
+     "ja": {
+      "from": 444,
+      "to": 479
+     }
+    }
+   ],
+   "to": 488
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "NHƯNG Ở CHỢ NHẬT…",
+    "jp": "勉強しますよ！",
+    "kana": "べんきょうしますよ",
+    "romaji": "Benkyō shimasu yo!",
+    "vi": "Giảm giá cho đó!"
+   },
+   "start": [],
+   "from": 488,
+   "beats": [
+    {
+     "id": "cho",
+     "from": 488,
+     "to": 603,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mà ra chợ nghe câu này thì ",
+        "hl": false
+       },
+       {
+        "t": "đừng chạy",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        12,
+        9
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        24,
+        18
+       ],
+       [
+        31,
+        22
+       ],
+       [
+        36,
+        26
+       ],
+       [
+        53,
+        31
+       ],
+       [
+        58,
+        37
+       ]
+      ],
+      "doneAt": 69
+     },
+     "ja": {
+      "from": 561,
+      "to": 594
+     }
+    },
+    {
+     "id": "giamgia",
+     "from": 603,
+     "to": 662,
+     "po": "cheer",
+     "zoom": true,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Người ta đang ",
+        "hl": false
+       },
+       {
+        "t": "giảm giá",
+        "hl": true
+       },
+       {
+        "t": " cho mình đó!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        14,
+        13
+       ],
+       [
+        20,
+        18
+       ],
+       [
+        26,
+        22
+       ],
+       [
+        32,
+        26
+       ],
+       [
+        39,
+        31
+       ],
+       [
+        44,
+        35
+       ]
+      ],
+      "doneAt": 52
+     },
+     "stamp": {
+      "text": "GIẢM GIÁ!",
+      "tone": "green",
+      "at": 31
+     }
+    }
+   ],
+   "to": 662
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "NGÀY 2 ▸ Tớ bị quê ở quán ramen"
+   },
+   "start": [],
+   "from": 662,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 662,
+     "to": 779,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ lưu vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi. Mai kể tiếp!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        20,
+        14
+       ],
+       [
+        26,
+        17
+       ],
+       [
+        32,
+        22
+       ],
+       [
+        37,
+        33
+       ],
+       [
+        71,
+        38
+       ],
+       [
+        77,
+        42
+       ],
+       [
+        82,
+        45
+       ],
+       [
+        100,
+        51
+       ]
+      ],
+      "doneAt": 110
+     }
+    }
+   ],
+   "to": 779
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.4,
+  "bgm": "lobby_time"
+ }
+}

@@ -1,46 +1,68 @@
 {
-  "totalDurationSec": 28.065,
+  "totalDurationSec": 30.302,
   "masterAudioSrc": "episodes/ep02-quiz-tegami/master_audio.m4a",
   "scenes": [
     {
-      "id": "quiz_question",
+      "id": "quiz_hook",
       "startSec": 0.0,
-      "endSec": 12.636
+      "endSec": 4.791
+    },
+    {
+      "id": "series_bumper",
+      "startSec": 4.791,
+      "endSec": 8.614
+    },
+    {
+      "id": "quiz_question",
+      "startSec": 8.614,
+      "endSec": 14.943
     },
     {
       "id": "quiz_reveal",
-      "startSec": 12.636,
-      "endSec": 22.408
+      "startSec": 14.943,
+      "endSec": 24.695
     },
     {
       "id": "quiz_cta",
-      "startSec": 22.408,
-      "endSec": 28.065
+      "startSec": 24.695,
+      "endSec": 30.302
     }
   ],
   "clips": {
-    "q1": {
-      "scene_id": "quiz_question",
+    "q_hook": {
+      "scene_id": "quiz_hook",
       "startSec": 0.15,
-      "endSec": 9.386,
-      "dur": 9.236
+      "endSec": 4.611,
+      "dur": 4.461
+    },
+    "q_series": {
+      "scene_id": "series_bumper",
+      "startSec": 4.791,
+      "endSec": 8.434,
+      "dur": 3.643
+    },
+    "q_opts": {
+      "scene_id": "quiz_question",
+      "startSec": 8.614,
+      "endSec": 11.693,
+      "dur": 3.079
     },
     "ans_ja": {
       "scene_id": "quiz_reveal",
-      "startSec": 12.636,
-      "endSec": 14.04,
+      "startSec": 14.943,
+      "endSec": 16.347,
       "dur": 1.404
     },
     "ans_vi": {
       "scene_id": "quiz_reveal",
-      "startSec": 14.54,
-      "endSec": 22.108,
+      "startSec": 16.847,
+      "endSec": 24.415,
       "dur": 7.568
     },
     "cta": {
       "scene_id": "quiz_cta",
-      "startSec": 22.408,
-      "endSec": 27.515,
+      "startSec": 24.695,
+      "endSec": 29.802,
       "dur": 5.107
     }
   }

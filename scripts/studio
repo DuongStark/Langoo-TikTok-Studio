@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Wrapper: chạy studio.py bằng đúng Python có numpy + faster-whisper.
+set -euo pipefail
+HERE="$(cd "$(dirname "$0")" && pwd)"
+PY="${LANGOO_PY:-$HOME/.venvs/langoo-whisper/bin/python}"
+if [ ! -x "$PY" ]; then
+  echo "Chưa có môi trường Python của studio. Chạy 1 lần: ./scripts/setup.sh" >&2
+  exit 1
+fi
+exec "$PY" "$HERE/studio.py" "$@"

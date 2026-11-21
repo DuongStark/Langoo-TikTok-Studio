@@ -1,0 +1,193 @@
+{
+  "id": "d01-benkyou",
+  "day": 1,
+  "title": "勉強 — người Nhật gọi việc học là “miễn cưỡng”",
+  "format": "giai-ma-han-tu",
+  "allowSilentMeaning": true,
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "勉強",
+    "kana": "べんきょう",
+    "romaji": "benkyō",
+    "meaning": "học · (ở chợ) giảm giá"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "NGÀY 1 HỌC TIẾNG NHẬT",
+        "lines": [
+          {
+            "t": "Người Nhật gọi"
+          },
+          {
+            "t": "việc HỌC là"
+          },
+          {
+            "t": "“MIỄN CƯỠNG”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Ngày 1. Tớ mở sách ra và *sốc ngang*.",
+          "tts": "Ngày một. Tớ mở sách ra và sốc ngang."
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "勉",
+            "gloss": "MIỄN"
+          },
+          {
+            "c": "強",
+            "gloss": "CƯỠNG"
+          }
+        ],
+        "kana": "べんきょう",
+        "romaji": "benkyō",
+        "meaning": "HỌC"
+      },
+      "beats": [
+        {
+          "id": "hanviet",
+          "po": "point",
+          "show": [
+            "gloss"
+          ],
+          "say": "Hai chữ này, đọc âm Hán Việt là *miễn cưỡng*."
+        },
+        {
+          "id": "nghia",
+          "po": "stare",
+          "show": [
+            "kana",
+            "meaning"
+          ],
+          "say": "Mà trong tiếng Nhật, nó nghĩa là… *học*.",
+          "ja": {
+            "text": "べんきょう",
+            "kanji": "勉強",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "punch",
+          "po": "eureka",
+          "zoom": true,
+          "stamp": {
+            "text": "CHUẨN LUÔN",
+            "tone": "red"
+          },
+          "say": "Hóa ra người xưa biết hết rồi: *học là bị ép*."
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "sage",
+      "props": {
+        "label": "CÂU ĐẦU TIÊN TỚ THUỘC",
+        "jp": "勉強したくない。",
+        "kana": "べんきょうしたくない",
+        "romaji": "Benkyō shitakunai.",
+        "vi": "Không muốn học đâu."
+      },
+      "beats": [
+        {
+          "id": "vidu",
+          "po": "sleepy",
+          "show": [
+            "vi"
+          ],
+          "say": "Nên câu đầu tiên tớ thuộc là câu này.",
+          "ja": {
+            "text": "べんきょうしたくない。",
+            "kanji": "勉強したくない",
+            "speakers": [
+              2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "NHƯNG Ở CHỢ NHẬT…",
+        "jp": "勉強しますよ！",
+        "kana": "べんきょうしますよ",
+        "romaji": "Benkyō shimasu yo!",
+        "vi": "Giảm giá cho đó!"
+      },
+      "beats": [
+        {
+          "id": "cho",
+          "po": "think",
+          "say": "Mà ra chợ nghe câu này thì *đừng chạy*.",
+          "ja": {
+            "text": "べんきょうしますよ！",
+            "kanji": "勉強しますよ",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "giamgia",
+          "po": "cheer",
+          "zoom": true,
+          "show": [
+            "vi"
+          ],
+          "stamp": {
+            "text": "GIẢM GIÁ!",
+            "tone": "green"
+          },
+          "say": "Người ta đang *giảm giá* cho mình đó!"
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "NGÀY 2 ▸ Tớ bị quê ở quán ramen"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Mai kể tiếp!"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "HỌC = MIỄN CƯỠNG?!",
+    "caption": "Ngày 1 học tiếng Nhật của Pô: 勉強 (benkyō – học) viết y chang chữ “miễn cưỡng”. Mà ra chợ nghe 勉強しますよ thì lại là tin vui. Bạn bắt đầu học vì bị ai ép? Khai thật đi.",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Nói nghiêm túc xíu: 勉強 gốc Hán là “gắng sức làm việc khó”. Sang Nhật thành “học”, tiếng Việt thì giữ nghĩa “miễn cưỡng”. Còn 勉強します nghĩa “giảm giá” là cách nói của người bán hàng (hay gặp ở chợ, nhất là vùng Kansai), kiểu “tôi gắng chịu thiệt cho bạn”. Từ này tớ để trong bộ thẻ ôn “Nhật ký Pô” trên langoo.org nha."
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "id": "d03-mikkabouzu",
+  "day": 3,
+  "title": "三日坊主 — từ dành cho đứa học 3 ngày rồi bỏ",
+  "format": "goi-gon-mot-tu",
+  "allowSilentMeaning": true,
+  "bgm": "study_and_relax",
+  "allowSleepyHook": true,
+  "word": {
+    "jp": "三日坊主",
+    "kana": "みっかぼうず",
+    "romaji": "mikka bōzu",
+    "meaning": "cả thèm chóng chán"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "NGÀY 3 · TỚ ĐỊNH NGHỈ",
+        "lines": [
+          {
+            "t": "Tiếng Nhật có hẳn"
+          },
+          {
+            "t": "1 từ cho đứa"
+          },
+          {
+            "t": "học 3 ngày rồi bỏ",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "sleepy",
+          "say": "Ngày 3. Tớ định *nghỉ học*…",
+          "tts": "Ngày ba. Tớ định nghỉ học…"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "peach",
+      "props": {
+        "label": "THÌ GẶP TỪ NÀY",
+        "chars": [
+          {
+            "c": "三",
+            "gloss": "BA"
+          },
+          {
+            "c": "日",
+            "gloss": "NGÀY"
+          },
+          {
+            "c": "坊主",
+            "gloss": "NHÀ SƯ"
+          }
+        ],
+        "kana": "みっかぼうず",
+        "romaji": "mikka bōzu",
+        "meaning": "CẢ THÈM CHÓNG CHÁN"
+      },
+      "beats": [
+        {
+          "id": "gap",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "…thì lật sách ra, gặp đúng từ này.",
+          "tts": "thì lật sách ra, gặp đúng từ này.",
+          "ja": {
+            "text": "みっかぼうず",
+            "kanji": "三日坊主",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiaden",
+          "po": "point",
+          "show": [
+            "gloss"
+          ],
+          "say": "Nghĩa đen là *nhà sư ba ngày*: đi tu ba hôm là trốn về."
+        },
+        {
+          "id": "lato",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "LÀ TỚ",
+            "tone": "red"
+          },
+          "say": "Tức là đứa *cả thèm chóng chán*. Tức là… tớ."
+        }
+      ]
+    },
+    {
+      "stage": "list",
+      "tint": "cream",
+      "props": {
+        "label": "HỒ SƠ CỦA TỚ",
+        "rows": [
+          {
+            "l": "Tập gym",
+            "r": "3 ngày"
+          },
+          {
+            "l": "Ăn kiêng",
+            "r": "3 tiếng"
+          },
+          {
+            "l": "Dậy sớm",
+            "r": "chưa thử"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "gym",
+          "po": "think",
+          "show": [
+            "row0"
+          ],
+          "say": "Tớ tập gym được *ba ngày*.",
+          "tts": "Tớ tập gim được ba ngày."
+        },
+        {
+          "id": "ankieng",
+          "po": "sleepy",
+          "show": [
+            "row1"
+          ],
+          "say": "Ăn kiêng được *ba tiếng*."
+        },
+        {
+          "id": "daysom",
+          "po": "proud",
+          "show": [
+            "row2"
+          ],
+          "say": "Dậy sớm thì… *chưa thử*."
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "sage",
+      "props": {
+        "label": "MẸ TỚ MÀ BIẾT TIẾNG NHẬT",
+        "jp": "どうせ三日坊主でしょ。",
+        "kana": "どうせみっかぼうずでしょ",
+        "romaji": "Dōse mikka bōzu desho.",
+        "vi": "Kiểu gì chả được ba bữa."
+      },
+      "beats": [
+        {
+          "id": "me",
+          "po": "stare",
+          "show": [
+            "vi"
+          ],
+          "say": "Mẹ tớ mà biết tiếng Nhật sẽ nói *câu này*:",
+          "ja": {
+            "text": "どうせみっかぼうずでしょ。",
+            "kanji": "どうせ三日坊主でしょ",
+            "speakers": [
+              2
+            ]
+          },
+          "tts": "Mẹ tớ mà biết tiếng Nhật sẽ nói câu này."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "NGÀY 4 ▸ …nếu tớ còn học"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "May mà *langoo.org* tự xếp lịch ôn, tớ hết đường trốn."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "HỌC 3 NGÀY RỒI BỎ",
+    "caption": "Ngày 3: Pô định nghỉ học thì gặp đúng từ 三日坊主 (mikka bōzu) – “nhà sư ba ngày”. Tag đứa bạn tháng nào cũng “từ mai tao học nghiêm túc”.",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tuvungtiengnhat",
+      "langoo"
+    ],
+    "pinnedComment": "Cược đi: mai tớ còn đăng ngày 4 không? 三日坊主 đọc là みっかぼうず, chỉ người làm gì cũng được vài hôm là bỏ. どうせ三日坊主でしょ = “kiểu gì chả được ba bữa”. Tớ lưu vào thẻ ôn trên langoo.org rồi, nó xếp lịch ôn nên tớ hết đường trốn."
+  }
+}

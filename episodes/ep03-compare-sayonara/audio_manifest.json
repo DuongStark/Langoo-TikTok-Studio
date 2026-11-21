@@ -2,39 +2,55 @@
   "episode_id": "ep03-compare-sayonara",
   "bgm_src": "audio-kit/bgm/study_and_relax.mp3",
   "bgm_start_sec": 35.0,
-  "bgm_volume": 0.27,
+  "bgm_volume": 0.23,
   "lead_in_sec": 0.15,
-  "tail_sec": 0.40,
+  "tail_sec": 0.35,
   "clips": [
     {
-      "id": "c1_wrong",
+      "id": "c1_hook",
+      "scene_id": "trap_hook",
+      "tempo": 1.0,
+      "gap_after": 0.18,
+      "source": "https://voice.saydi.ai/api/mcp/audio/b21ca4f56b7d4505bbf3f304658c1736.wav?t=MTc5NTc3MDAxNw.dc0287362febf444cfbede6ec9e614b80c7592df36d7fde87ef63c7ed38b3eb5&download=1"
+    },
+    {
+      "id": "c1_series",
+      "scene_id": "series_bumper",
+      "tempo": 1.0,
+      "gap_after": 0.18,
+      "source": "https://voice.saydi.ai/api/mcp/audio/9c90c4abbbf74c4ba5d71c9e196830ec.wav?t=MTc5NTc3MDA5Nw.2ecbdd698a633a0b54216d74a08b9b0b5fb064b73de82c7d8db82d7c9c9c44c7&download=1"
+    },
+    {
+      "id": "c1_explain",
       "scene_id": "trap_scene",
       "tempo": 1.0,
-      "gap_after": 0.26,
-      "source": "https://voice.saydi.ai/api/mcp/audio/74c86e4479034380be5e61d7b80c1b04.wav?t=MTc5NTY5Nzg5NQ.cae080a56d19205ead2484b779c21b735e273f7c705812de895de9c8157c2cb2&download=1"
+      "gap_after": 0.24,
+      "source": "https://voice.saydi.ai/api/mcp/audio/dd1cd3f493e44e5ea3f7500fca2330e1.wav?t=MTc5NTc3MDE2Nw.8058aee0983b67a086ea03a827dffdffa3be9f36343c1df7e621ebb3f32ced96&download=1"
     },
     {
       "id": "c2_right_lead",
       "scene_id": "real_scene",
       "tempo": 1.0,
-      "gap_after": 0.18,
+      "gap_after": 0.16,
       "source": "https://voice.saydi.ai/api/mcp/audio/c7a8161458a14fc2aaedc11d192635b4.wav?t=MTc5NTY5NzkxNQ.e4edb622e3aac8b49cb1751cbf0b3d6cdac8a2063a83d9e5cea4b2b2a78dd2b1&download=1"
     },
     {
       "id": "c2_right_ja",
       "scene_id": "real_scene",
       "tempo": 1.0,
-      "gain_db": 7.5,
-      "repeat": 2,
-      "repeat_gap": 0.48,
-      "gap_after": 0.52,
-      "source": "https://voice.saydi.ai/api/mcp/audio/87377e0f81684fea9863b890aace95bc.wav?t=MTc5NTY5NzkzNw.021abc1b3394a9ef2db36a01e4731b6493d59e4c9de6bacf5c93a7181dad2f1a&download=1"
+      "voicevox_duo": {
+        "text": "またね！じゃあね！",
+        "speakers": [2, 13],
+        "gap": 0.45
+      },
+      "gain_db": 2.5,
+      "gap_after": 0.50
     },
     {
       "id": "c2_right_vi",
       "scene_id": "real_scene",
       "tempo": 1.0,
-      "gap_after": 0.28,
+      "gap_after": 0.24,
       "source": "https://voice.saydi.ai/api/mcp/audio/b260bf2ee24740d0b8692dca00fef50d.wav?t=MTc5NTY5Nzk2Mw.131e1307f0f63605ad59cc2578012c72589683412ebff040fa700641dadc4e10&download=1"
     },
     {
@@ -42,13 +58,12 @@
       "scene_id": "cta_scene",
       "tempo": 1.0,
       "gap_after": 0.15,
-      "source": "https://voice.saydi.ai/api/mcp/audio/8ecca03a6ba8482f8464feb47ce48a10.wav?t=MTc5NTY5Nzk4OA.890fd12b639ccb5f6ccedd79c5be47a28db5149126ab0191e3c260f0fe0c05dc&download=1"
+      "source": "https://voice.saydi.ai/api/mcp/audio/5134fb997d3149b8bd33ba9929ae4dcb.wav?t=MTc5NTc3MDE5Ng.34b885ec993eec404fa53582879f8bf15556634371c48b5f7d9c26f2ac119d47&download=1"
     }
   ],
   "sfx": [
-    { "kind": "pop", "clip_id": "c1_wrong", "offset_sec": 0.15, "volume": 0.36 },
-    { "kind": "whoosh", "clip_id": "c2_right_lead", "offset_sec": -0.05, "volume": 0.35 },
-    { "kind": "correct", "clip_id": "c2_right_ja", "offset_sec": -0.10, "volume": 0.45 },
-    { "kind": "sparkle", "clip_id": "c3_cta", "offset_sec": 0.0, "volume": 0.34 }
+    { "kind": "answer_chime", "clip_id": "c1_series", "offset_sec": -0.05, "volume": 0.38 },
+    { "kind": "answer_chime", "clip_id": "c2_right_ja", "offset_sec": -0.08, "volume": 0.45 },
+    { "kind": "page_turn", "clip_id": "c3_cta", "offset_sec": 0.0, "volume": 0.30 }
   ]
 }

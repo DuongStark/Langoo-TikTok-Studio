@@ -1,21 +1,23 @@
-# Langoo × Mèo Pô — TikTok Production Studio
+# Langoo × Mèo Pô — “Nhật ký Pô” (studio v4)
 
-Hệ thống dựng video TikTok/Reels tự động chuẩn **Anti-AI-Slop** (`1080×1920`, `30fps`, `H.264 + AAC`) cho **langoo.org** với đại sứ **Mèo Pô**, kết hợp **Remotion 4 + SaydiVoice MCP + FFmpeg**.
+Dựng video TikTok/Reels `1080×1920` cho **langoo.org**: nhật ký học tiếng Nhật của mèo Pô, mỗi ngày một tập ngắn.
 
-## Tài liệu hướng dẫn cho AI Agent & Developer
-* **[AGENTS.md](./AGENTS.md)** — Quy trình kỹ thuật 4 bước, danh sách voice ID SaydiVoice, cấu hình 3 template (`LangooEpisode`, `LangooQuiz`, `LangooCompare`) và quy tắc chống chớp đen. *(Mọi AI Agent mở repo này cần đọc `AGENTS.md` đầu tiên).*
-* **[PLAYBOOK.md](./PLAYBOOK.md)** — Tư duy kịch bản giữ chân người xem (Retention), 4 định dạng nội dung và Checklist nghiệm thu 10 điểm.
+Viết một file kịch bản, chạy một lệnh, nhận video + bộ đăng bài:
 
-## Lệnh nhanh
 ```bash
-# 1. Mở giao diện Remotion Studio xem trước trên trình duyệt
-npm run studio
-
-# 2. Trộn audio chuẩn broadcast (-14 LUFS, lặp 2x tiếng Nhật, BGM ducking + SFX)
-python3 scripts/build-episode-audio.py episodes/ep01-kuchisabishii
-
-# 3. Kiểm duyệt kịch bản Anti-AI-Slop & Render MP4 ra thư mục out/
-./scripts/render-episode.sh episodes/ep01-kuchisabishii/episode.json
-./scripts/render-episode.sh episodes/ep02-quiz-tegami/episode.json
-./scripts/render-episode.sh episodes/ep03-compare-sayonara/episode.json
+./scripts/setup.sh                 # 1 lần: 2 Python venv (faster-whisper, VieNeu-TTS) + npm install
+./scripts/studio all d01-benkyou   # lint → voice → build → verify → render → qa → post
+npm run studio                     # xem trước trong Remotion Studio (composition PoDiary)
 ```
+
+Kết quả ở `out/<id>/`: `<id>.mp4`, `sheet.jpg` (1 khung mỗi nhịp), `frame0.jpg` (ảnh bìa), `post.md` (caption, hashtag, comment ghim, credit, checklist cho người).
+
+| Tài liệu | Nội dung |
+|---|---|
+| [AGENTS.md](./AGENTS.md) | Quy trình kỹ thuật, format `script.json`, từng lệnh kiểm gì |
+| [PLAYBOOK.md](./PLAYBOOK.md) | Pô là ai, cấu trúc tập, 4 format, luật viết, kéo người xem về web, đọc số liệu |
+| [studio.config.json](./studio.config.json) | Mọi con số của studio — nguồn duy nhất |
+| [metrics.csv](./metrics.csv) | Số liệu sau khi đăng |
+
+Tập mẫu: `episodes/d01-benkyou`, `d02-anata`, `d03-mikkabouzu`.
+Cần: Node 18+, Python 3.10+, ffmpeg, Playwright Chromium (đường dẫn trong `remotion.config.ts`), mạng để gọi VOICEVOX lần đầu.

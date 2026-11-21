@@ -1,12 +1,14 @@
 {
   "name": "langoo-tiktok-studio",
-  "version": "1.0.0",
+  "version": "4.0.0",
   "private": true,
-  "description": "Anti-AI-Slop programmatic TikTok/Reels production studio for Langoo × Mascot Pô (Remotion + SaydiVoice + FFmpeg)",
+  "description": "Langoo × Mèo Pô — studio dựng video TikTok/Reels “Nhật ký Pô” (Remotion + VOICEVOX + Whisper QA)",
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "lint:script": "node scripts/lint-script.mjs",
-    "render": "remotion render src/index.ts LangooEpisode"
+    "setup": "./scripts/setup.sh",
+    "make": "./scripts/studio all",
+    "lint": "./scripts/studio lint",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "react": "^19.0.0",

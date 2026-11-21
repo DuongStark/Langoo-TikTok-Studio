@@ -23,15 +23,18 @@ const BANNED_CLICHES = [
   'đăng ký kênh',
   'hãy truy cập ngay',
   'chào mừng các bạn',
+  'ông nào',
+  'các ông',
+  'mấy ông',
 ];
 
 const errors = [];
 const warnings = [];
 
-if (ep.totalDurationSec > 36) {
-  errors.push(`Total duration ${ep.totalDurationSec}s exceeds 36s max.`);
-} else if (ep.totalDurationSec > 30) {
-  warnings.push(`Total duration ${ep.totalDurationSec}s is slightly over 30s.`);
+if (ep.totalDurationSec > 42) {
+  errors.push(`Total duration ${ep.totalDurationSec}s exceeds 42s max.`);
+} else if (ep.totalDurationSec > 36) {
+  warnings.push(`Total duration ${ep.totalDurationSec}s is slightly over 36s.`);
 }
 
 if (template === 'LangooQuiz') {
@@ -78,8 +81,17 @@ if (template === 'LangooQuiz') {
 const allText = JSON.stringify(ep).toLowerCase();
 for (const phrase of BANNED_CLICHES) {
   if (allText.includes(phrase)) {
-    errors.push(`AI-Slop Cliché detected: "${phrase}". Rewrite naturally!`);
+    errors.push(`Voice/Anti-Slop rule violation: "${phrase}". Rewrite naturally (use "bạn", no AI clichés)!`);
   }
+}
+
+const captionText = (ep.captions ?? []).map((c) => c.text).join(' ');
+const poMentions = (captionText.match(/(^|[^\p{L}])pô(?=[^\p{L}]|$)/giu) ?? []).length;
+if (poMentions > 3) {
+  errors.push(`Spoken captions mention "Pô" ${poMentions} times (max 3 per episode).`);
+}
+if (!ep.seriesBumper) {
+  warnings.push('Missing post-hook "seriesBumper" (recommended for brand recall & TikTok Playlist grouping, e.g. "1 TỪ TIẾNG NHẬT MỖI NGÀY").');
 }
 
 console.log(`\n=== Anti-AI-Slop Lint [${template}]: ${ep.id} (${ep.totalDurationSec}s) ===`);

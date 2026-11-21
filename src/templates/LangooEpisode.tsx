@@ -15,6 +15,7 @@ import {
   INK,
   LANGOO_BLUE,
   NotebookPaperBg,
+  NotebookSeriesBumper,
   NotebookSpeechBubble,
   NotebookStealthOutro,
   PaperSheetSlide,
@@ -366,6 +367,20 @@ export const LangooEpisode: React.FC<{ episode: EpisodeSpec }> = ({ episode }) =
               </Sequence>
             );
           })}
+          {episode.seriesBumper && (
+            <Sequence
+              from={Math.round(episode.seriesBumper.startSec * fps)}
+              durationInFrames={Math.max(
+                1,
+                Math.round(episode.seriesBumper.endSec * fps) - Math.round(episode.seriesBumper.startSec * fps),
+              )}
+            >
+              <NotebookSeriesBumper
+                seriesName={episode.seriesBumper.seriesName}
+                subtitle={episode.seriesBumper.subtitle}
+              />
+            </Sequence>
+          )}
         </PaperSheetSlide>
       </Sequence>
 

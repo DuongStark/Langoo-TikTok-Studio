@@ -1,0 +1,192 @@
+{
+  "id": "d02-anata",
+  "day": 2,
+  "title": "あなた — tớ gọi chị chủ quán ramen là “mình ơi”",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "local_forecast",
+  "word": {
+    "jp": "すみません",
+    "kana": "すみません",
+    "romaji": "sumimasen",
+    "meaning": "gọi người chưa biết tên"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "NGÀY 2 · QUÁN RAMEN",
+        "lines": [
+          {
+            "t": "Tớ gọi chị chủ quán"
+          },
+          {
+            "t": "là あなた."
+          },
+          {
+            "t": "Chị ấy đứng hình.",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Ngày 2. Tớ vừa *quê muốn độn thổ*.",
+          "tts": "Ngày hai. Tớ vừa quê muốn độn thổ."
+        }
+      ]
+    },
+    {
+      "stage": "versus",
+      "tint": "cream",
+      "props": {
+        "top": {
+          "tone": "bad",
+          "label": "SÁCH DẠY",
+          "jp": "あなた",
+          "romaji": "anata",
+          "vi": "= bạn"
+        },
+        "bottom": {
+          "tone": "good",
+          "label": "NGƯỜI NHẬT GỌI NHAU",
+          "rows": [
+            {
+              "jp": "たなかさん",
+              "vi": "biết tên → tên + さん"
+            },
+            {
+              "jp": "すみません",
+              "vi": "chưa biết tên"
+            }
+          ]
+        }
+      },
+      "beats": [
+        {
+          "id": "sach",
+          "po": "think",
+          "say": "Sách ghi あなた nghĩa là *bạn*. Tớ tin sái cổ.",
+          "tts": "Sách ghi a na ta nghĩa là bạn. Tớ tin sái cổ.",
+          "ja": {
+            "text": "あなた",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "minhoi",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "strike"
+          ],
+          "stamp": {
+            "text": "“MÌNH ƠI”?!",
+            "tone": "red"
+          },
+          "say": "Ai dè vợ Nhật gọi chồng cũng là あなた. Kiểu *“mình ơi”*.",
+          "tts": "Ai dè vợ Nhật gọi chồng cũng là a na ta. Kiểu, mình ơi."
+        },
+        {
+          "id": "san",
+          "po": "point",
+          "show": [
+            "bottom"
+          ],
+          "say": "Biết tên thì gọi tên, thêm *さん*.",
+          "tts": "Biết tên thì gọi tên, thêm xan.",
+          "ja": {
+            "text": "たなかさん",
+            "kanji": "田中さん",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "sumimasen",
+          "po": "eureka",
+          "show": [
+            "row1"
+          ],
+          "say": "Chưa biết tên thì cứ *すみません*.",
+          "tts": "Chưa biết tên thì cứ su mi ma xen.",
+          "ja": {
+            "text": "すみません",
+            "speakers": [
+              13
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "sage",
+      "props": {
+        "label": "HỎI “BẠN ĂN KHÔNG?”",
+        "jp": "食べますか？",
+        "kana": "たべますか",
+        "romaji": "Tabemasu ka?",
+        "vi": "(Bạn) ăn không?"
+      },
+      "beats": [
+        {
+          "id": "bochungu",
+          "po": "point",
+          "show": [
+            "vi"
+          ],
+          "say": "Còn muốn hỏi “bạn ăn không?” thì *bỏ luôn chữ bạn*.",
+          "tts": "Còn muốn hỏi, bạn ăn không, thì bỏ luôn chữ bạn.",
+          "ja": {
+            "text": "たべますか？",
+            "kanji": "食べますか",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "luoi",
+          "po": "sleepy",
+          "stamp": {
+            "text": "DUYỆT",
+            "tone": "green"
+          },
+          "say": "Tiếng Nhật lười y như tớ. *Duyệt*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "NGÀY 3 ▸ Tớ định bỏ học"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu hết vào *langoo.org* rồi, khỏi quê lần hai."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐỪNG GỌI あなた",
+    "caption": "Ngày 2: Pô gọi chị chủ quán ramen là あなた và chị ấy đứng hình 3 giây. Bạn từng nói câu tiếng Nhật nào xong muốn độn thổ chưa?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tiengnhatgiaotiep",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý nè: あなた không phải từ bậy, trên biển quảng cáo hay phiếu khảo sát vẫn dùng. Nhưng nói chuyện trực tiếp thì người Nhật gọi tên + さん, hoặc bỏ luôn chủ ngữ như 食べますか？. Chưa biết tên thì すみません. Tớ để hết trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

@@ -1,0 +1,884 @@
+#!/usr/bin/env python3
+"""
+Langoo × Pô — Studio v4 ("Nhật ký Pô")
+
+Một kịch bản (episodes/<id>/script.json) -> một video, không canh tay mốc thời gian nào.
+
+  studio lint   <id>   kiểm kịch bản theo studio.config.json (ước lượng thời lượng)
+  studio voice  <id>   tạo clip giọng còn thiếu (VieNeu trên máy; SaydiVoice thì ghi voice/todo.json)
+  studio build  <id>   lấy giọng Nhật VOICEVOX, ghép giọng Pô, trộn audio, sinh timeline.json
+  studio verify <id>   nghe lại bằng Whisper: giọng Việt khớp kịch bản, tên miền, giọng Nhật khớp kana, loudness
+  studio render <id>   Remotion -> out/<id>/<id>.mp4
+  studio qa     <id>   đo video đã render: nhịp đổi hình, khung đen, màn hình trống + contact sheet
+  studio post   <id>   sinh out/<id>/post.md (caption, hashtag, comment ghim, credit bắt buộc)
+  studio all    <id>   chạy cả 7 bước, dừng ngay khi có lỗi
+  studio plan          lịch đăng: mỗi ngày cần 2 tập nào, đã có gì, thiếu gì
+
+Mọi con số nằm ở studio.config.json. Chạy qua wrapper `scripts/studio` (tự chọn đúng Python).
+"""
+import argparse
+import difflib
+import hashlib
+import json
+import math
+import os
+import re
+import subprocess
+import sys
+import time
+import unicodedata
+import urllib.parse
+import urllib.request
+import wave
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent.parent
+CFG = json.loads((ROOT / "studio.config.json").read_text(encoding="utf-8"))
+SR = 44100
+FPS = CFG["video"]["fps"]
+LIM, PACE, AUD = CFG["limits"], CFG["pacing"], CFG["audio"]
+
+STAGE_ELEMENTS = {
+    "statement": ["sub"],
+    "word": ["gloss", "kana", "meaning", "note", "strike"],
+    "versus": ["strike", "bottom", "row1"],
+    "list": ["row0", "row1", "row2", "row3"],
+    "example": ["vi"],
+    "langoo": [],
+}
+JP_RE = re.compile(r"[\u3040-\u30ff\u4e00-\u9fff]")
+KANJI_RE = re.compile(r"[\u4e00-\u9fff]")
+KANA_RE = re.compile(r"[\u3040-\u30ff]")
+
+
+# ───────────────────────────── helpers ─────────────────────────────
+class Report:
+    def __init__(self, title):
+        self.title, self.errors, self.warnings, self.notes = title, [], [], []
+
+    def err(self, m):
+        self.errors.append(m)
+
+    def warn(self, m):
+        self.warnings.append(m)
+
+    def note(self, m):
+        self.notes.append(m)
+
+    def show(self):
+        print(f"\n=== {self.title} ===")
+        for n in self.notes:
+            print(f"  · {n}")
+        for w in self.warnings:
+            print(f"  ⚠ {w}")
+        for e in self.errors:
+            print(f"  ✖ {e}")
+        print("  ✓ ĐẠT" if not self.errors else f"  ✖ {len(self.errors)} LỖI — sửa rồi chạy lại")
+        return not self.errors
+
+
+def ep_paths(arg):
+    p = Path(arg)
+    ep_id = p.parent.name if p.suffix == ".json" else p.name
+    d = ROOT / "episodes" / ep_id
+    if not (d / "script.json").exists():
+        sys.exit(f"Không thấy {d / 'script.json'}")
+    out = ROOT / "out" / ep_id
+    out.mkdir(parents=True, exist_ok=True)
+    (d / "voice").mkdir(exist_ok=True)
+    pub = ROOT / "public" / "episodes" / ep_id
+    pub.mkdir(parents=True, exist_ok=True)
+    return ep_id, d, out, pub
+
+
+def load_script(d):
+    return json.loads((d / "script.json").read_text(encoding="utf-8"))
+
+
+def run(cmd, **kw):
+    return subprocess.run(cmd, check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, **kw)
+
+
+def decode(path, ss=None, t=None, af=None, loop=False):
+    """Any audio file -> mono float32 @ SR."""
+    cmd = ["ffmpeg", "-v", "error"]
+    if loop:
+        cmd += ["-stream_loop", "-1"]
+    if ss is not None:
+        cmd += ["-ss", f"{ss}"]
+    cmd += ["-i", str(path)]
+    if t is not None:
+        cmd += ["-t", f"{t}"]
+    if af:
+        cmd += ["-af", af]
+    cmd += ["-ac", "1", "-ar", str(SR), "-f", "f32le", "-"]
+    return np.frombuffer(run(cmd).stdout, dtype=np.float32).copy()
+
+
+def db(x):
+    return 20 * math.log10(max(float(x), 1e-9))
+
+
+def rms_db(a):
+    act = a[np.abs(a) > 1e-4]
+    return db(np.sqrt(np.mean(act ** 2))) if len(act) else -120.0
+
+
+def to_rms(a, target_db):
+    return a * 10 ** ((target_db - rms_db(a)) / 20)
+
+
+def write_wav(path, a):
+    pcm = (np.clip(a, -1, 1) * 32767).astype("<i2")
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(2)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes(np.repeat(pcm, 2).tobytes())
+
+
+def loudness(path):
+    err = subprocess.run(
+        ["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af", "ebur128=peak=true", "-f", "null", "-"],
+        stderr=subprocess.PIPE, stdout=subprocess.DEVNULL,
+    ).stderr.decode(errors="ignore")
+    summ = err[err.rfind("Summary:"):]
+    i = float(re.search(r"I:\s+(-?[\d.]+) LUFS", summ).group(1))
+    pk = float(re.search(r"Peak:\s+(-?[\d.]+) dBFS", summ).group(1))
+    return i, pk
+
+
+# ───────────────────────── text → typing plan ─────────────────────────
+def parse_say(say):
+    """'a *b* c' -> segs [{t,hl}], plain text."""
+    segs, hl = [], False
+    for part in say.split("*"):
+        if part:
+            segs.append({"t": part, "hl": hl})
+        hl = not hl
+    return segs, "".join(s["t"] for s in segs)
+
+
+def unit_weight(tok):
+    """How many spoken syllables one on-screen token costs (the URL is read out letter by letter)."""
+    return len(CFG["brand"]["urlSpoken"].split()) if CFG["brand"]["url"] in tok else 1
+
+
+def typing_units(plain):
+    """One unit per on-screen syllable: (time_sec, char_end, token). Times here are an ESTIMATE of speech
+    (used by lint); `align_units` replaces them with the real voice timing at build."""
+    units, t = [], 0.0
+    step = 1.0 / PACE["viSylPerSec"]
+    for m in re.finditer(r"\S+", plain):
+        tok, start = m.group(0), m.start()
+        core = tok.rstrip(",.:!?…”’\"')")
+        tail = tok[len(core):]
+        if not core.strip("“‘\"'("):
+            continue
+        if JP_RE.search(core):
+            for k, ch in enumerate(core):
+                if JP_RE.match(ch):
+                    units.append((t, start + k + 1, ch))
+                    t += step
+            units[-1] = (units[-1][0], m.end(), units[-1][2])
+        else:
+            units.append((t, m.end(), core))
+            t += step * unit_weight(core)
+        for ch in tail:
+            t += PACE["pauses"].get(ch, 0.0)
+    return units, t
+
+
+def align_units(units, a):
+    """Spread the syllables over the *voiced* part of the real clip, so text appears as it is spoken
+    and waits during pauses."""
+    hop = int(0.02 * SR)
+    env = np.array([np.sqrt(np.mean(a[k:k + hop] ** 2)) for k in range(0, max(hop, len(a) - hop), hop)])
+    cum = np.cumsum(env > env.max() * 0.12)
+    weights = np.array([unit_weight(tok) for _, _, tok in units], dtype=float)
+    starts = np.concatenate([[0], np.cumsum(weights)[:-1]]) / weights.sum()
+    return [(int(np.searchsorted(cum, cum[-1] * f, side="right")) * hop / SR, ce, tok)
+            for f, (_, ce, tok) in zip(starts, units)]
+
+
+# ───────────────────────── Pô's voice (Vietnamese TTS / recorded clips) ─────────────────────────
+def tts_text(b):
+    """Text sent to the Vietnamese voice. Default = the on-screen line with the URL spelled phonetically;
+    a beat can override it with "tts" (needed when the line contains Japanese)."""
+    if b.get("tts"):
+        return b["tts"]
+    return parse_say(b.get("say", ""))[1].replace(CFG["brand"]["url"], CFG["brand"]["urlSpoken"])
+
+
+def vi_voice_path(d, b, bid):
+    """File name carries a hash of (text, voice, model, speed): change any of them and the old clip can never be reused."""
+    v = CFG["voice"]
+    h = hashlib.sha1(f"{tts_text(b)}|{v['voiceId']}|{v['model']}|{v['speed']}".encode()).hexdigest()[:8]
+    return d / "voice" / f"vi_{bid}_{h}.wav"
+
+
+def vi_clip(path):
+    a = decode(path, af="highpass=f=80")
+    thr = max(np.max(np.abs(a)) * 10 ** (-40 / 20), 1e-4)
+    idx = np.where(np.abs(a) > thr)[0]
+    pad = int(0.03 * SR)
+    a = to_rms(a[max(0, idx[0] - pad): idx[-1] + pad], AUD["viRmsDb"])
+    return (np.tanh(a / 0.9) * 0.9).astype(np.float32)
+
+
+def beat_ids(script):
+    for si, sc in enumerate(script["scenes"]):
+        for bi, b in enumerate(sc["beats"]):
+            yield sc, b, b.get("id", f"s{si + 1}b{bi + 1}")
+
+
+# ───────────────────────── Japanese voice (VOICEVOX) ─────────────────────────
+def _get_json(url):
+    """GET JSON; API miễn phí hay trả 429 -> chờ theo retryAfter rồi thử lại (tối đa ~2 phút)."""
+    import urllib.error
+    for attempt in range(14):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read().decode())
+        except urllib.error.HTTPError as e:
+            if e.code != 429 and e.code < 500:
+                raise
+            wait = 4.0
+            try:
+                wait = float(json.loads(e.read().decode()).get("retryAfter", wait)) + 1
+            except Exception:
+                pass
+            wait = min(wait + attempt, 15)
+            print(f"  … VOICEVOX bận ({e.code}), chờ {wait:.0f}s")
+            time.sleep(wait)
+        except OSError:
+            time.sleep(4)
+    sys.exit("VOICEVOX không phản hồi sau nhiều lần thử — chạy lại sau ít phút (các clip đã tải vẫn được giữ).")
+
+
+def ja_cache_path(d, text, spk):
+    h = hashlib.sha1(f"{text}|{spk}".encode()).hexdigest()[:10]
+    return d / "voice" / f"ja_s{spk}_{h}.wav"
+
+
+def fetch_voicevox(d, text, spk):
+    """Cache key = hash(text, speaker) -> đổi chữ là chắc chắn tải lại (hết lỗi 'giọng cũ')."""
+    out = ja_cache_path(d, text, spk)
+    if out.exists() and out.stat().st_size > 2000:
+        return out
+    url = f"https://api.tts.quest/v3/voicevox/synthesis?speaker={spk}&text={urllib.parse.quote(text)}"
+    data = {}
+    for _ in range(10):
+        data = _get_json(url)
+        if data.get("success"):
+            break
+        time.sleep(float(data.get("retryAfter", 3)) + 1)
+    if not data.get("success"):
+        sys.exit(f"VOICEVOX từ chối: {data}")
+    for _ in range(90):
+        if _get_json(data["audioStatusUrl"]).get("isAudioReady"):
+            break
+        time.sleep(0.5)
+    req = urllib.request.Request(data["wavDownloadUrl"], headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        out.write_bytes(r.read())
+    print(f"  ↓ VOICEVOX s{spk} “{text}” -> {out.relative_to(ROOT)}")
+    time.sleep(2.5)
+    return out
+
+
+def ja_clip(path):
+    a = decode(path, af=f"atempo={PACE['jaTempo']},highpass=f=70")
+    thr = np.max(np.abs(a)) * 10 ** (-42 / 20)
+    idx = np.where(np.abs(a) > thr)[0]
+    pad = int(0.02 * SR)
+    a = a[max(0, idx[0] - pad): idx[-1] + pad]
+    a = to_rms(a, AUD["jaRmsDb"])
+    return a * min(1.0, 0.9 / np.max(np.abs(a)))
+
+
+def ja_estimate(text, speakers):
+    one = 0.2 + 0.17 * len(KANA_RE.findall(text)) / PACE["jaTempo"]
+    return one * len(speakers) + PACE["jaDuoGapSec"] * (len(speakers) - 1)
+
+
+# ───────────────────────────── planning ─────────────────────────────
+def plan(script, d, real_audio):
+    """script -> timeline (frames). real_audio=False only estimates voice lengths (for lint)."""
+    scenes, events, f, missing = [], [], 0, []
+    for si, sc in enumerate(script["scenes"]):
+        scene = {"stage": sc["stage"], "tint": sc.get("tint", "cream"), "props": sc.get("props", {}),
+                 "start": sc.get("start", []), "from": f, "beats": []}
+        for bi, b in enumerate(sc["beats"]):
+            bid = b.get("id", f"s{si + 1}b{bi + 1}")
+            segs, plain = parse_say(b.get("say", ""))
+            units, vdur = typing_units(plain)
+            voice = None
+            if real_audio:
+                vp = vi_voice_path(d, b, bid)
+                if not vp.exists():
+                    missing.append(bid)
+                else:
+                    voice = vi_clip(vp)
+                    vdur = len(voice) / SR
+                    units = align_units(units, voice) if units else units
+            dur = vdur + PACE["afterVoiceSec"]
+            ja = None
+            if b.get("ja"):
+                spk = b["ja"].get("speakers", [2])
+                clips = [ja_clip(fetch_voicevox(d, b["ja"]["text"], s)) for s in spk] if real_audio else None
+                ja_dur = (sum(len(c) for c in clips) / SR + PACE["jaDuoGapSec"] * (len(spk) - 1)
+                          if real_audio else ja_estimate(b["ja"]["text"], spk))
+                ja_start = vdur + PACE["jaLeadSec"]
+                dur = max(dur, ja_start + ja_dur + PACE["jaTailSec"])
+                ja = {"start": ja_start, "dur": ja_dur, "clips": clips, "speakers": spk}
+            dur = max(dur, PACE["beatMinSec"]) + b.get("hold", 0.0)
+            frames = math.ceil(dur * FPS)
+            t0 = f / FPS
+            beat = {"id": bid, "from": f, "to": f + frames, "po": b["po"],
+                    "zoom": bool(b.get("zoom")), "show": b.get("show", []),
+                    "say": {"segs": segs, "marks": [[round(t * FPS), ce] for t, ce, _ in units],
+                            "doneAt": round(vdur * FPS)}}
+            if b.get("stamp"):
+                beat["stamp"] = {**b["stamp"], "at": round(max(0.0, min(vdur - 0.15, dur - 0.9)) * FPS)}
+            if ja:
+                beat["ja"] = {"from": f + round(ja["start"] * FPS), "to": f + round((ja["start"] + ja["dur"]) * FPS)}
+            scene["beats"].append(beat)
+            is_cta = sc["stage"] == "langoo"
+            if bi == 0 and si > 0:
+                events.append(("sfx", t0, CFG["sfx"]["cta" if is_cta else "sceneChange"]))
+            elif beat["show"]:
+                events.append(("sfx", t0 + 0.03, CFG["sfx"]["show"]))
+            if b.get("sfx"):
+                events.append(("sfx", t0, {"kind": b["sfx"], "vol": b.get("sfxVol", 0.8)}))
+            if b.get("stamp"):
+                events.append(("sfx", t0 + beat["stamp"]["at"] / FPS, CFG["sfx"]["stamp"]))
+            if voice is not None:
+                events.append(("voice", t0, voice))
+            if ja:
+                events.append(("ja", t0 + ja["start"], ja))
+            f += frames
+        scene["to"] = f
+        scenes.append(scene)
+    if missing:
+        sys.exit(f"Thiếu giọng đọc cho {len(missing)} nhịp ({', '.join(missing)}). Chạy: ./scripts/studio voice {script['id']}")
+    tl = {"id": script["id"], "day": script["day"], "fps": FPS, "durationInFrames": f,
+          "audioSrc": f"episodes/{script['id']}/audio.m4a", "tag": f"{CFG['series'][script['format']]['tag']} · NGÀY {script['day']}",
+          "url": CFG["brand"]["url"], "ctaHint": CFG["brand"].get("ctaHint", ""), "word": script["word"], "moods": CFG["po"]["moods"], "scenes": scenes}
+    return tl, events
+
+
+# ───────────────────────────── series & schedule ─────────────────────────────
+def expected_series(day):
+    """Hai series phải đăng trong ngày `day`: (series hằng ngày, series xen kẽ)."""
+    sch = CFG["schedule"]
+    return sch["daily"], sch["evenDays"] if day % 2 == 0 else sch["oddDays"]
+
+
+def slot_of(script):
+    sch = CFG["schedule"]
+    return sch["slots"]["daily" if script["format"] == sch["daily"] else "alternate"]
+
+
+# ───────────────────────────── lint ─────────────────────────────
+def all_strings(o):
+    if isinstance(o, str):
+        yield o
+    elif isinstance(o, dict):
+        for v in o.values():
+            yield from all_strings(v)
+    elif isinstance(o, list):
+        for v in o:
+            yield from all_strings(v)
+
+
+def check(script, tl, rep):
+    sec = lambda fr: fr / FPS
+    total = sec(tl["durationInFrames"])
+    lo, hi = LIM["durationSec"]
+    rep.note(f"thời lượng {total:.1f}s (chuẩn {lo}–{hi}s)")
+    if not lo <= total <= hi:
+        rep.err(f"thời lượng {total:.1f}s nằm ngoài {lo}–{hi}s")
+
+    beats = [(sc, b) for sc in tl["scenes"] for b in sc["beats"]]
+    if len(beats) < LIM["minBeats"]:
+        rep.err(f"chỉ có {len(beats)} nhịp (cần ≥ {LIM['minBeats']})")
+    first_sc, first_b = beats[0]
+    if sec(first_b["to"] - first_b["from"]) > LIM["hookBeatMaxSec"]:
+        rep.err(f"nhịp hook dài {sec(first_b['to'] - first_b['from']):.1f}s (> {LIM['hookBeatMaxSec']}s)")
+    if first_sc["stage"] != "statement" or not first_sc["props"].get("lines"):
+        rep.err("cảnh đầu phải là 'statement' có 'lines' — chữ hook phải hiện ngay frame 0")
+
+    jp_at = None
+    for sc, b in beats:
+        on_screen = sc["stage"] in ("word", "versus", "example") or JP_RE.search(json.dumps(sc["props"], ensure_ascii=False))
+        if on_screen or JP_RE.search("".join(s["t"] for s in b["say"]["segs"])):
+            jp_at = sec(sc["from"] if on_screen else b["from"])
+            break
+    if jp_at is None or jp_at > LIM["firstJapaneseBySec"]:
+        rep.err(f"tiếng Nhật đầu tiên xuất hiện ở {jp_at}s (phải ≤ {LIM['firstJapaneseBySec']}s)")
+    else:
+        rep.note(f"tiếng Nhật lên hình ở {jp_at:.1f}s")
+
+    for sc, b in beats:
+        dur = sec(b["to"] - b["from"])
+        plain = "".join(s["t"] for s in b["say"]["segs"])
+        if not plain.strip():
+            rep.err(f"[{b['id']}] thiếu 'say' — nhịp nào Pô cũng phải nói")
+        if len(plain) > LIM["sayMaxChars"]:
+            rep.err(f"[{b['id']}] câu thoại {len(plain)} ký tự (> {LIM['sayMaxChars']}) — tách nhịp")
+        if dur > LIM["beatMaxSec"]:
+            rep.err(f"[{b['id']}] nhịp dài {dur:.1f}s (> {LIM['beatMaxSec']}s) — màn hình đứng quá lâu")
+        if b["po"] not in CFG["po"]["moods"]:
+            rep.err(f"[{b['id']}] mood '{b['po']}' không có (chọn: {', '.join(CFG['po']['moods'])})")
+        for el in b["show"]:
+            if el not in STAGE_ELEMENTS.get(sc["stage"], []):
+                rep.err(f"[{b['id']}] stage '{sc['stage']}' không có phần tử '{el}' (có: {STAGE_ELEMENTS.get(sc['stage'])})")
+    for sc in tl["scenes"]:
+        if sc["stage"] not in STAGE_ELEMENTS:
+            rep.err(f"stage '{sc['stage']}' không tồn tại (chọn: {', '.join(STAGE_ELEMENTS)})")
+        if sc["tint"] not in CFG["tints"]:
+            rep.err(f"tint '{sc['tint']}' không tồn tại")
+
+    last = tl["scenes"][-1]
+    cta = sec(last["to"] - last["from"])
+    if last["stage"] != "langoo":
+        rep.err("cảnh cuối phải là stage 'langoo'")
+    elif cta > LIM["ctaMaxSec"]:
+        rep.err(f"CTA dài {cta:.1f}s (> {LIM['ctaMaxSec']}s)")
+    else:
+        rep.note(f"CTA {cta:.1f}s")
+    cta_text = " ".join("".join(s["t"] for s in b["say"]["segs"]) for b in last["beats"])
+    if CFG["brand"]["url"] not in cta_text:
+        rep.err(f"câu CTA phải nhắc '{CFG['brand']['url']}'")
+    if any(b["po"] == "sleepy" for b in tl["scenes"][0]["beats"][:1]) and not script.get("allowSleepyHook"):
+        rep.warn("Pô ngủ ở frame 0 (thumbnail) — chỉ nên dùng khi đó chính là trò đùa (đặt allowSleepyHook: true)")
+
+    # series + lịch đăng
+    if script.get("format") not in CFG["series"]:
+        rep.err(f"format '{script.get('format')}' không phải series nào (chọn: {', '.join(CFG['series'])})")
+    elif script["format"] not in expected_series(script["day"]):
+        rep.err(f"ngày {script['day']} không có suất cho series '{script['format']}' — hôm đó đăng: {' + '.join(expected_series(script['day']))}")
+    else:
+        rep.note(f"series {CFG['series'][script['format']]['tag']} · ngày {script['day']} · đăng {slot_of(script)}")
+
+    # nghĩa tiếng Việt hiện trên màn hình thì Pô phải ĐỌC lên (người xem không nhìn màn hình vẫn hiểu)
+    norm = lambda x: re.sub(r"[^\w\s]", " ", x.lower()).split()
+    for sc in script["scenes"]:
+        shown = sc.get("props", {}).get("vi" if sc["stage"] == "example" else "meaning") if sc["stage"] in ("example", "word") else None
+        if shown and not script.get("allowSilentMeaning"):
+            spoken = " ".join(" ".join(norm(tts_text(b))) for b in sc["beats"])
+            if " ".join(norm(shown)) not in spoken:
+                rep.err(f"nghĩa “{shown}” hiện trên màn hình nhưng Pô không đọc — thêm vào câu thoại của cảnh '{sc['stage']}' (đúng nguyên văn)")
+
+    blob = " ".join(all_strings(script)).lower()
+    for phrase in CFG["banned"]:
+        if phrase in blob:
+            rep.err(f"cụm từ cấm: “{phrase}”")
+    for sc in script["scenes"]:
+        for b in sc["beats"]:
+            if b.get("ja") and KANJI_RE.search(b["ja"]["text"]):
+                rep.err(f"ja.text “{b['ja']['text']}” có kanji — đưa kana để VOICEVOX không đọc sai")
+    for _, b, bid in beat_ids(script):
+        if JP_RE.search(tts_text(b)):
+            rep.err(f"[{bid}] câu thoại có chữ Nhật — thêm trường \"tts\" phiên âm kiểu Việt (vd “a na ta”) cho giọng đọc")
+    for k in ("jp", "kana", "meaning"):
+        if not script.get("word", {}).get(k):
+            rep.err(f"thiếu word.{k}")
+    post = script.get("post", {})
+    for k in ("caption", "pinnedComment", "hashtags"):
+        if not post.get(k):
+            rep.err(f"thiếu post.{k}")
+    h_lo, h_hi = LIM["hashtags"]
+    if post.get("hashtags") and not h_lo <= len(post["hashtags"]) <= h_hi:
+        rep.err(f"{len(post['hashtags'])} hashtag (chuẩn {h_lo}–{h_hi})")
+
+
+def cmd_lint(arg):
+    ep_id, d, out, pub = ep_paths(arg)
+    script = load_script(d)
+    rep = Report(f"LINT kịch bản: {ep_id} (ước lượng)")
+    try:
+        tl, _ = plan(script, d, real_audio=False)
+        check(script, tl, rep)
+    except KeyError as e:
+        rep.err(f"kịch bản thiếu trường {e}")
+    return rep.show()
+
+
+# ───────────────────────────── voice ─────────────────────────────
+def cmd_voice(arg):
+    """Bảo đảm mọi câu thoại có clip giọng đọc.
+    provider "vieneu": tự tạo ngay trên máy. provider "saydivoice": ghi voice/todo.json để agent tạo qua MCP."""
+    ep_id, d, out, pub = ep_paths(arg)
+    script = load_script(d)
+    v = CFG["voice"]
+    todo_path = d / "voice" / "todo.json"
+
+    def scan():
+        todo, used = [], set()
+        for _, b, bid in beat_ids(script):
+            p = vi_voice_path(d, b, bid)
+            used.add(p.name)
+            if not (p.exists() and p.stat().st_size > 2000):
+                todo.append({"beat": bid, "file": str(p.relative_to(ROOT)), "text": tts_text(b)})
+        return todo, used
+
+    rep = Report(f"VOICE: {ep_id} — {v['name']} ({v['provider']})")
+    todo, used = scan()
+    if todo:
+        todo_path.write_text(json.dumps({"voice": v, "items": todo}, ensure_ascii=False, indent=1), encoding="utf-8")
+        if v["provider"] == "vieneu":
+            py = os.environ.get("LANGOO_VIENEU_PY", str(Path.home() / ".venvs/langoo-vieneu/bin/python"))
+            if not Path(py).exists():
+                rep.err("chưa cài VieNeu-TTS — chạy ./scripts/setup.sh")
+                return rep.show()
+            print(f"\n  tạo {len(todo)} clip bằng VieNeu ({v['name']})…", flush=True)
+            subprocess.run([py, str(ROOT / "scripts" / "tts_vieneu.py"), str(todo_path)], stderr=subprocess.DEVNULL)
+            todo, used = scan()
+    stale = sorted(x.name for x in (d / "voice").glob("vi_*.wav") if x.name not in used)
+    if stale:
+        rep.note(f"{len(stale)} clip cũ không còn dùng (xóa được): {', '.join(stale)}")
+    if not todo:
+        todo_path.unlink(missing_ok=True)
+        rep.note("đủ giọng đọc cho mọi nhịp")
+        return rep.show()
+    for t in todo:
+        rep.note(f"[{t['beat']}] “{t['text']}”")
+    rep.err(f"thiếu {len(todo)} clip ({sum(len(t['text']) for t in todo)} ký tự) — danh sách ở {todo_path.relative_to(ROOT)} (AGENTS.md §4)")
+    return rep.show()
+
+
+# ───────────────────────────── build ─────────────────────────────
+def cmd_build(arg):
+    ep_id, d, out, pub = ep_paths(arg)
+    script = load_script(d)
+    tl, events = plan(script, d, real_audio=True)
+    rep = Report(f"BUILD: {ep_id}")
+    check(script, tl, rep)
+    if rep.errors:
+        return rep.show()
+
+    n = int(tl["durationInFrames"] / FPS * SR)
+    ja, sfx, voice = (np.zeros(n + SR, dtype=np.float32) for _ in range(3))
+    duck_ja = np.zeros(n + SR, dtype=np.float32)
+    duck_vi = np.zeros(n + SR, dtype=np.float32)
+
+    def put(buf, t, a):
+        i = int(t * SR)
+        buf[i:i + len(a)] += a[: len(buf) - i]
+
+    for kind, t, payload in events:
+        if kind == "ja":
+            tt = t
+            for c in payload["clips"]:
+                put(ja, tt, c)
+                duck_ja[int((tt - 0.06) * SR): int(tt * SR) + len(c) + int(0.1 * SR)] = 1
+                tt += len(c) / SR + PACE["jaDuoGapSec"]
+        elif kind == "voice":
+            put(voice, t, payload)
+            duck_vi[int(t * SR): int(t * SR) + len(payload)] = 1
+        elif kind == "sfx":
+            a = decode(ROOT / "public" / "audio-kit" / "sfx" / f"{payload['kind']}.wav")
+            a = a / max(1e-6, np.max(np.abs(a))) * 10 ** (AUD["sfxPeakDb"] / 20) * payload.get("vol", 1.0)
+            put(sfx, t, a)
+
+    bgm_cfg = CFG["bgm"][script.get("bgm", "lobby_time")]
+    bgm = decode(ROOT / "public" / bgm_cfg["file"], ss=script.get("bgmStartSec", bgm_cfg["startSec"]),
+                 t=n / SR + 1, loop=True)[: n + SR]
+    bgm = np.pad(bgm, (0, n + SR - len(bgm)))
+    bgm = to_rms(bgm, AUD["bgmRmsDb"])
+    win = np.hanning(int(0.3 * SR))
+    smooth = lambda x: np.convolve(x, win / win.sum(), mode="same")
+    bgm *= 1 - (1 - 10 ** (AUD["bgmDuckVoiceDb"] / 20)) * smooth(duck_vi)
+    bgm *= 1 - (1 - 10 ** ((AUD["bgmDuckDb"] - AUD["bgmDuckVoiceDb"]) / 20)) * smooth(duck_ja)
+    fi, fo = int(0.05 * SR), int(0.7 * SR)
+    bgm[:fi] *= np.linspace(0, 1, fi)
+    bgm[n - fo:n] *= np.linspace(1, 0, fo)
+
+    mix = (bgm + ja + sfx + voice)[:n]
+    tmp = out / "mix_raw.wav"
+    write_wav(tmp, mix)
+    master = pub / "audio.m4a"
+    gain = 0.0
+    for _ in range(3):  # linear gain to target LUFS (no pumping), limiter only as a safety net
+        i_raw, _ = loudness(tmp)
+        gain = AUD["targetLufs"] - i_raw
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-af",
+             f"volume={gain:.2f}dB,alimiter=limit={10 ** ((AUD['truePeakMaxDb'] - 1.6) / 20):.3f}:level=false",
+             "-c:a", "aac", "-b:a", "192k", str(master)])
+        i_fin, pk = loudness(master)
+        if abs(i_fin - AUD["targetLufs"]) <= AUD["lufsTolerance"] / 2:
+            break
+        mix = mix * 10 ** ((AUD["targetLufs"] - i_fin + gain) / 20)
+        mix = np.tanh(mix / 0.95) * 0.95
+        write_wav(tmp, mix)
+    tmp.unlink(missing_ok=True)
+
+    tl["audio"] = {"lufs": i_fin, "truePeakDb": pk, "bgm": script.get("bgm", "lobby_time")}
+    (d / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False, indent=1), encoding="utf-8")
+    rep.note(f"audio {n / SR:.2f}s · {i_fin:.1f} LUFS · peak {pk:.1f} dBFS -> {master.relative_to(ROOT)}")
+    rep.note(f"timeline -> {(d / 'timeline.json').relative_to(ROOT)}")
+    for sc in tl["scenes"]:
+        for b in sc["beats"]:
+            print(f"  {b['from'] / FPS:6.2f}s  {sc['stage']:9s} {b['id']:8s} {b['po']:7s} "
+                  f"{''.join(s['t'] for s in b['say']['segs'])}")
+    return rep.show()
+
+
+# ───────────────────────────── verify ─────────────────────────────
+_models = {}
+
+
+def whisper(lang):
+    name = CFG["whisper"][lang]
+    if name not in _models:
+        from faster_whisper import WhisperModel
+        _models[name] = WhisperModel(name, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4)
+    return _models[name]
+
+
+def hear(path, lang, prompt=None):
+    a = np.frombuffer(run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"]).stdout,
+                      dtype=np.float32)
+    segs, _ = whisper(lang).transcribe(a, language=lang, beam_size=5, initial_prompt=prompt, condition_on_previous_text=False)
+    return "".join(s.text for s in segs).strip()
+
+
+def kana_norm(s):
+    s = "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c for c in s)
+    return re.sub(r"[^\u3041-\u3096]", "", s)
+
+
+def cmd_verify(arg):
+    ep_id, d, out, pub = ep_paths(arg)
+    script = load_script(d)
+    rep = Report(f"VERIFY (Whisper nghe lại): {ep_id}")
+    results = []
+    for sc in script["scenes"]:
+        for b in sc["beats"]:
+            if b.get("ja"):
+                strip = lambda x: re.sub(r"[\s、。！？!?,.　]", "", x)
+                wants = [kana_norm(b["ja"]["text"]).replace("う", "")]
+                if b["ja"].get("kanji"):
+                    wants.append(strip(b["ja"]["kanji"]))
+                for spk in b["ja"].get("speakers", [2]):
+                    p = ja_cache_path(d, b["ja"]["text"], spk)
+                    heard = [hear(p, "ja", "これは ひらがな だけ で かいた ぶんしょう です。"), hear(p, "ja")]
+                    gots = [kana_norm(h).replace("う", "") for h in heard] + [strip(h) for h in heard]
+                    ratio = max(difflib.SequenceMatcher(None, w, g).ratio() for w in wants for g in gots if g) if any(gots) else 0.0
+                    ok = ratio >= 0.8
+                    state = "khớp" if ok else "LỆCH — nghe lại bằng tai"
+                    results.append({"text": b["ja"]["text"], "speaker": spk, "heard": " / ".join(heard), "match": round(ratio, 2), "state": state})
+                    (rep.note if ok else rep.warn)(f"s{spk} “{b['ja']['text']}” → máy nghe “{' / '.join(heard)}” ({ratio:.0%}){'' if ok else ' — NGHE LẠI BẰNG TAI'}")
+    words = lambda x: re.sub(r"[^\w\s]", " ", x.lower()).split()
+    url_words = words(CFG["brand"]["urlSpoken"])
+    for _, b, bid in beat_ids(script):
+        p = vi_voice_path(d, b, bid)
+        if not p.exists():
+            rep.err(f"[{bid}] thiếu clip giọng đọc")
+            continue
+        want = tts_text(b)
+        got = hear(p, "vi")
+        # ASR writes the spelled-out domain back as "langoo.org" — fold both sides to the same token before comparing
+        fold = lambda x: " ".join(words(x)).replace(" ".join(url_words), "URL")
+        got_f = re.sub(r"\blan\w*\s*g\w*(\s+chấm)?\s+(org|o rờ gờ|o r g)\b", "URL", " ".join(words(got)))
+        ratio = difflib.SequenceMatcher(None, fold(want).split(), got_f.split()).ratio()
+        entry = {"beat": bid, "want": want, "heard": got, "match": round(ratio, 2)}
+        for phrase in CFG["banned"]:
+            if phrase in got.lower():
+                rep.err(f"[{bid}] giọng đọc chứa cụm cấm “{phrase}”")
+        if CFG["brand"]["urlSpoken"] in want:
+            bad = re.search(r"chấm\s+(óc|ốc|oóc|ooc|ót)\b", got.lower())
+            entry["url"] = "ĐỌC SAI" if bad else ("ok" if "URL" in got_f else "không chắc")
+            if bad:
+                rep.err(f"[{bid}] tên miền bị đọc thành “{bad.group(0)}” — tạo lại clip")
+            elif "URL" not in got_f:
+                rep.warn(f"[{bid}] máy không nghe rõ tên miền (“{got}”) — NGHE LẠI BẰNG TAI")
+        results.append(entry)
+        (rep.note if ratio >= CFG["whisper"]["viWarnBelow"] else rep.warn)(
+            f"[{bid}] khớp {ratio:.0%} — máy nghe “{got}”" + ("" if ratio >= CFG["whisper"]["viWarnBelow"] else " — NGHE LẠI BẰNG TAI"))
+    master = pub / "audio.m4a"
+    if not master.exists():
+        rep.err("chưa có audio — chạy build trước")
+    else:
+        i, pk = loudness(master)
+        ok = abs(i - AUD["targetLufs"]) <= AUD["lufsTolerance"] and pk <= AUD["truePeakMaxDb"]
+        (rep.note if ok else rep.err)(f"master {i:.1f} LUFS (chuẩn {AUD['targetLufs']}±{AUD['lufsTolerance']}), peak {pk:.1f} dBFS (≤ {AUD['truePeakMaxDb']})")
+        results.append({"lufs": i, "truePeakDb": pk})
+    (out / "verify.json").write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding="utf-8")
+    return rep.show()
+
+
+# ───────────────────────────── render ─────────────────────────────
+def cmd_render(arg):
+    ep_id, d, out, pub = ep_paths(arg)
+    if not (d / "timeline.json").exists():
+        sys.exit("Chưa có timeline.json — chạy build trước")
+    mp4 = out / f"{ep_id}.mp4"
+    print(f"\n=== RENDER: {ep_id} ===")
+    r = subprocess.run(["npx", "remotion", "render", "src/index.ts", "PoDiary", str(mp4),
+                        f"--props={d / 'timeline.json'}", "--log=error"], cwd=ROOT)
+    if r.returncode != 0 or not mp4.exists():
+        print("  ✖ render lỗi")
+        return False
+    print(f"  ✓ {mp4.relative_to(ROOT)} ({mp4.stat().st_size / 1e6:.1f} MB)")
+    return True
+
+
+# ───────────────────────────── qa ─────────────────────────────
+def cmd_qa(arg):
+    ep_id, d, out, pub = ep_paths(arg)
+    mp4 = out / f"{ep_id}.mp4"
+    tl = json.loads((d / "timeline.json").read_text(encoding="utf-8"))
+    rep = Report(f"QA video: {ep_id}")
+    if not mp4.exists():
+        rep.err("chưa render")
+        return rep.show()
+    probe = json.loads(run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_name,width,height,r_frame_rate",
+                            "-of", "json", str(mp4)]).stdout)
+    v = next(s for s in probe["streams"] if s.get("width"))
+    dur = float(probe["format"]["duration"])
+    if (v["width"], v["height"], v["r_frame_rate"]) != (CFG["video"]["width"], CFG["video"]["height"], f"{FPS}/1"):
+        rep.err(f"sai định dạng: {v['width']}x{v['height']} @ {v['r_frame_rate']}")
+    if abs(dur - tl["durationInFrames"] / FPS) > 0.15:
+        rep.err(f"độ dài video {dur:.2f}s lệch timeline {tl['durationInFrames'] / FPS:.2f}s")
+
+    W, H, STEP = 54, 96, 5
+    raw = run(["ffmpeg", "-v", "error", "-i", str(mp4), "-vf", f"fps={STEP},scale={W}:{H},format=gray", "-f", "rawvideo", "-"]).stdout
+    fr = np.frombuffer(raw, dtype=np.uint8).reshape(-1, H, W).astype(np.int16)
+    if fr.mean(axis=(1, 2)).min() < 12:
+        rep.err(f"có khung hình gần đen ở ~{int(fr.mean(axis=(1, 2)).argmin()) / STEP:.1f}s")
+    change = (np.abs(np.diff(fr, axis=0)) > 12).mean(axis=(1, 2))
+    # "sự kiện thị giác" = trong 0.4s có ≥ 4% điểm ảnh đổi (đổi dáng Pô, chữ mới, thẻ mới, chuyển cảnh)
+    win = np.convolve(change, np.ones(2), mode="same")
+    ev = np.where(win >= 0.04)[0]
+    gaps = np.diff(np.concatenate([[0], ev, [len(change)]])) / STEP
+    longest = float(gaps.max()) if len(gaps) else dur
+    (rep.note if longest <= LIM["maxStaticSec"] else rep.err)(
+        f"đoạn dài nhất không có thay đổi thị giác: {longest:.1f}s (chuẩn ≤ {LIM['maxStaticSec']}s)")
+    rows = fr[::STEP, :, 4:W - 4]
+    blank = float(((rows.max(axis=2) - rows.min(axis=2)) < 14).mean() * 100)
+    (rep.note if blank <= LIM["blankRowsWarnPct"] else rep.warn)(f"màn hình trống: {blank:.0f}% số dòng (cảnh báo > {LIM['blankRowsWarnPct']}%)")
+    i, pk = loudness(mp4)
+    ok = abs(i - AUD["targetLufs"]) <= AUD["lufsTolerance"] and pk <= AUD["truePeakMaxDb"] + 0.5
+    (rep.note if ok else rep.err)(f"audio trong mp4: {i:.1f} LUFS, peak {pk:.1f} dBFS")
+
+    # contact sheet: 1 khung / nhịp (ở 80% nhịp) + frame 0 (thumbnail)
+    shots = [(0.0, "frame 0")] + [((b["from"] + 0.8 * (b["to"] - b["from"])) / FPS, b["id"]) for sc in tl["scenes"] for b in sc["beats"]]
+    tmp = out / "_sheet"
+    tmp.mkdir(exist_ok=True)
+    for k, (t, label) in enumerate(shots):
+        run(["ffmpeg", "-y", "-v", "error", "-ss", f"{t:.3f}", "-i", str(mp4), "-frames:v", "1", "-vf",
+             f"scale=360:640,drawtext=text='{label} {t:.1f}s':x=8:y=8:fontsize=22:fontcolor=white:box=1:boxcolor=black@0.65",
+             str(tmp / f"{k:02d}.jpg")])
+    cols = min(len(shots), 5)
+    rows_n = math.ceil(len(shots) / cols)
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp / "%02d.jpg"), "-vf", f"tile={cols}x{rows_n}", "-frames:v", "1", "-q:v", "3", str(out / "sheet.jpg")])
+    run(["ffmpeg", "-y", "-v", "error", "-ss", "0", "-i", str(mp4), "-frames:v", "1", "-q:v", "2", str(out / "frame0.jpg")])
+    for p in tmp.iterdir():
+        p.unlink()
+    tmp.rmdir()
+    qa = {"durationSec": dur, "longestStaticSec": longest, "blankRowsPct": round(blank, 1), "lufs": i, "truePeakDb": pk,
+          "errors": rep.errors, "warnings": rep.warnings}
+    (out / "qa.json").write_text(json.dumps(qa, ensure_ascii=False, indent=1), encoding="utf-8")
+    rep.note(f"contact sheet -> {(out / 'sheet.jpg').relative_to(ROOT)}")
+    return rep.show()
+
+
+# ───────────────────────────── post ─────────────────────────────
+def cmd_post(arg):
+    ep_id, d, out, pub = ep_paths(arg)
+    script = load_script(d)
+    post = script["post"]
+    speakers = sorted({s for sc in script["scenes"] for b in sc["beats"] if b.get("ja") for s in b["ja"].get("speakers", [2])})
+    credits = []
+    if speakers:
+        # format required by the character terms: one "VOICEVOX:<name>" per voice, e.g. "VOICEVOX:四国めたん、VOICEVOX:青山龍星"
+        credits.append("、".join(f"VOICEVOX:{CFG['voicevox'].get(str(s), f'speaker {s}')}" for s in speakers))
+    credits.append(CFG["bgm"][script.get("bgm", "lobby_time")]["credit"])
+    qa = json.loads((out / "qa.json").read_text()) if (out / "qa.json").exists() else {}
+    ver = json.loads((out / "verify.json").read_text()) if (out / "verify.json").exists() else []
+    ja_lines = [f"- [ ] s{r['speaker']} “{r['text']}” — máy nghe “{r['heard']}” ({r['state']})" for r in ver if "speaker" in r]
+    vi_flag = [f"- [ ] [{r['beat']}] “{r['want']}” — máy nghe “{r['heard']}” ({r['match']:.0%})"
+               for r in ver if "beat" in r and (r["match"] < CFG["whisper"]["viWarnBelow"] or r.get("url") not in (None, "ok"))]
+    w = script["word"]
+    md = f"""# {ep_id} — Ngày {script['day']}: {script['title']}
+
+Video: `out/{ep_id}/{ep_id}.mp4` · {qa.get('durationSec', 0):.1f}s · {qa.get('lufs', 0):.1f} LUFS
+Series: **{CFG['series'][script['format']]['playlist']}** (thêm vào playlist cùng tên) · đăng **ngày {script['day']} lúc {slot_of(script)}**
+
+## Caption (dán nguyên khối)
+
+{post['caption']}
+
+{' '.join('#' + h.lstrip('#') for h in post['hashtags'])}
+
+{chr(10).join(credits)}
+
+## Comment ghim (đăng ngay sau khi lên bài)
+
+{post['pinnedComment']}
+
+## Ảnh bìa
+Chọn khung ở giây 0 (`out/{ep_id}/frame0.jpg`). Chữ bìa: **{post.get('coverText', w['jp'] + ' = ?')}**
+
+## Việc trên langoo.org trước khi đăng
+- [ ] Từ **{w['jp']}** ({w['kana']}) đã có trong bộ thẻ công khai “Nhật ký Pô” (xem PLAYBOOK §7)
+- [ ] Phần mô tả hồ sơ TikTok có ghi `langoo.org` (chưa đủ 1.000 follower thì chưa gắn được link bấm)
+
+## Chỉ người mới kiểm được (máy không nghe/không cảm được)
+{chr(10).join(ja_lines) if ja_lines else '- (không có câu tiếng Nhật)'}
+{chr(10).join(vi_flag) if vi_flag else '- (mọi câu tiếng Việt máy nghe đều khớp kịch bản)'}
+- [ ] Bật loa điện thoại nghe 1 lượt: giọng có tự nhiên không, tên miền đọc có đúng không, nhạc có lấn giọng không
+- [ ] Tắt tiếng xem 1 lượt: vẫn hiểu và vẫn buồn cười
+- [ ] Đọc lại câu chữ: có câu nào Pô “nói như sách” không
+
+## Sau khi đăng
+Ghi số liệu 24h và 72h vào `metrics.csv` (cột có sẵn), rồi đọc mục “Đọc số liệu” trong PLAYBOOK.md.
+"""
+    (out / "post.md").write_text(md, encoding="utf-8")
+    print(f"\n=== POST: {ep_id} ===\n  ✓ {(out / 'post.md').relative_to(ROOT)}")
+    return True
+
+
+def cmd_plan(_arg=None):
+    """Lịch đăng: mỗi ngày cần 2 tập nào, tập nào đã có, còn thiếu gì."""
+    eps = {}
+    for sp in sorted((ROOT / "episodes").glob("*/script.json")):
+        sc = json.loads(sp.read_text(encoding="utf-8"))
+        if "day" in sc and sc.get("format") in CFG["series"]:
+            eps.setdefault((sc["day"], sc["format"]), []).append(sc["id"])
+    last = max([d for d, _ in eps] + [0])
+    slots = CFG["schedule"]["slots"]
+    print(f"\n=== LỊCH ĐĂNG (2 video/ngày: {slots['alternate']} series xen kẽ · {slots['daily']} series hằng ngày) ===")
+    missing = 0
+    for day in range(1, last + 4):
+        daily, alt = expected_series(day)
+        cells = []
+        for key, slot in ((alt, slots["alternate"]), (daily, slots["daily"])):
+            have = eps.get((day, key), [])
+            missing += 0 if have or day > last else 1
+            cells.append(f"{slot} {CFG['series'][key]['tag']:13s} {'✓ ' + have[0] if have else ('✖ THIẾU' if day <= last else '· chưa viết')}")
+        print(f"  NGÀY {day:2d} │ {cells[0]:42s} │ {cells[1]}")
+    print(f"  {'✓ đủ tập' if not missing else f'✖ thiếu {missing} tập'} cho các ngày 1–{last}")
+    return True
+
+
+def cmd_all(arg):
+    for step in (cmd_lint, cmd_voice, cmd_build, cmd_verify, cmd_render, cmd_qa, cmd_post):
+        if not step(arg):
+            print(f"\nDỪNG ở bước {step.__name__[4:]}.")
+            return False
+    return True
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("cmd", choices=["lint", "voice", "build", "verify", "render", "qa", "post", "all", "plan"])
+    ap.add_argument("episode", nargs="?", default="", help="id tập (vd d01-benkyou) hoặc đường dẫn tới thư mục/script.json")
+    a = ap.parse_args()
+    sys.exit(0 if globals()[f"cmd_{a.cmd}"](a.episode) else 1)

@@ -1,70 +1,26 @@
 ---
 name: langoo-tiktok-studio
-description: Use this skill whenever planning, scripting, generating voiceover, or rendering TikTok/Reels videos for Langoo (langoo.org) starring mascot Mèo Pô. Enforces Anti-AI-Slop script standards, SaydiVoice cloned voice + native Japanese voiceover, Remotion 3D flashcard & spring motion rendering, and 10-point retention QA inside /media/duongstark/Du lieu/code/Langoo-TikTok-Studio.
+description: Use whenever planning, scripting or rendering TikTok/Reels videos for Langoo (langoo.org) starring mascot Mèo Pô — the "Nhật ký Pô" diary series. One script.json in, one video + post kit out, via ./scripts/studio in /media/duongstark/Du lieu/code/Langoo-TikTok-Studio.
 ---
 
-# Langoo × Pô — TikTok Production Studio Skill
+# Langoo × Pô — “Nhật ký Pô” (studio v4)
 
-## Workspace & Assets
-- **Studio Root (outside BE repo):** `/media/duongstark/Du lieu/code/Langoo-TikTok-Studio`
-- **Playbook Reference:** `/media/duongstark/Du lieu/code/Langoo-TikTok-Studio/PLAYBOOK.md`
-- **Transparent Pô Stickers (`520x520` zero-flicker RGBA WebP sequences + `.webm` for web):**
-  - Remotion uses `public/po_frames/<emotion>/f_%04d.webp` via `<Img>` (NEVER `<Video>` VP9+Alpha `.webm` inside Remotion — headless Chromium randomly drops the VP9 alpha plane on seeks causing black-box flashes!).
-  - Web frontend (`langoo.org`) can use `public/po/*.webm`.
-  - `01_idle_drool.webm` — Sleepy drooling idle
-  - `02_wave_hello.webm` — Friendly waving
-  - `03_wake_up_hook.webm` — Comical jump shock (best for 0–2s Hooks)
-  - `04_point_explain.webm` — Goofy professor pointing upper-right (Kanji/value breakdown)
-  - `05_thinking_confused.webm` — Wide-eyed confused stare (quiz/trap questions)
-  - `06_eureka_excited.webm` — Sparkling star eyes (word reveal / aha moment)
-  - `07_happy_celebrate.webm` — Both paws celebrating
-  - `08_cta_logo_outro.webm` — Patting Langoo infinity logo patch on belly (Stealth CTA)
-- **Voices (SaydiVoice MCP):**
-  - Primary Vietnamese cloned voice: `vc_5abead58e00ea85acb401c7609b804a9` (`Giọng của tôi 1`, model `tts-1-hd`, format `wav`, **`speed: 1.0` natural cadence — NEVER double-speed with `atempo`!**). **Domain phonetic rule:** Display `langoo.org` on screen, but in Vietnamese TTS `text` ALWAYS write **`"lan gu chấm o rờ gờ"`** (never `"langoo.org"` or `"langoo chấm org"`, otherwise Vietnamese TTS mangles `org` into `"ooosooc"`).
-  - Native Japanese Duo (FREE via VOICEVOX in `build-episode-audio.py` — zero SaydiVoice quota spent!): **Turn 1: Shikoku Metan (`speaker: 2`, anime female) → `0.45s` gap → Turn 2: Aoyama Ryusei (`speaker: 13`, warm anime male) → `0.50s` absorption pause (`gap_after: 0.50`)**. Use `"voicevox_duo": {"text": "...", "speakers": [2, 13], "gap": 0.45}` with `"gain_db": 2.5`. Keep on-screen labels natural (never write `(Đọc 2 lần)` on screen) and remind user to include caption credit `VOICEVOX:四国めたん・青山龍星`.
-- **Visual & Motion Standard (v3 Illustrated Notebook — `src/components/NotebookTheme.tsx`):**
-  - All 3 templates (`LangooEpisode`, `LangooQuiz`, `LangooCompare`) share the unified **Illustrated Notebook** system matching Mèo Pô's hand-drawn ink lines (`#301C12` `3.5–4px` borders, hard flat offset shadows, calm stationery paper backgrounds with zero distracting floating glyphs).
-  - **Steady Centered Captions (`SteadyCaption`):** Symmetrically centered with `left/right: 130px` (`maxWidth: 820px`, `bottom: 335px`) so captions stay centered AND clear of TikTok/Reels/Shorts right-side buttons, with zero per-line scale bounce.
-  - **10-Frame Paper Slide Outro (`PaperSheetSlide`):** Integer-aligned `ctaStartFrame` overlap (10 frames) revealing `NotebookStealthOutro` seamlessly with zero black gap frames, synced to soft warm `page_turn.wav` (`volume: 0.30`).
-- **Audio & Foley Standard:**
-  - Use real curated gentle royalty-free BGM (`study_and_relax.mp3`, `lobby_time.mp3`, `local_forecast.mp3`), normalized to `-16 LUFS` at `bgm_volume: 0.23` with mild phone-safe sidechain ducking (`ratio=1.45`).
-  - Use the Langoo Foley SFX kit (`tick_wood.wav`, `answer_chime.wav`, `page_turn.wav` low-passed `180–1400 Hz` at `0.30` volume).
-  - Trim silence gently (`-52dB`, keep `60ms` tail padding) so final Vietnamese syllables and tones are NEVER swallowed.
+Read these two files in the studio root before writing anything; this skill only orients you.
 
-## Mandatory Anti-AI-Slop Rules
-1. **Duration Sweet Spot:** Target **18–28 seconds** total (never exceed 32s unless deep storytelling).
-2. **Frame-0 Hook:** Visual hook text + Pô reaction MUST appear at `frame 0` (no fade-in from black).
-3. **Zero AI Clichés:** Strictly forbidden: *"Có một từ tiếng Nhật đẹp đến mức..."*, *"Bạn có biết..."*, *"Hôm nay hãy cùng khám phá..."*, *"Đừng quên like/share/subscribe..."*.
-4. **Stealth CTA (≤ 4.5s):** Never run a 10-second hard ad. Show the exact word just learned saved as a Langoo flashcard + 1 short natural sentence linking to `langoo.org`.
-5. **Aggressive Dead-Air Removal:** Trim gaps > `0.18s`. Use `scripts/build-episode-audio.py` which applies `-14 LUFS` vocal loudness + true FFmpeg `sidechaincompress` ducking on BGM + tactile SFX (`pop`, `flip`, `sparkle`, `whoosh`).
-6. **4 Series Formats:** Rotate between `A_relatable_word` (35%), `B_trap_mistake` (25%), `C_kanji_hack` (25%), and `D_po_meme` (15%).
+- `AGENTS.md` — technical SOP: `script.json` reference (stages, beats, moods), the `studio` commands and what each one blocks on.
+- `PLAYBOOK.md` — who Pô is, episode structure, the four formats, writing rules, Japanese-accuracy rules, how videos send people to langoo.org, how to read metrics.
 
-## Supported Remotion Templates (`src/Root.tsx`)
-1. **`LangooEpisode`** (`template: "LangooEpisode"` or omitted) — Vocabulary / Idiom / Kanji explainer with 3D Flipping Flashcard (`LangooFlashcard3D`), Kanji breakdown cards, real-life example, and Stealth CTA.
-2. **`LangooQuiz`** (`template: "LangooQuiz"`) — Interactive Japanese Quiz format:
-   - Frame-0 Question + Giant Kanji Card + A/B/C choices
-   - Animated 3-second Countdown Ring + draining progress bar + `tick.wav` (3×) while Pô (`05_thinking_confused`) stares wide-eyed
-   - Instant Answer Reveal (`correct.wav` ding!): winning choice highlights emerald green with `✓ ĐÚNG!`, furigana/romaji appear, Pô switches to `07_happy_celebrate`, Japanese pronunciation repeats 2× (`+7.5 dB` + `0.5s` delay), then witty Vietnamese explanation + comment bait
-   - Compact Stealth CTA (`langoo.org`) with Pô (`08_cta_logo_outro`)
-3. **`LangooCompare`** (`template: "LangooCompare"`) — "Sách giáo khoa vs. Người Nhật nói thật" (Communication Trap & Natural Native Expression):
-   - Frame-0 Warning Badge + Red Trap Card (`✕ SÁCH GIÁO KHOA HAY DẠY`) with slammed X stamp + Pô (`03_wake_up_hook`)
-   - Split Comparison switching to Emerald Green Real Japanese Card (`✓ NGƯỜI NHẬT NÓI THẬT`) + Pô (`06_eureka_excited`) + Japanese pronunciation repeated 2× (`+7.5 dB` + `0.5s` delay)
-   - Compact Stealth CTA (`langoo.org`) with Pô (`08_cta_logo_outro`)
+## The whole workflow
 
-## SaydiVoice MCP Best Practice
-- **Call `saydivoice_generate_speech` sequentially (1-by-1, NOT in parallel burst)** if the session has been idle, to prevent concurrent OAuth refresh-token collisions (`invalid_grant`).
+1. Run `./scripts/studio plan` to see which day/series slot is missing (2 videos per day: the daily series plus one of two alternating series — PLAYBOOK §4). Pick that day number (`dNN-<slug>`) and series.
+2. Write `episodes/<id>/script.json` (copy the shape of `d01-benkyou`, `d02-anata` or `d03-mikkabouzu`). Pô speaks in first person (“tớ”); every beat has a `say`; Japanese for VOICEVOX is kana only; any Vietnamese meaning shown on screen must also be spoken verbatim by Pô.
+3. Run `./scripts/studio all <id>` and fix whatever it blocks on. Never hand-edit `timeline.json`.
+4. Open `out/<id>/sheet.jpg` and `out/<id>/frame0.jpg` and look at them. Relay every `⚠` to the user — especially Japanese clips the machine could not confirm.
+5. Deliver `out/<id>/<id>.mp4` plus `out/<id>/post.md`. Do not upload or post unless asked.
 
-## Standard 5-Step Production Workflow
-1. **Draft & Validate Script:** Write punchy human Vietnamese lines (55–75 words total + 1–2 Japanese sentences).
-2. **Generate Voiceover via SaydiVoice MCP:** Call `saydivoice_generate_speech` (`tts-1-hd`, `wav`) for each scene beat. Write `episodes/<ep-id>/audio_manifest.json`.
-3. **Master Audio & Extract Exact Timings:**
-   ```bash
-   python3 scripts/build-episode-audio.py episodes/<ep-id>
-   ```
-   This creates `public/episodes/<ep-id>/master_audio.m4a` and `episodes/<ep-id>/timings.json`.
-4. **Assemble Episode Spec & Visuals:** Place vertical 9:16 B-roll videos (`bgType: "video"`) or images (`bgType: "image"`) in `public/episodes/<ep-id>/`, and write `episodes/<ep-id>/episode.json` using the exact timestamps from `timings.json`.
-5. **Lint, Render & Visually QA:**
-   ```bash
-   ./scripts/render-episode.sh episodes/<ep-id>/episode.json
-   ```
-   Extract 1 preview frame per scene via `ffmpeg` and visually inspect all frames before delivering the final `.mp4` in `out/<ep-id>.mp4`.
+## Non-negotiables
+
+- Every number lives in `studio.config.json`. Change limits there, never in docs or code.
+- Do not exaggerate Japanese usage for a hook; nuance goes in the pinned comment.
+- Only claim langoo.org features that exist.
+- Legacy v3 templates and scripts are for re-rendering ep01–ep03 only.

@@ -4,14 +4,28 @@
   "bgm_start_sec": 6.0,
   "bgm_volume": 0.23,
   "lead_in_sec": 0.15,
-  "tail_sec": 0.40,
+  "tail_sec": 0.35,
   "clips": [
     {
-      "id": "q1",
+      "id": "q_hook",
+      "scene_id": "quiz_hook",
+      "tempo": 1.0,
+      "gap_after": 0.18,
+      "source": "https://voice.saydi.ai/api/mcp/audio/aefe79237f1e47eb956fcac9144483a5.wav?t=MTc5NTc2OTc5Mg.ea15f0ab24f34df5c86f019dcd50a22e6d2791893933c91c165246c7c30765a0&download=1"
+    },
+    {
+      "id": "q_series",
+      "scene_id": "series_bumper",
+      "tempo": 1.0,
+      "gap_after": 0.18,
+      "source": "https://voice.saydi.ai/api/mcp/audio/c15ab5f09f4e45e684f4ad82d9f3b43e.wav?t=MTc5NTc2OTg1Mg.441ebc0442f9b7a4f06b6505c9c6b143835fdc160e03081445287b124e2ec08e&download=1"
+    },
+    {
+      "id": "q_opts",
       "scene_id": "quiz_question",
       "tempo": 1.0,
       "gap_after": 3.25,
-      "source": "https://voice.saydi.ai/api/mcp/audio/714eb13934b346298f0512292a370449.wav?t=MTc5NTY5NTc5OQ.70ce593f66ace8e0b104ef1dde7a2f33657a16281be6c2f95838a09fc054483d&download=1"
+      "source": "https://voice.saydi.ai/api/mcp/audio/46469ff462b04da292e51030d01491a2.wav?t=MTc5NTc2OTg5MQ.1a66b59e81e620e415ea1ab96e60332bc31e7a91a2fb7cea5d19a943f8e5ccf3&download=1"
     },
     {
       "id": "ans_ja",
@@ -29,8 +43,8 @@
       "id": "ans_vi",
       "scene_id": "quiz_reveal",
       "tempo": 1.0,
-      "gap_after": 0.30,
-      "source": "https://voice.saydi.ai/api/mcp/audio/0896abbfeb7b4aa79a9a79c633a59237.wav?t=MTc5NTY5NTg1Mw.535a49fcd5caad4c2b9b43f8bb3e689ca45bbd67fd8108a4cb47453ca2c754e8&download=1"
+      "gap_after": 0.28,
+      "source": "https://voice.saydi.ai/api/mcp/audio/c4f915bd7d4e412d81fc9f0af1a5f139.wav?t=MTc5NTc2OTk1OQ.55542df657e013d1a4d25f1449a08435a0942b8e4f2a80af091a0f846e01bd81&download=1"
     },
     {
       "id": "cta",
@@ -41,10 +55,11 @@
     }
   ],
   "sfx": [
-    { "kind": "tick_wood", "clip_id": "q1", "anchor": "end", "offset_sec": 0.10, "volume": 0.58 },
-    { "kind": "tick_wood", "clip_id": "q1", "anchor": "end", "offset_sec": 1.10, "volume": 0.58 },
-    { "kind": "tick_wood", "clip_id": "q1", "anchor": "end", "offset_sec": 2.10, "volume": 0.66 },
-    { "kind": "answer_chime", "clip_id": "q1", "anchor": "end", "offset_sec": 3.10, "volume": 0.52 },
+    { "kind": "answer_chime", "clip_id": "q_series", "offset_sec": -0.05, "volume": 0.38 },
+    { "kind": "tick_wood", "clip_id": "q_opts", "anchor": "end", "offset_sec": 0.10, "volume": 0.58 },
+    { "kind": "tick_wood", "clip_id": "q_opts", "anchor": "end", "offset_sec": 1.10, "volume": 0.58 },
+    { "kind": "tick_wood", "clip_id": "q_opts", "anchor": "end", "offset_sec": 2.10, "volume": 0.66 },
+    { "kind": "answer_chime", "clip_id": "q_opts", "anchor": "end", "offset_sec": 3.10, "volume": 0.52 },
     { "kind": "page_turn", "clip_id": "cta", "offset_sec": 0.0, "volume": 0.30 }
   ]
 }

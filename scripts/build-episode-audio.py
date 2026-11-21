@@ -3,7 +3,7 @@
 Langoo TikTok Studio — Audio Mastering Engine v3
 - Downloads SaydiVoice HD WAV clips for Vietnamese narration (speed=1.0, ZERO double speedup)
 - Supports native VOICEVOX Duo (`voicevox_duo`) for Japanese pronunciation:
-    Turn 1: Shikoku Metan (speaker=2, anime female) -> 0.45s gap -> Turn 2: Aoyama Ryusei (speaker=13, anime male)
+    Turn 1: Shikoku Metan (speaker=2, anime female, tempo=0.88) -> 0.65s gap -> Turn 2: Aoyama Ryusei (speaker=13, anime male, tempo=0.88)
 - Gentle silence trimming (-52dB with 60ms safety tail so NO Vietnamese tone/consonant is swallowed)
 - Normalizes vocals cleanly to -14 LUFS broadcast standard
 - Mixes real curated gentle BGM (-16 LUFS, bgm_volume=0.23) with phone-friendly sidechain ducking (ratio=1.45)
@@ -119,20 +119,27 @@ def main():
             vv = item["voicevox_duo"]
             vv_text = vv["text"]
             speakers = vv.get("speakers", [2, 13])
-            vv_gap = float(vv.get("gap", 0.45))
+            vv_gap = float(vv.get("gap", 0.65))
+            vv_tempo = float(vv.get("tempo", 0.88))
             turn_wavs = []
             for idx_s, spk in enumerate(speakers):
                 raw_s = os.path.join(work_dir, f"{cid}_vv_{spk}.wav")
                 cln_s = os.path.join(work_dir, f"{cid}_vv_{spk}_clean.wav")
                 fetch_voicevox_wav(vv_text, int(spk), raw_s)
-                # Voicevox natural speech is crisp; slight +2.5 dB default boost matches cloned VI narrator cleanly
-                clean_single_vocal(raw_s, cln_s, tempo=tempo, gain_db=item.get("gain_db", 2.5))
+                # Slightly slower 0.88x Japanese delivery + +2.5 dB boost for crisp learner clarity
+                clean_single_vocal(raw_s, cln_s, tempo=vv_tempo, gain_db=item.get("gain_db", 2.5))
                 turn_wavs.append(cln_s)
             concat_with_gaps(turn_wavs, vv_gap, clean_wav)
         else:
             repeat = int(item.get("repeat", 1))
             repeat_gap = float(item.get("repeat_gap", 0.42))
-            raw_path = os.path.join(work_dir, f"{cid}_raw.audio")
+            # Cache key includes a hash of the source URL: a regenerated clip (new URL) is ALWAYS re-downloaded.
+            # Raw clips live in episodes/<ep>/voice/ (tracked by git) because SaydiVoice URLs expire after 7 days.
+            import hashlib
+            voice_dir = os.path.join(ep_dir, "voice")
+            os.makedirs(voice_dir, exist_ok=True)
+            src_hash = hashlib.sha1(item["source"].encode()).hexdigest()[:8]
+            raw_path = os.path.join(voice_dir, f"{cid}.{src_hash}.wav")
             if not os.path.exists(raw_path) or os.path.getsize(raw_path) < 1000:
                 if item["source"].startswith("http"):
                     req = urllib.request.Request(item["source"], headers={"User-Agent": "Mozilla/5.0"})

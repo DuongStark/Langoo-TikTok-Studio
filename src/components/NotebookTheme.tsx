@@ -481,3 +481,139 @@ export const NotebookStealthOutro: React.FC<{
     </AbsoluteFill>
   );
 };
+
+/**
+ * Post-Hook Series Title Bumper (1.6-2.5s) — reinforces channel series identity
+ * and makes every episode cleanly groupable into TikTok Playlists.
+ */
+export const NotebookSeriesBumper: React.FC<{
+  seriesName: string;
+  subtitle?: string;
+}> = ({ seriesName, subtitle }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+
+  const cardPop = spring({
+    frame,
+    fps,
+    config: { damping: 13, stiffness: 220, mass: 0.6 },
+  });
+  const scale = interpolate(cardPop, [0, 1], [0.84, 1]);
+  const opacity = interpolate(cardPop, [0, 0.3], [0, 1], { extrapolateRight: 'clamp' });
+
+  return (
+    <AbsoluteFill style={{ zIndex: 22 }}>
+      <NotebookPaperBg tint="cream" />
+
+      {/* Brand pill */}
+      <div
+        style={{
+          position: 'absolute',
+          top: 235,
+          left: 0,
+          right: 0,
+          display: 'flex',
+          justifyContent: 'center',
+        }}
+      >
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 14,
+            backgroundColor: CARD_PAPER,
+            border: `3.5px solid ${INK}`,
+            boxShadow: `5px 5px 0 ${INK}`,
+            borderRadius: 999,
+            padding: '10px 30px 10px 18px',
+          }}
+        >
+          <Img src={staticFile('brand/langoo_logo.png')} style={{ width: 46, height: 46, borderRadius: 12 }} />
+          <span
+            style={{
+              fontFamily: '"Noto Sans", sans-serif',
+              fontWeight: 900,
+              fontSize: 30,
+              color: LANGOO_BLUE,
+              letterSpacing: 1,
+            }}
+          >
+            LANGOO × MÈO PÔ
+          </span>
+        </div>
+      </div>
+
+      {/* Main Illustrated Series Stamp Card */}
+      <div
+        style={{
+          position: 'absolute',
+          top: 390,
+          left: 68,
+          right: 68,
+          backgroundColor: '#FFE388',
+          border: `4.5px solid ${INK}`,
+          boxShadow: `9px 9px 0 ${INK}`,
+          borderRadius: 36,
+          padding: '44px 36px 42px',
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          gap: 20,
+          transform: `scale(${scale}) rotate(-1deg)`,
+          opacity,
+        }}
+      >
+        <div
+          style={{
+            backgroundColor: CARD_PAPER,
+            border: `3px solid ${INK}`,
+            borderRadius: 999,
+            padding: '6px 28px',
+            fontFamily: '"Noto Sans", sans-serif',
+            fontWeight: 900,
+            fontSize: 26,
+            color: '#B8501A',
+            letterSpacing: 2.5,
+          }}
+        >
+          CHUYÊN MỤC
+        </div>
+
+        <div
+          style={{
+            fontFamily: '"Noto Sans", sans-serif',
+            fontWeight: 900,
+            fontSize: seriesName.length > 22 ? 56 : 66,
+            lineHeight: 1.2,
+            color: INK,
+            textAlign: 'center',
+          }}
+        >
+          {seriesName}
+        </div>
+
+        {subtitle && (
+          <div
+            style={{
+              marginTop: 4,
+              backgroundColor: LANGOO_BLUE,
+              border: `3px solid ${INK}`,
+              boxShadow: `4px 4px 0 ${INK}`,
+              borderRadius: 999,
+              padding: '10px 32px',
+              fontFamily: '"Noto Sans", sans-serif',
+              fontWeight: 800,
+              fontSize: 30,
+              color: '#FFFFFF',
+              textAlign: 'center',
+            }}
+          >
+            {subtitle}
+          </div>
+        )}
+      </div>
+
+      <PoNotebookSprite emotion="02_wave_hello" left={315} top={985} size={450} beatPopFrame={0} />
+    </AbsoluteFill>
+  );
+};

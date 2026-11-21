@@ -1,52 +1,74 @@
 {
-  "totalDurationSec": 26.542,
+  "totalDurationSec": 28.431,
   "masterAudioSrc": "episodes/ep03-compare-sayonara/master_audio.m4a",
   "scenes": [
     {
-      "id": "trap_scene",
+      "id": "trap_hook",
       "startSec": 0.0,
-      "endSec": 9.804
+      "endSec": 3.353
+    },
+    {
+      "id": "series_bumper",
+      "startSec": 3.353,
+      "endSec": 6.688
+    },
+    {
+      "id": "trap_scene",
+      "startSec": 6.688,
+      "endSec": 12.424
     },
     {
       "id": "real_scene",
-      "startSec": 9.804,
-      "endSec": 19.926
+      "startSec": 12.424,
+      "endSec": 21.865
     },
     {
       "id": "cta_scene",
-      "startSec": 19.926,
-      "endSec": 26.542
+      "startSec": 21.865,
+      "endSec": 28.431
     }
   ],
   "clips": {
-    "c1_wrong": {
-      "scene_id": "trap_scene",
+    "c1_hook": {
+      "scene_id": "trap_hook",
       "startSec": 0.15,
-      "endSec": 9.544,
-      "dur": 9.394
+      "endSec": 3.173,
+      "dur": 3.023
+    },
+    "c1_series": {
+      "scene_id": "series_bumper",
+      "startSec": 3.353,
+      "endSec": 6.508,
+      "dur": 3.155
+    },
+    "c1_explain": {
+      "scene_id": "trap_scene",
+      "startSec": 6.688,
+      "endSec": 12.184,
+      "dur": 5.496
     },
     "c2_right_lead": {
       "scene_id": "real_scene",
-      "startSec": 9.804,
-      "endSec": 11.57,
+      "startSec": 12.424,
+      "endSec": 14.19,
       "dur": 1.766
     },
     "c2_right_ja": {
       "scene_id": "real_scene",
-      "startSec": 11.75,
-      "endSec": 15.17,
-      "dur": 3.42
+      "startSec": 14.35,
+      "endSec": 17.169,
+      "dur": 2.819
     },
     "c2_right_vi": {
       "scene_id": "real_scene",
-      "startSec": 15.69,
-      "endSec": 19.646,
+      "startSec": 17.669,
+      "endSec": 21.625,
       "dur": 3.956
     },
     "c3_cta": {
       "scene_id": "cta_scene",
-      "startSec": 19.926,
-      "endSec": 25.992,
+      "startSec": 21.865,
+      "endSec": 27.931,
       "dur": 6.066
     }
   }

@@ -14,6 +14,7 @@ import {
   CARD_PAPER,
   INK,
   NotebookPaperBg,
+  NotebookSeriesBumper,
   NotebookSpeechBubble,
   NotebookStealthOutro,
   PaperSheetSlide,
@@ -347,6 +348,20 @@ export const LangooCompare: React.FC<{ compare: CompareSpec }> = ({ compare }) =
           <Sequence from={switchFrame} durationInFrames={rightDurFrames}>
             <RealNotebookScene compare={compare} />
           </Sequence>
+          {compare.seriesBumper && (
+            <Sequence
+              from={Math.round(compare.seriesBumper.startSec * fps)}
+              durationInFrames={Math.max(
+                1,
+                Math.round(compare.seriesBumper.endSec * fps) - Math.round(compare.seriesBumper.startSec * fps),
+              )}
+            >
+              <NotebookSeriesBumper
+                seriesName={compare.seriesBumper.seriesName}
+                subtitle={compare.seriesBumper.subtitle}
+              />
+            </Sequence>
+          )}
         </PaperSheetSlide>
       </Sequence>
 

@@ -1,81 +1,92 @@
 {
-  "totalDurationSec": 32.585,
+  "totalDurationSec": 36.068,
   "masterAudioSrc": "episodes/ep01-kuchisabishii/master_audio.m4a",
   "scenes": [
     {
       "id": "scene1_hook",
       "startSec": 0.0,
-      "endSec": 4.245
+      "endSec": 4.175
+    },
+    {
+      "id": "series_bumper",
+      "startSec": 4.175,
+      "endSec": 7.791
     },
     {
       "id": "scene2_flashcard",
-      "startSec": 4.245,
-      "endSec": 12.658
+      "startSec": 7.791,
+      "endSec": 16.182
     },
     {
       "id": "scene3_breakdown",
-      "startSec": 12.658,
-      "endSec": 19.788
+      "startSec": 16.182,
+      "endSec": 23.252
     },
     {
       "id": "scene4_example",
-      "startSec": 19.788,
-      "endSec": 26.05
+      "startSec": 23.252,
+      "endSec": 29.472
     },
     {
       "id": "scene5_cta",
-      "startSec": 26.05,
-      "endSec": 32.585
+      "startSec": 29.472,
+      "endSec": 36.068
     }
   ],
   "clips": {
     "s1": {
       "scene_id": "scene1_hook",
-      "startSec": 0.16,
-      "endSec": 4.005,
+      "startSec": 0.15,
+      "endSec": 3.995,
       "dur": 3.845
+    },
+    "s1_series": {
+      "scene_id": "series_bumper",
+      "startSec": 4.175,
+      "endSec": 7.611,
+      "dur": 3.436
     },
     "s2a": {
       "scene_id": "scene2_flashcard",
-      "startSec": 4.245,
-      "endSec": 6.546,
+      "startSec": 7.791,
+      "endSec": 10.092,
       "dur": 2.301
     },
     "s2b": {
       "scene_id": "scene2_flashcard",
-      "startSec": 6.706,
-      "endSec": 8.634,
-      "dur": 1.928
+      "startSec": 10.232,
+      "endSec": 12.218,
+      "dur": 1.986
     },
     "s2c": {
       "scene_id": "scene2_flashcard",
-      "startSec": 9.134,
-      "endSec": 12.398,
+      "startSec": 12.718,
+      "endSec": 15.982,
       "dur": 3.264
     },
     "s3": {
       "scene_id": "scene3_breakdown",
-      "startSec": 12.658,
-      "endSec": 19.528,
+      "startSec": 16.182,
+      "endSec": 23.052,
       "dur": 6.87
     },
     "s4a": {
       "scene_id": "scene4_example",
-      "startSec": 19.788,
-      "endSec": 23.328,
-      "dur": 3.54
+      "startSec": 23.252,
+      "endSec": 26.81,
+      "dur": 3.558
     },
     "s4b": {
       "scene_id": "scene4_example",
-      "startSec": 23.848,
-      "endSec": 25.79,
+      "startSec": 27.31,
+      "endSec": 29.252,
       "dur": 1.942
     },
     "s5": {
       "scene_id": "scene5_cta",
-      "startSec": 26.05,
-      "endSec": 31.985,
-      "dur": 5.935
+      "startSec": 29.472,
+      "endSec": 35.568,
+      "dur": 6.096
     }
   }
 }

@@ -17,6 +17,13 @@ export interface CaptionBeat {
   highlight?: string; // single punchword to emphasize in warm gold
 }
 
+export interface SeriesBumper {
+  seriesName: string; // e.g. "1 TỪ TIẾNG NHẬT MỖI NGÀY"
+  subtitle?: string; // e.g. "HỌC NHANH CÙNG MÈO PÔ"
+  startSec: number; // right after the Hook
+  endSec: number; // ~1.6-2.5s crisp bumper synced to voiceover
+}
+
 export interface PoPlacement {
   emotion: PoEmotion;
   position: 'bottom-left' | 'bottom-center' | 'bottom-right';
@@ -78,6 +85,7 @@ export interface EpisodeSpec {
   fps: number;
   totalDurationSec: number;
   masterAudioSrc: string; // relative to public/
+  seriesBumper?: SeriesBumper;
   scenes: EpisodeScene[];
   captions?: CaptionBeat[];
 }
@@ -89,6 +97,7 @@ export interface CompareSpec {
   fps: number;
   totalDurationSec: number;
   masterAudioSrc: string;
+  seriesBumper?: SeriesBumper;
   hookBadge: string;
   wrongLabel: string; // e.g. "SÁCH GIÁO KHOA / HAY NHẦM"
   wrongJp: string;
@@ -122,6 +131,7 @@ export interface QuizSpec {
   fps: number;
   totalDurationSec: number;
   masterAudioSrc: string;
+  seriesBumper?: SeriesBumper;
   canvasTheme?: CanvasTheme;
   badge: string;
   questionPrompt: string;

@@ -1,0 +1,724 @@
+{
+ "id": "d02-anata",
+ "day": 2,
+ "fps": 30,
+ "durationInFrames": 786,
+ "audioSrc": "episodes/d02-anata/audio.m4a",
+ "tag": "NÓI NHƯ NGƯỜI NHẬT · NGÀY 2",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "すみません",
+  "kana": "すみません",
+  "romaji": "sumimasen",
+  "meaning": "gọi người chưa biết tên"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "NGÀY 2 · QUÁN RAMEN",
+    "lines": [
+     {
+      "t": "Tớ gọi chị chủ quán"
+     },
+     {
+      "t": "là あなた."
+     },
+     {
+      "t": "Chị ấy đứng hình.",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 69,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ngày 2. Tớ vừa ",
+        "hl": false
+       },
+       {
+        "t": "quê muốn độn thổ",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        32,
+        18
+       ],
+       [
+        39,
+        23
+       ],
+       [
+        44,
+        27
+       ],
+       [
+        52,
+        32
+       ]
+      ],
+      "doneAt": 62
+     }
+    }
+   ],
+   "to": 69
+  },
+  {
+   "stage": "versus",
+   "tint": "cream",
+   "props": {
+    "top": {
+     "tone": "bad",
+     "label": "SÁCH DẠY",
+     "jp": "あなた",
+     "romaji": "anata",
+     "vi": "= bạn"
+    },
+    "bottom": {
+     "tone": "good",
+     "label": "NGƯỜI NHẬT GỌI NHAU",
+     "rows": [
+      {
+       "jp": "たなかさん",
+       "vi": "biết tên → tên + さん"
+      },
+      {
+       "jp": "すみません",
+       "vi": "chưa biết tên"
+      }
+     ]
+    }
+   },
+   "start": [],
+   "from": 69,
+   "beats": [
+    {
+     "id": "sach",
+     "from": 69,
+     "to": 180,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Sách ghi あなた nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "bạn",
+        "hl": true
+       },
+       {
+        "t": ". Tớ tin sái cổ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        18,
+        11
+       ],
+       [
+        22,
+        12
+       ],
+       [
+        28,
+        18
+       ],
+       [
+        32,
+        21
+       ],
+       [
+        37,
+        26
+       ],
+       [
+        41,
+        29
+       ],
+       [
+        62,
+        33
+       ],
+       [
+        69,
+        37
+       ],
+       [
+        74,
+        41
+       ]
+      ],
+      "doneAt": 84
+     },
+     "ja": {
+      "from": 157,
+      "to": 171
+     }
+    },
+    {
+     "id": "minhoi",
+     "from": 180,
+     "to": 289,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "strike"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ai dè vợ Nhật gọi chồng cũng là あなた. Kiểu ",
+        "hl": false
+       },
+       {
+        "t": "“mình ơi”",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        11,
+        8
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        28,
+        23
+       ],
+       [
+        34,
+        28
+       ],
+       [
+        40,
+        31
+       ],
+       [
+        44,
+        33
+       ],
+       [
+        50,
+        34
+       ],
+       [
+        56,
+        36
+       ],
+       [
+        76,
+        41
+       ],
+       [
+        89,
+        47
+       ],
+       [
+        94,
+        52
+       ]
+      ],
+      "doneAt": 101
+     },
+     "stamp": {
+      "text": "“MÌNH ƠI”?!",
+      "tone": "red",
+      "at": 81
+     }
+    },
+    {
+     "id": "san",
+     "from": 289,
+     "to": 382,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "bottom"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Biết tên thì gọi tên, thêm ",
+        "hl": false
+       },
+       {
+        "t": "さん",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        28,
+        21
+       ],
+       [
+        32,
+        26
+       ],
+       [
+        47,
+        28
+       ],
+       [
+        53,
+        30
+       ]
+      ],
+      "doneAt": 60
+     },
+     "ja": {
+      "from": 353,
+      "to": 373
+     }
+    },
+    {
+     "id": "sumimasen",
+     "from": 382,
+     "to": 486,
+     "po": "eureka",
+     "zoom": false,
+     "show": [
+      "row1"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Chưa biết tên thì cứ ",
+        "hl": false
+       },
+       {
+        "t": "すみません",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        3,
+        4
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        20,
+        13
+       ],
+       [
+        24,
+        17
+       ],
+       [
+        28,
+        20
+       ],
+       [
+        37,
+        22
+       ],
+       [
+        44,
+        23
+       ],
+       [
+        49,
+        24
+       ],
+       [
+        53,
+        25
+       ],
+       [
+        60,
+        27
+       ]
+      ],
+      "doneAt": 67
+     },
+     "ja": {
+      "from": 452,
+      "to": 477
+     }
+    }
+   ],
+   "to": 486
+  },
+  {
+   "stage": "example",
+   "tint": "sage",
+   "props": {
+    "label": "HỎI “BẠN ĂN KHÔNG?”",
+    "jp": "食べますか？",
+    "kana": "たべますか",
+    "romaji": "Tabemasu ka?",
+    "vi": "(Bạn) ăn không?"
+   },
+   "start": [],
+   "from": 486,
+   "beats": [
+    {
+     "id": "bochungu",
+     "from": 486,
+     "to": 610,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn muốn hỏi “bạn ăn không?” thì ",
+        "hl": false
+       },
+       {
+        "t": "bỏ luôn chữ bạn",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        17,
+        17
+       ],
+       [
+        35,
+        20
+       ],
+       [
+        42,
+        28
+       ],
+       [
+        47,
+        32
+       ],
+       [
+        59,
+        35
+       ],
+       [
+        65,
+        40
+       ],
+       [
+        71,
+        44
+       ],
+       [
+        77,
+        49
+       ]
+      ],
+      "doneAt": 85
+     },
+     "ja": {
+      "from": 574,
+      "to": 601
+     }
+    },
+    {
+     "id": "luoi",
+     "from": 610,
+     "to": 676,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tiếng Nhật lười y như tớ. ",
+        "hl": false
+       },
+       {
+        "t": "Duyệt",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        14,
+        15
+       ],
+       [
+        22,
+        17
+       ],
+       [
+        28,
+        21
+       ],
+       [
+        35,
+        25
+       ],
+       [
+        40,
+        32
+       ]
+      ],
+      "doneAt": 59
+     },
+     "stamp": {
+      "text": "DUYỆT",
+      "tone": "green",
+      "at": 39
+     }
+    }
+   ],
+   "to": 676
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "NGÀY 3 ▸ Tớ định bỏ học"
+   },
+   "start": [],
+   "from": 676,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 676,
+     "to": 786,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ lưu hết vào ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi, khỏi quê lần hai.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        23,
+        25
+       ],
+       [
+        59,
+        30
+       ],
+       [
+        65,
+        35
+       ],
+       [
+        86,
+        39
+       ],
+       [
+        91,
+        43
+       ],
+       [
+        97,
+        48
+       ]
+      ],
+      "doneAt": 103
+     }
+    }
+   ],
+   "to": 786
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.5,
+  "bgm": "local_forecast"
+ }
+}

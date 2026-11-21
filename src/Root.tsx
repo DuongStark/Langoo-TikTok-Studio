@@ -5,6 +5,9 @@ import { LangooQuiz } from './templates/LangooQuiz';
 import { LangooCompare } from './templates/LangooCompare';
 import { CompareSpec, EpisodeSpec, QuizSpec } from './types';
 import defaultEpisode from '../episodes/ep01-kuchisabishii/episode.json';
+import { PoDiary } from './v4/PoDiary';
+import { Timeline } from './v4/types';
+import defaultTimeline from '../episodes/d01-benkyou/timeline.json';
 
 const sampleQuiz: QuizSpec = {
   id: 'ep02-quiz-tegami',
@@ -34,6 +37,21 @@ const sampleQuiz: QuizSpec = {
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      {/* v4 — "Nhật ký Pô": the only composition for new episodes (props = episodes/<id>/timeline.json) */}
+      <Composition
+        id="PoDiary"
+        component={PoDiary as unknown as React.FC<Record<string, unknown>>}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={(defaultTimeline as unknown as Timeline).durationInFrames}
+        defaultProps={defaultTimeline as unknown as Record<string, unknown>}
+        calculateMetadata={({ props }) => {
+          const tl = props as unknown as Timeline;
+          return { fps: tl.fps, durationInFrames: tl.durationInFrames };
+        }}
+      />
+      {/* legacy v3 templates — kept only so ep01–ep03 still render */}
       <Composition
         id="LangooEpisode"
         component={LangooEpisode}

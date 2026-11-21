@@ -15,6 +15,7 @@ import {
   INK,
   LANGOO_BLUE,
   NotebookPaperBg,
+  NotebookSeriesBumper,
   NotebookSpeechBubble,
   NotebookStealthOutro,
   PaperSheetSlide,
@@ -309,11 +310,26 @@ export const LangooQuiz: React.FC<{ quiz: QuizSpec }> = ({ quiz }) => {
 
           {isRevealed && (
             <NotebookSpeechBubble
-              lines={quiz.poRevealBubble ?? ['Ông nào chọn A', 'khai mau đi!!']}
+              lines={quiz.poRevealBubble ?? ['Bạn nào chọn A', 'khai mau đi!!']}
               left={465}
               top={1145}
               appearAtFrame={revealFrame}
             />
+          )}
+
+          {quiz.seriesBumper && (
+            <Sequence
+              from={Math.round(quiz.seriesBumper.startSec * fps)}
+              durationInFrames={Math.max(
+                1,
+                Math.round(quiz.seriesBumper.endSec * fps) - Math.round(quiz.seriesBumper.startSec * fps),
+              )}
+            >
+              <NotebookSeriesBumper
+                seriesName={quiz.seriesBumper.seriesName}
+                subtitle={quiz.seriesBumper.subtitle}
+              />
+            </Sequence>
           )}
         </PaperSheetSlide>
       </Sequence>

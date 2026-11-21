@@ -1,10 +1,16 @@
 {
   "id": "ep02-quiz-tegami",
   "template": "LangooQuiz",
-  "title": "Quiz tiếng Nhật 3 giây — 手紙 nghĩa là gì?",
+  "title": "Đố nhanh tiếng Nhật — 手紙 nghĩa là gì?",
   "fps": 30,
-  "totalDurationSec": 28.065,
+  "totalDurationSec": 30.302,
   "masterAudioSrc": "episodes/ep02-quiz-tegami/master_audio.m4a",
+  "seriesBumper": {
+    "seriesName": "ĐỐ NHANH TIẾNG NHẬT",
+    "subtitle": "THỬ TÀI CÙNG MÈO PÔ",
+    "startSec": 4.791,
+    "endSec": 8.614
+  },
   "canvasTheme": "warm_cream",
   "badge": "ĐỐ NHANH • 3 GIÂY",
   "questionPrompt": "Từ này trong tiếng Nhật nghĩa là gì?",
@@ -18,22 +24,23 @@
     { "label": "B", "text": "Bức thư", "isCorrect": true },
     { "label": "C", "text": "Khăn giấy lau tay", "isCorrect": false }
   ],
-  "countdownStartSec": 9.486,
+  "countdownStartSec": 11.793,
   "countdownDurationSec": 3.0,
-  "ctaStartSec": 22.408,
-  "poRevealBubble": ["Ông nào chọn A", "khai mau đi!!"],
+  "ctaStartSec": 24.695,
+  "poRevealBubble": ["Bạn nào chọn A", "khai mau đi!!"],
   "poCtaBubble": ["Luyện thêm quiz", "miễn phí nha!"],
   "ctaUrl": "langoo.org",
   "ctaSub": "Luyện Quiz JLPT • Flashcard SRS • Miễn phí 100%",
   "captions": [
-    { "startSec": 0.15, "endSec": 3.40, "text": "Đố nhanh 3 giây: Chữ ghép từ Tay và Giấy", "highlight": "Tay và Giấy" },
-    { "startSec": 3.40, "endSec": 5.65, "text": "vậy nghĩa thật của nó là gì?", "highlight": "nghĩa thật" },
-    { "startSec": 5.65, "endSec": 9.40, "text": "A giấy vệ sinh, B bức thư, hay C khăn lau tay?", "highlight": "B bức thư" },
-    { "startSec": 12.60, "endSec": 14.30, "text": "てがみ (Tegami)", "highlight": "Tegami" },
-    { "startSec": 14.54, "endSec": 16.90, "text": "Đáp án đúng là B, bức thư!", "highlight": "B, bức thư!" },
-    { "startSec": 16.90, "endSec": 19.65, "text": "Nhìn mặt chữ dễ dính bẫy lắm nha", "highlight": "dễ dính bẫy" },
-    { "startSec": 19.65, "endSec": 22.20, "text": "ông nào chọn A thì comment thú nhận đi!", "highlight": "comment" },
-    { "startSec": 22.41, "endSec": 25.05, "text": "Luyện thêm trăm câu quiz tiếng Nhật", "highlight": "quiz tiếng Nhật" },
-    { "startSec": 25.05, "endSec": 27.65, "text": "miễn phí tại langoo.org nhé!", "highlight": "langoo.org" }
+    { "startSec": 0.15, "endSec": 2.45, "text": "Chữ tiếng Nhật ghép từ Tay và Giấy này,", "highlight": "Tay và Giấy" },
+    { "startSec": 2.45, "endSec": 4.62, "text": "bạn đoán nghĩa thật là gì?", "highlight": "nghĩa thật" },
+    { "startSec": 4.79, "endSec": 8.45, "text": "Thử tài ngay trong Đố nhanh tiếng Nhật cùng Pô nhé!", "highlight": "Đố nhanh tiếng Nhật" },
+    { "startSec": 8.61, "endSec": 11.70, "text": "A giấy vệ sinh, B bức thư, hay C khăn lau tay?", "highlight": "B bức thư" },
+    { "startSec": 14.94, "endSec": 16.55, "text": "てがみ (Tegami)", "highlight": "Tegami" },
+    { "startSec": 16.85, "endSec": 19.25, "text": "Đáp án đúng là B, bức thư!", "highlight": "B, bức thư!" },
+    { "startSec": 19.25, "endSec": 21.85, "text": "Nhìn mặt chữ dễ dính bẫy lắm nha,", "highlight": "dễ dính bẫy" },
+    { "startSec": 21.85, "endSec": 24.45, "text": "bạn nào chọn A thì comment thú nhận với tớ đi!", "highlight": "comment" },
+    { "startSec": 24.70, "endSec": 27.30, "text": "Luyện thêm trăm câu quiz tiếng Nhật", "highlight": "quiz tiếng Nhật" },
+    { "startSec": 27.30, "endSec": 29.85, "text": "miễn phí tại langoo.org nhé!", "highlight": "langoo.org" }
   ]
 }

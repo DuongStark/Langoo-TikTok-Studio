@@ -1,153 +1,166 @@
-# Langoo × Mèo Pô — TikTok Production Studio (`AGENTS.md`)
+# Langoo × Mèo Pô — Studio v4 “Nhật ký Pô” (`AGENTS.md`)
 
-Tài liệu này là quy chuẩn kỹ thuật & kịch bản bắt buộc cho **mọi AI Agent** (Antigravity, Claude Code, Codex, OpenCode, Cursor, Cline, Windsurf) khi được yêu cầu lên kịch bản, tạo voiceover hoặc render video TikTok/Reels cho **langoo.org** với đại sứ **Mèo Pô**.
+Quy trình kỹ thuật cho mọi AI agent làm video TikTok/Reels cho **langoo.org**.
+Phần sáng tạo (Pô là ai, viết thoại thế nào, đăng và đọc số liệu ra sao) nằm ở **`PLAYBOOK.md`** — đọc cả hai trước khi viết tập mới.
 
-* **Thư mục Studio gốc:** `/media/duongstark/Du lieu/code/Langoo-TikTok-Studio`
-* **Playbook chi tiết (Anti-AI-Slop & Retention):** `PLAYBOOK.md` (cùng thư mục này)
-* **Nguyên tắc cô lập với Backend:** Toàn bộ code Remotion, audio, asset và video xuất ra (`out/*.mp4`) nằm tại `/media/duongstark/Du lieu/code/Langoo-TikTok-Studio`, tuyệt đối không làm bẩn working tree của repo backend `/media/duongstark/Du lieu/code/Langoo`.
+**Ba nguyên tắc của v4**
+
+1. **Một kịch bản → một video.** Agent chỉ viết `episodes/<id>/script.json`. Mọi mốc thời gian, audio, phụ đề do máy sinh ra. Không bao giờ gõ tay một con số giây nào.
+2. **Một nguồn số duy nhất.** Mọi giới hạn (thời lượng, độ dài CTA, loudness, nhịp đổi hình…) nằm trong `studio.config.json`. Tài liệu không lặp lại con số; lint và QA đọc thẳng file đó và **chặn** khi vi phạm.
+3. **Máy kiểm cái máy kiểm được, người kiểm phần còn lại.** Sau khi dựng, Whisper nghe lại từng clip giọng; QA đo video đã render; phần chỉ tai/mắt người đánh giá được thì ghi thành checklist trong `out/<id>/post.md`.
 
 ---
 
-## 1. Kiến trúc thư mục Studio
+## 1. Làm một tập mới
+
+```bash
+./scripts/setup.sh                       # chỉ 1 lần trên máy mới
+# 1. viết episodes/<id>/script.json (copy từ d01/d02/d03 cho đúng format)
+./scripts/studio all <id>                # lint → voice → build → verify → render → qa → post
+# 2. MỞ out/<id>/sheet.jpg và out/<id>/frame0.jpg ra xem bằng mắt trước khi báo xong
+```
+
+`<id>` đặt theo mẫu `dNN-<từ khóa>` (NN = số ngày trong nhật ký của Pô). **Mỗi ngày có 2 tập thuộc 2 series khác nhau** — chạy `./scripts/studio plan` trước để biết ngày nào còn thiếu series nào.
+
+| Lệnh | Làm gì | Dừng khi |
+|---|---|---|
+| `studio lint` | Kiểm kịch bản với thời lượng ước lượng | sai cấu trúc, quá dài/ngắn, CTA dài, có cụm từ cấm, thiếu caption đăng bài… |
+| `studio voice` | Tạo clip giọng cho mọi câu thoại còn thiếu (xem §4) | còn thiếu clip |
+| `studio build` | Tải giọng Nhật VOICEVOX, ghép giọng Pô, khớp chữ theo giọng, trộn nhạc + SFX, sinh `timeline.json` | vi phạm giới hạn với thời lượng thật |
+| `studio verify` | Whisper nghe lại **mọi** clip: câu tiếng Việt so với kịch bản, tên miền có bị đọc thành “chấm óc” không, tiếng Nhật so với kana; đo LUFS / true peak | giọng đọc chứa cụm cấm, tên miền đọc sai, loudness lệch chuẩn |
+| `studio render` | Remotion `PoDiary` → `out/<id>/<id>.mp4` | render lỗi |
+| `studio qa` | Đo video thật: định dạng, khung đen, đoạn đứng hình dài nhất, tỉ lệ màn hình trống; xuất `sheet.jpg` + `frame0.jpg` | có khung đen, đứng hình quá lâu, sai định dạng |
+| `studio post` | Sinh `out/<id>/post.md`: caption, hashtag, comment ghim, credit bắt buộc, series/playlist, ngày giờ đăng, checklist cho người | — |
+| `studio plan` | In lịch đăng: mỗi ngày cần 2 tập nào, đã có gì, thiếu gì | — |
+
+Cảnh báo `⚠` không chặn pipeline nhưng **phải** được nhắc lại cho người dùng (ví dụ: clip tiếng Nhật máy nghe không khớp → cần người nghe lại).
+
+**Không tự đăng, không tự upload.** Video và `post.md` nằm trong `out/` (không commit). Chỉ đưa lên Drive/TikTok khi người dùng yêu cầu.
+
+---
+
+## 2. `script.json`
+
+```jsonc
+{
+  "id": "d01-benkyou",
+  "day": 1,                               // số ngày trong nhật ký — hiện trên tag góc trái suốt video
+  "title": "…", "format": "giai-ma-han-tu", // series: giai-ma-han-tu | noi-nhu-nguoi-nhat | goi-gon-mot-tu (PLAYBOOK §4)
+  "bgm": "lobby_time",                    // khóa trong studio.config.json → bgm
+  "word": { "jp": "勉強", "kana": "べんきょう", "romaji": "benkyō", "meaning": "học" }, // hiện trên thẻ ở cảnh cuối
+  "scenes": [
+    { "stage": "statement", "tint": "midnight", "props": { … }, "start": [],
+      "beats": [ { "id": "hook", "po": "shock", "say": "Ngày 1. Tớ mở sách ra và *sốc ngang*." } ] }
+  ],
+  "post": { "coverText": "…", "caption": "…", "hashtags": ["…"], "pinnedComment": "…" }
+}
+```
+
+### Nhịp (`beat`) — đơn vị nhỏ nhất, mỗi nhịp là một lần màn hình thay đổi
+
+| Trường | Ý nghĩa |
+|---|---|
+| `po` | tâm trạng của Pô: `sleepy` `wave` `shock` `stare` `point` `think` `eureka` `cheer` `proud` (định nghĩa ở `studio.config.json → po.moods`) |
+| `say` | câu Pô nói: hiện trong hộp thoại, chữ chạy theo đúng giọng đọc. `*chữ*` = tô cam. **Bắt buộc ở mọi nhịp.** |
+| `tts` | chữ gửi cho giọng đọc khi khác với `say`. **Bắt buộc khi `say` có chữ Nhật** (phiên âm kiểu Việt: `a na ta`, `xan`, `su mi ma xen`), nên dùng cho số (`Ngày một`) và từ mượn (`gim`, `ra men`). `langoo.org` tự được đổi thành cách đọc trong `studio.config.json → brand.urlSpoken`. |
+| `show` | tên các phần tử của stage bật lên ở nhịp này (xem bảng dưới) |
+| `ja` | `{ "text": "<CHỈ KANA>", "kanji": "<dạng viết, để verify>", "speakers": [2] }` — giọng bản xứ phát ngay sau khi Pô nói xong câu. `2` = 四国めたん (nữ), `13` = 青山龍星 (nam). Câu dài chỉ dùng 1 giọng. |
+| `stamp` | `{ "text": "LÀ TỚ", "tone": "red" }` — con dấu đập xuống khi Pô nói gần xong câu, chỉ tồn tại trong nhịp đó |
+| `zoom` | `true` = cận mặt Pô (dùng cho đúng 1 nhịp phản ứng mạnh nhất) |
+| `hold` | cộng thêm giây cho nhịp (hiếm khi cần) |
+
+### Stage — khu vực nội dung phía trên Pô
+
+| `stage` | `props` | phần tử cho `show` |
+|---|---|---|
+| `statement` | `kicker`, `lines: [{t, accent?}]`, `sub?` | `sub` |
+| `word` | `label`, `chars: [{c, gloss}]`, `kana`, `romaji`, `meaning`, `note?` | `gloss` `kana` `meaning` `note` `strike` |
+| `versus` | `top: {label, jp, romaji, vi}`, `bottom: {label, rows: [{jp, vi}]}` | `strike` `bottom` `row1` |
+| `example` | `label`, `jp`, `kana`, `romaji`, `vi` | `vi` |
+| `list` | `label`, `rows: [{l, r}]` — mỗi dòng bật lên ở một nhịp | `row0` `row1` `row2` `row3` |
+| `langoo` | `teaser: "NGÀY N ▸ …"` (dùng `word` của tập) | — |
+
+Phần tử nào muốn có sẵn từ đầu cảnh thì liệt kê trong `scene.start`. `tint`: `cream` `peach` `sage` `midnight` `blue`.
+
+### Luật cấu trúc (lint chặn)
+
+* Cảnh đầu là `statement` — chữ hook và Pô hiện đủ ngay frame 0 (đó cũng là ảnh bìa).
+* Tiếng Nhật phải lên hình sớm; cảnh cuối là `langoo`, ngắn, và câu thoại có `langoo.org`.
+* `format` phải là một series trong `studio.config.json → series` và đúng suất của ngày đó (`schedule`).
+* Nghĩa tiếng Việt hiện trên stage (`example.vi`, `word.meaning`) phải có **nguyên văn** trong câu thoại của cảnh đó — Pô đọc nghĩa lên, không chỉ hiện chữ. (`allowSilentMeaning` chỉ dành cho d01, d03 làm trước khi có luật này.)
+* `ja.text` không được chứa kanji (VOICEVOX hay đọc sai kanji).
+* Có đủ `post.caption`, `post.hashtags`, `post.pinnedComment`.
+
+---
+
+## 3. Kiến trúc
 
 ```text
-/media/duongstark/Du lieu/code/Langoo-TikTok-Studio/
-├── AGENTS.md                        # Quy trình chuẩn cho mọi AI Agent (file này)
-├── PLAYBOOK.md                      # Tư duy kịch bản Anti-AI-Slop & Checklist 10 điểm
-├── remotion.config.ts               # Khóa Playwright Chromium + concurrency=4 (chống chớp đen)
-├── public/
-│   ├── brand/                       # Logo Langoo (langoo_logo.png) & UI (langoo_ui.png)
-│   ├── po_frames/<emotion>/         # 8 bộ chuỗi ảnh WebP nền trong suốt (f_0001.webp..f_0094.webp) dùng trong Remotion
-│   ├── po/*.webm                    # 8 file VP9+Alpha WebM dùng cho web frontend
-│   ├── audio-kit/
-│   │   ├── bgm/                     # Nhạc nền thật CC BY 4.0: study_and_relax.mp3, lobby_time.mp3, local_forecast.mp3
-│   │   └── sfx/                     # Foley SFX: pop.wav, flip.wav, sparkle.wav, whoosh.wav, tick.wav, correct.wav
-│   └── episodes/<ep-id>/            # Chứa master_audio.m4a của từng tập
-├── src/
-│   ├── types.ts                     # Schema TypeScript cho cả 3 thể loại video
-│   ├── Root.tsx                     # Đăng ký 3 Composition: LangooEpisode, LangooQuiz, LangooCompare
-│   ├── components/
-│   │   ├── BgMedia.tsx              # Hệ nền đồ họa 2D chuyển động (motion_canvas) 5 bảng màu + hỗ trợ video B-roll
-│   │   ├── PoMascot.tsx             # Render Pô bằng chuỗi ảnh <Img> WebP ping-pong (0% chớp đen) + bong bóng thoại
-│   │   ├── LangooFlashcard3D.tsx    # Thẻ Flashcard Langoo lật 3D (rotateY 180°)
-│   │   ├── KineticCaption.tsx       # Phụ đề tối giản tô vàng từ khóa trong Safe Zone TikTok
-│   │   └── StealthOutro.tsx         # Outro gọn (4–6s) hiển thị từ vừa học đã lưu vào sổ từ langoo.org
-│   └── templates/
-│       ├── LangooEpisode.tsx        # Thể loại 1: Từ hay / Đụng chạm / Chiết tự Kanji
-│       ├── LangooQuiz.tsx           # Thể loại 2: Quiz đếm ngược 3–2–1 chọn đáp án A/B/C
-│       └── LangooCompare.tsx        # Thể loại 3: Sách giáo khoa (Bẫy) vs. Người Nhật nói thật
-├── scripts/
-│   ├── build-episode-audio.py       # Tải audio SaydiVoice, chuẩn hóa -14 LUFS, lặp 2x tiếng Nhật, trộn BGM ducking + SFX
-│   ├── lint-script.mjs              # Kiểm duyệt kịch bản Anti-AI-Slop tự động trước khi render
-│   └── render-episode.sh            # Chạy trọn gói: lint -> Remotion render -> ffprobe QA
-├── episodes/                        # Chứa audio_manifest.json, timings.json, episode.json của từng tập
-│   ├── ep01-kuchisabishii/          # Tập mẫu chuẩn Thể loại 1 (LangooEpisode)
-│   ├── ep02-quiz-tegami/            # Tập mẫu chuẩn Thể loại 2 (LangooQuiz)
-│   └── ep03-compare-sayonara/       # Tập mẫu chuẩn Thể loại 3 (LangooCompare)
-└── out/                             # Nơi xuất video MP4 thành phẩm (1080x1920, 30fps, H.264 + AAC)
+studio.config.json            # mọi con số + bảng mood của Pô + nhạc + cụm từ cấm
+scripts/studio                # wrapper chọn đúng Python (venv ~/.venvs/langoo-whisper)
+scripts/studio.py             # lint · build · verify · render · qa · post · all
+scripts/tts_vieneu.py         # tạo giọng Pô bằng VieNeu-TTS (chạy trong venv langoo-vieneu)
+scripts/setup.sh              # cài 1 lần
+episodes/<id>/script.json     # THỨ DUY NHẤT người/agent viết
+episodes/<id>/voice/          # vi_<nhịp>_<hash>.wav (giọng Pô) + ja_s<spk>_<hash>.wav (VOICEVOX) — COMMIT vào git
+episodes/<id>/timeline.json   # máy sinh — props cho Remotion
+public/episodes/<id>/audio.m4a# máy sinh — master audio
+src/v4/PoDiary.tsx            # composition: nền → Pô → stage → tag → con dấu → hộp thoại
+src/v4/stages.tsx             # 5 stage
+src/v4/ui.tsx                 # màu, lưới bố cục (L), font, Card/Pill
+public/po_frames/<emotion>/   # chuỗi WebP trong suốt của Pô (520px)
+public/fonts/                 # Baloo 2 + Mali (OFL) — đóng gói để máy nào render cũng giống nhau
+metrics.csv                   # số liệu sau đăng (PLAYBOOK §9)
+out/<id>/                     # mp4, sheet.jpg, frame0.jpg, qa.json, verify.json, post.md (không commit)
+legacy/v3-docs/               # tài liệu v3 cũ, chỉ để tra cứu
 ```
 
----
+**Âm thanh của một tập** = giọng Pô (tiếng Việt, xem §4) + giọng Nhật VOICEVOX + nhạc nền (tự hạ khi có giọng) + SFX tự gắn theo sự kiện (chuyển cảnh, phần tử bật lên, con dấu, CTA). Cả bản trộn được đưa về mức loudness chuẩn bằng gain tuyến tính.
 
-## 2. Ba Thể Loại Video Chuẩn (`template`)
+**Độ dài mỗi nhịp = độ dài clip giọng thật** (+ giọng Nhật nếu có). Chữ trong hộp thoại được rải theo phần *có tiếng* của clip nên chạy cùng lúc với giọng và dừng ở chỗ ngắt hơi. Tên file clip chứa hash của (chữ, giọng, model, tốc độ): sửa một chữ là clip cũ không bao giờ bị dùng lại.
 
-Trước khi làm video mới, xác định tập đó thuộc 1 trong 3 template sau (tham khảo trực tiếp file `episode.json` mẫu trong `episodes/`):
-
-1. **`LangooEpisode`** *(Thể loại 1 — Giới thiệu từ tiếng Nhật hay / đụng chạm / chiết tự Kanji)*
-   * Mẫu chuẩn: `episodes/ep01-kuchisabishii/episode.json`
-   * Cấu trúc 5 cảnh: `hook` (Frame 0 hiện ngay câu hỏi) → `reveal_flashcard` (Thẻ Langoo Flashcard lật 3D `rotateY 180°` lộ nghĩa) → `breakdown` (2–3 thẻ chiết tự chữ Hán) → `example` (Câu ví dụ thực tế) → `stealth_cta` (`langoo.org`).
-2. **`LangooQuiz`** *(Thể loại 2 — Quiz trắc nghiệm tiếng Nhật có đếm ngược 3 giây)*
-   * Mẫu chuẩn: `episodes/ep02-quiz-tegami/episode.json`
-   * Cấu trúc: Hiện câu hỏi + chữ Kanji + 3 đáp án A/B/C ngay Frame 0 → Đồng hồ vòng tròn đếm ngược `3... 2... 1...` kèm tiếng `tick.wav` (Pô `05_thinking_confused`) → Mở đáp án (`correct.wav` ding!, đáp án đúng bật xanh lá `✓ ĐÚNG!`, lộ Furigana/Romaji, Pô chuyển sang `07_happy_celebrate`, tiếng Nhật đọc lặp 2 lần + giải thích bẫy & kêu gọi comment) → `stealth_cta`.
-3. **`LangooCompare`** *(Thể loại 3 — “Sách giáo khoa vs. Người Nhật nói thật” / Bẫy giao tiếp)*
-   * Mẫu chuẩn: `episodes/ep03-compare-sayonara/episode.json`
-   * Cấu trúc: Cảnh 1 hiện thẻ cảnh báo đỏ `✕ SÁCH GIÁO KHOA HAY DẠY` + đóng dấu `✕` đỏ (Pô `03_wake_up_hook` giật mình) → Cảnh 2 gạch bỏ câu sai ở trên và bật thẻ xanh lá `✓ NGƯỜI NHẬT NÓI THẬT` ở giữa (Pô `06_eureka_excited` mắt sáng sao + giọng Nhật đọc lặp 2 lần) → Cảnh 3 `stealth_cta`.
+**Bố cục** (hằng số `L` trong `src/v4/ui.tsx`): tag nhật ký trên cùng → stage → Pô ở giữa → hộp thoại → 330px dưới cùng để trống cho giao diện TikTok. Không đặt chữ vào dải dưới cùng và mép phải.
 
 ---
 
-## 3. Quy Tắc Bắt Buộc Về Giọng Đọc (SaydiVoice MCP) & Âm Thanh
+## 4. Giọng của Pô
 
-### 3.1. Kết nối SaydiVoice MCP
-* Endpoint Streamable HTTP: `https://voice.saydi.ai/api/mcp`
-* Nếu agent chưa có MCP `saydivoice`, cấu hình vào `~/.gemini/config/mcp_config.json` (hoặc `claude mcp add --transport http saydivoice https://voice.saydi.ai/api/mcp`).
-* **QUY TẮC SỐNG CÒN:** Luôn gọi tool `saydivoice_generate_speech` **tuần tự từng câu một (1-by-1, KHÔNG gọi song song cùng lúc)** để tránh lỗi `oauth2: invalid_grant (Refresh token reuse detected)` khi access token hết hạn.
+Giọng đang dùng khai báo ở `studio.config.json → voice`. Tên file clip chứa hash của (chữ, giọng, model, tốc độ), nên đổi giọng hay sửa một chữ là clip cũ không bao giờ bị dùng lại.
 
-### 3.2. Thông số Voiceover chuẩn
-* **Giọng tiếng Việt chính (giọng clone của chủ dự án):**
-  * `voice_id`: **`vc_5abead58e00ea85acb401c7609b804a9`** (*Giọng của tôi 1*)
-  * `model`: `"tts-1-hd"`, `response_format`: `"wav"`, **`speed`: `1.0`**
-  * Trong `audio_manifest.json`: luôn để **`"tempo": 1.0`** (tuyệt đối không nhân tốc độ `atempo` để tránh giọng bị vội hoặc nuốt chữ).
-  * **BẮT BUỘC phiên âm tên miền cho TTS tiếng Việt:** Trên màn hình hiển thị **`langoo.org`**, nhưng trong chuỗi `text` gửi cho SaydiVoice tiếng Việt phải viết là **`"lan gu chấm o rờ gờ"`** (tuyệt đối không viết `"langoo.org"` hay `"langoo chấm org"` vì TTS tiếng Việt sẽ đọc méo đuôi `org` thành `"ooosooc"`).
-* **Giọng tiếng Nhật bản xứ — Bộ đôi VOICEVOX miễn phí (mặc định cho mọi tập):**
-  * **Lượt 1 (Nữ anime rõ chuẩn):** **Shikoku Metan (四国めたん)** — `speaker: 2`
-  * **Lượt 2 (Nam anime trầm ấm):** **Aoyama Ryusei (青山龍星)** — `speaker: 13`
-  * Script `build-episode-audio.py` hỗ trợ trực tiếp trường **`voicevox_duo`** (tự gọi API VOICEVOX miễn phí, không tốn ký tự SaydiVoice):
-    ```json
-    {
-      "id": "ans_ja",
-      "scene_id": "quiz_reveal",
-      "voicevox_duo": {
-        "text": "てがみ。",
-        "speakers": [2, 13],
-        "gap": 0.45
-      },
-      "gain_db": 2.5,
-      "gap_after": 0.50
-    }
-    ```
-  * *(Khi đăng video TikTok, thêm 1 dòng credit nhỏ ở caption: `VOICEVOX:四国めたん・青山龍星` để tuân thủ giấy phép miễn phí thương mại của VOICEVOX).*
+### Mặc định: VieNeu-TTS chạy ngay trên máy (`provider: "vieneu"`)
 
-### 3.3. Nhạc nền (BGM) & Hiệu ứng (SFX)
-* **Bộ âm thanh Foley chuẩn của Langoo (`public/audio-kit/sfx/`):**
-  * `tick_wood.wav` — Tiếng đồng hồ gỗ đếm ngược 3–2–1 (`volume: 0.58–0.66`).
-  * `answer_chime.wav` — Tiếng chuông mở đáp án / lật thẻ đúng mốc beat (`volume: 0.50`).
-  * `page_turn.wav` — Tiếng trượt giấy sổ trầm ấm (`180–1400 Hz`, không chói tai, `volume: 0.30`) khớp đúng frame đầu của cú trượt trang 10 frames sang Outro.
-* Sử dụng nhạc thật bản quyền sạch trong `public/audio-kit/bgm/`:
-  * `study_and_relax.mp3` — Nhạc piano/chill nhẹ nhàng (hợp tập Từ vựng & So sánh giao tiếp).
-  * `lobby_time.mp3` — Nhạc jazz/lounge vui tươi (hợp tập Quiz đếm ngược).
-  * `local_forecast.mp3` — Nhạc hóm hỉnh (hợp tập meme Pô).
-* Đặt `"bgm_volume": 0.23–0.25` trong `audio_manifest.json`. Script `build-episode-audio.py` tự động chuẩn hóa BGM về `-16 LUFS` và áp dụng `sidechaincompress` nhẹ (`ratio=1.45`) để nhạc nền đều êm trên loa điện thoại mà không lấn phát âm tiếng Nhật.
+* Giọng **Đoan Trang** (nữ, miền Bắc, phong cách tự nhiên) — do chủ dự án chọn sau khi nghe thử 10 giọng. Model `VieNeu-TTS v3 Turbo`, giấy phép Apache-2.0, chạy trên CPU, không cần mạng, không tốn credit.
+* `./scripts/studio voice <id>` **tự tạo** mọi clip còn thiếu (qua `scripts/tts_vieneu.py`, venv `~/.venvs/langoo-vieneu`). `studio all` đã gồm bước này — agent không phải làm gì thêm.
+* Mỗi lần tạo cho ra một cách đọc hơi khác nhau. Không ưng một câu thì xóa file `vi_<nhịp>_<hash>.wav` của câu đó rồi chạy lại `studio voice`.
+* Nghe thử giọng khác: 25 giọng dựng sẵn (`Vieneu().list_preset_voices()`), mẫu đã tạo ở `out/voice-audition/vieneu/`.
 
----
+### Thay thế: SaydiVoice qua MCP (`provider: "saydivoice"`)
 
-## 4. Quy Tắc Chống “AI Slop”, Đồ Họa Sổ Tay Minh Họa (v3) & Chống Chớp Đen
+Thông số giọng clone cũ giữ ở `voice._alt_saydivoice`. Với provider này studio không tự gọi TTS (cần đăng nhập qua MCP): `studio voice` ghi `episodes/<id>/voice/todo.json`, agent gọi `saydivoice_generate_speech` **lần lượt từng mục** với `text` y nguyên (gọi song song làm hỏng refresh token), rồi tải ngay link trả về (thêm `&download=1`) vào đúng `file` — link hết hạn sau 7 ngày. MCP chưa có: `claude mcp add --transport http saydivoice https://voice.saydi.ai/api/mcp`, người dùng tự `/mcp` → Authenticate; công cụ chỉ hiện ở phiên mở sau khi đăng nhập.
 
-1. **Cấm tuyệt đối câu mở đầu sáo rỗng kiểu AI:** Không dùng *"Bạn có biết..."*, *"Có một từ tiếng Nhật đẹp đến mức..."*, *"Hôm nay hãy cùng khám phá..."*, *"Đừng quên like và đăng ký kênh..."*. (`scripts/lint-script.mjs` sẽ chặn tự động).
-2. **Không ghi chú máy móc lên màn hình:** Tuyệt đối không viết chữ `(Đọc 2 lần)` hay `(Nghe lặp 2 lần)` vào badge hoặc phụ đề hiển thị.
-3. **Hệ đồ họa chuẩn v3 — “Sổ tay minh họa của Pô” (`src/components/NotebookTheme.tsx`):**
-   * Toàn bộ 3 template (`LangooEpisode`, `LangooQuiz`, `LangooCompare`) dùng chung thư viện `NotebookTheme.tsx`: nền giấy kem/đào/matcha tĩnh có chấm bi mờ (không chữ trôi gây rối), thẻ viền mực nâu `#301C12` dày `3.5–4px` + bóng cứng lệch phẳng đồng chất với nét vẽ tay của Pô.
-   * **Phụ đề đứng yên, căn giữa đối xứng (`SteadyCaption`):** Cố định trong vùng an toàn chung của TikTok/Reels/Shorts (`bottom: 335px`, `left/right: 130px`, `maxWidth: 820px`) — vừa cân giữa trục tâm thẻ vừa né sạch cột icon bên phải, không giật nảy mỗi câu.
-   * **Chuyển trang 10 frames chồng mốc (`PaperSheetSlide`):** Chuyển từ nội dung sang `NotebookStealthOutro` bằng cú trượt tờ giấy phẳng `10 frames` (`0.33s`) trùng mốc số nguyên `ctaStartFrame`, đảm bảo **0 khung hình hở đen** và khớp tiếng `page_turn.wav`.
-4. **Quy tắc 0% Chớp đen (Zero Black-Frame Flicker):**
-   * **Không bao giờ** dùng `/usr/bin/google-chrome` hệ thống để render Remotion (bị lỗi GPU ANGLE rớt tile chớp đen). `remotion.config.ts` đã khóa cứng vào **Playwright Chromium** (`/home/duongstark/.cache/ms-playwright/chromium-1148/chrome-linux/chrome`) với `concurrency: 4`.
-   * **Không bao giờ** render Pô bằng thẻ `<Video>` `.webm` trong Remotion. Luôn dùng component `PoMascot.tsx` (đọc chuỗi ảnh `public/po_frames/<emotion>/f_%04d.webp` qua `<Img>`).
-   * Danh sách 8 biểu cảm `emotion` của Pô:
-     `01_idle_drool`, `02_wave_hello`, `03_wake_up_hook`, `04_point_explain`, `05_thinking_confused`, `06_eureka_excited`, `07_happy_celebrate`, `08_cta_logo_outro`.
+### Thu giọng thật
 
----
+Thu từng câu, lưu đúng tên file mà `studio voice` báo thiếu — phần còn lại của pipeline không đổi.
 
-## 5. Quy Trình 4 Bước Tạo Video Mới (SOP Cho Mọi Agent)
+### Luật phát âm (mọi provider)
 
-Khi người dùng yêu cầu làm 1 video mới (ví dụ: `ep04-...`):
+* Tên miền: màn hình ghi `langoo.org`, giọng đọc `brand.urlSpoken`. `studio verify` chặn nếu nghe ra “chấm óc/ốc” và cảnh báo nếu không nghe rõ tên miền — khi đó người phải nghe lại.
+* Chữ Nhật không bao giờ đưa cho giọng Việt: phiên âm trong `tts`, phát âm chuẩn để giọng bản xứ (`ja`) đọc ngay sau.
+* Không dùng giọng clone của diễn viên lồng tiếng hay nhân vật có bản quyền.
 
-### Bước 1: Tạo thư mục tập & gọi SaydiVoice MCP tuần tự
-* Tạo thư mục `episodes/<ep-id>/`.
-* Gọi `saydivoice_generate_speech` **lần lượt từng clip** (`vc_5abead58e00ea85acb401c7609b804a9` cho tiếng Việt ở `speed: 1.0`; `ja-hirokoji-accurate-japanese` cho tiếng Nhật ở `speed: 0.95`).
-* Lưu các URL trả về (thêm `&download=1`) vào `episodes/<ep-id>/audio_manifest.json` (copy cấu trúc từ `ep01`, `ep02` hoặc `ep03`).
+### Giấy phép giọng Nhật (VOICEVOX)
 
-### Bước 2: Trộn Master Audio & Lấy Timestamp Chính Xác
-```bash
-cd "/media/duongstark/Du lieu/code/Langoo-TikTok-Studio"
-python3 scripts/build-episode-audio.py episodes/<ep-id>
-```
-* Lệnh này tự tải audio, giữ đuôi âm `60ms` không nuốt chữ, lặp 2 lần câu tiếng Nhật (`+7.5 dB` + nghỉ `0.50s`), trộn BGM + SFX, xuất `public/episodes/<ep-id>/master_audio.m4a` và ghi timestamp chính xác từng clip vào `episodes/<ep-id>/timings.json`.
+* Credit bắt buộc, mỗi giọng một lần, đúng mẫu: `VOICEVOX:四国めたん、VOICEVOX:青山龍星` — `studio post` tự ghi vào `post.md`.
+* **四国めたん** (`2`): thương mại được, chỉ cần credit. Cấm dùng cho chính trị/tôn giáo, 情報商材, tin giả.
+* **青山龍星** (`13`): cá nhân dùng thương mại được với credit; **doanh nghiệp, hộ kinh doanh hoặc người làm cho doanh nghiệp phải đăng ký trước với ななはぴ**, kể cả khi không có doanh thu. Langoo hiện do 2 cá nhân làm nên chỉ cần credit — nếu Langoo đăng ký kinh doanh thì phải xin phép hoặc đổi giọng nam khác trước khi đăng tiếp.
+* Nguồn: điều khoản 四国めたん (zunko.jp/con_ongen_kiyaku.html), điều khoản giọng VOICEVOX (github.com/VOICEVOX/voicevox_vvm).
 
-### Bước 3: Viết `episodes/<ep-id>/episode.json`
-* Đọc `episodes/<ep-id>/timings.json` vừa sinh ra để điền `totalDurationSec`, `startSec`/`endSec` (hoặc `countdownStartSec`, `switchToRightSec`, `ctaStartSec`) và `captions` khớp chính xác từng phần trăm giây với giọng đọc.
+## 5. Luật render (giữ từ v3)
 
-### Bước 4: Kiểm duyệt Anti-AI-Slop, Render & Kiểm tra QA
-```bash
-cd "/media/duongstark/Du lieu/code/Langoo-TikTok-Studio"
-./scripts/render-episode.sh episodes/<ep-id>/episode.json
-```
-* Trích xuất 3–4 ảnh preview bằng `ffmpeg -ss ... -vframes 1` để kiểm tra trực quan bố cục chữ/Pô không bị đè nhau trước khi gửi link `out/<ep-id>.mp4` cho người dùng.
+* `remotion.config.ts` khóa Playwright Chromium + `concurrency 4`. Không render bằng Chrome hệ thống (rớt tile → chớp đen).
+* Pô luôn vẽ bằng chuỗi `<Img>` WebP, không dùng `<Video>` `.webm` trong Remotion.
+* Chuyển cảnh là trang mới trượt đè lên trang cũ — không có khung hình nào để lộ nền đen; `studio qa` kiểm lại điều này trên file mp4.
+
+## 6. Legacy v3
+
+`LangooEpisode` / `LangooQuiz` / `LangooCompare`, `scripts/build-episode-audio.py`, `lint-script.mjs`, `render-episode.sh` và `episodes/ep01–ep03` được giữ để render lại ba tập cũ; **không dùng cho tập mới**. Lỗi “giọng cũ” của script audio v3 đã sửa (cache giờ theo hash của URL, clip gốc lưu ở `episodes/<ep>/voice/`), nhưng ba file mp4 cũ trong `out/` vẫn là bản render trước khi sửa.
