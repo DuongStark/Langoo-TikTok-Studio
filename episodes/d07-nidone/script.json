@@ -1,0 +1,73 @@
+{
+  "id": "d07-nidone",
+  "day": 7,
+  "title": "二度寝 — tiếng Nhật có hẳn một từ cho “dậy rồi ngủ tiếp”",
+  "format": "goi-gon-mot-tu",
+  "bgm": "study_and_relax",
+  "word": { "jp": "二度寝", "kana": "にどね", "romaji": "nidone", "meaning": "dậy rồi lại ngủ tiếp" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "NGÀY 7 · BÁO THỨC KÊU",
+        "lines": [ { "t": "Dậy rồi," }, { "t": "lại ngủ tiếp," }, { "t": "“NGỦ LẦN HAI”", "accent": true } ]
+      },
+      "beats": [
+        { "id": "hook", "po": "proud", "say": "Ngày 7. Môn thể thao của tớ *có tên rồi*.", "tts": "Ngày bảy. Môn thể thao của tớ có tên rồi." }
+      ]
+    },
+    {
+      "stage": "word", "tint": "peach",
+      "props": {
+        "label": "TỪ NÀY NÈ",
+        "chars": [ { "c": "二", "gloss": "HAI" }, { "c": "度", "gloss": "LẦN" }, { "c": "寝", "gloss": "NGỦ" } ],
+        "kana": "にどね", "romaji": "nidone", "meaning": "DẬY RỒI LẠI NGỦ TIẾP"
+      },
+      "beats": [
+        { "id": "gap", "po": "stare", "show": ["kana"], "say": "Báo thức kêu, tớ tắt, rồi làm việc này.",
+          "ja": { "text": "にどね", "kanji": "二度寝", "speakers": [2, 13] } },
+        { "id": "nghiaden", "po": "point", "show": ["gloss"], "say": "Nghĩa đen là *ngủ lần hai*." },
+        { "id": "nghia", "po": "proud", "zoom": true, "show": ["meaning"], "stamp": { "text": "SỞ TRƯỜNG", "tone": "green" },
+          "say": "Là *dậy rồi lại ngủ tiếp*. Sở trường của tớ." }
+      ]
+    },
+    {
+      "stage": "list", "tint": "cream",
+      "props": {
+        "label": "BUỔI SÁNG CỦA TỚ",
+        "rows": [ { "l": "7:00", "r": "báo thức kêu" }, { "l": "7:01", "r": "ngủ lại" }, { "l": "9:30", "r": "hoảng hồn" } ]
+      },
+      "beats": [
+        { "id": "bay", "po": "think", "show": ["row0"], "say": "Bảy giờ, báo thức kêu." },
+        { "id": "baymot", "po": "sleepy", "show": ["row1"], "say": "Phút sau, *ngủ lại*." },
+        { "id": "chinruoi", "po": "shock", "show": ["row2"], "say": "Chín rưỡi, *hoảng hồn*." }
+      ]
+    },
+    {
+      "stage": "example", "tint": "sage",
+      "props": {
+        "label": "CÂU THÚ TỘI",
+        "jp": "また二度寝しちゃった。", "kana": "またにどねしちゃった", "romaji": "Mata nidone shichatta.",
+        "vi": "Lại ngủ tiếp mất rồi."
+      },
+      "beats": [
+        { "id": "cau", "po": "point", "say": "Vào lớp muộn, tớ thú thật câu này.",
+          "ja": { "text": "また、にどねしちゃった。", "kanji": "また二度寝しちゃった", "speakers": [13] } },
+        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Lại ngủ tiếp mất rồi.* Lần ba tuần này." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "NGÀY 9 ▸ Tớ mua sách để… ngắm" },
+      "beats": [
+        { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Ngủ tiếp đây." }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "DẬY RỒI NGỦ TIẾP = 二度寝",
+    "caption": "Ngày 7 của Pô: báo thức kêu lúc 7:00, tắt lúc 7:01, tỉnh dậy lúc 9:30. Tiếng Nhật gọi màn này là 二度寝 (nidone) — “ngủ lần hai”. Kỷ lục ngủ lại của bạn là mấy lần?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tuvungtiengnhat", "langoo"],
+    "pinnedComment": "Cho đủ ý: 二度寝 (にどね) là từ đời thường, chỉ việc đã tỉnh dậy (thường là buổi sáng) rồi lại ngủ tiếp. Dùng như động từ: 二度寝する. Câu また二度寝しちゃった = lại ngủ tiếp mất rồi (しちゃった là dạng nói thân mật của してしまった). Từ này tớ để trong bộ thẻ ôn “Nhật ký Pô” trên langoo.org."
+  }
+}
