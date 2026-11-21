@@ -1,0 +1,668 @@
+{
+ "id": "d06-teinei",
+ "day": 6,
+ "fps": 30,
+ "durationInFrames": 728,
+ "audioSrc": "episodes/d06-teinei/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ · NGÀY 6",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "丁寧",
+  "kana": "ていねい",
+  "romaji": "teinei",
+  "meaning": "cẩn thận"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "NGÀY 6 · TỚ NẮN NÓT VIẾT",
+    "lines": [
+     {
+      "t": "Cô giáo khen tớ"
+     },
+     {
+      "t": "“ĐINH NINH”",
+      "accent": true
+     },
+     {
+      "t": "Tớ ngơ ngác."
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 61,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ngày 6. Tớ được khen ",
+        "hl": false
+       },
+       {
+        "t": "đinh ninh",
+        "hl": true
+       },
+       {
+        "t": "?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        16,
+        10
+       ],
+       [
+        22,
+        15
+       ],
+       [
+        30,
+        20
+       ],
+       [
+        40,
+        25
+       ],
+       [
+        46,
+        31
+       ]
+      ],
+      "doneAt": 54
+     }
+    }
+   ],
+   "to": 61
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "丁",
+      "gloss": "ĐINH"
+     },
+     {
+      "c": "寧",
+      "gloss": "NINH"
+     }
+    ],
+    "kana": "ていねい",
+    "romaji": "teinei",
+    "meaning": "CẨN THẬN"
+   },
+   "start": [],
+   "from": 61,
+   "beats": [
+    {
+     "id": "khen",
+     "from": 61,
+     "to": 163,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ nắn nót viết bài, cô khen thế này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        14,
+        15
+       ],
+       [
+        23,
+        20
+       ],
+       [
+        27,
+        23
+       ],
+       [
+        43,
+        28
+       ],
+       [
+        50,
+        32
+       ],
+       [
+        55,
+        37
+       ]
+      ],
+      "doneAt": 62
+     },
+     "ja": {
+      "from": 126,
+      "to": 154
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 163,
+     "to": 257,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "đinh ninh",
+        "hl": true
+       },
+       {
+        "t": ". Mà tớ tin chắc gì đâu?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        23,
+        19
+       ],
+       [
+        28,
+        25
+       ],
+       [
+        33,
+        28
+       ],
+       [
+        51,
+        31
+       ],
+       [
+        56,
+        35
+       ],
+       [
+        65,
+        40
+       ],
+       [
+        71,
+        43
+       ],
+       [
+        79,
+        48
+       ]
+      ],
+      "doneAt": 87
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 257,
+     "to": 346,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Hóa ra nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "cẩn thận",
+        "hl": true
+       },
+       {
+        "t": ". Chữ tớ đẹp đó!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        17,
+        15
+       ],
+       [
+        23,
+        19
+       ],
+       [
+        30,
+        25
+       ],
+       [
+        53,
+        29
+       ],
+       [
+        60,
+        32
+       ],
+       [
+        66,
+        36
+       ],
+       [
+        74,
+        40
+       ]
+      ],
+      "doneAt": 82
+     },
+     "stamp": {
+      "text": "ĐƯỢC KHEN",
+      "tone": "green",
+      "at": 61
+     }
+    }
+   ],
+   "to": 346
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "THÊM MỘT CHỮ",
+    "jp": "丁寧語",
+    "kana": "ていねいご",
+    "romaji": "teineigo",
+    "vi": "kiểu nói lịch sự"
+   },
+   "start": [],
+   "from": 346,
+   "beats": [
+    {
+     "id": "go",
+     "from": 346,
+     "to": 430,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Thêm một chữ nữa, thành từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        19,
+        17
+       ],
+       [
+        24,
+        23
+       ],
+       [
+        39,
+        26
+       ],
+       [
+        44,
+        31
+       ]
+      ],
+      "doneAt": 51
+     },
+     "ja": {
+      "from": 401,
+      "to": 421
+     }
+    },
+    {
+     "id": "lichsu",
+     "from": 430,
+     "to": 515,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Là ",
+        "hl": false
+       },
+       {
+        "t": "kiểu nói lịch sự",
+        "hl": true
+       },
+       {
+        "t": ". Cẩn thận cả lời nói.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        26,
+        20
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        53,
+        29
+       ],
+       [
+        61,
+        32
+       ],
+       [
+        66,
+        36
+       ],
+       [
+        71,
+        41
+       ]
+      ],
+      "doneAt": 78
+     }
+    },
+    {
+     "id": "conlau",
+     "from": 515,
+     "to": 603,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Viết thì cẩn thận. Nói thì… ",
+        "hl": false
+       },
+       {
+        "t": "còn lâu",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        11,
+        8
+       ],
+       [
+        20,
+        12
+       ],
+       [
+        44,
+        18
+       ],
+       [
+        52,
+        22
+       ],
+       [
+        58,
+        27
+       ],
+       [
+        65,
+        31
+       ],
+       [
+        71,
+        36
+       ]
+      ],
+      "doneAt": 81
+     }
+    }
+   ],
+   "to": 603
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "NGÀY 7 ▸ “Công phu” kiểu Nhật"
+   },
+   "start": [],
+   "from": 603,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 603,
+     "to": 728,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ lưu vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi. Ôn cẩn thận nha.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        28,
+        17
+       ],
+       [
+        33,
+        22
+       ],
+       [
+        40,
+        33
+       ],
+       [
+        74,
+        38
+       ],
+       [
+        79,
+        41
+       ],
+       [
+        96,
+        45
+       ],
+       [
+        103,
+        50
+       ],
+       [
+        110,
+        55
+       ]
+      ],
+      "doneAt": 118
+     }
+    }
+   ],
+   "to": 728
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "lobby_time"
+ }
+}
