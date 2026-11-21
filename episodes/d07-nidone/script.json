@@ -53,7 +53,7 @@
       "beats": [
         { "id": "cau", "po": "point", "say": "Vào lớp muộn, tớ thú thật câu này.",
           "ja": { "text": "また、にどねしちゃった。", "kanji": "また二度寝しちゃった", "speakers": [13] } },
-        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Lại ngủ tiếp mất rồi.* Lần ba tuần này." }
+        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Lại ngủ tiếp mất rồi.* Lỡ luôn bữa sáng." }
       ]
     },
     {
