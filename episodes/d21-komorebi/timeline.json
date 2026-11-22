@@ -1,0 +1,709 @@
+{
+ "id": "d21-komorebi",
+ "day": 21,
+ "fps": 30,
+ "durationInFrames": 967,
+ "audioSrc": "episodes/d21-komorebi/audio.m4a",
+ "tag": "GÓI GỌN MỘT TỪ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "木漏れ日",
+  "kana": "こもれび",
+  "romaji": "komorebi",
+  "meaning": "nắng xuyên kẽ lá"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "NGỦ TRƯA DƯỚI GỐC CÂY",
+    "lines": [
+     {
+      "t": "Nắng lọt qua lá"
+     },
+     {
+      "t": "cũng có"
+     },
+     {
+      "t": "TÊN RIÊNG",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 101,
+     "po": "stare",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tiếng Nhật ",
+        "hl": false
+       },
+       {
+        "t": "đặt tên cho cả nắng",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        6,
+        10
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        28,
+        18
+       ],
+       [
+        34,
+        22
+       ],
+       [
+        41,
+        25
+       ],
+       [
+        46,
+        31
+       ]
+      ],
+      "doneAt": 53
+     }
+    }
+   ],
+   "to": 101
+  },
+  {
+   "stage": "word",
+   "tint": "sage",
+   "props": {
+    "label": "TỪ NÀY NÈ",
+    "chars": [
+     {
+      "c": "木",
+      "gloss": "CÂY"
+     },
+     {
+      "c": "漏れ",
+      "gloss": "LỌT QUA"
+     },
+     {
+      "c": "日",
+      "gloss": "NẮNG"
+     }
+    ],
+    "kana": "こもれび",
+    "romaji": "komorebi",
+    "meaning": "NẮNG XUYÊN KẼ LÁ"
+   },
+   "start": [],
+   "from": 101,
+   "beats": [
+    {
+     "id": "gap",
+     "from": 101,
+     "to": 247,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn Nhật chỉ lên tán cây, nói từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        15,
+        12
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        27,
+        20
+       ],
+       [
+        34,
+        25
+       ],
+       [
+        53,
+        29
+       ],
+       [
+        58,
+        32
+       ],
+       [
+        65,
+        37
+       ]
+      ],
+      "doneAt": 73
+     },
+     "ja": {
+      "from": 181,
+      "to": 229
+     }
+    },
+    {
+     "id": "nghiaden",
+     "from": 247,
+     "to": 325,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Từng chữ là ",
+        "hl": false
+       },
+       {
+        "t": "cây, lọt qua, nắng",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        22,
+        16
+       ],
+       [
+        34,
+        20
+       ],
+       [
+        44,
+        25
+       ],
+       [
+        55,
+        31
+       ]
+      ],
+      "doneAt": 63
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 325,
+     "to": 427,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Là ",
+        "hl": false
+       },
+       {
+        "t": "nắng xuyên kẽ lá",
+        "hl": true
+       },
+       {
+        "t": ". Gói gọn một từ!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        13,
+        13
+       ],
+       [
+        23,
+        16
+       ],
+       [
+        29,
+        20
+       ],
+       [
+        36,
+        24
+       ],
+       [
+        53,
+        28
+       ],
+       [
+        61,
+        32
+       ],
+       [
+        70,
+        36
+       ]
+      ],
+      "doneAt": 78
+     },
+     "stamp": {
+      "text": "MỘT TỪ THÔI",
+      "tone": "green",
+      "at": 73
+     }
+    }
+   ],
+   "to": 427
+  },
+  {
+   "stage": "photo",
+   "tint": "cream",
+   "props": {
+    "label": "CHỖ TỚ NẰM",
+    "src": "episodes/d21-komorebi/light.jpg",
+    "caption": "đây là こもれび"
+   },
+   "start": [],
+   "from": 427,
+   "beats": [
+    {
+     "id": "anh",
+     "from": 427,
+     "to": 527,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chỗ tớ nằm trưa nay. ",
+        "hl": false
+       },
+       {
+        "t": "Gối là rễ cây",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        10,
+        6
+       ],
+       [
+        16,
+        10
+       ],
+       [
+        21,
+        15
+       ],
+       [
+        28,
+        20
+       ],
+       [
+        33,
+        24
+       ],
+       [
+        53,
+        27
+       ],
+       [
+        58,
+        30
+       ],
+       [
+        65,
+        35
+       ]
+      ],
+      "doneAt": 76
+     }
+    }
+   ],
+   "to": 527
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "TỚ NÓI THỬ",
+    "jp": "木漏れ日が気持ちいい。",
+    "kana": "こもれびがきもちいい",
+    "romaji": "Komorebi ga kimochi ii.",
+    "vi": "Nắng xuyên kẽ lá dễ chịu ghê."
+   },
+   "start": [],
+   "from": 527,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 527,
+     "to": 644,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ nói thử một câu.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        26,
+        19
+       ]
+      ],
+      "doneAt": 38
+     },
+     "ja": {
+      "from": 572,
+      "to": 625
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 644,
+     "to": 716,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Nắng xuyên kẽ lá dễ chịu ghê.",
+        "hl": true
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        14,
+        13
+       ],
+       [
+        26,
+        16
+       ],
+       [
+        33,
+        19
+       ],
+       [
+        40,
+        24
+       ],
+       [
+        47,
+        29
+       ]
+      ],
+      "doneAt": 57
+     }
+    },
+    {
+     "id": "lo",
+     "from": 716,
+     "to": 818,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nắng lốm đốm như ",
+        "hl": false
+       },
+       {
+        "t": "bánh mì nướng",
+        "hl": true
+       },
+       {
+        "t": ". Tớ đói rồi.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        26,
+        21
+       ],
+       [
+        32,
+        24
+       ],
+       [
+        38,
+        31
+       ],
+       [
+        44,
+        34
+       ],
+       [
+        63,
+        38
+       ],
+       [
+        69,
+        43
+       ]
+      ],
+      "doneAt": 77
+     }
+    }
+   ],
+   "to": 818
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Ăn bao nhiêu cũng một giá"
+   },
+   "start": [],
+   "from": 818,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 818,
+     "to": 967,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Ôn dưới gốc cây.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        22,
+        17
+       ],
+       [
+        29,
+        21
+       ],
+       [
+        35,
+        24
+       ],
+       [
+        40,
+        29
+       ],
+       [
+        46,
+        41
+       ],
+       [
+        82,
+        44
+       ],
+       [
+        112,
+        49
+       ],
+       [
+        116,
+        53
+       ],
+       [
+        125,
+        58
+       ]
+      ],
+      "doneAt": 134
+     }
+    }
+   ],
+   "to": 967
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.5,
+  "bgm": "study_and_relax"
+ }
+}
