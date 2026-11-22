@@ -1,0 +1,165 @@
+{
+  "id": "d09-jouhou",
+  "day": 9,
+  "title": "情報 — bạn Nhật hỏi tớ có “tình báo” không",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "情報",
+    "kana": "じょうほう",
+    "romaji": "jōhō",
+    "meaning": "thông tin"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "TỚ ĐANG ĂN VẶT",
+        "lines": [
+          {
+            "t": "Bạn Nhật hỏi tớ"
+          },
+          {
+            "t": "có"
+          },
+          {
+            "t": "“TÌNH BÁO” không",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ chỉ là *mèo ăn vặt* thôi mà!"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "情",
+            "gloss": "TÌNH"
+          },
+          {
+            "c": "報",
+            "gloss": "BÁO"
+          }
+        ],
+        "kana": "じょうほう",
+        "romaji": "jōhō",
+        "meaning": "THÔNG TIN"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Bạn ấy hỏi tớ có cái này không.",
+          "ja": {
+            "text": "じょうほう",
+            "kanji": "情報",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "show": [
+            "gloss"
+          ],
+          "say": "Âm Hán Việt là *tình báo*. Tớ thành điệp viên à?"
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "THỞ PHÀO",
+            "tone": "green"
+          },
+          "say": "Bạn ấy phì cười: là *thông tin* thôi mà."
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY HỎI NGUYÊN CÂU",
+        "jp": "ラーメンの情報ある？",
+        "kana": "らーめんのじょうほうある",
+        "romaji": "Rāmen no jōhō aru?",
+        "vi": "Có tin quán mì nào không?"
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Bạn ấy chỉ vào điện thoại, hỏi thế này.",
+          "ja": {
+            "text": "らーめんの、じょうほう、ある？",
+            "kanji": "ラーメンの情報ある",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Có tin quán mì nào không?* Hỏi đúng người!"
+        },
+        {
+          "id": "nam",
+          "po": "proud",
+          "say": "Tin về đồ ăn thì *tớ nắm hết*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Chị chủ quán có “chủ nhân”"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Tin mật đấy."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "TÌNH BÁO = THÔNG TIN",
+    "caption": "Bạn Nhật hỏi Pô ラーメンの情報ある？ Chữ 情報 đọc Hán Việt là “tình báo”, Pô tưởng mình sắp thành điệp viên… hóa ra chỉ hỏi có tin quán mì nào không. Bạn là “điệp viên đồ ăn” của nhóm bạn không?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 情報 (じょうほう) là thông tin nói chung: 情報を集める = thu thập thông tin. Nó vẫn dùng được cho tin tình báo (情報機関 = cơ quan tình báo), nhưng hằng ngày chỉ là “thông tin”. Tiếng Việt “tình báo” dùng đúng hai chữ 情報 này. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": "d10-hai",
+  "day": 10,
+  "title": "はい — gật “vâng” mà chưa đồng ý gì",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "local_forecast",
+  "word": {
+    "jp": "はい",
+    "kana": "はい",
+    "romaji": "hai",
+    "meaning": "ừ, đang nghe"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "TỚ KỂ CHUYỆN",
+        "lines": [
+          {
+            "t": "Tớ nói gì"
+          },
+          {
+            "t": "bạn Nhật cũng"
+          },
+          {
+            "t": "“VÂNG, VÂNG”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Thế là bạn ấy *đồng ý hết* à?"
+        }
+      ]
+    },
+    {
+      "stage": "versus",
+      "tint": "cream",
+      "props": {
+        "top": {
+          "tone": "bad",
+          "label": "TỚ TƯỞNG",
+          "jp": "はい",
+          "romaji": "hai",
+          "vi": "= vâng, đồng ý"
+        },
+        "bottom": {
+          "tone": "good",
+          "label": "KHI NGHE KỂ",
+          "rows": [
+            {
+              "jp": "はい、はい",
+              "vi": "= ừ, đang nghe"
+            }
+          ]
+        }
+      },
+      "beats": [
+        {
+          "id": "sach",
+          "po": "think",
+          "say": "Sách dạy từ này là *vâng, đồng ý*.",
+          "ja": {
+            "text": "はい。",
+            "kanji": "はい",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "ke",
+          "po": "point",
+          "show": [
+            "bottom"
+          ],
+          "say": "Tớ kể chuyện ăn vụng, bạn ấy cứ đáp vầy.",
+          "ja": {
+            "text": "はい、はい。",
+            "kanji": "はい、はい",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "strike"
+          ],
+          "stamp": {
+            "text": "CHỈ NGHE",
+            "tone": "red"
+          },
+          "say": "Kể xong xin bánh, bạn ấy lắc đầu. *Ừ, đang nghe* thôi!"
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "sage",
+      "props": {
+        "label": "BẠN ẤY GIẢI THÍCH",
+        "jp": "はい、聞いてます。",
+        "kana": "はい、きいてます",
+        "romaji": "Hai, kiitemasu.",
+        "vi": "Ừ, mình đang nghe đây."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "eureka",
+          "say": "Bạn ấy bảo, ý đầy đủ là thế này.",
+          "ja": {
+            "text": "はい、きいてます。",
+            "kanji": "はい、聞いてます",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Ừ, mình đang nghe đây.* Không phải gật đầu."
+        },
+        {
+          "id": "lo",
+          "po": "sleepy",
+          "say": "Vậy *bánh của tớ* vẫn chưa có."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Chưa làm gì đã bị bảo “vất vả rồi”"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Lần này hiểu thật."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "はい ≠ ĐỒNG Ý",
+    "caption": "Pô kể chuyện, bạn Nhật cứ はい、はい — Pô tưởng bạn ấy đồng ý hết, kể cả chia bánh. Hóa ra はい lúc đó chỉ là “ừ, đang nghe”. Bạn đã từng hiểu nhầm cái gật đầu của người Nhật chưa?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tiengnhatgiaotiep",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: はい đúng là “vâng/dạ”, nhưng khi nghe người khác kể, người Nhật hay chen はい、はい (với bạn thân là うん、うん) để báo “mình đang nghe”. Kiểu đáp này gọi là 相槌 (あいづち), không có nghĩa là đồng ý. Muốn biết người ta có đồng ý không thì nghe hết câu. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

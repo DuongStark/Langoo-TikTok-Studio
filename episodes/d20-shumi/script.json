@@ -1,0 +1,54 @@
+{
+  "id": "d20-shumi",
+  "day": 20,
+  "title": "趣味 — bạn Nhật hỏi “thú vị” của tớ",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": { "jp": "趣味", "kana": "しゅみ", "romaji": "shumi", "meaning": "sở thích" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "BẠN NHẬT HỎI TỚ",
+        "lines": [ { "t": "“Thú vị” của cậu" }, { "t": "là" }, { "t": "GÌ THẾ?", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "think", "say": "Tớ *có gì thú vị* đâu?" } ]
+    },
+    {
+      "stage": "word", "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [ { "c": "趣", "gloss": "THÚ" }, { "c": "味", "gloss": "VỊ" } ],
+        "kana": "しゅみ", "romaji": "shumi", "meaning": "SỞ THÍCH"
+      },
+      "beats": [
+        { "id": "ban", "po": "stare", "show": ["kana"], "say": "Bạn ấy hỏi tớ bằng từ này.",
+          "ja": { "text": "しゅみ", "kanji": "趣味", "speakers": [2, 13] } },
+        { "id": "hanviet", "po": "think", "show": ["gloss"], "say": "Âm Hán Việt là *thú vị*. Tớ nghĩ mãi không ra." },
+        { "id": "nghia", "po": "eureka", "zoom": true, "show": ["meaning"], "stamp": { "text": "CÓ NGAY", "tone": "green" },
+          "say": "Bạn ấy chỉ cây đàn của mình. Là *sở thích*!" }
+      ]
+    },
+    {
+      "stage": "example", "tint": "peach",
+      "props": { "label": "CÂU HỎI ĐẦY ĐỦ", "jp": "趣味は何？", "kana": "しゅみはなに", "romaji": "Shumi wa nani?", "vi": "Sở thích của cậu là gì?" },
+      "beats": [
+        { "id": "cau", "po": "point", "say": "Câu hỏi đầy đủ là vầy.",
+          "ja": { "text": "しゅみは、なに？", "kanji": "趣味は何", "speakers": [2] } },
+        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Sở thích của cậu là gì?* Câu này dễ!" },
+        { "id": "lo", "po": "sleepy", "say": "Sở thích của tớ là ngủ. *Chẳng thú vị gì*." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ “Học sinh” này học đại học" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Ôn thẻ cũng là sở thích." } ]
+    }
+  ],
+  "post": {
+    "coverText": "THÚ VỊ = SỞ THÍCH",
+    "caption": "Bạn Nhật hỏi Pô 趣味は何？ — 趣味 đọc Hán Việt là “thú vị”, Pô nghĩ mãi không ra mình có gì thú vị. Hóa ra là “sở thích của cậu là gì?”. Sở thích của Pô là ngủ. Còn của bạn?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
+    "pinnedComment": "Cho đủ ý: 趣味 (しゅみ) là sở thích, thú tiêu khiển: 趣味は読書です = sở thích của tớ là đọc sách. Nó còn có nghĩa là gu thẩm mỹ: 趣味がいい = có gu. Tiếng Việt “thú vị” viết bằng đúng hai chữ 趣味 này nhưng là tính từ: hay, hấp dẫn. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

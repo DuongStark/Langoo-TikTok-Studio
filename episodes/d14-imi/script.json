@@ -1,0 +1,165 @@
+{
+  "id": "d14-imi",
+  "day": 14,
+  "title": "意味 — câu hỏi “ý vị” làm tớ đói",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "意味",
+    "kana": "いみ",
+    "romaji": "imi",
+    "meaning": "nghĩa"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "TỚ DẠY BẠN TIẾNG VIỆT",
+        "lines": [
+          {
+            "t": "Bạn Nhật hỏi tớ"
+          },
+          {
+            "t": "từ đó"
+          },
+          {
+            "t": "“Ý VỊ” gì",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Nghe chữ *vị* là tớ đói rồi."
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "意",
+            "gloss": "Ý"
+          },
+          {
+            "c": "味",
+            "gloss": "VỊ"
+          }
+        ],
+        "kana": "いみ",
+        "romaji": "imi",
+        "meaning": "NGHĨA"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Tớ vừa nói từ phở, bạn ấy hỏi lại từ này.",
+          "ja": {
+            "text": "いみ",
+            "kanji": "意味",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "show": [
+            "gloss"
+          ],
+          "say": "Âm Hán Việt là *ý vị*. Vị gì, vị bò à?"
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "LÀ NGHĨA",
+            "tone": "green"
+          },
+          "say": "Bạn ấy giở từ điển: *nghĩa*. Chẳng có vị gì."
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY HỎI NGUYÊN CÂU",
+        "jp": "どういう意味？",
+        "kana": "どういういみ",
+        "romaji": "Dō iu imi?",
+        "vi": "Nghĩa là gì thế?"
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Câu hỏi đầy đủ là thế này.",
+          "ja": {
+            "text": "どういう、いみ？",
+            "kanji": "どういう意味",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Nghĩa là gì thế?* Tớ giải thích bằng cả bát phở."
+        },
+        {
+          "id": "lo",
+          "po": "sleepy",
+          "say": "Giải thích xong thì *tớ ăn luôn*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Bạn Nhật rủ tớ đi “công tác”"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Có cả nghĩa lẫn vị."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "Ý VỊ = NGHĨA",
+    "caption": "Pô dạy bạn Nhật từ “phở”, bạn ấy hỏi どういう意味？ Hán Việt là “ý vị”, nghe chữ “vị” là Pô đói… hóa ra chỉ hỏi “nghĩa là gì thế?”. Từ tiếng Việt nào bạn thấy khó giải thích cho người nước ngoài nhất?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 意味 (いみ) là nghĩa, ý nghĩa: この言葉の意味 = nghĩa của từ này; 意味がない = vô nghĩa, chẳng để làm gì. Tiếng Việt “ý vị” viết bằng đúng hai chữ 意味 này nhưng là lời khen câu chữ có ý hay, sâu sắc. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

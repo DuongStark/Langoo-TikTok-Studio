@@ -1,0 +1,165 @@
+{
+  "id": "d10-shujin",
+  "day": 10,
+  "title": "主人 — chị chủ quán có “chủ nhân”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "主人",
+    "kana": "しゅじん",
+    "romaji": "shujin",
+    "meaning": "chồng"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "TỚ ĐI ĂN MÌ",
+        "lines": [
+          {
+            "t": "Chị chủ quán bảo"
+          },
+          {
+            "t": "có"
+          },
+          {
+            "t": "“CHỦ NHÂN”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Quán mì này *có bí mật* à?"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "主",
+            "gloss": "CHỦ"
+          },
+          {
+            "c": "人",
+            "gloss": "NHÂN"
+          }
+        ],
+        "kana": "しゅじん",
+        "romaji": "shujin",
+        "meaning": "CHỒNG"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Chị ấy chỉ vào bếp, nói từ này.",
+          "ja": {
+            "text": "しゅじん",
+            "kanji": "主人",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "show": [
+            "gloss"
+          ],
+          "say": "Âm Hán Việt là *chủ nhân*. Tớ hơi run."
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "LÀ CHỒNG",
+            "tone": "green"
+          },
+          "say": "Anh đầu bếp vẫy tay. Là *chồng* chị ấy đấy!"
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "CHỊ ẤY NÓI NGUYÊN CÂU",
+        "jp": "主人が作ります。",
+        "kana": "しゅじんがつくります",
+        "romaji": "Shujin ga tsukurimasu.",
+        "vi": "Chồng tôi nấu đấy."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Nguyên câu của chị ấy là thế này.",
+          "ja": {
+            "text": "しゅじんが、つくります。",
+            "kanji": "主人が作ります",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Chồng tôi nấu đấy.* Chủ nhân nấu ngon thật."
+        },
+        {
+          "id": "them",
+          "po": "proud",
+          "say": "Tớ xin thêm bát nữa, *hết run*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Bạn Nhật hỏi tớ có “dụng ý” chưa"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Đi ăn tiếp đây."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "CHỦ NHÂN = CHỒNG",
+    "caption": "Chị chủ quán mì nói 主人が作ります, Pô nghe Hán Việt “chủ nhân” mà run… hóa ra là “chồng tôi nấu đấy”. Từ Hán Việt nào từng làm bạn hiểu nhầm khi học tiếng Nhật?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 主人 (しゅじん) nghĩa gốc là người đứng đầu, chủ: 店の主人 = chủ tiệm. Khi nói về chồng mình, nhiều người Nhật dùng 主人 hoặc 夫 (おっと); chồng của người khác thì gọi lịch sự là ご主人. Tiếng Việt “chủ nhân” dùng đúng hai chữ 主人 này. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

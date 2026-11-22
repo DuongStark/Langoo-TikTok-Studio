@@ -1,0 +1,45 @@
+{
+  "id": "d18-sayounara",
+  "day": 18,
+  "title": "さようなら — chào kiểu này là chia tay luôn",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "local_forecast",
+  "word": { "jp": "さようなら", "kana": "さようなら", "romaji": "sayōnara", "meaning": "tạm biệt" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "TAN HỌC",
+        "lines": [ { "t": "Tớ chào bạn mới" }, { "t": "mà bạn ấy" }, { "t": "BUỒN THIU", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "shock", "say": "Tớ *nói sai gì* à?" } ]
+    },
+    {
+      "stage": "versus", "tint": "cream",
+      "props": {
+        "top": { "tone": "bad", "label": "SÁCH DẠY", "jp": "さようなら", "romaji": "sayōnara", "vi": "= tạm biệt" },
+        "bottom": { "tone": "good", "label": "BẠN BÈ HAY NÓI", "rows": [ { "jp": "じゃあ、またね！", "vi": "= ừ, gặp lại nhé!" } ] }
+      },
+      "beats": [
+        { "id": "sach", "po": "think", "say": "Sách dạy câu chào là *tạm biệt*.",
+          "ja": { "text": "さようなら。", "kanji": "さようなら", "speakers": [2] } },
+        { "id": "nghe", "po": "shock", "zoom": true, "show": ["strike"], "stamp": { "text": "NHƯ CHIA TAY", "tone": "red" },
+          "say": "Bạn ấy bảo, nghe như *đi luôn không gặp lại*." },
+        { "id": "dung", "po": "point", "show": ["bottom"], "say": "Bạn bè với nhau chỉ nói vầy.",
+          "ja": { "text": "じゃあ、またね！", "kanji": "じゃあ、またね", "speakers": [13] } },
+        { "id": "nghia2", "po": "cheer", "say": "Nghĩa là *ừ, gặp lại nhé!* Mai lại xin bánh." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ Vào nhà bạn mà xin “làm phiền”" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Mai ôn tiếp nhé." } ]
+    }
+  ],
+  "post": {
+    "coverText": "さようなら = CHIA TAY?",
+    "caption": "Pô chào bạn mới quen bằng さようなら, bạn ấy buồn thiu vì nghe như không gặp lại nữa. Bạn bè với nhau chỉ cần じゃあ、またね！ Bạn hay chào bạn bè bằng câu gì?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tiengnhatgiaotiep", "langoo"],
+    "pinnedComment": "Cho đủ ý: さようなら không sai, nhưng nghe trang trọng và hơi xa, như lâu nữa mới gặp lại. Học sinh vẫn chào thầy cô bằng さようなら khi tan học. Với bạn bè, người Nhật hay nói じゃあね, またね, またあした. Tớ để câu này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

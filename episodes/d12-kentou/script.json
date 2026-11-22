@@ -1,0 +1,165 @@
+{
+  "id": "d12-kentou",
+  "day": 12,
+  "title": "検討 — xin cái bánh mà bị “kiểm thảo”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "検討",
+    "kana": "けんとう",
+    "romaji": "kentō",
+    "meaning": "cân nhắc"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "TỚ XIN BÁNH MIỄN PHÍ",
+        "lines": [
+          {
+            "t": "Chú chủ tiệm bảo"
+          },
+          {
+            "t": "sẽ"
+          },
+          {
+            "t": "“KIỂM THẢO”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Xin cái bánh thôi mà *có lỗi gì*?"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "検",
+            "gloss": "KIỂM"
+          },
+          {
+            "c": "討",
+            "gloss": "THẢO"
+          }
+        ],
+        "kana": "けんとう",
+        "romaji": "kentō",
+        "meaning": "CÂN NHẮC"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Chú ấy gãi đầu, nói từ này.",
+          "ja": {
+            "text": "けんとう",
+            "kanji": "検討",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "show": [
+            "gloss"
+          ],
+          "say": "Âm Hán Việt là *kiểm thảo*. Tớ toát mồ hôi."
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "KHÔNG PHẠT",
+            "tone": "green"
+          },
+          "say": "Chú ấy đưa tớ bánh nếm thử. *Cân nhắc* thôi!"
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "CHÚ ẤY NÓI NGUYÊN CÂU",
+        "jp": "検討します。",
+        "kana": "けんとうします",
+        "romaji": "Kentō shimasu.",
+        "vi": "Để tôi cân nhắc."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Câu của chú ấy ngắn gọn thế này.",
+          "ja": {
+            "text": "けんとうします。",
+            "kanji": "検討します",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Để tôi cân nhắc.* Tớ chờ ngoài cửa."
+        },
+        {
+          "id": "lau",
+          "po": "sleepy",
+          "say": "Một tuần rồi, *vẫn đang cân nhắc*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Bạn Nhật mong tớ “xuất thế”"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Khỏi cần cân nhắc."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "KIỂM THẢO = CÂN NHẮC",
+    "caption": "Pô xin chú chủ tiệm bánh mỗi ngày một cái miễn phí, chú bảo 検討します. Hán Việt là “kiểm thảo”, Pô tưởng mình có lỗi phải viết bản kiểm thảo… hóa ra là “để tôi cân nhắc”. Một tuần rồi vẫn đang cân nhắc. Bạn đoán chú ấy có đồng ý không?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 検討 (けんとう) là xem xét, cân nhắc kỹ: 計画を検討する = xem xét kế hoạch. Trong công việc, 検討します có khi là cân nhắc thật, có khi là cách từ chối khéo, phải nhìn ngữ cảnh. Tiếng Việt “kiểm thảo” viết bằng đúng hai chữ 検討 này nhưng thường dùng cho việc xem xét lỗi, khuyết điểm (bản kiểm thảo). Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

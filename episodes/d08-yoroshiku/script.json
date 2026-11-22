@@ -1,0 +1,170 @@
+{
+  "id": "d08-yoroshiku",
+  "day": 8,
+  "title": "よろしくお願いします — câu “rất vui được làm quen” mà ngày nào cũng nghe",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "local_forecast",
+  "word": {
+    "jp": "よろしくお願いします",
+    "kana": "よろしくおねがいします",
+    "romaji": "yoroshiku onegai shimasu",
+    "meaning": "nhờ bạn nhé"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "BẠN NHẬT NHẮN TỚ",
+        "lines": [
+          {
+            "t": "“Rất vui được làm quen”"
+          },
+          {
+            "t": "tớ nghe"
+          },
+          {
+            "t": "MỖI NGÀY.",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ với bạn ấy *quen lâu rồi* mà?"
+        }
+      ]
+    },
+    {
+      "stage": "versus",
+      "tint": "cream",
+      "props": {
+        "top": {
+          "tone": "bad",
+          "label": "SÁCH DẠY",
+          "jp": "よろしく",
+          "romaji": "yoroshiku",
+          "vi": "= rất vui được làm quen"
+        },
+        "bottom": {
+          "tone": "good",
+          "label": "KHI NHỜ VIỆC",
+          "rows": [
+            {
+              "jp": "よろしく！",
+              "vi": "= nhờ cậu nhé"
+            }
+          ]
+        }
+      },
+      "beats": [
+        {
+          "id": "sach",
+          "po": "think",
+          "say": "Sách dịch câu này là *rất vui được làm quen*.",
+          "ja": {
+            "text": "よろしくおねがいします。",
+            "kanji": "よろしくお願いします",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nho",
+          "po": "point",
+          "show": [
+            "bottom"
+          ],
+          "say": "Bạn ấy nhờ tớ mua bánh, cuối tin nhắn ghi vầy.",
+          "ja": {
+            "text": "よろしく！",
+            "kanji": "よろしく",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "strike"
+          ],
+          "stamp": {
+            "text": "BỊ NHỜ",
+            "tone": "red"
+          },
+          "say": "Đọc tiếp tin nhắn: *nhờ cậu nhé*. Làm quen gì đâu!"
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "sage",
+      "props": {
+        "label": "GIỜ TỚ CŨNG NHỜ",
+        "jp": "これ、よろしくお願いします。",
+        "kana": "これ、よろしくおねがいします",
+        "romaji": "Kore, yoroshiku onegai shimasu.",
+        "vi": "Cái này, nhờ bạn nhé."
+      },
+      "beats": [
+        {
+          "id": "dua",
+          "po": "eureka",
+          "say": "Tớ đưa bài tập cho bạn, nói y câu đó.",
+          "ja": {
+            "text": "これ、よろしくおねがいします。",
+            "kanji": "これ、よろしくお願いします",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Cái này, nhờ bạn nhé.* Lười mà lịch sự."
+        },
+        {
+          "id": "lo",
+          "po": "sleepy",
+          "say": "Bạn ấy giả vờ *không nghe thấy*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ “はい” mà không phải “vâng”"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Tự ôn, khỏi nhờ."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "よろしく = NHỜ CẬU NHÉ",
+    "caption": "Sách dịch よろしくお願いします là “rất vui được làm quen”. Vậy mà bạn Nhật nhờ Pô mua bánh cũng kết bằng よろしく! Câu tiếng Nhật nào làm bạn bối rối nhất khi đọc tin nhắn?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tiengnhatgiaotiep",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: よろしくお願いします không có bản dịch gọn. Lúc mới gặp, nó là “rất vui được làm quen, mong được giúp đỡ”. Lúc nhờ việc, nó là “nhờ bạn nhé”; cuối email công việc thì như “trân trọng, mong anh chị giúp”. Với bạn thân thì nói gọn よろしく(ね). Tớ để câu này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

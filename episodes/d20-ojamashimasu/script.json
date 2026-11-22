@@ -1,0 +1,53 @@
+{
+  "id": "d20-ojamashimasu",
+  "day": 20,
+  "title": "お邪魔します — vào nhà bạn mà xin “làm phiền”",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "local_forecast",
+  "word": { "jp": "お邪魔します", "kana": "おじゃまします", "romaji": "ojama shimasu", "meaning": "xin phép, tớ vào nhé" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "SANG NHÀ BẠN NHẬT",
+        "lines": [ { "t": "Vào cửa là phải" }, { "t": "khai trước:" }, { "t": "“TỚ LÀM PHIỀN”", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "shock", "say": "Ai lại *tự khai trước* thế?" } ]
+    },
+    {
+      "stage": "versus", "tint": "cream",
+      "props": {
+        "top": { "tone": "bad", "label": "TỚ DỊCH TỪNG CHỮ", "jp": "おじゃまします", "romaji": "ojama shimasu", "vi": "= tớ sắp làm phiền đây" },
+        "bottom": { "tone": "good", "label": "NGƯỜI NHẬT HIỂU", "rows": [ { "jp": "おじゃまします", "vi": "= xin phép, tớ vào nhé" } ] }
+      },
+      "beats": [
+        { "id": "nghe", "po": "think", "say": "Bạn tớ vào nhà ai cũng nói câu này.",
+          "ja": { "text": "おじゃまします。", "kanji": "お邪魔します", "speakers": [2] } },
+        { "id": "dich", "po": "shock", "say": "Tớ dịch từng chữ: *tớ sắp làm phiền đây*." },
+        { "id": "nghia", "po": "eureka", "zoom": true, "show": ["bottom"], "stamp": { "text": "LỄ PHÉP", "tone": "green" },
+          "say": "Thật ra là *xin phép, tớ vào nhé*." }
+      ]
+    },
+    {
+      "stage": "example", "tint": "sage",
+      "props": { "label": "LÚC VỀ THÌ NÓI", "jp": "お邪魔しました。", "kana": "おじゃましました", "romaji": "Ojama shimashita.", "vi": "Làm phiền rồi, tớ về nhé." },
+      "beats": [
+        { "id": "cau", "po": "point", "say": "Lúc về thì đổi thành vầy.",
+          "ja": { "text": "おじゃましました。", "kanji": "お邪魔しました", "speakers": [13] } },
+        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Làm phiền rồi, tớ về nhé.*" },
+        { "id": "lo", "po": "sleepy", "say": "Tớ phiền thật: *tủ bánh nhà bạn ấy trống trơn*." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ Ra khỏi nhà phải nói câu gì?" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Không phiền ai cả." } ]
+    }
+  ],
+  "post": {
+    "coverText": "おじゃまします = XIN PHÉP VÀO",
+    "caption": "Sang nhà bạn Nhật, ai cũng nói おじゃまします — dịch từng chữ là “tớ sắp làm phiền đây”. Thật ra là “xin phép, tớ vào nhé”. Lúc về thì お邪魔しました. Pô thì phiền thật: tủ bánh trống trơn. Bạn chào gì khi sang nhà bạn?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tiengnhatgiaotiep", "langoo"],
+    "pinnedComment": "Cho đủ ý: お邪魔します (おじゃまします) nói khi bước vào nhà hay phòng của người khác, nghĩa đen là “tôi xin làm phiền”. Khi ra về thì nói お邪魔しました. Chủ nhà thường đáp どうぞ (mời vào). Tớ để câu này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

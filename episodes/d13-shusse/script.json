@@ -1,0 +1,165 @@
+{
+  "id": "d13-shusse",
+  "day": 13,
+  "title": "出世 — bạn Nhật chúc tớ “xuất thế”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "出世",
+    "kana": "しゅっせ",
+    "romaji": "shusse",
+    "meaning": "thăng tiến"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "TỚ ĐƯỢC LÊN CHỨC",
+        "lines": [
+          {
+            "t": "Bạn Nhật chúc tớ"
+          },
+          {
+            "t": "đã"
+          },
+          {
+            "t": "“XUẤT THẾ”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ *chưa muốn đi tu* đâu!"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "出",
+            "gloss": "XUẤT"
+          },
+          {
+            "c": "世",
+            "gloss": "THẾ"
+          }
+        ],
+        "kana": "しゅっせ",
+        "romaji": "shusse",
+        "meaning": "THĂNG TIẾN"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Bạn ấy vỗ vai tớ, nói từ này.",
+          "ja": {
+            "text": "しゅっせ",
+            "kanji": "出世",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "show": [
+            "gloss"
+          ],
+          "say": "Âm Hán Việt là *xuất thế*. Bỏ đời đi tu à?"
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "LÊN CHỨC",
+            "tone": "green"
+          },
+          "say": "Cả nhóm vỗ tay. *Thăng tiến* chứ đi tu gì!"
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY NÓI NGUYÊN CÂU",
+        "jp": "出世したね！",
+        "kana": "しゅっせしたね",
+        "romaji": "Shusse shita ne!",
+        "vi": "Cậu lên chức rồi nhỉ!"
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Câu chúc của bạn ấy là vầy.",
+          "ja": {
+            "text": "しゅっせしたね！",
+            "kanji": "出世したね",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Cậu lên chức rồi nhỉ!* Tổ trưởng tổ ăn vặt."
+        },
+        {
+          "id": "luong",
+          "po": "proud",
+          "say": "Lương thì *trả bằng bánh*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Câu hỏi “ý vị” làm tớ đói"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Tổ trưởng phải ôn."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "XUẤT THẾ = THĂNG TIẾN",
+    "caption": "Pô vừa lên tổ trưởng tổ ăn vặt, bạn Nhật chúc 出世したね！ Hán Việt là “xuất thế”, Pô tưởng bị khuyên đi tu… hóa ra là “cậu lên chức rồi nhỉ”. Chức to nhất bạn từng giữ là chức gì?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 出世 (しゅっせ) là thành đạt, thăng tiến trong sự nghiệp: 出世する = được lên chức, nên người. Tiếng Việt “xuất thế” viết bằng đúng hai chữ 出世 này nhưng lại nghĩa là rời bỏ cuộc đời trần tục, đi tu. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

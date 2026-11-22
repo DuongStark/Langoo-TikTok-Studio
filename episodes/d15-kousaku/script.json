@@ -1,0 +1,54 @@
+{
+  "id": "d15-kousaku",
+  "day": 15,
+  "title": "工作 — bạn Nhật rủ tớ đi “công tác”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": { "jp": "工作", "kana": "こうさく", "romaji": "kōsaku", "meaning": "làm đồ thủ công" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "CUỐI TUẦN CỦA TỚ",
+        "lines": [ { "t": "Bạn Nhật rủ tớ" }, { "t": "đi" }, { "t": "“CÔNG TÁC”", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "shock", "say": "Mèo cũng phải *đi làm xa* à?" } ]
+    },
+    {
+      "stage": "word", "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [ { "c": "工", "gloss": "CÔNG" }, { "c": "作", "gloss": "TÁC" } ],
+        "kana": "こうさく", "romaji": "kōsaku", "meaning": "LÀM ĐỒ THỦ CÔNG"
+      },
+      "beats": [
+        { "id": "ban", "po": "stare", "show": ["kana"], "say": "Bạn ấy gọi điện, rủ tớ bằng từ này.",
+          "ja": { "text": "こうさく", "kanji": "工作", "speakers": [2, 13] } },
+        { "id": "hanviet", "po": "think", "show": ["gloss"], "say": "Âm Hán Việt là *công tác*. Tớ xếp vali luôn." },
+        { "id": "nghia", "po": "eureka", "zoom": true, "show": ["meaning"], "stamp": { "text": "KÉO VỚI HỒ", "tone": "green" },
+          "say": "Đến nơi, bạn ấy đưa tớ kéo. Là *làm đồ thủ công*!" }
+      ]
+    },
+    {
+      "stage": "example", "tint": "peach",
+      "props": { "label": "LỜI RỦ CỦA BẠN ẤY", "jp": "一緒に工作しよう！", "kana": "いっしょにこうさくしよう", "romaji": "Issho ni kōsaku shiyō!", "vi": "Cùng làm đồ thủ công nhé!" },
+      "beats": [
+        { "id": "cau", "po": "point", "say": "Câu rủ đầy đủ là vầy.",
+          "ja": { "text": "いっしょに、こうさくしよう！", "kanji": "一緒に工作しよう", "speakers": [2] } },
+        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Cùng làm đồ thủ công nhé!* Tớ làm cái bát." },
+        { "id": "lo", "po": "sleepy", "say": "Bát giấy thì *không đựng mì được*." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ Tớ bị gọi đi “thí nghiệm”" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Vali cất lại." } ]
+    }
+  ],
+  "post": {
+    "coverText": "CÔNG TÁC = LÀM THỦ CÔNG",
+    "caption": "Bạn Nhật rủ Pô 工作, Hán Việt là “công tác” — Pô xếp vali định đi làm xa. Đến nơi thì được đưa cái kéo: “cùng làm đồ thủ công nhé!”. Hồi bé bạn từng làm món thủ công gì đẹp nhất?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
+    "pinnedComment": "Cho đủ ý: 工作 (こうさく) hằng ngày là làm đồ thủ công, như giờ thủ công ở trường tiểu học: 夏休みの工作 = bài thủ công nghỉ hè. Nó còn có nghĩa là xây dựng, chế tạo, và trong chính trị là vận động ngầm (裏工作). Tiếng Việt “công tác” viết bằng đúng hai chữ 工作 này nhưng là công việc, đi làm xa. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

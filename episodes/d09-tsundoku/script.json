@@ -1,0 +1,58 @@
+{
+  "id": "d09-tsundoku",
+  "day": 9,
+  "title": "積ん読 — mua sách về để đó cũng có tên riêng",
+  "format": "goi-gon-mot-tu",
+  "bgm": "study_and_relax",
+  "word": { "jp": "積ん読", "kana": "つんどく", "romaji": "tsundoku", "meaning": "mua sách về để đó" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "KỆ SÁCH CỦA TỚ",
+        "lines": [ { "t": "Mua sách về," }, { "t": "không đọc," }, { "t": "CÓ TÊN HẲN HOI", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "shock", "say": "Tớ vừa bị *gọi đúng tên bệnh*." } ]
+    },
+    {
+      "stage": "word", "tint": "peach",
+      "props": {
+        "label": "TỪ NÀY NÈ",
+        "chars": [ { "c": "積", "gloss": "CHẤT" }, { "c": "ん", "gloss": "·" }, { "c": "読", "gloss": "ĐỌC" } ],
+        "kana": "つんどく", "romaji": "tsundoku", "meaning": "MUA SÁCH VỀ ĐỂ ĐÓ"
+      },
+      "beats": [
+        { "id": "gap", "po": "stare", "show": ["kana"], "say": "Bạn Nhật nhìn kệ sách, nói đúng một từ.",
+          "ja": { "text": "つんどく", "kanji": "積ん読", "speakers": [2, 13] } },
+        { "id": "nghiaden", "po": "point", "show": ["gloss"], "say": "Nghĩa đen là *chất đống… đọc*." },
+        { "id": "nghia", "po": "proud", "zoom": true, "show": ["meaning"], "stamp": { "text": "ĐÚNG BỆNH", "tone": "red" },
+          "say": "Là *mua sách về để đó*. Đúng tớ luôn." }
+      ]
+    },
+    {
+      "stage": "photo", "tint": "cream",
+      "props": { "label": "KỆ SÁCH CỦA TỚ", "src": "episodes/d09-tsundoku/books.jpg", "caption": "chưa mở cuốn nào" },
+      "beats": [ { "id": "anh", "po": "think", "say": "Sách tiếng Nhật tớ mua, *chồng cao hơn tớ*." } ]
+    },
+    {
+      "stage": "example", "tint": "sage",
+      "props": { "label": "CÂU THÚ TỘI", "jp": "また積ん読が増えた。", "kana": "またつんどくがふえた", "romaji": "Mata tsundoku ga fueta.", "vi": "Đống sách chưa đọc lại cao thêm." },
+      "beats": [
+        { "id": "cau", "po": "point", "say": "Mỗi lần mua thêm, tớ lại thú câu này.",
+          "ja": { "text": "また、つんどくが、ふえた。", "kanji": "また積ん読が増えた", "speakers": [13] } },
+        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Đống sách chưa đọc lại cao thêm.* Kê bát mì vừa khéo." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ Tớ ngủ gục giữa chừng" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Thẻ thì tớ có ôn." } ]
+    }
+  ],
+  "post": {
+    "coverText": "MUA SÁCH ĐỂ ĐÓ = 積ん読",
+    "caption": "Sách tiếng Nhật Pô mua chồng cao hơn Pô, chưa mở cuốn nào. Tiếng Nhật gọi đúng bệnh này là 積ん読 (tsundoku). Kệ sách của bạn có bao nhiêu cuốn “để đó”? Tag đứa bạn cùng bệnh.",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tuvungtiengnhat", "langoo"],
+    "pinnedComment": "Cho đủ ý: 積ん読 (つんどく) là từ thân mật, chơi chữ giữa 積んでおく (chất để đó) và 読 (đọc): mua sách về rồi để chồng đó chưa đọc. Tiếng Anh mượn luôn thành “tsundoku”. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "d21-gakusei",
+  "day": 21,
+  "title": "学生 — “học sinh” này học đại học",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": { "jp": "学生", "kana": "がくせい", "romaji": "gakusei", "meaning": "sinh viên" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "BẠN NHẬT TỰ GIỚI THIỆU",
+        "lines": [ { "t": "“Tớ là học sinh”" }, { "t": "mà bạn ấy" }, { "t": "CÓ RÂU", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "shock", "say": "Học sinh gì mà *râu ria thế*?" } ]
+    },
+    {
+      "stage": "word", "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [ { "c": "学", "gloss": "HỌC" }, { "c": "生", "gloss": "SINH" } ],
+        "kana": "がくせい", "romaji": "gakusei", "meaning": "SINH VIÊN"
+      },
+      "beats": [
+        { "id": "ban", "po": "stare", "show": ["kana"], "say": "Bạn ấy tự giới thiệu bằng từ này.",
+          "ja": { "text": "がくせい", "kanji": "学生", "speakers": [2, 13] } },
+        { "id": "hanviet", "po": "think", "show": ["gloss"], "say": "Âm Hán Việt là *học sinh*. Tớ tưởng bạn ấy học cấp hai." },
+        { "id": "nghia", "po": "eureka", "zoom": true, "show": ["meaning"], "stamp": { "text": "THẺ ĐẠI HỌC", "tone": "green" },
+          "say": "Bạn ấy giơ thẻ trường đại học. Thường là *sinh viên*!" }
+      ]
+    },
+    {
+      "stage": "example", "tint": "peach",
+      "props": { "label": "CÂU BẠN ẤY NÓI", "jp": "私は学生です。", "kana": "わたしはがくせいです", "romaji": "Watashi wa gakusei desu.", "vi": "Tớ là sinh viên." },
+      "beats": [
+        { "id": "cau", "po": "point", "say": "Câu bạn ấy nói là vầy.",
+          "ja": { "text": "わたしは、がくせいです。", "kanji": "私は学生です", "speakers": [13] } },
+        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Tớ là sinh viên.* Học sinh cấp hai thì gọi từ khác." },
+        { "id": "lo", "po": "sleepy", "say": "Còn tớ là *sinh viên khoa ngủ*." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ Chuyện “đại sự” của bạn Nhật" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Khoa ngủ cũng phải ôn." } ]
+    }
+  ],
+  "post": {
+    "coverText": "HỌC SINH = SINH VIÊN?",
+    "caption": "Bạn Nhật có râu tự giới thiệu 私は学生です — 学生 đọc Hán Việt là “học sinh”, Pô tưởng bạn ấy học cấp hai. Hóa ra 学生 thường là sinh viên đại học. Bạn đang là học sinh, sinh viên hay đã đi làm?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
+    "pinnedComment": "Cho đủ ý: 学生 (がくせい) trong tiếng Nhật chủ yếu chỉ sinh viên đại học, cao đẳng. Học sinh cấp hai, cấp ba thường gọi là 生徒 (せいと), học sinh tiểu học là 児童 (じどう). Tiếng Việt “học sinh” viết bằng đúng hai chữ 学生 này. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "id": "d14-ieie",
+  "day": 14,
+  "title": "いえいえ — cảm ơn mà bị đáp “không, không”",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "local_forecast",
+  "word": {
+    "jp": "いえいえ",
+    "kana": "いえいえ",
+    "romaji": "ie ie",
+    "meaning": "không có gì đâu"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "BẠN NHẬT KHAO TỚ MÌ",
+        "lines": [
+          {
+            "t": "Tớ cảm ơn,"
+          },
+          {
+            "t": "bạn ấy đáp"
+          },
+          {
+            "t": "“KHÔNG, KHÔNG”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Thế là *tớ phải trả tiền* à?"
+        }
+      ]
+    },
+    {
+      "stage": "versus",
+      "tint": "cream",
+      "props": {
+        "top": {
+          "tone": "bad",
+          "label": "TỚ TƯỞNG",
+          "jp": "いいえ",
+          "romaji": "iie",
+          "vi": "= không"
+        },
+        "bottom": {
+          "tone": "good",
+          "label": "KHI ĐƯỢC CẢM ƠN",
+          "rows": [
+            {
+              "jp": "いえいえ",
+              "vi": "= không có gì đâu"
+            }
+          ]
+        }
+      },
+      "beats": [
+        {
+          "id": "sach",
+          "po": "think",
+          "say": "Sách dạy từ này là *không*.",
+          "ja": {
+            "text": "いいえ。",
+            "kanji": "いいえ",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "dap",
+          "po": "point",
+          "show": [
+            "bottom"
+          ],
+          "say": "Mà lúc tớ cảm ơn, bạn ấy xua tay nói vầy.",
+          "ja": {
+            "text": "いえいえ。",
+            "kanji": "いえいえ",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "strike"
+          ],
+          "stamp": {
+            "text": "KHỎI TRẢ",
+            "tone": "green"
+          },
+          "say": "Bạn ấy trả tiền luôn. Là *không có gì đâu*!"
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "sage",
+      "props": {
+        "label": "GIỜ TỚ CŨNG ĐÁP",
+        "jp": "いえいえ、こちらこそ。",
+        "kana": "いえいえ、こちらこそ",
+        "romaji": "Ie ie, kochira koso.",
+        "vi": "Không có gì, tớ mới phải cảm ơn."
+      },
+      "beats": [
+        {
+          "id": "chao",
+          "po": "eureka",
+          "say": "Bạn ấy cảm ơn tớ đi ăn cùng, tớ đáp thế này.",
+          "ja": {
+            "text": "いえいえ、こちらこそ。",
+            "kanji": "いえいえ、こちらこそ",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Không có gì, tớ mới phải cảm ơn.* Thật lòng luôn."
+        },
+        {
+          "id": "lo",
+          "po": "sleepy",
+          "say": "Lần sau *đến lượt tớ khao*… chắc thế."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Ăn xong phải nói câu này"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Không có gì đâu."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "いえいえ = KHÔNG CÓ GÌ ĐÂU",
+    "caption": "Bạn Nhật khao Pô bát mì, Pô cảm ơn thì bị đáp いえいえ — “không, không”?! Pô suýt rút ví. Hóa ra là “không có gì đâu”. Lần gần nhất bạn được khao là món gì?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tiengnhatgiaotiep",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: いえいえ là cách đáp nhẹ nhàng khi được cảm ơn hay được khen, kiểu “không có gì đâu, có gì đâu mà”. Khác với いいえ (không) khi trả lời câu hỏi có/không. Đáp lại lời cảm ơn mà mình cũng muốn cảm ơn thì nói いえいえ、こちらこそ. Tớ để câu này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

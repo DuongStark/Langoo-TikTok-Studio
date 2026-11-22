@@ -1,0 +1,59 @@
+{
+  "id": "d13-kuidaore",
+  "day": 13,
+  "title": "食い倒れ — ăn đến cháy túi cũng có từ",
+  "format": "goi-gon-mot-tu",
+  "bgm": "study_and_relax",
+  "word": { "jp": "食い倒れ", "kana": "くいだおれ", "romaji": "kuidaore", "meaning": "ăn đến cháy túi" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "VÍ CỦA TỚ",
+        "lines": [ { "t": "Tiền tháng này" }, { "t": "đi đâu hết?" }, { "t": "VÀO BỤNG TỚ", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "shock", "say": "Tớ *ăn sạt nghiệp* thật rồi." } ]
+    },
+    {
+      "stage": "word", "tint": "peach",
+      "props": {
+        "label": "TỪ NÀY NÈ",
+        "chars": [ { "c": "食", "gloss": "ĂN" }, { "c": "い", "gloss": "·" }, { "c": "倒", "gloss": "ĐỔ" }, { "c": "れ", "gloss": "·" } ],
+        "kana": "くいだおれ", "romaji": "kuidaore", "meaning": "ĂN ĐẾN CHÁY TÚI"
+      },
+      "beats": [
+        { "id": "gap", "po": "stare", "show": ["kana"], "say": "Bạn Nhật xem hóa đơn, nói đúng một từ.",
+          "ja": { "text": "くいだおれ", "kanji": "食い倒れ", "speakers": [2, 13] } },
+        { "id": "nghiaden", "po": "point", "show": ["gloss"], "say": "Nghĩa đen là *ăn… đến đổ gục*." },
+        { "id": "nghia", "po": "proud", "zoom": true, "show": ["meaning"], "stamp": { "text": "CHÁY TÚI", "tone": "red" },
+          "say": "Là *ăn đến cháy túi*. Tớ đây chứ ai." }
+      ]
+    },
+    {
+      "stage": "photo", "tint": "cream",
+      "props": { "label": "Ô-SA-KA", "src": "episodes/d13-kuidaore/food.jpg", "caption": "phố ăn của tớ trong mơ" },
+      "beats": [ { "id": "anh", "po": "think", "say": "Ở Osaka, từ này còn là *niềm tự hào*.", "tts": "Ở Ô sa ka, từ này còn là niềm tự hào." } ]
+    },
+    {
+      "stage": "example", "tint": "sage",
+      "props": { "label": "TỚ VẪN CHƯA CHỪA", "jp": "大阪で食い倒れしたい！", "kana": "おおさかでくいだおれしたい", "romaji": "Ōsaka de kuidaore shitai!", "vi": "Muốn đi Ô-sa-ka ăn đến cháy túi!" },
+      "beats": [
+        { "id": "cau", "po": "point", "say": "Vậy mà tớ vẫn mơ câu này.",
+          "ja": { "text": "おおさかで、くいだおれしたい！", "kanji": "大阪で食い倒れしたい", "speakers": [13] } },
+        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Muốn đi Ô-sa-ka ăn đến cháy túi!* Tiền đâu chưa biết.",
+          "tts": "Muốn đi Ô sa ka ăn đến cháy túi! Tiền đâu chưa biết." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ Ăn no tám phần là dừng?!" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Từ này khỏi tốn tiền." } ]
+    }
+  ],
+  "post": {
+    "coverText": "ĂN ĐẾN CHÁY TÚI = 食い倒れ",
+    "caption": "Tiền tháng này của Pô đi đâu hết? Vào bụng hết. Tiếng Nhật có hẳn một từ cho chuyện này: 食い倒れ (kuidaore). Món nào làm bạn cháy túi nhiều nhất?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tuvungtiengnhat", "langoo"],
+    "pinnedComment": "Cho đủ ý: 食い倒れ (くいだおれ) là tiêu sạch tiền vì ăn uống xa xỉ. Có câu 京の着倒れ、大阪の食い倒れ: dân Kyoto tốn tiền vì mặc, dân Osaka tốn tiền vì ăn, nên Osaka hay được gọi là 食い倒れの街. Giờ từ này cũng dùng vui với nghĩa đi ăn thả ga, như 食い倒れ旅行. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

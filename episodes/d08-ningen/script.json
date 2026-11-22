@@ -1,0 +1,165 @@
+{
+  "id": "d08-ningen",
+  "day": 8,
+  "title": "人間 — tớ là mèo mà bị gọi là “nhân gian”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "人間",
+    "kana": "にんげん",
+    "romaji": "ningen",
+    "meaning": "con người"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "TỚ CẦM ĐŨA ĂN MÌ",
+        "lines": [
+          {
+            "t": "Bạn Nhật gọi tớ"
+          },
+          {
+            "t": "là"
+          },
+          {
+            "t": "“NHÂN GIAN”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ là mèo mà bị gọi là *nhân gian*?"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "人",
+            "gloss": "NHÂN"
+          },
+          {
+            "c": "間",
+            "gloss": "GIAN"
+          }
+        ],
+        "kana": "にんげん",
+        "romaji": "ningen",
+        "meaning": "CON NGƯỜI"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Thấy tớ cầm đũa ăn mì, bạn ấy nói chữ này.",
+          "ja": {
+            "text": "にんげん",
+            "kanji": "人間",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "show": [
+            "gloss"
+          ],
+          "say": "Âm Hán Việt là *nhân gian*. Cả cõi đời luôn á?"
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "LÊN ĐỜI",
+            "tone": "green"
+          },
+          "say": "Trong tiếng Nhật, nó là *con người*. Tớ được lên đời!"
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY NÓI NGUYÊN CÂU",
+        "jp": "まるで人間みたい。",
+        "kana": "まるでにんげんみたい",
+        "romaji": "Marude ningen mitai.",
+        "vi": "Y như con người vậy."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Nguyên câu của bạn ấy là thế này.",
+          "ja": {
+            "text": "まるで、にんげんみたい。",
+            "kanji": "まるで人間みたい",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Y như con người vậy.* Tớ sướng rơn."
+        },
+        {
+          "id": "liem",
+          "po": "sleepy",
+          "say": "Rồi tớ ăn xong, *liếm sạch cái bát*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Tớ bị hỏi có “tình báo” không"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Ôn như người."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NHÂN GIAN = CON NGƯỜI",
+    "caption": "Pô cầm đũa ăn mì, bạn Nhật bảo まるで人間みたい. Chữ 人間 đọc Hán Việt là “nhân gian”, Pô tưởng mình được gọi là cả cõi đời… hóa ra chỉ là “con người”. Bạn từng hiểu nhầm chữ Hán nào to tát vậy chưa?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 人間 (にんげん) là con người, loài người; cũng dùng để nói tính cách, con người của ai đó. Tiếng Việt “nhân gian” (cõi người, cõi đời) dùng đúng hai chữ này — trong tiếng Nhật nghĩa “cõi đời” chỉ còn ở cách đọc じんかん, rất hiếm gặp. まるで〜みたい = y như là… Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

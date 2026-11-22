@@ -1,0 +1,54 @@
+{
+  "id": "d16-shiken",
+  "day": 16,
+  "title": "試験 — mai tớ phải đi “thí nghiệm”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": { "jp": "試験", "kana": "しけん", "romaji": "shiken", "meaning": "kỳ thi" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "BẠN NHẬT NHẮC TỚ",
+        "lines": [ { "t": "Mai tớ phải" }, { "t": "đi" }, { "t": "“THÍ NGHIỆM”", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "shock", "say": "Tớ thành *mèo thí nghiệm* à?" } ]
+    },
+    {
+      "stage": "word", "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [ { "c": "試", "gloss": "THÍ" }, { "c": "験", "gloss": "NGHIỆM" } ],
+        "kana": "しけん", "romaji": "shiken", "meaning": "KỲ THI"
+      },
+      "beats": [
+        { "id": "ban", "po": "stare", "show": ["kana"], "say": "Bạn ấy nhắn tớ đúng từ này.",
+          "ja": { "text": "しけん", "kanji": "試験", "speakers": [2, 13] } },
+        { "id": "hanviet", "po": "think", "show": ["gloss"], "say": "Âm Hán Việt là *thí nghiệm*. Tớ trốn xuống gầm giường." },
+        { "id": "nghia", "po": "shock", "zoom": true, "show": ["meaning"], "stamp": { "text": "CÒN TỆ HƠN", "tone": "red" },
+          "say": "Bạn ấy ném sách vào gầm. Là *kỳ thi*!" }
+      ]
+    },
+    {
+      "stage": "example", "tint": "peach",
+      "props": { "label": "TIN NHẮN CỦA BẠN ẤY", "jp": "明日、試験だよ！", "kana": "あした、しけんだよ", "romaji": "Ashita, shiken da yo!", "vi": "Mai thi rồi đấy!" },
+      "beats": [
+        { "id": "cau", "po": "point", "say": "Tin nhắn đầy đủ là vầy.",
+          "ja": { "text": "あした、しけんだよ！", "kanji": "明日、試験だよ", "speakers": [13] } },
+        { "id": "nghiacau", "po": "shock", "show": ["vi"], "say": "*Mai thi rồi đấy!* Tớ chưa mở sách." },
+        { "id": "lo", "po": "sleepy", "say": "Thí nghiệm nghe *còn nhẹ nhàng hơn*." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ Áo tớ mặc có “địa vị”" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Ôn thi bằng thẻ." } ]
+    }
+  ],
+  "post": {
+    "coverText": "THÍ NGHIỆM = KỲ THI",
+    "caption": "Bạn Nhật nhắn Pô 明日、試験だよ！ Hán Việt là “thí nghiệm”, Pô tưởng mình sắp thành mèo thí nghiệm nên trốn xuống gầm giường… hóa ra là “mai thi rồi đấy”. Còn tệ hơn. Bạn sợ thi hay sợ thí nghiệm hơn?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
+    "pinnedComment": "Cho đủ ý: 試験 (しけん) hằng ngày là kỳ thi, bài kiểm tra: 試験を受ける = đi thi. Nó cũng có nghĩa là thử nghiệm (試験的に = làm thử), nhưng thí nghiệm trong phòng lab thường gọi là 実験 (じっけん). Tiếng Việt “thí nghiệm” viết bằng đúng hai chữ 試験 này. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

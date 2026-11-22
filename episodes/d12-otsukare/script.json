@@ -1,0 +1,170 @@
+{
+  "id": "d12-otsukare",
+  "day": 12,
+  "title": "お疲れ様です — ngủ cả buổi vẫn được bảo “vất vả rồi”",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "local_forecast",
+  "word": {
+    "jp": "お疲れ様です",
+    "kana": "おつかれさまです",
+    "romaji": "otsukaresama desu",
+    "meaning": "chào, cảm ơn nhé"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "Ở CÂU LẠC BỘ",
+        "lines": [
+          {
+            "t": "Tớ ngủ cả buổi"
+          },
+          {
+            "t": "ai cũng bảo"
+          },
+          {
+            "t": "“VẤT VẢ RỒI”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ có làm gì *đâu cơ chứ*?"
+        }
+      ]
+    },
+    {
+      "stage": "versus",
+      "tint": "cream",
+      "props": {
+        "top": {
+          "tone": "bad",
+          "label": "SÁCH DẠY",
+          "jp": "お疲れ様",
+          "romaji": "otsukaresama",
+          "vi": "= cậu vất vả rồi"
+        },
+        "bottom": {
+          "tone": "good",
+          "label": "LÚC CHÀO VỀ",
+          "rows": [
+            {
+              "jp": "お疲れ様です！",
+              "vi": "= chào, cảm ơn nhé"
+            }
+          ]
+        }
+      },
+      "beats": [
+        {
+          "id": "sach",
+          "po": "think",
+          "say": "Sách dịch câu này là *cậu vất vả rồi*.",
+          "ja": {
+            "text": "おつかれさま。",
+            "kanji": "お疲れ様",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "ve",
+          "po": "point",
+          "show": [
+            "bottom"
+          ],
+          "say": "Tớ ngủ cả buổi, lúc về ai cũng nói vầy.",
+          "ja": {
+            "text": "おつかれさまです！",
+            "kanji": "お疲れ様です",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "strike"
+          ],
+          "stamp": {
+            "text": "LÀ LỜI CHÀO",
+            "tone": "red"
+          },
+          "say": "Người ngủ cũng được chào. Là *chào, cảm ơn nhé*!"
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "sage",
+      "props": {
+        "label": "GIỜ TỚ CŨNG CHÀO",
+        "jp": "お疲れ様でした！",
+        "kana": "おつかれさまでした",
+        "romaji": "Otsukaresama deshita!",
+        "vi": "Hôm nay cảm ơn mọi người nhé!"
+      },
+      "beats": [
+        {
+          "id": "chao",
+          "po": "eureka",
+          "say": "Hôm nay tớ dậy cuối cùng, chào cả nhóm vầy.",
+          "ja": {
+            "text": "おつかれさまでした！",
+            "kanji": "お疲れ様でした",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Hôm nay cảm ơn mọi người nhé!* Nghe như tớ làm nhiều lắm."
+        },
+        {
+          "id": "lo",
+          "po": "sleepy",
+          "say": "Không ai biết *tớ vừa mới dậy*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Cảm ơn mà bị đáp “không, không”"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Giờ thì vất vả thật."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "お疲れ様 = LỜI CHÀO",
+    "caption": "Pô ngủ cả buổi ở câu lạc bộ, lúc về ai cũng nói お疲れ様です — “cậu vất vả rồi”?! Hóa ra đó là lời chào kiêm cảm ơn ở chỗ làm, trường học. Ở chỗ bạn, mọi người chào nhau lúc về thế nào?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tiengnhatgiaotiep",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: お疲れ様です dùng rất rộng ở chỗ làm, trường, câu lạc bộ: chào khi gặp nhau trong giờ làm, chào khi về, cảm ơn khi ai đó xong việc. Xong buổi thì hay nói お疲れ様でした; với bạn thân nói gọn お疲れ！. Với cấp trên, nhiều người tránh ご苦労様 vì nghe như người trên nói với người dưới. Tớ để câu này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

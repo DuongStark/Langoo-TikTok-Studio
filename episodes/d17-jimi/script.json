@@ -1,0 +1,54 @@
+{
+  "id": "d17-jimi",
+  "day": 17,
+  "title": "地味 — áo tớ mặc có “địa vị”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": { "jp": "地味", "kana": "じみ", "romaji": "jimi", "meaning": "giản dị" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "TỚ MẶC ÁO MỚI",
+        "lines": [ { "t": "Bạn Nhật khen áo tớ" }, { "t": "có" }, { "t": "“ĐỊA VỊ”", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "proud", "say": "Tớ sắp *thành người quan trọng* rồi." } ]
+    },
+    {
+      "stage": "word", "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [ { "c": "地", "gloss": "ĐỊA" }, { "c": "味", "gloss": "VỊ" } ],
+        "kana": "じみ", "romaji": "jimi", "meaning": "GIẢN DỊ"
+      },
+      "beats": [
+        { "id": "ban", "po": "stare", "show": ["kana"], "say": "Bạn ấy nhìn áo tớ, nói từ này.",
+          "ja": { "text": "じみ", "kanji": "地味", "speakers": [2, 13] } },
+        { "id": "hanviet", "po": "cheer", "show": ["gloss"], "say": "Âm Hán Việt đọc là *địa vị*. Tớ ưỡn ngực." },
+        { "id": "nghia", "po": "shock", "zoom": true, "show": ["meaning"], "stamp": { "text": "BỊ CHÊ NHẠT", "tone": "red" },
+          "say": "Bạn ấy quàng cho tớ cái khăn đỏ. Áo tớ *giản dị* quá." }
+      ]
+    },
+    {
+      "stage": "example", "tint": "peach",
+      "props": { "label": "BẠN ẤY NÓI NGUYÊN CÂU", "jp": "その服、地味だね。", "kana": "そのふく、じみだね", "romaji": "Sono fuku, jimi da ne.", "vi": "Áo đó nhìn giản dị nhỉ." },
+      "beats": [
+        { "id": "cau", "po": "point", "say": "Câu bạn ấy nói là thế này.",
+          "ja": { "text": "そのふく、じみだね。", "kanji": "その服、地味だね", "speakers": [2] } },
+        { "id": "nghiacau", "po": "think", "show": ["vi"], "say": "*Áo đó nhìn giản dị nhỉ.* Tức là hơi nhạt." },
+        { "id": "lo", "po": "sleepy", "say": "Áo xám, lông xám, *tớ tàng hình luôn*." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ “Gia tộc” của bạn Nhật có ba người" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Thẻ thì màu mè." } ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐỊA VỊ? KHÔNG, GIẢN DỊ",
+    "caption": "Pô mặc áo mới, bạn Nhật nói その服、地味だね. 地味 đọc Hán Việt là “địa vị”, Pô ưỡn ngực… rồi được quàng cho cái khăn đỏ. Hóa ra là “áo đó nhìn giản dị nhỉ”. Tủ đồ của bạn toàn màu gì?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
+    "pinnedComment": "Cho đủ ý: 地味 (じみ) là giản dị, không nổi bật, hơi nhạt, dùng cho màu sắc, quần áo, tính cách, công việc. Ngược nghĩa là 派手 (はで, lòe loẹt). Nói 地味だね có thể nghe hơi chê, tùy giọng. Hai chữ 地味 đọc Hán Việt là “địa vị”, nhưng từ “địa vị” trong tiếng Việt viết bằng chữ khác (地位), chỉ trùng âm. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

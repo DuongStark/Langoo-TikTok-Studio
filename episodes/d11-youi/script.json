@@ -1,0 +1,165 @@
+{
+  "id": "d11-youi",
+  "day": 11,
+  "title": "用意 — bạn Nhật hỏi tớ có “dụng ý” chưa",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "用意",
+    "kana": "ようい",
+    "romaji": "yōi",
+    "meaning": "chuẩn bị"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "SẮP ĐI DÃ NGOẠI",
+        "lines": [
+          {
+            "t": "Bạn Nhật hỏi tớ"
+          },
+          {
+            "t": "có"
+          },
+          {
+            "t": "“DỤNG Ý” chưa",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ đi chơi thôi, *ý đồ gì* đâu!"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "用",
+            "gloss": "DỤNG"
+          },
+          {
+            "c": "意",
+            "gloss": "Ý"
+          }
+        ],
+        "kana": "ようい",
+        "romaji": "yōi",
+        "meaning": "CHUẨN BỊ"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Bạn ấy đứng ở cửa, hỏi tớ từ này.",
+          "ja": {
+            "text": "ようい",
+            "kanji": "用意",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "show": [
+            "gloss"
+          ],
+          "say": "Âm Hán Việt là *dụng ý*. Tớ bị nghi à?"
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "HẾT NGHI",
+            "tone": "green"
+          },
+          "say": "Bạn ấy chỉ cái ba lô: *chuẩn bị* đó. Oan cho tớ!"
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY HỎI NGUYÊN CÂU",
+        "jp": "用意できた？",
+        "kana": "よういできた",
+        "romaji": "Yōi dekita?",
+        "vi": "Chuẩn bị xong chưa?"
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Câu đầy đủ của bạn ấy là vầy.",
+          "ja": {
+            "text": "よういできた？",
+            "kanji": "用意できた",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Chuẩn bị xong chưa?* Đồ ăn thì xong rồi."
+        },
+        {
+          "id": "them",
+          "po": "sleepy",
+          "say": "Còn quần áo thì *chưa xếp gì*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Tớ bị bắt viết “kiểm thảo”?"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Cái này chuẩn bị xong."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "DỤNG Ý = CHUẨN BỊ",
+    "caption": "Sắp đi dã ngoại, bạn Nhật hỏi Pô 用意できた？ — Hán Việt là “dụng ý”, Pô tưởng bị nghi có ý đồ… hóa ra chỉ hỏi chuẩn bị xong chưa. Đi chơi bạn chuẩn bị gì đầu tiên: đồ ăn hay quần áo?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 用意 (ようい) là chuẩn bị, sắp sẵn: 食事を用意する = chuẩn bị bữa ăn. Chạy thi ở Nhật thì hô 用意、ドン！ (chuẩn bị… chạy!). Tiếng Việt “dụng ý” viết bằng đúng hai chữ 用意 này nhưng nghĩa là ý định, ý đồ. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

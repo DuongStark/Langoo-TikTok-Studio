@@ -1,0 +1,53 @@
+{
+  "id": "d11-neochi",
+  "day": 11,
+  "title": "寝落ち — đang dở việc thì ngủ mất",
+  "format": "goi-gon-mot-tu",
+  "bgm": "study_and_relax",
+  "word": { "jp": "寝落ち", "kana": "ねおち", "romaji": "neochi", "meaning": "ngủ quên giữa chừng" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "TỐI QUA CỦA TỚ",
+        "lines": [ { "t": "Đang gọi điện thoại" }, { "t": "thì" }, { "t": "TỚ NGỦ MẤT", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "shock", "say": "Bạn ấy *nói một mình* cả tiếng." } ]
+    },
+    {
+      "stage": "word", "tint": "peach",
+      "props": {
+        "label": "TỪ NÀY NÈ",
+        "chars": [ { "c": "寝", "gloss": "NGỦ" }, { "c": "落", "gloss": "RƠI" }, { "c": "ち", "gloss": "·" } ],
+        "kana": "ねおち", "romaji": "neochi", "meaning": "NGỦ QUÊN GIỮA CHỪNG"
+      },
+      "beats": [
+        { "id": "gap", "po": "stare", "show": ["kana"], "say": "Sáng ra, bạn Nhật nhắn đúng một từ.",
+          "ja": { "text": "ねおち", "kanji": "寝落ち", "speakers": [2, 13] } },
+        { "id": "nghiaden", "po": "point", "show": ["gloss"], "say": "Nghĩa đen là *ngủ… rơi xuống*." },
+        { "id": "nghia", "po": "proud", "zoom": true, "show": ["meaning"], "stamp": { "text": "LÀ TỚ", "tone": "red" },
+          "say": "Là *ngủ quên giữa chừng*. Tớ chuyên luôn." }
+      ]
+    },
+    {
+      "stage": "example", "tint": "sage",
+      "props": { "label": "BẠN ẤY NHẮN", "jp": "昨日、寝落ちしたでしょ？", "kana": "きのう、ねおちしたでしょ", "romaji": "Kinō, neochi shita desho?", "vi": "Hôm qua cậu ngủ quên đúng không?" },
+      "beats": [
+        { "id": "cau", "po": "point", "say": "Tin nhắn sáng nay của bạn ấy đây.",
+          "ja": { "text": "きのう、ねおちしたでしょ？", "kanji": "昨日、寝落ちしたでしょ", "speakers": [2] } },
+        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Hôm qua cậu ngủ quên đúng không?* Tớ chối không nổi." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ Ăn đến cháy túi cũng có từ" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Ôn xong mới ngủ." } ]
+    }
+  ],
+  "post": {
+    "coverText": "NGỦ QUÊN GIỮA CHỪNG = 寝落ち",
+    "caption": "Đang gọi điện thì Pô ngủ mất, bạn Nhật nói một mình cả tiếng. Sáng ra nhận đúng một từ: 寝落ち (neochi). Lần gần nhất bạn ngủ quên giữa chừng là lúc đang làm gì?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tuvungtiengnhat", "langoo"],
+    "pinnedComment": "Cho đủ ý: 寝落ち (ねおち) là từ thân mật, chỉ việc ngủ thiếp đi khi đang làm dở việc gì đó: đang gọi điện, chơi game, xem phim, nhắn tin. Hay đi với する: 寝落ちした = lỡ ngủ quên mất. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}
