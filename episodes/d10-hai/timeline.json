@@ -2,7 +2,7 @@
  "id": "d10-hai",
  "day": 10,
  "fps": 30,
- "durationInFrames": 927,
+ "durationInFrames": 915,
  "audioSrc": "episodes/d10-hai/audio.m4a",
  "tag": "NÓI NHƯ NGƯỜI NHẬT",
  "url": "langoo.org",
@@ -621,7 +621,7 @@
     {
      "id": "cta",
      "from": 780,
-     "to": 927,
+     "to": 915,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -650,23 +650,23 @@
         6
        ],
        [
-        13,
+        11,
         10
        ],
        [
-        19,
+        16,
         13
        ],
        [
-        23,
+        21,
         17
        ],
        [
-        30,
+        28,
         21
        ],
        [
-        37,
+        35,
         24
        ],
        [
@@ -678,27 +678,27 @@
         41
        ],
        [
-        87,
+        83,
         45
        ],
        [
-        92,
+        88,
         49
        ],
        [
-        116,
+        104,
         54
        ],
        [
-        122,
+        110,
         60
        ]
       ],
-      "doneAt": 131
+      "doneAt": 119
      }
     }
    ],
-   "to": 927
+   "to": 915
   }
  ],
  "audio": {

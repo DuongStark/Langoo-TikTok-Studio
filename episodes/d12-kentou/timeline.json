@@ -2,7 +2,7 @@
  "id": "d12-kentou",
  "day": 12,
  "fps": 30,
- "durationInFrames": 830,
+ "durationInFrames": 852,
  "audioSrc": "episodes/d12-kentou/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -568,7 +568,7 @@
     {
      "id": "cta",
      "from": 697,
-     "to": 830,
+     "to": 852,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -601,55 +601,55 @@
         10
        ],
        [
-        16,
+        17,
         13
        ],
        [
-        21,
+        22,
         17
        ],
        [
-        26,
+        28,
         21
        ],
        [
-        33,
+        36,
         24
        ],
        [
-        39,
+        44,
         29
        ],
        [
-        45,
+        56,
         41
        ],
        [
-        79,
+        91,
         46
        ],
        [
-        98,
+        97,
         50
        ],
        [
-        105,
+        126,
         54
        ],
        [
-        111,
+        133,
         60
        ]
       ],
-      "doneAt": 118
+      "doneAt": 140
      }
     }
    ],
-   "to": 830
+   "to": 852
   }
  ],
  "audio": {
-  "lufs": -14.1,
+  "lufs": -14.0,
   "truePeakDb": -2.5,
   "bgm": "lobby_time"
  }

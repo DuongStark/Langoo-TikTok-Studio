@@ -2,7 +2,7 @@
  "id": "d26-osakini",
  "day": 26,
  "fps": 30,
- "durationInFrames": 802,
+ "durationInFrames": 801,
  "audioSrc": "episodes/d26-osakini/audio.m4a",
  "tag": "NÓI NHƯ NGƯỜI NHẬT",
  "url": "langoo.org",
@@ -368,7 +368,7 @@
     {
      "id": "cau",
      "from": 385,
-     "to": 479,
+     "to": 478,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -389,7 +389,7 @@
         7
        ],
        [
-        12,
+        11,
         11
        ],
        [
@@ -397,21 +397,21 @@
         15
        ],
        [
-        27,
+        26,
         20
        ]
       ],
       "doneAt": 34
      },
      "ja": {
-      "from": 427,
+      "from": 426,
       "to": 460
      }
     },
     {
      "id": "nghiacau",
-     "from": 479,
-     "to": 568,
+     "from": 478,
+     "to": 567,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -471,8 +471,8 @@
     },
     {
      "id": "lo",
-     "from": 568,
-     "to": 657,
+     "from": 567,
+     "to": 656,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -529,7 +529,7 @@
      }
     }
    ],
-   "to": 657
+   "to": 656
   },
   {
    "stage": "langoo",
@@ -538,12 +538,12 @@
     "teaser": "TẬP SAU ▸ Chẳng ai giúp vẫn cảm ơn"
    },
    "start": [],
-   "from": 657,
+   "from": 656,
    "beats": [
     {
      "id": "cta",
-     "from": 657,
-     "to": 802,
+     "from": 656,
+     "to": 801,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -620,7 +620,7 @@
      }
     }
    ],
-   "to": 802
+   "to": 801
   }
  ],
  "audio": {

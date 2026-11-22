@@ -2,7 +2,7 @@
  "id": "d11-youi",
  "day": 11,
  "fps": 30,
- "durationInFrames": 883,
+ "durationInFrames": 884,
  "audioSrc": "episodes/d11-youi/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -226,7 +226,7 @@
     {
      "id": "hanviet",
      "from": 230,
-     "to": 311,
+     "to": 312,
      "po": "think",
      "zoom": false,
      "show": [
@@ -269,33 +269,33 @@
         19
        ],
        [
-        30,
+        28,
         22
        ],
        [
-        35,
+        37,
         25
        ],
        [
-        46,
+        49,
         28
        ],
        [
-        53,
+        55,
         33
        ],
        [
-        58,
+        59,
         36
        ]
       ],
-      "doneAt": 65
+      "doneAt": 67
      }
     },
     {
      "id": "nghia",
-     "from": 311,
-     "to": 431,
+     "from": 312,
+     "to": 432,
      "po": "eureka",
      "zoom": true,
      "show": [
@@ -375,7 +375,7 @@
      }
     }
    ],
-   "to": 431
+   "to": 432
   },
   {
    "stage": "example",
@@ -388,12 +388,12 @@
     "vi": "Chuẩn bị xong chưa?"
    },
    "start": [],
-   "from": 431,
+   "from": 432,
    "beats": [
     {
      "id": "cau",
-     "from": 431,
-     "to": 540,
+     "from": 432,
+     "to": 541,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -441,14 +441,14 @@
       "doneAt": 53
      },
      "ja": {
-      "from": 491,
-      "to": 521
+      "from": 492,
+      "to": 522
      }
     },
     {
      "id": "nghiacau",
-     "from": 540,
-     "to": 635,
+     "from": 541,
+     "to": 636,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -508,8 +508,8 @@
     },
     {
      "id": "them",
-     "from": 635,
-     "to": 745,
+     "from": 636,
+     "to": 746,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -578,7 +578,7 @@
      }
     }
    ],
-   "to": 745
+   "to": 746
   },
   {
    "stage": "langoo",
@@ -587,12 +587,12 @@
     "teaser": "TẬP SAU ▸ Tớ bị bắt viết “kiểm thảo”?"
    },
    "start": [],
-   "from": 745,
+   "from": 746,
    "beats": [
     {
      "id": "cta",
-     "from": 745,
-     "to": 883,
+     "from": 746,
+     "to": 884,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -665,11 +665,11 @@
      }
     }
    ],
-   "to": 883
+   "to": 884
   }
  ],
  "audio": {
-  "lufs": -14.0,
+  "lufs": -14.1,
   "truePeakDb": -2.6,
   "bgm": "lobby_time"
  }

@@ -2,7 +2,7 @@
  "id": "d18-kazoku",
  "day": 18,
  "fps": 30,
- "durationInFrames": 899,
+ "durationInFrames": 901,
  "audioSrc": "episodes/d18-kazoku/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -568,14 +568,14 @@
     {
      "id": "cta",
      "from": 750,
-     "to": 899,
+     "to": 901,
      "po": "proud",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Tớ cất nó vào thẻ ôn ",
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
         "hl": false
        },
        {
@@ -593,55 +593,63 @@
         2
        ],
        [
-        7,
+        6,
         6
        ],
        [
-        15,
-        9
+        11,
+        10
        ],
        [
-        22,
+        16,
         13
        ],
        [
-        28,
+        22,
         17
        ],
        [
-        34,
-        20
+        27,
+        21
        ],
        [
-        40,
-        32
+        36,
+        24
        ],
        [
-        82,
-        36
+        44,
+        29
        ],
        [
-        107,
+        50,
         41
        ],
        [
-        115,
-        44
+        88,
+        45
        ],
        [
-        120,
-        48
+        111,
+        50
        ],
        [
-        125,
-        54
+        117,
+        53
+       ],
+       [
+        122,
+        57
+       ],
+       [
+        129,
+        63
        ]
       ],
-      "doneAt": 133
+      "doneAt": 136
      }
     }
    ],
-   "to": 899
+   "to": 901
   }
  ],
  "audio": {

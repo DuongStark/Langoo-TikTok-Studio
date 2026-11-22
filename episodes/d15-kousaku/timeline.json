@@ -2,7 +2,7 @@
  "id": "d15-kousaku",
  "day": 15,
  "fps": 30,
- "durationInFrames": 904,
+ "durationInFrames": 889,
  "audioSrc": "episodes/d15-kousaku/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -584,7 +584,7 @@
     {
      "id": "cta",
      "from": 753,
-     "to": 904,
+     "to": 889,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -609,31 +609,31 @@
         2
        ],
        [
-        7,
+        6,
         6
        ],
        [
-        13,
+        12,
         10
        ],
        [
-        19,
+        17,
         13
        ],
        [
-        25,
+        22,
         17
        ],
        [
-        32,
+        31,
         21
        ],
        [
-        39,
+        40,
         24
        ],
        [
-        45,
+        46,
         29
        ],
        [
@@ -641,23 +641,23 @@
         41
        ],
        [
-        87,
+        84,
         46
        ],
        [
-        116,
+        101,
         50
        ],
        [
-        124,
+        107,
         55
        ]
       ],
-      "doneAt": 136
+      "doneAt": 121
      }
     }
    ],
-   "to": 904
+   "to": 889
   }
  ],
  "audio": {

@@ -2,7 +2,7 @@
  "id": "d14-ieie",
  "day": 14,
  "fps": 30,
- "durationInFrames": 968,
+ "durationInFrames": 961,
  "audioSrc": "episodes/d14-ieie/audio.m4a",
  "tag": "NÓI NHƯ NGƯỜI NHẬT",
  "url": "langoo.org",
@@ -613,14 +613,14 @@
     {
      "id": "cta",
      "from": 828,
-     "to": 968,
+     "to": 961,
      "po": "proud",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Từ này vào thẻ ôn ",
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
         "hl": false
        },
        {
@@ -628,7 +628,7 @@
         "hl": true
        },
        {
-        "t": " của tớ rồi. Không có gì đâu.",
+        "t": ". Không có gì đâu.",
         "hl": false
        }
       ],
@@ -647,50 +647,50 @@
        ],
        [
         16,
-        14
+        13
        ],
        [
         22,
         17
        ],
        [
-        28,
-        28
+        27,
+        21
        ],
        [
-        60,
-        32
+        34,
+        24
        ],
        [
-        65,
-        35
+        39,
+        29
        ],
        [
-        71,
-        40
+        44,
+        41
        ],
        [
         80,
-        46
+        47
+       ],
+       [
+        98,
+        50
        ],
        [
         104,
-        49
+        53
        ],
        [
-        110,
-        52
-       ],
-       [
-        116,
-        57
+        109,
+        58
        ]
       ],
-      "doneAt": 125
+      "doneAt": 117
      }
     }
    ],
-   "to": 968
+   "to": 961
   }
  ],
  "audio": {

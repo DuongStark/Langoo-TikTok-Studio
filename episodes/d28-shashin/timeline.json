@@ -2,7 +2,7 @@
  "id": "d28-shashin",
  "day": 28,
  "fps": 30,
- "durationInFrames": 884,
+ "durationInFrames": 867,
  "audioSrc": "episodes/d28-shashin/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -373,7 +373,7 @@
     {
      "id": "cau",
      "from": 448,
-     "to": 558,
+     "to": 562,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -386,45 +386,45 @@
       ],
       "marks": [
        [
-        9,
+        1,
         6
        ],
        [
-        14,
+        8,
         10
        ],
        [
-        20,
+        17,
         14
        ],
        [
-        28,
+        25,
         17
        ],
        [
-        33,
+        32,
         21
        ],
        [
-        38,
+        39,
         24
        ],
        [
-        44,
+        46,
         29
        ]
       ],
-      "doneAt": 50
+      "doneAt": 54
      },
      "ja": {
-      "from": 506,
-      "to": 540
+      "from": 510,
+      "to": 543
      }
     },
     {
      "id": "nghiacau",
-     "from": 558,
-     "to": 635,
+     "from": 562,
+     "to": 639,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -476,8 +476,8 @@
     },
     {
      "id": "lo",
-     "from": 635,
-     "to": 721,
+     "from": 639,
+     "to": 725,
      "po": "stare",
      "zoom": false,
      "show": [],
@@ -534,7 +534,7 @@
      }
     }
    ],
-   "to": 721
+   "to": 725
   },
   {
    "stage": "langoo",
@@ -543,12 +543,12 @@
     "teaser": "TẬP SAU ▸ Bạn Nhật bảo tớ “hạ thủ”"
    },
    "start": [],
-   "from": 721,
+   "from": 725,
    "beats": [
     {
      "id": "cta",
-     "from": 721,
-     "to": 884,
+     "from": 725,
+     "to": 867,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -577,59 +577,59 @@
         6
        ],
        [
-        13,
+        12,
         10
        ],
        [
-        18,
+        17,
         13
        ],
        [
-        24,
+        22,
         17
        ],
        [
-        31,
+        28,
         21
        ],
        [
-        38,
+        35,
         24
        ],
        [
-        44,
+        41,
         29
        ],
        [
-        50,
+        47,
         41
        ],
        [
-        97,
+        78,
         46
        ],
        [
-        103,
+        85,
         50
        ],
        [
-        127,
+        106,
         54
        ],
        [
-        133,
+        111,
         57
        ],
        [
-        140,
+        118,
         63
        ]
       ],
-      "doneAt": 148
+      "doneAt": 126
      }
     }
    ],
-   "to": 884
+   "to": 867
   }
  ],
  "audio": {

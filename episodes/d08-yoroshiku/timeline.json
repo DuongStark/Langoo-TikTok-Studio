@@ -2,7 +2,7 @@
  "id": "d08-yoroshiku",
  "day": 8,
  "fps": 30,
- "durationInFrames": 930,
+ "durationInFrames": 931,
  "audioSrc": "episodes/d08-yoroshiku/audio.m4a",
  "tag": "NÓI NHƯ NGƯỜI NHẬT",
  "url": "langoo.org",
@@ -317,7 +317,7 @@
     {
      "id": "nghia",
      "from": 362,
-     "to": 479,
+     "to": 480,
      "po": "shock",
      "zoom": true,
      "show": [
@@ -344,56 +344,56 @@
         4
        ],
        [
-        8,
+        7,
         8
        ],
        [
-        19,
+        12,
         11
        ],
        [
-        25,
+        23,
         16
        ],
        [
-        33,
+        28,
         20
        ],
        [
-        40,
+        44,
         24
        ],
        [
-        47,
+        50,
         29
        ],
        [
-        65,
+        56,
         33
        ],
        [
-        72,
+        74,
         38
        ],
        [
-        77,
+        81,
         41
        ],
        [
-        83,
+        86,
         46
        ]
       ],
-      "doneAt": 92
+      "doneAt": 94
      },
      "stamp": {
       "text": "BỊ NHỜ",
       "tone": "red",
-      "at": 88
+      "at": 89
      }
     }
    ],
-   "to": 479
+   "to": 480
   },
   {
    "stage": "example",
@@ -406,12 +406,12 @@
     "vi": "Cái này, nhờ bạn nhé."
    },
    "start": [],
-   "from": 479,
+   "from": 480,
    "beats": [
     {
      "id": "dua",
-     "from": 479,
-     "to": 609,
+     "from": 480,
+     "to": 610,
      "po": "eureka",
      "zoom": false,
      "show": [],
@@ -467,14 +467,14 @@
       "doneAt": 70
      },
      "ja": {
-      "from": 557,
-      "to": 591
+      "from": 558,
+      "to": 592
      }
     },
     {
      "id": "nghiacau",
-     "from": 609,
-     "to": 704,
+     "from": 610,
+     "to": 705,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -546,8 +546,8 @@
     },
     {
      "id": "lo",
-     "from": 704,
-     "to": 791,
+     "from": 705,
+     "to": 792,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -612,7 +612,7 @@
      }
     }
    ],
-   "to": 791
+   "to": 792
   },
   {
    "stage": "langoo",
@@ -621,12 +621,12 @@
     "teaser": "TẬP SAU ▸ “Vâng” mà không phải đồng ý"
    },
    "start": [],
-   "from": 791,
+   "from": 792,
    "beats": [
     {
      "id": "cta",
-     "from": 791,
-     "to": 930,
+     "from": 792,
+     "to": 931,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -699,12 +699,12 @@
      }
     }
    ],
-   "to": 930
+   "to": 931
   }
  ],
  "audio": {
   "lufs": -14.1,
-  "truePeakDb": -2.4,
+  "truePeakDb": -2.5,
   "bgm": "local_forecast"
  }
 }

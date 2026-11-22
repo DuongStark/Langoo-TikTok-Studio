@@ -2,7 +2,7 @@
  "id": "d13-kuidaore",
  "day": 13,
  "fps": 30,
- "durationInFrames": 952,
+ "durationInFrames": 972,
  "audioSrc": "episodes/d13-kuidaore/audio.m4a",
  "tag": "GÓI GỌN MỘT TỪ",
  "url": "langoo.org",
@@ -287,7 +287,7 @@
     {
      "id": "nghia",
      "from": 321,
-     "to": 409,
+     "to": 410,
      "po": "proud",
      "zoom": true,
      "show": [
@@ -314,31 +314,31 @@
         2
        ],
        [
-        5,
+        7,
         5
        ],
        [
-        10,
+        13,
         9
        ],
        [
-        15,
+        18,
         14
        ],
        [
-        22,
+        25,
         19
        ],
        [
-        27,
+        31,
         22
        ],
        [
-        43,
+        44,
         26
        ],
        [
-        47,
+        50,
         30
        ],
        [
@@ -346,16 +346,16 @@
         34
        ]
       ],
-      "doneAt": 63
+      "doneAt": 64
      },
      "stamp": {
       "text": "CHÁY TÚI",
       "tone": "red",
-      "at": 59
+      "at": 60
      }
     }
    ],
-   "to": 409
+   "to": 410
   },
   {
    "stage": "photo",
@@ -366,12 +366,12 @@
     "caption": "takoyaki Ô-sa-ka, chưa được ăn"
    },
    "start": [],
-   "from": 409,
+   "from": 410,
    "beats": [
     {
      "id": "anh",
-     "from": 409,
-     "to": 512,
+     "from": 410,
+     "to": 513,
      "po": "think",
      "zoom": false,
      "show": [],
@@ -432,7 +432,7 @@
      }
     }
    ],
-   "to": 512
+   "to": 513
   },
   {
    "stage": "example",
@@ -445,12 +445,12 @@
     "vi": "Muốn đi Ô-sa-ka ăn đến cháy túi!"
    },
    "start": [],
-   "from": 512,
+   "from": 513,
    "beats": [
     {
      "id": "cau",
-     "from": 512,
-     "to": 680,
+     "from": 513,
+     "to": 681,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -494,14 +494,14 @@
       "doneAt": 44
      },
      "ja": {
-      "from": 564,
-      "to": 662
+      "from": 565,
+      "to": 663
      }
     },
     {
      "id": "nghiacau",
-     "from": 680,
-     "to": 801,
+     "from": 681,
+     "to": 810,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -520,19 +520,19 @@
       ],
       "marks": [
        [
-        1,
+        2,
         4
        ],
        [
-        7,
+        8,
         7
        ],
        [
-        13,
+        14,
         15
        ],
        [
-        19,
+        21,
         18
        ],
        [
@@ -540,35 +540,35 @@
         22
        ],
        [
-        34,
+        44,
         27
        ],
        [
-        41,
+        52,
         32
        ],
        [
-        49,
+        61,
         37
        ],
        [
-        56,
+        83,
         41
        ],
        [
-        81,
+        90,
         46
        ],
        [
-        89,
+        97,
         52
        ]
       ],
-      "doneAt": 97
+      "doneAt": 105
      }
     }
    ],
-   "to": 801
+   "to": 810
   },
   {
    "stage": "langoo",
@@ -577,12 +577,12 @@
     "teaser": "TẬP SAU ▸ Ăn no tám phần là dừng?!"
    },
    "start": [],
-   "from": 801,
+   "from": 810,
    "beats": [
     {
      "id": "cta",
-     "from": 801,
-     "to": 952,
+     "from": 810,
+     "to": 972,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -615,55 +615,55 @@
         10
        ],
        [
-        18,
+        19,
         13
        ],
        [
-        23,
+        24,
         17
        ],
        [
-        29,
+        31,
         21
        ],
        [
-        36,
+        38,
         24
        ],
        [
-        41,
+        47,
         29
        ],
        [
-        47,
+        53,
         41
        ],
        [
-        81,
+        90,
         44
        ],
        [
-        104,
+        116,
         48
        ],
        [
-        109,
+        121,
         53
        ],
        [
-        121,
+        132,
         57
        ],
        [
-        128,
+        139,
         63
        ]
       ],
-      "doneAt": 136
+      "doneAt": 147
      }
     }
    ],
-   "to": 952
+   "to": 972
   }
  ],
  "audio": {

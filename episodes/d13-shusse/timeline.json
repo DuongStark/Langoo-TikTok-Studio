@@ -2,7 +2,7 @@
  "id": "d13-shusse",
  "day": 13,
  "fps": 30,
- "durationInFrames": 821,
+ "durationInFrames": 814,
  "audioSrc": "episodes/d13-shusse/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -509,7 +509,7 @@
     {
      "id": "luong",
      "from": 611,
-     "to": 671,
+     "to": 676,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -534,7 +534,7 @@
         5
        ],
        [
-        7,
+        8,
         9
        ],
        [
@@ -542,19 +542,19 @@
         13
        ],
        [
-        23,
+        25,
         18
        ],
        [
-        29,
+        32,
         24
        ]
       ],
-      "doneAt": 36
+      "doneAt": 40
      }
     }
    ],
-   "to": 671
+   "to": 676
   },
   {
    "stage": "langoo",
@@ -563,19 +563,19 @@
     "teaser": "TẬP SAU ▸ Câu hỏi “ý vị” làm tớ đói"
    },
    "start": [],
-   "from": 671,
+   "from": 676,
    "beats": [
     {
      "id": "cta",
-     "from": 671,
-     "to": 821,
+     "from": 676,
+     "to": 814,
      "po": "proud",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Từ này vào thẻ ôn ",
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
         "hl": false
        },
        {
@@ -583,7 +583,7 @@
         "hl": true
        },
        {
-        "t": " của tớ rồi. Tổ trưởng phải ôn.",
+        "t": ". Tổ trưởng phải ôn.",
         "hl": false
        }
       ],
@@ -593,63 +593,63 @@
         2
        ],
        [
-        6,
+        7,
         6
        ],
        [
-        11,
+        13,
         10
        ],
        [
         17,
-        14
+        13
        ],
        [
         23,
         17
        ],
        [
-        28,
-        28
+        30,
+        21
        ],
        [
-        65,
-        32
+        37,
+        24
        ],
        [
-        70,
-        35
+        42,
+        29
        ],
        [
-        80,
-        40
+        48,
+        41
        ],
        [
-        85,
-        43
+        82,
+        44
        ],
        [
-        109,
-        50
+        102,
+        51
        ],
        [
-        115,
-        55
+        108,
+        56
        ],
        [
-        123,
-        59
+        116,
+        60
        ]
       ],
-      "doneAt": 135
+      "doneAt": 122
      }
     }
    ],
-   "to": 821
+   "to": 814
   }
  ],
  "audio": {
-  "lufs": -14.1,
+  "lufs": -14.0,
   "truePeakDb": -2.2,
   "bgm": "lobby_time"
  }

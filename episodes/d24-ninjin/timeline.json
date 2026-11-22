@@ -2,7 +2,7 @@
  "id": "d24-ninjin",
  "day": 24,
  "fps": 30,
- "durationInFrames": 812,
+ "durationInFrames": 811,
  "audioSrc": "episodes/d24-ninjin/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -366,7 +366,7 @@
     {
      "id": "cau",
      "from": 400,
-     "to": 510,
+     "to": 509,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -383,37 +383,37 @@
         3
        ],
        [
-        7,
+        5,
         7
        ],
        [
-        13,
+        11,
         10
        ],
        [
-        20,
+        18,
         14
        ],
        [
-        28,
+        25,
         17
        ],
        [
-        35,
+        33,
         22
        ]
       ],
-      "doneAt": 44
+      "doneAt": 43
      },
      "ja": {
-      "from": 452,
-      "to": 491
+      "from": 451,
+      "to": 490
      }
     },
     {
      "id": "nghiacau",
-     "from": 510,
-     "to": 586,
+     "from": 509,
+     "to": 585,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -469,8 +469,8 @@
     },
     {
      "id": "lo",
-     "from": 586,
-     "to": 682,
+     "from": 585,
+     "to": 681,
      "po": "stare",
      "zoom": false,
      "show": [],
@@ -531,7 +531,7 @@
      }
     }
    ],
-   "to": 682
+   "to": 681
   },
   {
    "stage": "langoo",
@@ -540,12 +540,12 @@
     "teaser": "TẬP SAU ▸ Món “đắc ý” của bạn Nhật"
    },
    "start": [],
-   "from": 682,
+   "from": 681,
    "beats": [
     {
      "id": "cta",
-     "from": 682,
-     "to": 812,
+     "from": 681,
+     "to": 811,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -622,7 +622,7 @@
      }
     }
    ],
-   "to": 812
+   "to": 811
   }
  ],
  "audio": {

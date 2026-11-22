@@ -2,7 +2,7 @@
  "id": "d16-shiken",
  "day": 16,
  "fps": 30,
- "durationInFrames": 823,
+ "durationInFrames": 839,
  "audioSrc": "episodes/d16-shiken/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -556,14 +556,14 @@
     {
      "id": "cta",
      "from": 692,
-     "to": 823,
+     "to": 839,
      "po": "proud",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Từ này vào thẻ ôn ",
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
         "hl": false
        },
        {
@@ -571,7 +571,7 @@
         "hl": true
        },
        {
-        "t": " của tớ rồi. Ôn thi bằng thẻ.",
+        "t": ". Ôn thi bằng thẻ.",
         "hl": false
        }
       ],
@@ -585,55 +585,55 @@
         6
        ],
        [
-        11,
+        13,
         10
        ],
        [
-        16,
-        14
+        18,
+        13
        ],
        [
-        22,
+        23,
         17
        ],
        [
-        28,
-        28
+        29,
+        21
        ],
        [
-        60,
-        32
+        35,
+        24
        ],
        [
-        65,
-        35
+        43,
+        29
        ],
        [
-        74,
-        40
+        48,
+        41
        ],
        [
-        79,
-        43
+        83,
+        44
        ],
        [
-        94,
-        47
+        109,
+        48
        ],
        [
-        102,
-        52
+        116,
+        53
        ],
        [
-        107,
-        57
+        122,
+        58
        ]
       ],
-      "doneAt": 116
+      "doneAt": 132
      }
     }
    ],
-   "to": 823
+   "to": 839
   }
  ],
  "audio": {

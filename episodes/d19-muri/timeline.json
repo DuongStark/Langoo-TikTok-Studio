@@ -2,7 +2,7 @@
  "id": "d19-muri",
  "day": 19,
  "fps": 30,
- "durationInFrames": 808,
+ "durationInFrames": 830,
  "audioSrc": "episodes/d19-muri/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -556,14 +556,14 @@
     {
      "id": "cta",
      "from": 678,
-     "to": 808,
+     "to": 830,
      "po": "proud",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Từ này vào thẻ ôn ",
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
         "hl": false
        },
        {
@@ -571,7 +571,7 @@
         "hl": true
        },
        {
-        "t": " của tớ rồi. Ôn vừa sức thôi.",
+        "t": ". Ôn vừa sức thôi.",
         "hl": false
        }
       ],
@@ -581,59 +581,59 @@
         2
        ],
        [
-        6,
+        7,
         6
        ],
        [
-        11,
+        13,
         10
        ],
        [
-        16,
-        14
+        18,
+        13
        ],
        [
-        21,
+        25,
         17
        ],
        [
-        26,
-        28
+        31,
+        21
        ],
        [
-        58,
-        32
+        38,
+        24
        ],
        [
-        63,
-        35
+        44,
+        29
        ],
        [
-        71,
-        40
+        50,
+        41
        ],
        [
-        76,
-        43
+        86,
+        44
        ],
        [
-        92,
-        47
+        113,
+        48
        ],
        [
-        98,
-        51
+        118,
+        52
        ],
        [
-        104,
-        57
+        124,
+        58
        ]
       ],
-      "doneAt": 115
+      "doneAt": 137
      }
     }
    ],
-   "to": 808
+   "to": 830
   }
  ],
  "audio": {

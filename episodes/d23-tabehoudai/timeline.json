@@ -2,7 +2,7 @@
  "id": "d23-tabehoudai",
  "day": 23,
  "fps": 30,
- "durationInFrames": 692,
+ "durationInFrames": 682,
  "audioSrc": "episodes/d23-tabehoudai/audio.m4a",
  "tag": "GÓI GỌN MỘT TỪ",
  "url": "langoo.org",
@@ -404,7 +404,7 @@
     {
      "id": "r1",
      "from": 418,
-     "to": 471,
+     "to": 475,
      "po": "point",
      "zoom": false,
      "show": [
@@ -431,25 +431,25 @@
         4
        ],
        [
-        10,
+        9,
         7
        ],
        [
-        18,
+        22,
         13
        ],
        [
-        28,
+        32,
         18
        ]
       ],
-      "doneAt": 38
+      "doneAt": 42
      }
     },
     {
      "id": "r2",
-     "from": 471,
-     "to": 546,
+     "from": 475,
+     "to": 550,
      "po": "sleepy",
      "zoom": false,
      "show": [
@@ -500,7 +500,7 @@
      }
     }
    ],
-   "to": 546
+   "to": 550
   },
   {
    "stage": "langoo",
@@ -509,12 +509,12 @@
     "teaser": "TẬP SAU ▸ Bận đến mức mượn cả tay mèo"
    },
    "start": [],
-   "from": 546,
+   "from": 550,
    "beats": [
     {
      "id": "cta",
-     "from": 546,
-     "to": 692,
+     "from": 550,
+     "to": 682,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -539,59 +539,59 @@
         2
        ],
        [
-        6,
+        5,
         6
        ],
        [
-        11,
+        10,
         10
        ],
        [
-        17,
+        14,
         13
        ],
        [
-        23,
+        19,
         17
        ],
        [
-        29,
+        27,
         21
        ],
        [
-        38,
+        35,
         24
        ],
        [
-        44,
+        40,
         29
        ],
        [
-        50,
+        45,
         41
        ],
        [
-        89,
+        78,
         44
        ],
        [
-        115,
+        98,
         48
        ],
        [
-        122,
+        106,
         52
        ]
       ],
-      "doneAt": 130
+      "doneAt": 116
      }
     }
    ],
-   "to": 692
+   "to": 682
   }
  ],
  "audio": {
-  "lufs": -14.0,
+  "lufs": -14.1,
   "truePeakDb": -2.5,
   "bgm": "study_and_relax"
  }

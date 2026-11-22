@@ -2,7 +2,7 @@
  "id": "d18-ittekimasu",
  "day": 18,
  "fps": 30,
- "durationInFrames": 837,
+ "durationInFrames": 829,
  "audioSrc": "episodes/d18-ittekimasu/audio.m4a",
  "tag": "NÓI NHƯ NGƯỜI NHẬT",
  "url": "langoo.org",
@@ -110,19 +110,19 @@
         2
        ],
        [
-        10,
+        7,
         7
        ],
        [
-        15,
+        12,
         10
        ],
        [
-        20,
+        16,
         13
        ]
       ],
-      "doneAt": 29
+      "doneAt": 23
      }
     }
    ],
@@ -373,7 +373,7 @@
     {
      "id": "dap",
      "from": 426,
-     "to": 530,
+     "to": 522,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -398,7 +398,7 @@
         10
        ],
        [
-        21,
+        20,
         14
        ],
        [
@@ -406,21 +406,21 @@
         18
        ],
        [
-        35,
+        34,
         23
        ]
       ],
-      "doneAt": 50
+      "doneAt": 42
      },
      "ja": {
-      "from": 484,
-      "to": 512
+      "from": 476,
+      "to": 504
      }
     },
     {
      "id": "nghiacau",
-     "from": 530,
-     "to": 605,
+     "from": 522,
+     "to": 597,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -472,8 +472,8 @@
     },
     {
      "id": "lo",
-     "from": 605,
-     "to": 693,
+     "from": 597,
+     "to": 685,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -530,7 +530,7 @@
      }
     }
    ],
-   "to": 693
+   "to": 685
   },
   {
    "stage": "langoo",
@@ -539,12 +539,12 @@
     "teaser": "TẬP SAU ▸ Vào nhà bạn mà xin “làm phiền”"
    },
    "start": [],
-   "from": 693,
+   "from": 685,
    "beats": [
     {
      "id": "cta",
-     "from": 693,
-     "to": 837,
+     "from": 685,
+     "to": 829,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -617,7 +617,7 @@
      }
     }
    ],
-   "to": 837
+   "to": 829
   }
  ],
  "audio": {

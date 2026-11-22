@@ -2,7 +2,7 @@
  "id": "d22-tadaima",
  "day": 22,
  "fps": 30,
- "durationInFrames": 844,
+ "durationInFrames": 840,
  "audioSrc": "episodes/d22-tadaima/audio.m4a",
  "tag": "NÓI NHƯ NGƯỜI NHẬT",
  "url": "langoo.org",
@@ -110,23 +110,23 @@
         4
        ],
        [
-        6,
+        5,
         8
        ],
        [
-        14,
+        13,
         11
        ],
        [
-        19,
+        17,
         16
        ],
        [
-        24,
+        25,
         19
        ]
       ],
-      "doneAt": 32
+      "doneAt": 35
      }
     }
    ],
@@ -376,7 +376,7 @@
     {
      "id": "cau",
      "from": 436,
-     "to": 525,
+     "to": 521,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -409,21 +409,21 @@
         19
        ],
        [
-        35,
+        32,
         24
        ]
       ],
-      "doneAt": 44
+      "doneAt": 41
      },
      "ja": {
-      "from": 488,
-      "to": 506
+      "from": 484,
+      "to": 503
      }
     },
     {
      "id": "nghiacau",
-     "from": 525,
-     "to": 600,
+     "from": 521,
+     "to": 596,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -475,8 +475,8 @@
     },
     {
      "id": "lo",
-     "from": 600,
-     "to": 709,
+     "from": 596,
+     "to": 705,
      "po": "stare",
      "zoom": false,
      "show": [],
@@ -537,7 +537,7 @@
      }
     }
    ],
-   "to": 709
+   "to": 705
   },
   {
    "stage": "langoo",
@@ -546,12 +546,12 @@
     "teaser": "TẬP SAU ▸ Trước khi ăn, cả nhà chắp tay"
    },
    "start": [],
-   "from": 709,
+   "from": 705,
    "beats": [
     {
      "id": "cta",
-     "from": 709,
-     "to": 844,
+     "from": 705,
+     "to": 840,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -624,12 +624,12 @@
      }
     }
    ],
-   "to": 844
+   "to": 840
   }
  ],
  "audio": {
   "lufs": -14.1,
-  "truePeakDb": -2.5,
+  "truePeakDb": -2.4,
   "bgm": "local_forecast"
  }
 }

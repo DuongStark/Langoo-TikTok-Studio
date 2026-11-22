@@ -2,7 +2,7 @@
  "id": "d16-gochisousama",
  "day": 16,
  "fps": 30,
- "durationInFrames": 1001,
+ "durationInFrames": 1004,
  "audioSrc": "episodes/d16-gochisousama/audio.m4a",
  "tag": "NÓI NHƯ NGƯỜI NHẬT",
  "url": "langoo.org",
@@ -589,7 +589,7 @@
     {
      "id": "cta",
      "from": 858,
-     "to": 1001,
+     "to": 1004,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -614,59 +614,59 @@
         2
        ],
        [
-        8,
+        7,
         6
        ],
        [
-        14,
+        13,
         10
        ],
        [
-        19,
+        18,
         13
        ],
        [
-        26,
+        23,
         17
        ],
        [
-        34,
+        29,
         21
        ],
        [
-        40,
+        37,
         24
        ],
        [
-        46,
+        45,
         29
        ],
        [
-        51,
+        52,
         41
        ],
        [
-        103,
+        106,
         44
        ],
        [
-        109,
+        112,
         49
        ],
        [
-        114,
+        117,
         53
        ],
        [
-        120,
+        122,
         58
        ]
       ],
-      "doneAt": 128
+      "doneAt": 130
      }
     }
    ],
-   "to": 1001
+   "to": 1004
   }
  ],
  "audio": {
