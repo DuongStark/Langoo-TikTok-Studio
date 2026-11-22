@@ -1,0 +1,62 @@
+{
+  "id": "d06-teinei",
+  "day": 6,
+  "title": "丁寧 — chữ “đinh ninh” người Nhật dùng để khen “cẩn thận”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": { "jp": "丁寧", "kana": "ていねい", "romaji": "teinei", "meaning": "cẩn thận" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "NGÀY 6 · TỚ NẮN NÓT VIẾT",
+        "lines": [ { "t": "Cô giáo khen tớ" }, { "t": "“ĐINH NINH”", "accent": true }, { "t": "Tớ ngơ ngác." } ]
+      },
+      "beats": [
+        { "id": "hook", "po": "shock", "say": "Ngày 6. Tớ được khen *đinh ninh*?", "tts": "Ngày sáu. Tớ được khen đinh ninh?" }
+      ]
+    },
+    {
+      "stage": "word", "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [ { "c": "丁", "gloss": "ĐINH" }, { "c": "寧", "gloss": "NINH" } ],
+        "kana": "ていねい", "romaji": "teinei", "meaning": "CẨN THẬN"
+      },
+      "beats": [
+        { "id": "khen", "po": "stare", "show": ["kana"], "say": "Tớ nắn nót viết bài, cô khen thế này.",
+          "ja": { "text": "ていねいですね。", "kanji": "丁寧ですね", "speakers": [2] } },
+        { "id": "hanviet", "po": "think", "show": ["gloss"], "say": "Âm Hán Việt là *đinh ninh*. Mà tớ tin chắc gì đâu?" },
+        { "id": "nghia", "po": "eureka", "zoom": true, "show": ["meaning"], "stamp": { "text": "ĐƯỢC KHEN", "tone": "green" },
+          "say": "Hóa ra nghĩa là *cẩn thận*. Chữ tớ đẹp đó!" }
+      ]
+    },
+    {
+      "stage": "example", "tint": "peach",
+      "props": {
+        "label": "THÊM MỘT CHỮ",
+        "jp": "丁寧語", "kana": "ていねいご", "romaji": "teineigo",
+        "vi": "kiểu nói lịch sự"
+      },
+      "beats": [
+        { "id": "go", "po": "point", "say": "Thêm một chữ nữa, thành từ này.",
+          "ja": { "text": "ていねいご", "kanji": "丁寧語", "speakers": [13] } },
+        { "id": "lichsu", "po": "cheer", "show": ["vi"], "say": "Là *kiểu nói lịch sự*. Cẩn thận cả lời nói." },
+        { "id": "conlau", "po": "sleepy", "say": "Viết thì cẩn thận. Nói thì… *còn lâu*." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "NGÀY 7 ▸ “Công phu” kiểu Nhật" },
+      "beats": [
+        { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Ôn cẩn thận nha." }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐINH NINH = CẨN THẬN?!",
+    "caption": "Ngày 6 của Pô: nắn nót viết bài, cô giáo khen 丁寧ですね. Chữ 丁寧 đọc Hán Việt là “đinh ninh”, Pô tưởng bị bảo “tin chắc”… hóa ra là khen “cẩn thận”. Bạn biết chữ Hán nào nghe Hán Việt mà đoán sai nghĩa không?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
+    "pinnedComment": "Cho đủ ý: 丁寧 (ていねい) nghĩa là cẩn thận, kỹ lưỡng, và cũng là lịch sự, lễ phép. 丁寧語 là kiểu nói lịch sự đuôi です・ます. Tiếng Việt “đinh ninh” giờ thường là “tin chắc”, nhưng nghĩa cũ là “dặn đi dặn lại cặn kẽ” — gần với nghĩa “kỹ lưỡng” của tiếng Nhật đấy. Tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

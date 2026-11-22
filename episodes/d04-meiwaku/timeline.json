@@ -1,0 +1,648 @@
+{
+ "id": "d04-meiwaku",
+ "day": 4,
+ "fps": 30,
+ "durationInFrames": 692,
+ "audioSrc": "episodes/d04-meiwaku/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ · NGÀY 4",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "迷惑",
+  "kana": "めいわく",
+  "romaji": "meiwaku",
+  "meaning": "phiền"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "NGÀY 4 · TỚ HÁT KARAOKE",
+    "lines": [
+     {
+      "t": "Hàng xóm Nhật"
+     },
+     {
+      "t": "bảo tớ"
+     },
+     {
+      "t": "“MÊ HOẶC”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 57,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ngày 4. Tớ bị chê ",
+        "hl": false
+       },
+       {
+        "t": "mê hoặc",
+        "hl": true
+       },
+       {
+        "t": "?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        25,
+        13
+       ],
+       [
+        32,
+        17
+       ],
+       [
+        38,
+        20
+       ],
+       [
+        44,
+        26
+       ]
+      ],
+      "doneAt": 50
+     }
+    }
+   ],
+   "to": 57
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "迷",
+      "gloss": "MÊ"
+     },
+     {
+      "c": "惑",
+      "gloss": "HOẶC"
+     }
+    ],
+    "kana": "めいわく",
+    "romaji": "meiwaku",
+    "meaning": "PHIỀN"
+   },
+   "start": [],
+   "from": 57,
+   "beats": [
+    {
+     "id": "giay",
+     "from": 57,
+     "to": 161,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Hát tới nửa đêm, sáng ra cửa dán chữ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        11,
+        7
+       ],
+       [
+        16,
+        11
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        40,
+        24
+       ],
+       [
+        47,
+        28
+       ],
+       [
+        53,
+        32
+       ],
+       [
+        59,
+        36
+       ],
+       [
+        64,
+        41
+       ]
+      ],
+      "doneAt": 72
+     },
+     "ja": {
+      "from": 133,
+      "to": 152
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 161,
+     "to": 247,
+     "po": "proud",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "mê hoặc",
+        "hl": true
+       },
+       {
+        "t": ". Tớ tưởng được khen.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        25,
+        17
+       ],
+       [
+        30,
+        23
+       ],
+       [
+        35,
+        26
+       ],
+       [
+        57,
+        32
+       ],
+       [
+        64,
+        37
+       ],
+       [
+        72,
+        43
+       ]
+      ],
+      "doneAt": 79
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 247,
+     "to": 337,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ai dè nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "phiền",
+        "hl": true
+       },
+       {
+        "t": ". Tớ làm phiền cả xóm.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        5
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        28,
+        21
+       ],
+       [
+        49,
+        24
+       ],
+       [
+        54,
+        28
+       ],
+       [
+        62,
+        34
+       ],
+       [
+        68,
+        37
+       ],
+       [
+        76,
+        42
+       ]
+      ],
+      "doneAt": 83
+     },
+     "stamp": {
+      "text": "BỊ CHÊ",
+      "tone": "red",
+      "at": 62
+     }
+    }
+   ],
+   "to": 337
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "TRONG HỘP THƯ CŨNG CÓ",
+    "jp": "迷惑メール",
+    "kana": "めいわくメール",
+    "romaji": "meiwaku mēru",
+    "vi": "thư rác"
+   },
+   "start": [],
+   "from": 337,
+   "beats": [
+    {
+     "id": "mail",
+     "from": 337,
+     "to": 441,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mở email, thấy hẳn một mục tên này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        9
+       ],
+       [
+        13,
+        14
+       ],
+       [
+        19,
+        18
+       ],
+       [
+        32,
+        22
+       ],
+       [
+        39,
+        26
+       ],
+       [
+        45,
+        30
+       ],
+       [
+        55,
+        35
+       ]
+      ],
+      "doneAt": 63
+     },
+     "ja": {
+      "from": 404,
+      "to": 432
+     }
+    },
+    {
+     "id": "thurac",
+     "from": 441,
+     "to": 518,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "thư rác",
+        "hl": true
+       },
+       {
+        "t": ". Mê hoặc chỗ nào?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        27,
+        20
+       ],
+       [
+        46,
+        25
+       ],
+       [
+        53,
+        29
+       ],
+       [
+        62,
+        34
+       ]
+      ],
+      "doneAt": 70
+     }
+    },
+    {
+     "id": "hatnho",
+     "from": 518,
+     "to": 579,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Từ nay tớ hát… ",
+        "hl": false
+       },
+       {
+        "t": "nhỏ thôi",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        16,
+        9
+       ],
+       [
+        22,
+        14
+       ],
+       [
+        38,
+        18
+       ],
+       [
+        44,
+        24
+       ]
+      ],
+      "doneAt": 53
+     }
+    }
+   ],
+   "to": 579
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "NGÀY 5 ▸ “Đại gia” gõ cửa nhà tớ"
+   },
+   "start": [],
+   "from": 579,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 579,
+     "to": 692,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ lưu vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi. Hết phiền nhé.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        22,
+        17
+       ],
+       [
+        30,
+        22
+       ],
+       [
+        35,
+        33
+       ],
+       [
+        68,
+        38
+       ],
+       [
+        73,
+        42
+       ],
+       [
+        91,
+        48
+       ],
+       [
+        99,
+        53
+       ]
+      ],
+      "doneAt": 106
+     }
+    }
+   ],
+   "to": 692
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "lobby_time"
+ }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "d07-kufuu",
+  "day": 7,
+  "title": "工夫 — “công phu” kiểu Nhật là nghĩ ra cách hay",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": { "jp": "工夫", "kana": "くふう", "romaji": "kufū", "meaning": "nghĩ ra cách hay" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "NGÀY 7 · TỚ THAN HỌC MỆT",
+        "lines": [ { "t": "Bạn Nhật bảo tớ" }, { "t": "cần thêm" }, { "t": "“CÔNG PHU”", "accent": true } ]
+      },
+      "beats": [
+        { "id": "hook", "po": "shock", "say": "Ngày 7. Tớ bị bảo phải *luyện công phu*?", "tts": "Ngày bảy. Tớ bị bảo phải luyện công phu?" }
+      ]
+    },
+    {
+      "stage": "word", "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [ { "c": "工", "gloss": "CÔNG" }, { "c": "夫", "gloss": "PHU" } ],
+        "kana": "くふう", "romaji": "kufū", "meaning": "NGHĨ RA CÁCH HAY"
+      },
+      "beats": [
+        { "id": "ban", "po": "stare", "show": ["kana"], "say": "Tớ than học mệt, bạn Nhật nói chữ này.",
+          "ja": { "text": "くふう", "kanji": "工夫", "speakers": [2] } },
+        { "id": "hanviet", "po": "think", "show": ["gloss"], "say": "Âm Hán Việt là *công phu*. Tớ tưởng phải khổ luyện." },
+        { "id": "nghia", "po": "eureka", "zoom": true, "show": ["meaning"], "stamp": { "text": "KHỎI KHỔ", "tone": "green" },
+          "say": "Ai dè nghĩa là *nghĩ ra cách hay*. Hợp tớ!" }
+      ]
+    },
+    {
+      "stage": "example", "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY NÓI NGUYÊN CÂU",
+        "jp": "工夫してみて。", "kana": "くふうしてみて", "romaji": "Kufū shite mite.",
+        "vi": "Thử nghĩ cách xem."
+      },
+      "beats": [
+        { "id": "cau", "po": "point", "say": "Nguyên câu của bạn ấy là thế này.",
+          "ja": { "text": "くふうしてみて。", "kanji": "工夫してみて", "speakers": [13] } },
+        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Thử nghĩ cách xem.* Không phải luyện võ." },
+        { "id": "tulanh", "po": "proud", "say": "Cách của tớ: *dán từ vựng lên tủ lạnh*." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "NGÀY 8 ▸ Tớ bị gọi là “nhân gian”" },
+      "beats": [
+        { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Mở là ôn." }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "CÔNG PHU = NGHĨ RA CÁCH HAY",
+    "caption": "Ngày 7 của Pô: than học mệt, bạn Nhật bảo 工夫してみて. Chữ 工夫 đọc Hán Việt là “công phu”, Pô tưởng phải khổ luyện… hóa ra là “thử nghĩ cách xem”. Cách học lười mà hiệu quả của bạn là gì?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
+    "pinnedComment": "Cho đủ ý: 工夫 (くふう) là nghĩ cách, tìm tòi cách làm cho khéo hơn; 工夫する = nghĩ ra cách. Tiếng Việt “công phu” thường là tốn nhiều công sức, kỹ lưỡng. Cùng chữ đó đọc こうふ là “người lao động chân tay” — từ cũ, ít dùng. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

@@ -1,0 +1,632 @@
+{
+ "id": "d03-kaidan",
+ "day": 3,
+ "fps": 30,
+ "durationInFrames": 692,
+ "audioSrc": "episodes/d03-kaidan/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ · NGÀY 3",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "階段",
+  "kana": "かいだん",
+  "romaji": "kaidan",
+  "meaning": "cầu thang"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "NGÀY 3 · THANG MÁY HỎNG",
+    "lines": [
+     {
+      "t": "Tiếng Nhật gọi"
+     },
+     {
+      "t": "CẦU THANG là"
+     },
+     {
+      "t": "“GIAI ĐOẠN”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 78,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ngày 3. Tớ phải leo… ",
+        "hl": false
+       },
+       {
+        "t": "giai đoạn",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        26,
+        15
+       ],
+       [
+        34,
+        20
+       ],
+       [
+        40,
+        25
+       ],
+       [
+        59,
+        31
+       ]
+      ],
+      "doneAt": 71
+     }
+    }
+   ],
+   "to": 78
+  },
+  {
+   "stage": "word",
+   "tint": "sage",
+   "props": {
+    "label": "BIỂN Ở CHÂN TÒA NHÀ",
+    "chars": [
+     {
+      "c": "階",
+      "gloss": "GIAI"
+     },
+     {
+      "c": "段",
+      "gloss": "ĐOẠN"
+     }
+    ],
+    "kana": "かいだん",
+    "romaji": "kaidan",
+    "meaning": "CẦU THANG"
+   },
+   "start": [],
+   "from": 78,
+   "beats": [
+    {
+     "id": "hanviet",
+     "from": 78,
+     "to": 154,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Hai chữ này, âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "giai đoạn",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        3,
+        3
+       ],
+       [
+        9,
+        7
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        19,
+        15
+       ],
+       [
+        35,
+        19
+       ],
+       [
+        40,
+        24
+       ],
+       [
+        46,
+        27
+       ],
+       [
+        53,
+        32
+       ],
+       [
+        60,
+        38
+       ]
+      ],
+      "doneAt": 69
+     }
+    },
+    {
+     "id": "doc",
+     "from": 154,
+     "to": 247,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Mà người Nhật đọc là…",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        19,
+        17
+       ],
+       [
+        28,
+        21
+       ]
+      ],
+      "doneAt": 36
+     },
+     "ja": {
+      "from": 194,
+      "to": 238
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 247,
+     "to": 324,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "cầu thang",
+        "hl": true
+       },
+       {
+        "t": ". Không có thang máy đâu.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        4,
+        5
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        21,
+        19
+       ],
+       [
+        27,
+        25
+       ],
+       [
+        44,
+        28
+       ],
+       [
+        50,
+        34
+       ],
+       [
+        56,
+        38
+       ],
+       [
+        62,
+        43
+       ]
+      ],
+      "doneAt": 70
+     },
+     "stamp": {
+      "text": "PHẢI LEO",
+      "tone": "red",
+      "at": 49
+     }
+    },
+    {
+     "id": "hopli",
+     "from": 324,
+     "to": 403,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nghĩ kỹ thì đúng: giai đoạn là ",
+        "hl": false
+       },
+       {
+        "t": "từng bậc",
+        "hl": true
+       },
+       {
+        "t": " mà.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        18,
+        17
+       ],
+       [
+        23,
+        22
+       ],
+       [
+        38,
+        27
+       ],
+       [
+        43,
+        30
+       ],
+       [
+        49,
+        35
+       ],
+       [
+        56,
+        39
+       ],
+       [
+        64,
+        43
+       ]
+      ],
+      "doneAt": 72
+     }
+    }
+   ],
+   "to": 403
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "BẠN TỚ Ở TẦNG BA",
+    "jp": "階段で行こう。",
+    "kana": "かいだんでいこう",
+    "romaji": "Kaidan de ikō.",
+    "vi": "Đi cầu thang bộ đi."
+   },
+   "start": [],
+   "from": 403,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 403,
+     "to": 494,
+     "po": "stare",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Thang máy hỏng, bạn tớ bảo:",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        5
+       ],
+       [
+        7,
+        9
+       ],
+       [
+        13,
+        15
+       ],
+       [
+        19,
+        19
+       ],
+       [
+        32,
+        22
+       ],
+       [
+        38,
+        27
+       ]
+      ],
+      "doneAt": 48
+     },
+     "ja": {
+      "from": 454,
+      "to": 485
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 494,
+     "to": 564,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Đi cầu thang bộ đi.",
+        "hl": true
+       },
+       {
+        "t": " Tớ xin nằm lại.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        17,
+        15
+       ],
+       [
+        22,
+        19
+       ],
+       [
+        26,
+        22
+       ],
+       [
+        43,
+        26
+       ],
+       [
+        49,
+        30
+       ],
+       [
+        53,
+        35
+       ]
+      ],
+      "doneAt": 63
+     }
+    }
+   ],
+   "to": 564
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "NGÀY 4 ▸ Tớ bị chê “mê hoặc”"
+   },
+   "start": [],
+   "from": 564,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 564,
+     "to": 692,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ lưu vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi. Leo từ từ thôi.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        24,
+        17
+       ],
+       [
+        29,
+        22
+       ],
+       [
+        34,
+        33
+       ],
+       [
+        68,
+        38
+       ],
+       [
+        73,
+        42
+       ],
+       [
+        99,
+        45
+       ],
+       [
+        105,
+        48
+       ],
+       [
+        113,
+        54
+       ]
+      ],
+      "doneAt": 121
+     }
+    }
+   ],
+   "to": 692
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "local_forecast"
+ }
+}

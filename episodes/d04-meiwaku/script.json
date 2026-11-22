@@ -1,0 +1,62 @@
+{
+  "id": "d04-meiwaku",
+  "day": 4,
+  "title": "迷惑 — chữ “mê hoặc” người Nhật dùng để nói “phiền”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": { "jp": "迷惑", "kana": "めいわく", "romaji": "meiwaku", "meaning": "phiền" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "NGÀY 4 · TỚ HÁT KARAOKE",
+        "lines": [ { "t": "Hàng xóm Nhật" }, { "t": "bảo tớ" }, { "t": "“MÊ HOẶC”", "accent": true } ]
+      },
+      "beats": [
+        { "id": "hook", "po": "shock", "say": "Ngày 4. Tớ bị chê *mê hoặc*?", "tts": "Ngày bốn. Tớ bị chê mê hoặc?" }
+      ]
+    },
+    {
+      "stage": "word", "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [ { "c": "迷", "gloss": "MÊ" }, { "c": "惑", "gloss": "HOẶC" } ],
+        "kana": "めいわく", "romaji": "meiwaku", "meaning": "PHIỀN"
+      },
+      "beats": [
+        { "id": "giay", "po": "stare", "show": ["kana"], "say": "Hát tới nửa đêm, sáng ra cửa dán chữ này.",
+          "ja": { "text": "めいわく", "kanji": "迷惑", "speakers": [13] } },
+        { "id": "hanviet", "po": "proud", "show": ["gloss"], "say": "Âm Hán Việt là *mê hoặc*. Tớ tưởng được khen." },
+        { "id": "nghia", "po": "shock", "zoom": true, "show": ["meaning"], "stamp": { "text": "BỊ CHÊ", "tone": "red" },
+          "say": "Ai dè nghĩa là *phiền*. Tớ làm phiền cả xóm." }
+      ]
+    },
+    {
+      "stage": "example", "tint": "peach",
+      "props": {
+        "label": "TRONG HỘP THƯ CŨNG CÓ",
+        "jp": "迷惑メール", "kana": "めいわくメール", "romaji": "meiwaku mēru",
+        "vi": "thư rác"
+      },
+      "beats": [
+        { "id": "mail", "po": "think", "say": "Mở email, thấy hẳn một mục tên này.",
+          "ja": { "text": "めいわくメール", "kanji": "迷惑メール", "speakers": [2] } },
+        { "id": "thurac", "po": "stare", "show": ["vi"], "say": "Nghĩa là *thư rác*. Mê hoặc chỗ nào?" },
+        { "id": "hatnho", "po": "sleepy", "say": "Từ nay tớ hát… *nhỏ thôi*." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "NGÀY 5 ▸ “Đại gia” gõ cửa nhà tớ" },
+      "beats": [
+        { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Hết phiền nhé." }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "MÊ HOẶC = PHIỀN?!",
+    "caption": "Ngày 4 của Pô: hát karaoke tới nửa đêm, sáng ra cửa có chữ 迷惑 (meiwaku). Âm Hán Việt là “mê hoặc”, Pô tưởng được khen… nhưng tiếng Nhật nghĩa là “phiền”. Bạn từng hiểu nhầm chữ Hán nào theo hướng có lợi cho mình chưa?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
+    "pinnedComment": "Cho đủ ý: 迷惑 (めいわく) đọc Hán Việt đúng là “mê hoặc”, nhưng trong tiếng Nhật là phiền hà, làm phiền người khác. Câu xin lỗi hay gặp: ご迷惑をおかけしました (xin lỗi đã làm phiền). 迷惑メール là thư rác, 近所迷惑 là làm phiền hàng xóm. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

@@ -1,0 +1,738 @@
+{
+ "id": "d05-betsubara",
+ "day": 5,
+ "fps": 30,
+ "durationInFrames": 811,
+ "audioSrc": "episodes/d05-betsubara/audio.m4a",
+ "tag": "GÓI GỌN MỘT TỪ · NGÀY 5",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "別腹",
+  "kana": "べつばら",
+  "romaji": "betsubara",
+  "meaning": "còn chỗ cho đồ ngọt"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "NGÀY 5 · TỚ NO RỒI MÀ",
+    "lines": [
+     {
+      "t": "No căng bụng"
+     },
+     {
+      "t": "vẫn ăn được bánh."
+     },
+     {
+      "t": "“BỤNG RIÊNG”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 71,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ngày 5. Tiếng Nhật ",
+        "hl": false
+       },
+       {
+        "t": "bao che cho tớ",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        28,
+        18
+       ],
+       [
+        34,
+        22
+       ],
+       [
+        41,
+        26
+       ],
+       [
+        48,
+        30
+       ],
+       [
+        57,
+        34
+       ]
+      ],
+      "doneAt": 64
+     }
+    }
+   ],
+   "to": 71
+  },
+  {
+   "stage": "word",
+   "tint": "peach",
+   "props": {
+    "label": "TỪ NÀY NÈ",
+    "chars": [
+     {
+      "c": "別",
+      "gloss": "RIÊNG"
+     },
+     {
+      "c": "腹",
+      "gloss": "BỤNG"
+     }
+    ],
+    "kana": "べつばら",
+    "romaji": "betsubara",
+    "meaning": "CÒN CHỖ CHO ĐỒ NGỌT"
+   },
+   "start": [],
+   "from": 71,
+   "beats": [
+    {
+     "id": "gap",
+     "from": 71,
+     "to": 194,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ăn xong bữa tối, bạn Nhật nói từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        18,
+        16
+       ],
+       [
+        25,
+        20
+       ],
+       [
+        37,
+        25
+       ],
+       [
+        43,
+        29
+       ],
+       [
+        50,
+        32
+       ],
+       [
+        57,
+        37
+       ]
+      ],
+      "doneAt": 65
+     },
+     "ja": {
+      "from": 140,
+      "to": 185
+     }
+    },
+    {
+     "id": "nghiaden",
+     "from": 194,
+     "to": 240,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Nghĩa đen là ",
+        "hl": false
+       },
+       {
+        "t": "bụng riêng",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        22,
+        17
+       ],
+       [
+        31,
+        24
+       ]
+      ],
+      "doneAt": 39
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 240,
+     "to": 338,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "No rồi mà ",
+        "hl": false
+       },
+       {
+        "t": "vẫn còn chỗ cho đồ ngọt",
+        "hl": true
+       },
+       {
+        "t": ". Đúng tớ!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        13,
+        9
+       ],
+       [
+        19,
+        13
+       ],
+       [
+        26,
+        17
+       ],
+       [
+        33,
+        21
+       ],
+       [
+        40,
+        25
+       ],
+       [
+        47,
+        28
+       ],
+       [
+        54,
+        34
+       ],
+       [
+        76,
+        39
+       ],
+       [
+        83,
+        43
+       ]
+      ],
+      "doneAt": 91
+     },
+     "stamp": {
+      "text": "CHÂN LÝ",
+      "tone": "green",
+      "at": 71
+     }
+    }
+   ],
+   "to": 338
+  },
+  {
+   "stage": "list",
+   "tint": "cream",
+   "props": {
+    "label": "CÁC NGĂN BỤNG CỦA TỚ",
+    "rows": [
+     {
+      "l": "Ngăn 1",
+      "r": "cơm"
+     },
+     {
+      "l": "Ngăn 2",
+      "r": "trà sữa"
+     },
+     {
+      "l": "Ngăn 3",
+      "r": "bánh flan"
+     }
+    ]
+   },
+   "start": [],
+   "from": 338,
+   "beats": [
+    {
+     "id": "ngan1",
+     "from": 338,
+     "to": 381,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "row0"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ngăn một: cơm.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        27,
+        14
+       ]
+      ],
+      "doneAt": 36
+     }
+    },
+    {
+     "id": "ngan2",
+     "from": 381,
+     "to": 427,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "row1"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ngăn hai: ",
+        "hl": false
+       },
+       {
+        "t": "trà sữa",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        28,
+        18
+       ]
+      ],
+      "doneAt": 39
+     }
+    },
+    {
+     "id": "ngan3",
+     "from": 427,
+     "to": 489,
+     "po": "proud",
+     "zoom": false,
+     "show": [
+      "row2"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ngăn ba: ",
+        "hl": false
+       },
+       {
+        "t": "bánh flan",
+        "hl": true
+       },
+       {
+        "t": ". Luôn trống.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        14,
+        13
+       ],
+       [
+        22,
+        19
+       ],
+       [
+        40,
+        24
+       ],
+       [
+        46,
+        31
+       ]
+      ],
+      "doneAt": 55
+     }
+    }
+   ],
+   "to": 489
+  },
+  {
+   "stage": "example",
+   "tint": "sage",
+   "props": {
+    "label": "CÂU CỬA MIỆNG",
+    "jp": "甘い物は別腹。",
+    "kana": "あまいものはべつばら",
+    "romaji": "Amai mono wa betsubara.",
+    "vi": "Đồ ngọt là bụng riêng."
+   },
+   "start": [],
+   "from": 489,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 489,
+     "to": 602,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Người Nhật hay nói nguyên câu này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        21,
+        14
+       ],
+       [
+        26,
+        18
+       ],
+       [
+        32,
+        25
+       ],
+       [
+        37,
+        29
+       ],
+       [
+        43,
+        34
+       ]
+      ],
+      "doneAt": 51
+     },
+     "ja": {
+      "from": 544,
+      "to": 593
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 602,
+     "to": 677,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Đồ ngọt là bụng riêng.",
+        "hl": true
+       },
+       {
+        "t": " Tớ chép vào tim.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        15
+       ],
+       [
+        23,
+        22
+       ],
+       [
+        28,
+        25
+       ],
+       [
+        46,
+        30
+       ],
+       [
+        52,
+        34
+       ],
+       [
+        61,
+        39
+       ]
+      ],
+      "doneAt": 68
+     }
+    }
+   ],
+   "to": 677
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "NGÀY 7 ▸ Tớ ngủ hiệp hai"
+   },
+   "start": [],
+   "from": 677,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 677,
+     "to": 811,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ lưu vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi. Đi ăn bánh đây!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        28,
+        17
+       ],
+       [
+        34,
+        22
+       ],
+       [
+        41,
+        33
+       ],
+       [
+        79,
+        38
+       ],
+       [
+        85,
+        41
+       ],
+       [
+        107,
+        44
+       ],
+       [
+        113,
+        49
+       ],
+       [
+        119,
+        54
+       ]
+      ],
+      "doneAt": 127
+     }
+    }
+   ],
+   "to": 811
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "study_and_relax"
+ }
+}
