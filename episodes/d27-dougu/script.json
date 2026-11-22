@@ -98,10 +98,10 @@
       "tint": "peach",
       "props": {
         "label": "BẠN ẤY NHỜ NGUYÊN CÂU",
-        "jp": "道具を貸して。",
-        "kana": "どうぐをかして",
-        "romaji": "Dōgu o kashite.",
-        "vi": "Cho tớ mượn dụng cụ nhé."
+        "jp": "その道具、取って。",
+        "kana": "そのどうぐとって",
+        "romaji": "Sono dōgu, totte.",
+        "vi": "Đưa tớ cái dụng cụ đó."
       },
       "beats": [
         {
@@ -109,8 +109,8 @@
           "po": "point",
           "say": "Rồi bạn ấy nhờ tớ vầy.",
           "ja": {
-            "text": "どうぐを、かして。",
-            "kanji": "道具を貸して",
+            "text": "その、どうぐ、とって。",
+            "kanji": "その道具、取って",
             "speakers": [
               2
             ]
@@ -119,7 +119,7 @@
         {
           "id": "nghiacau",
           "po": "cheer",
-          "say": "*Cho tớ mượn dụng cụ nhé.* Tớ đưa ngay.",
+          "say": "*Đưa tớ cái dụng cụ đó.* Tớ đưa ngay.",
           "show": [
             "vi"
           ]
@@ -127,7 +127,7 @@
         {
           "id": "lo",
           "po": "stare",
-          "say": "Tớ đưa cái *muôi múc lẩu*. Đạo cụ yêu thích."
+          "say": "Tớ đưa cái *bát ăn của tớ*. Đạo cụ xin cơm."
         }
       ]
     },
@@ -148,7 +148,7 @@
   ],
   "post": {
     "coverText": "ĐẠO CỤ = DỤNG CỤ",
-    "caption": "Bạn Nhật gọi nồi niêu là 道具 — Hán Việt “đạo cụ”, Pô tưởng bếp sắp diễn kịch. Hóa ra là “dụng cụ, đồ nghề”. Được nhờ đưa dụng cụ, Pô đưa ngay cái muôi múc lẩu. Đồ nghề yêu thích của bạn là gì?",
+    "caption": "Bạn Nhật gọi nồi niêu là 道具 — Hán Việt “đạo cụ”, Pô tưởng bếp sắp diễn kịch. Hóa ra là “dụng cụ, đồ nghề”. Được nhờ đưa dụng cụ, Pô đưa ngay cái bát ăn của mình. Đồ nghề yêu thích của bạn là gì?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",

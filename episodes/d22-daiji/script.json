@@ -60,7 +60,7 @@
         {
           "id": "ban",
           "po": "stare",
-          "say": "Bạn ấy viết chữ này lên bìa sách.",
+          "say": "Bạn ấy đưa sách, dặn từ này.",
           "show": [
             "kana"
           ],

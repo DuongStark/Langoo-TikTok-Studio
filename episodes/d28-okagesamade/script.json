@@ -46,7 +46,7 @@
           "label": "TỚ TƯỞNG",
           "jp": "おかげさまで",
           "romaji": "okagesama de",
-          "vi": "= nhờ cậu cả đấy"
+          "vi": "= tất cả là công của cậu"
         },
         "bottom": {
           "tone": "good",
@@ -75,7 +75,7 @@
         {
           "id": "tuong",
           "po": "shock",
-          "say": "Tớ nghe *nhờ cậu cả*, giật cả mình."
+          "say": "Tớ nghe như *công của tớ*, giật cả mình."
         },
         {
           "id": "nghia",
@@ -147,7 +147,7 @@
   ],
   "post": {
     "coverText": "おかげさまで = NHỜ TRỜI",
-    "caption": "Pô hỏi bạn Nhật dạo này sao, bạn ấy đáp おかげさまで — Pô nghe “nhờ cậu cả”, giật mình vì chẳng giúp gì. Thật ra là “nhờ trời, mọi thứ ổn”, một cách nói khiêm tốn. Lần sau Pô định nhận công luôn. Bạn hay đáp thế nào khi được hỏi thăm?",
+    "caption": "Pô hỏi bạn Nhật dạo này sao, bạn ấy đáp おかげさまで — Pô nghe như công của mình, giật mình vì chẳng giúp gì. Thật ra là “nhờ trời, mọi thứ ổn”, một cách nói khiêm tốn. Lần sau Pô định nhận công luôn. Bạn hay đáp thế nào khi được hỏi thăm?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",
@@ -155,6 +155,6 @@
       "tiengnhatgiaotiep",
       "langoo"
     ],
-    "pinnedComment": "Cho đủ ý: おかげさまで (お陰様で) nghĩa gốc là “nhờ ơn (người khác, trời đất)”. Khi được hỏi thăm sức khỏe hay công việc, người Nhật hay đáp おかげさまで dù người hỏi chẳng giúp gì, như một cách nói khiêm tốn, lịch sự. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+    "pinnedComment": "Cho đủ ý: おかげさまで (お陰様で) nghĩa gốc là “nhờ ơn (người khác, trời đất)”, dịch sát là “nhờ ơn mọi người”. Khi được hỏi thăm sức khỏe hay công việc, người Nhật hay đáp おかげさまで dù người hỏi chẳng giúp gì, như một cách nói khiêm tốn, lịch sự. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

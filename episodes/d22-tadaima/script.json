@@ -15,7 +15,7 @@
       "stage": "statement",
       "tint": "midnight",
       "props": {
-        "kicker": "VỀ NHÀ, KHÔNG AI Ở NHÀ",
+        "kicker": "Ở NHỜ NHÀ BẠN NHẬT",
         "lines": [
           {
             "t": "Tớ vẫn mở cửa"
@@ -63,7 +63,7 @@
         {
           "id": "sach",
           "po": "think",
-          "say": "Lần đầu về nhà bạn Nhật, tớ chào câu này.",
+          "say": "Ở nhờ nhà bạn Nhật, đi chợ về, tớ chào câu này.",
           "ja": {
             "text": "こんにちは。",
             "kanji": "こんにちは",
@@ -75,7 +75,7 @@
         {
           "id": "cuoi",
           "po": "shock",
-          "say": "Cả nhà *cười nghiêng ngả*. Tớ chào như khách."
+          "say": "Cả nhà *phì cười*. Tớ chào như khách."
         },
         {
           "id": "nghia",
@@ -154,7 +154,7 @@
   ],
   "post": {
     "coverText": "VỀ NHÀ: ただいま",
-    "caption": "Lần đầu về nhà bạn Nhật, Pô chào こんにちは như khách. Về nhà phải nói ただいま — “tớ về rồi đây”, người ở nhà đáp おかえり. Giờ nhà trống Pô vẫn chào… tủ lạnh không đáp. Bạn có chào khi về nhà không?",
+    "caption": "Ở nhờ nhà bạn Nhật, đi chợ về Pô chào こんにちは như khách. Về nhà phải nói ただいま — “tớ về rồi đây”, người ở nhà đáp おかえり. Giờ nhà trống Pô vẫn chào… tủ lạnh không đáp. Bạn có chào khi về nhà không?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",

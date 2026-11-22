@@ -103,16 +103,16 @@
         "label": "TỚ Ở QUÁN ĂN THẢ GA",
         "rows": [
           {
-            "l": "Đĩa đầu",
-            "r": "ăn thịt"
+            "l": "Thịt bò",
+            "r": "lấy năm đĩa"
           },
           {
-            "l": "Đĩa sau",
-            "r": "ăn thịt nữa"
+            "l": "Rau",
+            "r": "để trang trí"
           },
           {
-            "l": "Đĩa cuối",
-            "r": "ngồi nhìn thịt"
+            "l": "Hết giờ",
+            "r": "tớ vẫn nhai"
           }
         ]
       },
@@ -120,7 +120,7 @@
         {
           "id": "r0",
           "po": "cheer",
-          "say": "Đĩa đầu: *ăn thịt*.",
+          "say": "Thịt bò: *lấy năm đĩa*.",
           "show": [
             "row0"
           ]
@@ -128,7 +128,7 @@
         {
           "id": "r1",
           "po": "point",
-          "say": "Đĩa sau: *ăn thịt nữa*.",
+          "say": "Rau: *để trang trí*.",
           "show": [
             "row1"
           ]
@@ -136,7 +136,7 @@
         {
           "id": "r2",
           "po": "sleepy",
-          "say": "Đĩa cuối: tớ *ngồi nhìn thịt*. Hết chỗ chứa.",
+          "say": "Hết giờ rồi, *tớ vẫn nhai*.",
           "show": [
             "row2"
           ]
@@ -160,7 +160,7 @@
   ],
   "post": {
     "coverText": "ĂN THẢ GA = 食べ放題",
-    "caption": "Thấy biển 食べ放題 là Pô vào ngay: ăn thả ga, một giá. Đĩa đầu ăn thịt, đĩa sau ăn thịt nữa, đĩa cuối… ngồi nhìn thịt. Bạn ăn được mấy đĩa?",
+    "caption": "Thấy biển 食べ放題 là Pô vào ngay: ăn thả ga, một giá. Thịt bò lấy năm đĩa, rau để trang trí, hết giờ rồi vẫn nhai. Bạn ăn được mấy đĩa?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",

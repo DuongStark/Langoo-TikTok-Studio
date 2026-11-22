@@ -106,16 +106,16 @@
         "label": "BUỔI NGẮM HOA CỦA TỚ",
         "rows": [
           {
-            "l": "Xiên đầu",
-            "r": "ngắm hoa một chút"
+            "l": "Bạn ấy ngắm",
+            "r": "hoa anh đào"
           },
           {
-            "l": "Xiên hai",
-            "r": "quên luôn hoa"
+            "l": "Tớ ngắm",
+            "r": "xiên bánh"
           },
           {
-            "l": "Xiên ba",
-            "r": "hoa rơi lên bánh"
+            "l": "Cánh hoa rơi",
+            "r": "lên bánh, coi như ngắm"
           }
         ]
       },
@@ -123,7 +123,7 @@
         {
           "id": "r0",
           "po": "cheer",
-          "say": "Xiên đầu: tớ *ngắm hoa một chút*.",
+          "say": "Bạn ấy ngắm *hoa anh đào*.",
           "show": [
             "row0"
           ]
@@ -131,7 +131,7 @@
         {
           "id": "r1",
           "po": "point",
-          "say": "Xiên hai: *quên luôn hoa*.",
+          "say": "Tớ ngắm *xiên bánh*.",
           "show": [
             "row1"
           ]
@@ -139,7 +139,7 @@
         {
           "id": "r2",
           "po": "stare",
-          "say": "Xiên ba: cánh hoa rơi lên bánh. *Coi như đã ngắm*.",
+          "say": "Cánh hoa rơi lên bánh. *Coi như đã ngắm*.",
           "show": [
             "row2"
           ]
@@ -163,7 +163,7 @@
   ],
   "post": {
     "coverText": "CHUỘNG ĂN HƠN NGẮM = 花より団子",
-    "caption": "Đi ngắm hoa anh đào, cả công viên ngắm hoa, Pô ngắm xiên bánh. Bạn Nhật trêu: 花より団子 — chuộng ăn hơn ngắm. Xiên ba thì cánh hoa rơi lên bánh, coi như đã ngắm. Bạn thuộc phe hoa hay phe bánh?",
+    "caption": "Đi ngắm hoa anh đào, cả công viên ngắm hoa, Pô ngắm xiên bánh. Bạn Nhật trêu: 花より団子 — chuộng ăn hơn ngắm. Cánh hoa rơi lên bánh, coi như đã ngắm. Bạn thuộc phe hoa hay phe bánh?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",
