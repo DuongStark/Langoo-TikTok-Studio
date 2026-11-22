@@ -2,9 +2,9 @@
  "id": "d03-mikkabouzu",
  "day": 3,
  "fps": 30,
- "durationInFrames": 789,
+ "durationInFrames": 968,
  "audioSrc": "episodes/d03-mikkabouzu/audio.m4a",
- "tag": "GÓI GỌN MỘT TỪ · NGÀY 3",
+ "tag": "GÓI GỌN MỘT TỪ",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,13 +65,13 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 3 · TỚ ĐỊNH NGHỈ",
+    "kicker": "TỚ ĐỊNH NGHỈ",
     "lines": [
      {
-      "t": "Tiếng Nhật có hẳn"
+      "t": "Có hẳn 1 từ"
      },
      {
-      "t": "1 từ cho đứa"
+      "t": "cho đứa"
      },
      {
       "t": "học 3 ngày rồi bỏ",
@@ -85,14 +85,14 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 53,
+     "to": 126,
      "po": "sleepy",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Ngày 3. Tớ định ",
+        "t": "Tớ định ",
         "hl": false
        },
        {
@@ -107,34 +107,26 @@
       "marks": [
        [
         1,
-        4
+        2
        ],
        [
-        6,
+        7,
         7
        ],
        [
-        11,
-        10
+        14,
+        12
        ],
        [
-        27,
-        15
-       ],
-       [
-        32,
-        20
-       ],
-       [
-        38,
-        25
+        19,
+        17
        ]
       ],
-      "doneAt": 46
+      "doneAt": 26
      }
     }
    ],
-   "to": 53
+   "to": 126
   },
   {
    "stage": "word",
@@ -160,12 +152,12 @@
     "meaning": "CẢ THÈM CHÓNG CHÁN"
    },
    "start": [],
-   "from": 53,
+   "from": 126,
    "beats": [
     {
      "id": "gap",
-     "from": 53,
-     "to": 157,
+     "from": 126,
+     "to": 243,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -188,41 +180,41 @@
         8
        ],
        [
-        19,
+        12,
         13
        ],
        [
-        23,
+        19,
         17
        ],
        [
-        38,
+        28,
         21
        ],
        [
-        46,
+        43,
         26
        ],
        [
-        52,
+        51,
         29
        ],
        [
-        58,
+        57,
         34
        ]
       ],
-      "doneAt": 66
+      "doneAt": 65
      },
      "ja": {
-      "from": 122,
-      "to": 149
+      "from": 199,
+      "to": 225
      }
     },
     {
      "id": "nghiaden",
-     "from": 157,
-     "to": 265,
+     "from": 243,
+     "to": 360,
      "po": "point",
      "zoom": false,
      "show": [
@@ -306,8 +298,8 @@
     },
     {
      "id": "lato",
-     "from": 265,
-     "to": 373,
+     "from": 360,
+     "to": 486,
      "po": "shock",
      "zoom": true,
      "show": [
@@ -375,11 +367,11 @@
      "stamp": {
       "text": "LÀ TỚ",
       "tone": "red",
-      "at": 81
+      "at": 97
      }
     }
    ],
-   "to": 373
+   "to": 486
   },
   {
    "stage": "list",
@@ -402,12 +394,12 @@
     ]
    },
    "start": [],
-   "from": 373,
+   "from": 486,
    "beats": [
     {
      "id": "gym",
-     "from": 373,
-     "to": 421,
+     "from": 486,
+     "to": 543,
      "po": "think",
      "zoom": false,
      "show": [
@@ -459,8 +451,8 @@
     },
     {
      "id": "ankieng",
-     "from": 421,
-     "to": 467,
+     "from": 543,
+     "to": 597,
      "po": "sleepy",
      "zoom": false,
      "show": [
@@ -508,8 +500,8 @@
     },
     {
      "id": "daysom",
-     "from": 467,
-     "to": 526,
+     "from": 597,
+     "to": 673,
      "po": "proud",
      "zoom": false,
      "show": [
@@ -556,7 +548,7 @@
      }
     }
    ],
-   "to": 526
+   "to": 673
   },
   {
    "stage": "example",
@@ -569,12 +561,12 @@
     "vi": "Kiểu gì chả được ba bữa."
    },
    "start": [],
-   "from": 526,
+   "from": 673,
    "beats": [
     {
      "id": "me",
-     "from": 526,
-     "to": 654,
+     "from": 673,
+     "to": 824,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -640,26 +632,26 @@
       "doneAt": 68
      },
      "ja": {
-      "from": 598,
-      "to": 645
+      "from": 749,
+      "to": 796
      }
     }
    ],
-   "to": 654
+   "to": 824
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 5 ▸ Bụng tớ có ngăn riêng"
+    "teaser": "TẬP SAU ▸ Bụng tớ có ngăn riêng"
    },
    "start": [],
-   "from": 654,
+   "from": 824,
    "beats": [
     {
      "id": "cta",
-     "from": 654,
-     "to": 789,
+     "from": 824,
+     "to": 968,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -728,11 +720,11 @@
      }
     }
    ],
-   "to": 789
+   "to": 968
   }
  ],
  "audio": {
-  "lufs": -14.0,
+  "lufs": -14.1,
   "truePeakDb": -2.5,
   "bgm": "study_and_relax"
  }

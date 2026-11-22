@@ -17,13 +17,13 @@
       "stage": "statement",
       "tint": "midnight",
       "props": {
-        "kicker": "NGÀY 3 · TỚ ĐỊNH NGHỈ",
+        "kicker": "TỚ ĐỊNH NGHỈ",
         "lines": [
           {
-            "t": "Tiếng Nhật có hẳn"
+            "t": "Có hẳn 1 từ"
           },
           {
-            "t": "1 từ cho đứa"
+            "t": "cho đứa"
           },
           {
             "t": "học 3 ngày rồi bỏ",
@@ -35,8 +35,7 @@
         {
           "id": "hook",
           "po": "sleepy",
-          "say": "Ngày 3. Tớ định *nghỉ học*…",
-          "tts": "Ngày ba. Tớ định nghỉ học…"
+          "say": "Tớ định *nghỉ học*…"
         }
       ]
     },
@@ -71,7 +70,7 @@
             "kana"
           ],
           "say": "…thì lật sách ra, gặp đúng từ này.",
-          "tts": "thì lật sách ra, gặp đúng từ này.",
+          "tts": "Thì lật sách ra, gặp đúng từ này.",
           "ja": {
             "text": "みっかぼうず",
             "kanji": "三日坊主",
@@ -184,7 +183,7 @@
       "stage": "langoo",
       "tint": "blue",
       "props": {
-        "teaser": "NGÀY 5 ▸ Bụng tớ có ngăn riêng"
+        "teaser": "TẬP SAU ▸ Bụng tớ có ngăn riêng"
       },
       "beats": [
         {
@@ -197,7 +196,7 @@
   ],
   "post": {
     "coverText": "HỌC 3 NGÀY RỒI BỎ",
-    "caption": "Ngày 3: Pô định nghỉ học thì gặp đúng từ 三日坊主 (mikka bōzu) – “nhà sư ba ngày”. Tag đứa bạn tháng nào cũng “từ mai tao học nghiêm túc”.",
+    "caption": "Pô định nghỉ học thì gặp đúng từ 三日坊主 (mikka bōzu) – “nhà sư ba ngày”. Tag đứa bạn tháng nào cũng “từ mai tao học nghiêm túc”.",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",
@@ -205,6 +204,6 @@
       "tuvungtiengnhat",
       "langoo"
     ],
-    "pinnedComment": "Cược đi: mai tớ còn đăng ngày 4 không? 三日坊主 đọc là みっかぼうず, chỉ người làm gì cũng được vài hôm là bỏ. どうせ三日坊主でしょ = “kiểu gì chả được ba bữa”. Tớ lưu vào thẻ ôn trên langoo.org rồi, nó xếp lịch ôn nên tớ hết đường trốn."
+    "pinnedComment": "Cược đi: mai tớ còn học không? 三日坊主 đọc là みっかぼうず, chỉ người làm gì cũng được vài hôm là bỏ. どうせ三日坊主でしょ = “kiểu gì chả được ba bữa”. Tớ lưu vào thẻ ôn trên langoo.org rồi, nó xếp lịch ôn nên tớ hết đường trốn."
   }
 }

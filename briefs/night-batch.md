@@ -29,7 +29,8 @@ Fill the posting schedule **in day order**, 2 episodes per day (the daily series
    - Pô speaks first person ("tớ"), short spoken sentences, a bit lazy/greedy/self-mocking, never lecturing, never advertising.
    - Every Vietnamese meaning shown on screen is also **spoken verbatim** by Pô right after the Japanese voice.
    - Any Japanese inside a Vietnamese line needs a `tts` field with Vietnamese phonetics (`a na ta`, `xan`, `su mi ma xen`); numbers spelled out (`Ngày bốn`).
-   - Aim for 25–30 s. `teaser` = the next episode **of the same series** with its real day number ("NGÀY 6 ▸ …"). Decide the next topic of that series before writing the teaser, and actually make that episode in this run if possible.
+   - Do not chase a duration: 28–40 s is fine as long as every beat is easy to follow (PLAYBOOK §3b). Never mention a day number on screen or in speech; `day` is only the posting slot. `teaser` = "TẬP SAU ▸ …" announcing the next episode **of the same series**. Decide the next topic of that series before writing the teaser, and actually make that episode in this run if possible.
+   - Where a real picture makes the situation instantly clear, add one `photo` scene (AGENTS §4b: `studio media`, look at the candidate sheet, pick a relevant clear image without identifiable faces). At most one per episode; skip it if the search gives nothing good. No memes or film stills from the web.
    - CTA line mentions `langoo.org` and one real thing Pô did there ("lưu vào thẻ ôn"). Do not invent site features.
 4. **Run `./scripts/studio all <id>`** and fix whatever it blocks on.
 5. **Voice retries.** If `verify` flags a Vietnamese line (`⚠ … NGHE LẠI BẰNG TAI`), delete that clip (`episodes/<id>/voice/vi_<beat>_*.wav`) and rerun `./scripts/studio voice <id> && ./scripts/studio all <id>` — VieNeu samples differently each time. Max 3 retries per line; if it still flags, rewrite the line more simply (shorter words, fewer loanwords) once, then accept and list it in the report.
@@ -37,7 +38,7 @@ Fill the posting schedule **in day order**, 2 episodes per day (the daily series
 
 ## 4. Before delivering the last batch
 
-Run `./scripts/studio plan`. It warns about every teaser that points to the wrong day or to an episode that does not exist. The last episode of each series may point to a future day you did not make — list those in the report with the planned topic, so the next run can make exactly that episode. Every other teaser warning must be fixed (edit the teaser, rebuild + render that episode).
+Run `./scripts/studio plan`. It prints the teaser chain per series: check each teaser really describes the next episode of that series. The last episode of each series may point to a future day you did not make — list those in the report with the planned topic, so the next run can make exactly that episode. Every other teaser warning must be fixed (edit the teaser, rebuild + render that episode).
 
 ## 5. Deliver (do this incrementally — after every 2–3 finished episodes, not only at the end)
 

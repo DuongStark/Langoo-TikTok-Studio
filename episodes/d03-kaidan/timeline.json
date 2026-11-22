@@ -2,9 +2,9 @@
  "id": "d03-kaidan",
  "day": 3,
  "fps": 30,
- "durationInFrames": 692,
+ "durationInFrames": 901,
  "audioSrc": "episodes/d03-kaidan/audio.m4a",
- "tag": "GIẢI MÃ HÁN TỰ · NGÀY 3",
+ "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,7 +65,7 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 3 · THANG MÁY HỎNG",
+    "kicker": "THANG MÁY HỎNG",
     "lines": [
      {
       "t": "Tiếng Nhật gọi"
@@ -85,14 +85,14 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 78,
+     "to": 101,
      "po": "shock",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Ngày 3. Tớ phải leo… ",
+        "t": "Tớ phải leo… ",
         "hl": false
        },
        {
@@ -107,38 +107,30 @@
       "marks": [
        [
         1,
-        4
+        2
        ],
        [
-        7,
+        6,
         7
        ],
        [
-        13,
-        10
+        14,
+        12
        ],
        [
-        26,
-        15
+        19,
+        17
        ],
        [
-        34,
-        20
-       ],
-       [
-        40,
-        25
-       ],
-       [
-        59,
-        31
+        39,
+        23
        ]
       ],
-      "doneAt": 71
+      "doneAt": 48
      }
     }
    ],
-   "to": 78
+   "to": 101
   },
   {
    "stage": "word",
@@ -160,12 +152,12 @@
     "meaning": "CẦU THANG"
    },
    "start": [],
-   "from": 78,
+   "from": 101,
    "beats": [
     {
      "id": "hanviet",
-     "from": 78,
-     "to": 154,
+     "from": 101,
+     "to": 186,
      "po": "point",
      "zoom": false,
      "show": [
@@ -229,8 +221,8 @@
     },
     {
      "id": "doc",
-     "from": 154,
-     "to": 247,
+     "from": 186,
+     "to": 292,
      "po": "think",
      "zoom": false,
      "show": [
@@ -268,14 +260,14 @@
       "doneAt": 36
      },
      "ja": {
-      "from": 194,
-      "to": 238
+      "from": 229,
+      "to": 274
      }
     },
     {
      "id": "nghia",
-     "from": 247,
-     "to": 324,
+     "from": 292,
+     "to": 377,
      "po": "shock",
      "zoom": true,
      "show": [
@@ -339,13 +331,13 @@
      "stamp": {
       "text": "PHẢI LEO",
       "tone": "red",
-      "at": 49
+      "at": 58
      }
     },
     {
      "id": "hopli",
-     "from": 324,
-     "to": 403,
+     "from": 377,
+     "to": 473,
      "po": "eureka",
      "zoom": false,
      "show": [],
@@ -410,7 +402,84 @@
      }
     }
    ],
-   "to": 403
+   "to": 473
+  },
+  {
+   "stage": "photo",
+   "tint": "sage",
+   "props": {
+    "label": "LÀ CÁI NÀY NÈ",
+    "src": "episodes/d03-kaidan/stairs.jpg",
+    "caption": "階段 = cầu thang"
+   },
+   "start": [],
+   "from": 473,
+   "beats": [
+    {
+     "id": "anh",
+     "from": 473,
+     "to": 572,
+     "po": "stare",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Là cái này nè. Nhìn thôi đã ",
+        "hl": false
+       },
+       {
+        "t": "mỏi chân",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        41,
+        19
+       ],
+       [
+        47,
+        24
+       ],
+       [
+        53,
+        27
+       ],
+       [
+        59,
+        31
+       ],
+       [
+        66,
+        37
+       ]
+      ],
+      "doneAt": 74
+     }
+    }
+   ],
+   "to": 572
   },
   {
    "stage": "example",
@@ -423,12 +492,12 @@
     "vi": "Đi cầu thang bộ đi."
    },
    "start": [],
-   "from": 403,
+   "from": 572,
    "beats": [
     {
      "id": "ban",
-     "from": 403,
-     "to": 494,
+     "from": 572,
+     "to": 676,
      "po": "stare",
      "zoom": false,
      "show": [],
@@ -468,14 +537,14 @@
       "doneAt": 48
      },
      "ja": {
-      "from": 454,
-      "to": 485
+      "from": 627,
+      "to": 658
      }
     },
     {
      "id": "nghiacau",
-     "from": 494,
-     "to": 564,
+     "from": 676,
+     "to": 764,
      "po": "sleepy",
      "zoom": false,
      "show": [
@@ -534,21 +603,21 @@
      }
     }
    ],
-   "to": 564
+   "to": 764
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 4 ▸ Tớ bị chê “mê hoặc”"
+    "teaser": "TẬP SAU ▸ Tớ bị chê “mê hoặc”"
    },
    "start": [],
-   "from": 564,
+   "from": 764,
    "beats": [
     {
      "id": "cta",
-     "from": 564,
-     "to": 692,
+     "from": 764,
+     "to": 901,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -621,7 +690,7 @@
      }
     }
    ],
-   "to": 692
+   "to": 901
   }
  ],
  "audio": {

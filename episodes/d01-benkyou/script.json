@@ -16,7 +16,7 @@
       "stage": "statement",
       "tint": "midnight",
       "props": {
-        "kicker": "NGÀY 1 HỌC TIẾNG NHẬT",
+        "kicker": "TỚ MỞ SÁCH TIẾNG NHẬT",
         "lines": [
           {
             "t": "Người Nhật gọi"
@@ -34,8 +34,7 @@
         {
           "id": "hook",
           "po": "shock",
-          "say": "Ngày 1. Tớ mở sách ra và *sốc ngang*.",
-          "tts": "Ngày một. Tớ mở sách ra và sốc ngang."
+          "say": "Tớ mở sách ra và *sốc ngang*."
         }
       ]
     },
@@ -166,7 +165,7 @@
       "stage": "langoo",
       "tint": "blue",
       "props": {
-        "teaser": "NGÀY 2 ▸ “Đại trượng phu” giữa đường"
+        "teaser": "TẬP SAU ▸ “Đại trượng phu” giữa đường"
       },
       "beats": [
         {
@@ -179,7 +178,7 @@
   ],
   "post": {
     "coverText": "HỌC = MIỄN CƯỠNG?!",
-    "caption": "Ngày 1 học tiếng Nhật của Pô: 勉強 (benkyō – học) viết y chang chữ “miễn cưỡng”. Mà ra chợ nghe 勉強しますよ thì lại là tin vui. Bạn bắt đầu học vì bị ai ép? Khai thật đi.",
+    "caption": "勉強 (benkyō – học) viết y chang chữ “miễn cưỡng”. Mà ra chợ nghe 勉強しますよ thì lại là tin vui. Bạn bắt đầu học vì bị ai ép? Khai thật đi.",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",

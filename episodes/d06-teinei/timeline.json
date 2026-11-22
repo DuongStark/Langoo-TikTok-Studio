@@ -2,9 +2,9 @@
  "id": "d06-teinei",
  "day": 6,
  "fps": 30,
- "durationInFrames": 728,
+ "durationInFrames": 863,
  "audioSrc": "episodes/d06-teinei/audio.m4a",
- "tag": "GIẢI MÃ HÁN TỰ · NGÀY 6",
+ "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,7 +65,7 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 6 · TỚ NẮN NÓT VIẾT",
+    "kicker": "TỚ NẮN NÓT VIẾT",
     "lines": [
      {
       "t": "Cô giáo khen tớ"
@@ -85,14 +85,14 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 61,
+     "to": 109,
      "po": "shock",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Ngày 6. Tớ được khen ",
+        "t": "Tớ được khen ",
         "hl": false
        },
        {
@@ -107,38 +107,30 @@
       "marks": [
        [
         1,
-        4
+        2
        ],
        [
-        6,
+        5,
         7
        ],
        [
-        16,
-        10
+        10,
+        12
        ],
        [
-        22,
-        15
+        18,
+        17
        ],
        [
-        30,
-        20
-       ],
-       [
-        40,
-        25
-       ],
-       [
-        46,
-        31
+        23,
+        23
        ]
       ],
-      "doneAt": 54
+      "doneAt": 30
      }
     }
    ],
-   "to": 61
+   "to": 109
   },
   {
    "stage": "word",
@@ -160,12 +152,12 @@
     "meaning": "CẨN THẬN"
    },
    "start": [],
-   "from": 61,
+   "from": 109,
    "beats": [
     {
      "id": "khen",
-     "from": 61,
-     "to": 163,
+     "from": 109,
+     "to": 224,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -219,14 +211,14 @@
       "doneAt": 62
      },
      "ja": {
-      "from": 126,
-      "to": 154
+      "from": 178,
+      "to": 206
      }
     },
     {
      "id": "hanviet",
-     "from": 163,
-     "to": 257,
+     "from": 224,
+     "to": 326,
      "po": "think",
      "zoom": false,
      "show": [
@@ -302,8 +294,8 @@
     },
     {
      "id": "nghia",
-     "from": 257,
-     "to": 346,
+     "from": 326,
+     "to": 432,
      "po": "eureka",
      "zoom": true,
      "show": [
@@ -371,11 +363,11 @@
      "stamp": {
       "text": "ĐƯỢC KHEN",
       "tone": "green",
-      "at": 61
+      "at": 77
      }
     }
    ],
-   "to": 346
+   "to": 432
   },
   {
    "stage": "example",
@@ -388,12 +380,12 @@
     "vi": "kiểu nói lịch sự"
    },
    "start": [],
-   "from": 346,
+   "from": 432,
    "beats": [
     {
      "id": "go",
-     "from": 346,
-     "to": 430,
+     "from": 432,
+     "to": 529,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -437,14 +429,14 @@
       "doneAt": 51
      },
      "ja": {
-      "from": 401,
-      "to": 421
+      "from": 491,
+      "to": 511
      }
     },
     {
      "id": "lichsu",
-     "from": 430,
-     "to": 515,
+     "from": 529,
+     "to": 623,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -512,8 +504,8 @@
     },
     {
      "id": "conlau",
-     "from": 515,
-     "to": 603,
+     "from": 623,
+     "to": 729,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -570,21 +562,21 @@
      }
     }
    ],
-   "to": 603
+   "to": 729
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 7 ▸ “Công phu” kiểu Nhật"
+    "teaser": "TẬP SAU ▸ “Công phu” kiểu Nhật"
    },
    "start": [],
-   "from": 603,
+   "from": 729,
    "beats": [
     {
      "id": "cta",
-     "from": 603,
-     "to": 728,
+     "from": 729,
+     "to": 863,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -657,12 +649,12 @@
      }
     }
    ],
-   "to": 728
+   "to": 863
   }
  ],
  "audio": {
   "lufs": -14.1,
-  "truePeakDb": -2.5,
+  "truePeakDb": -2.4,
   "bgm": "lobby_time"
  }
 }

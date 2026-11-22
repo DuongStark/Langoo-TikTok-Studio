@@ -2,9 +2,9 @@
  "id": "d05-betsubara",
  "day": 5,
  "fps": 30,
- "durationInFrames": 811,
+ "durationInFrames": 965,
  "audioSrc": "episodes/d05-betsubara/audio.m4a",
- "tag": "GÓI GỌN MỘT TỪ · NGÀY 5",
+ "tag": "GÓI GỌN MỘT TỪ",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,7 +65,7 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 5 · TỚ NO RỒI MÀ",
+    "kicker": "TỚ NO RỒI MÀ",
     "lines": [
      {
       "t": "No căng bụng"
@@ -85,14 +85,14 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 71,
+     "to": 109,
      "po": "shock",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Ngày 5. Tiếng Nhật ",
+        "t": "Tiếng Nhật ",
         "hl": false
        },
        {
@@ -107,42 +107,34 @@
       "marks": [
        [
         1,
-        4
+        5
        ],
        [
         6,
-        7
+        10
        ],
        [
-        11,
-        13
+        14,
+        14
        ],
        [
-        28,
+        20,
         18
        ],
        [
-        34,
+        25,
         22
        ],
        [
-        41,
+        32,
         26
-       ],
-       [
-        48,
-        30
-       ],
-       [
-        57,
-        34
        ]
       ],
-      "doneAt": 64
+      "doneAt": 39
      }
     }
    ],
-   "to": 71
+   "to": 109
   },
   {
    "stage": "word",
@@ -164,12 +156,12 @@
     "meaning": "CÒN CHỖ CHO ĐỒ NGỌT"
    },
    "start": [],
-   "from": 71,
+   "from": 109,
    "beats": [
     {
      "id": "gap",
-     "from": 71,
-     "to": 194,
+     "from": 109,
+     "to": 245,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -223,14 +215,14 @@
       "doneAt": 65
      },
      "ja": {
-      "from": 140,
-      "to": 185
+      "from": 182,
+      "to": 227
      }
     },
     {
      "id": "nghiaden",
-     "from": 194,
-     "to": 240,
+     "from": 245,
+     "to": 300,
      "po": "point",
      "zoom": false,
      "show": [
@@ -278,8 +270,8 @@
     },
     {
      "id": "nghia",
-     "from": 240,
-     "to": 338,
+     "from": 300,
+     "to": 416,
      "po": "eureka",
      "zoom": true,
      "show": [
@@ -351,11 +343,11 @@
      "stamp": {
       "text": "CHÂN LÝ",
       "tone": "green",
-      "at": 71
+      "at": 87
      }
     }
    ],
-   "to": 338
+   "to": 416
   },
   {
    "stage": "list",
@@ -378,12 +370,12 @@
     ]
    },
    "start": [],
-   "from": 338,
+   "from": 416,
    "beats": [
     {
      "id": "ngan1",
-     "from": 338,
-     "to": 381,
+     "from": 416,
+     "to": 468,
      "po": "think",
      "zoom": false,
      "show": [
@@ -415,8 +407,8 @@
     },
     {
      "id": "ngan2",
-     "from": 381,
-     "to": 427,
+     "from": 468,
+     "to": 523,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -460,8 +452,8 @@
     },
     {
      "id": "ngan3",
-     "from": 427,
-     "to": 489,
+     "from": 523,
+     "to": 602,
      "po": "proud",
      "zoom": false,
      "show": [
@@ -512,7 +504,7 @@
      }
     }
    ],
-   "to": 489
+   "to": 602
   },
   {
    "stage": "example",
@@ -525,12 +517,12 @@
     "vi": "Đồ ngọt là bụng riêng."
    },
    "start": [],
-   "from": 489,
+   "from": 602,
    "beats": [
     {
      "id": "cau",
-     "from": 489,
-     "to": 602,
+     "from": 602,
+     "to": 729,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -574,14 +566,14 @@
       "doneAt": 51
      },
      "ja": {
-      "from": 544,
-      "to": 593
+      "from": 661,
+      "to": 710
      }
     },
     {
      "id": "nghiacau",
-     "from": 602,
-     "to": 677,
+     "from": 729,
+     "to": 822,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -640,21 +632,21 @@
      }
     }
    ],
-   "to": 677
+   "to": 822
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 7 ▸ Tớ ngủ hiệp hai"
+    "teaser": "TẬP SAU ▸ Tớ ngủ hiệp hai"
    },
    "start": [],
-   "from": 677,
+   "from": 822,
    "beats": [
     {
      "id": "cta",
-     "from": 677,
-     "to": 811,
+     "from": 822,
+     "to": 965,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -727,7 +719,7 @@
      }
     }
    ],
-   "to": 811
+   "to": 965
   }
  ],
  "audio": {

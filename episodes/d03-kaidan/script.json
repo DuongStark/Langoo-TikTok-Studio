@@ -4,59 +4,178 @@
   "title": "階段 — tiếng Nhật gọi cầu thang là “giai đoạn”",
   "format": "giai-ma-han-tu",
   "bgm": "local_forecast",
-  "word": { "jp": "階段", "kana": "かいだん", "romaji": "kaidan", "meaning": "cầu thang" },
+  "word": {
+    "jp": "階段",
+    "kana": "かいだん",
+    "romaji": "kaidan",
+    "meaning": "cầu thang"
+  },
   "scenes": [
     {
-      "stage": "statement", "tint": "midnight",
+      "stage": "statement",
+      "tint": "midnight",
       "props": {
-        "kicker": "NGÀY 3 · THANG MÁY HỎNG",
-        "lines": [ { "t": "Tiếng Nhật gọi" }, { "t": "CẦU THANG là" }, { "t": "“GIAI ĐOẠN”", "accent": true } ]
+        "kicker": "THANG MÁY HỎNG",
+        "lines": [
+          {
+            "t": "Tiếng Nhật gọi"
+          },
+          {
+            "t": "CẦU THANG là"
+          },
+          {
+            "t": "“GIAI ĐOẠN”",
+            "accent": true
+          }
+        ]
       },
       "beats": [
-        { "id": "hook", "po": "shock", "say": "Ngày 3. Tớ phải leo… *giai đoạn*.", "tts": "Ngày ba. Tớ phải leo… giai đoạn." }
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ phải leo… *giai đoạn*."
+        }
       ]
     },
     {
-      "stage": "word", "tint": "sage",
+      "stage": "word",
+      "tint": "sage",
       "props": {
         "label": "BIỂN Ở CHÂN TÒA NHÀ",
-        "chars": [ { "c": "階", "gloss": "GIAI" }, { "c": "段", "gloss": "ĐOẠN" } ],
-        "kana": "かいだん", "romaji": "kaidan", "meaning": "CẦU THANG"
+        "chars": [
+          {
+            "c": "階",
+            "gloss": "GIAI"
+          },
+          {
+            "c": "段",
+            "gloss": "ĐOẠN"
+          }
+        ],
+        "kana": "かいだん",
+        "romaji": "kaidan",
+        "meaning": "CẦU THANG"
       },
       "beats": [
-        { "id": "hanviet", "po": "point", "show": ["gloss"], "say": "Hai chữ này, âm Hán Việt là *giai đoạn*." },
-        { "id": "doc", "po": "think", "show": ["kana"], "say": "Mà người Nhật đọc là…",
-          "ja": { "text": "かいだん", "kanji": "階段", "speakers": [2, 13] } },
-        { "id": "nghia", "po": "shock", "zoom": true, "show": ["meaning"], "stamp": { "text": "PHẢI LEO", "tone": "red" },
-          "say": "Nghĩa là *cầu thang*. Không có thang máy đâu." },
-        { "id": "hopli", "po": "eureka", "say": "Nghĩ kỹ thì đúng: giai đoạn là *từng bậc* mà." }
+        {
+          "id": "hanviet",
+          "po": "point",
+          "show": [
+            "gloss"
+          ],
+          "say": "Hai chữ này, âm Hán Việt là *giai đoạn*."
+        },
+        {
+          "id": "doc",
+          "po": "think",
+          "show": [
+            "kana"
+          ],
+          "say": "Mà người Nhật đọc là…",
+          "ja": {
+            "text": "かいだん",
+            "kanji": "階段",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "PHẢI LEO",
+            "tone": "red"
+          },
+          "say": "Nghĩa là *cầu thang*. Không có thang máy đâu."
+        },
+        {
+          "id": "hopli",
+          "po": "eureka",
+          "say": "Nghĩ kỹ thì đúng: giai đoạn là *từng bậc* mà."
+        }
       ]
     },
     {
-      "stage": "example", "tint": "peach",
+      "stage": "photo",
+      "tint": "sage",
+      "props": {
+        "label": "LÀ CÁI NÀY NÈ",
+        "src": "episodes/d03-kaidan/stairs.jpg",
+        "caption": "階段 = cầu thang"
+      },
+      "beats": [
+        {
+          "id": "anh",
+          "po": "stare",
+          "say": "Là cái này nè. Nhìn thôi đã *mỏi chân*."
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
       "props": {
         "label": "BẠN TỚ Ở TẦNG BA",
-        "jp": "階段で行こう。", "kana": "かいだんでいこう", "romaji": "Kaidan de ikō.",
+        "jp": "階段で行こう。",
+        "kana": "かいだんでいこう",
+        "romaji": "Kaidan de ikō.",
         "vi": "Đi cầu thang bộ đi."
       },
       "beats": [
-        { "id": "ban", "po": "stare", "say": "Thang máy hỏng, bạn tớ bảo:",
-          "ja": { "text": "かいだんでいこう。", "kanji": "階段で行こう", "speakers": [13] } },
-        { "id": "nghiacau", "po": "sleepy", "show": ["vi"], "say": "*Đi cầu thang bộ đi.* Tớ xin nằm lại." }
+        {
+          "id": "ban",
+          "po": "stare",
+          "say": "Thang máy hỏng, bạn tớ bảo:",
+          "ja": {
+            "text": "かいだんでいこう。",
+            "kanji": "階段で行こう",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "sleepy",
+          "show": [
+            "vi"
+          ],
+          "say": "*Đi cầu thang bộ đi.* Tớ xin nằm lại."
+        }
       ]
     },
     {
-      "stage": "langoo", "tint": "blue",
-      "props": { "teaser": "NGÀY 4 ▸ Tớ bị chê “mê hoặc”" },
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Tớ bị chê “mê hoặc”"
+      },
       "beats": [
-        { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Leo từ từ thôi." }
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Leo từ từ thôi."
+        }
       ]
     }
   ],
   "post": {
     "coverText": "CẦU THANG = GIAI ĐOẠN?!",
-    "caption": "Ngày 3 của Pô: 階段 (kaidan) đọc âm Hán Việt là “giai đoạn”, mà tiếng Nhật nghĩa là… cầu thang. Thang máy hỏng, Pô xin nằm lại. Gửi cho đứa bạn đang kẹt ở “giai đoạn” khó nhất.",
-    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
+    "caption": "階段 (kaidan) đọc âm Hán Việt là “giai đoạn”, mà tiếng Nhật nghĩa là… cầu thang. Thang máy hỏng, Pô xin nằm lại. Gửi cho đứa bạn đang kẹt ở “giai đoạn” khó nhất.",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
     "pinnedComment": "Nói kỹ hơn: 階 là tầng/bậc, 段 là bậc. Tiếng Nhật dùng 階段 (かいだん) cho cầu thang thật; tiếng Việt mượn hai chữ này theo nghĩa bóng “giai đoạn” — từng bậc của một quá trình. Muốn nói “giai đoạn” bằng tiếng Nhật thì đảo chữ lại: 段階 (だんかい). Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

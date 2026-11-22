@@ -4,59 +4,161 @@
   "title": "大家 — “đại gia” ở Nhật là… chủ nhà trọ",
   "format": "giai-ma-han-tu",
   "bgm": "lobby_time",
-  "word": { "jp": "大家", "kana": "おおや", "romaji": "ōya", "meaning": "chủ nhà trọ" },
+  "word": {
+    "jp": "大家",
+    "kana": "おおや",
+    "romaji": "ōya",
+    "meaning": "chủ nhà trọ"
+  },
   "scenes": [
     {
-      "stage": "statement", "tint": "midnight",
+      "stage": "statement",
+      "tint": "midnight",
       "props": {
-        "kicker": "NGÀY 5 · CÓ NGƯỜI GÕ CỬA",
-        "lines": [ { "t": "“ĐẠI GIA”", "accent": true }, { "t": "tới tìm tớ." }, { "t": "Để đòi tiền nhà." } ]
+        "kicker": "CÓ NGƯỜI GÕ CỬA",
+        "lines": [
+          {
+            "t": "“ĐẠI GIA”",
+            "accent": true
+          },
+          {
+            "t": "tới tìm tớ."
+          },
+          {
+            "t": "Để đòi tiền nhà."
+          }
+        ]
       },
       "beats": [
-        { "id": "hook", "po": "shock", "say": "Ngày 5. *Đại gia* gõ cửa nhà tớ.", "tts": "Ngày năm. Đại gia gõ cửa nhà tớ." }
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "*Đại gia* gõ cửa nhà tớ."
+        }
       ]
     },
     {
-      "stage": "word", "tint": "cream",
+      "stage": "word",
+      "tint": "cream",
       "props": {
         "label": "CHỮ NÀY NÈ",
-        "chars": [ { "c": "大", "gloss": "ĐẠI" }, { "c": "家", "gloss": "GIA" } ],
-        "kana": "おおや", "romaji": "ōya", "meaning": "CHỦ NHÀ TRỌ"
+        "chars": [
+          {
+            "c": "大",
+            "gloss": "ĐẠI"
+          },
+          {
+            "c": "家",
+            "gloss": "GIA"
+          }
+        ],
+        "kana": "おおや",
+        "romaji": "ōya",
+        "meaning": "CHỦ NHÀ TRỌ"
       },
       "beats": [
-        { "id": "xung", "po": "stare", "show": ["kana"], "say": "Mở cửa ra, chú ấy xưng thế này.",
-          "ja": { "text": "おおやです。", "kanji": "大家です", "speakers": [13] } },
-        { "id": "hanviet", "po": "cheer", "show": ["gloss"], "say": "Chữ viết là *đại gia*. Tớ mừng quýnh." },
-        { "id": "nghia", "po": "shock", "zoom": true, "show": ["meaning"], "stamp": { "text": "ĐÒI TIỀN NHÀ", "tone": "red" },
-          "say": "Ai dè nghĩa là *chủ nhà trọ*. Tới đòi tiền nhà." }
+        {
+          "id": "xung",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Mở cửa ra, chú ấy xưng thế này.",
+          "ja": {
+            "text": "おおやです。",
+            "kanji": "大家です",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "cheer",
+          "show": [
+            "gloss"
+          ],
+          "say": "Chữ viết là *đại gia*. Tớ mừng quýnh."
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "ĐÒI TIỀN NHÀ",
+            "tone": "red"
+          },
+          "say": "Ai dè nghĩa là *chủ nhà trọ*. Tới đòi tiền nhà."
+        }
       ]
     },
     {
-      "stage": "example", "tint": "peach",
+      "stage": "example",
+      "tint": "peach",
       "props": {
         "label": "ĐỌC KIỂU KHÁC",
-        "jp": "書道の大家", "kana": "しょどうのたいか", "romaji": "shodō no taika",
+        "jp": "書道の大家",
+        "kana": "しょどうのたいか",
+        "romaji": "shodō no taika",
         "vi": "bậc thầy thư pháp"
       },
       "beats": [
-        { "id": "taika", "po": "think", "say": "Mà cùng chữ đó, đọc kiểu khác lại là.",
-          "ja": { "text": "しょどうのたいか", "kanji": "書道の大家", "speakers": [2] } },
-        { "id": "bacthay", "po": "eureka", "show": ["vi"], "say": "*Bậc thầy thư pháp.* Nghe sang hẳn." },
-        { "id": "no", "po": "sleepy", "say": "Còn tớ là bậc thầy… *nợ tiền nhà*." }
+        {
+          "id": "taika",
+          "po": "think",
+          "say": "Mà cùng chữ đó, đọc kiểu khác lại là.",
+          "ja": {
+            "text": "しょどうのたいか",
+            "kanji": "書道の大家",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "bacthay",
+          "po": "eureka",
+          "show": [
+            "vi"
+          ],
+          "say": "*Bậc thầy thư pháp.* Nghe sang hẳn."
+        },
+        {
+          "id": "no",
+          "po": "sleepy",
+          "say": "Còn tớ là bậc thầy… *nợ tiền nhà*."
+        }
       ]
     },
     {
-      "stage": "langoo", "tint": "blue",
-      "props": { "teaser": "NGÀY 6 ▸ Tớ được khen “đinh ninh”" },
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Tớ được khen “đinh ninh”"
+      },
       "beats": [
-        { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Đi trả tiền nhà." }
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Đi trả tiền nhà."
+        }
       ]
     }
   ],
   "post": {
     "coverText": "ĐẠI GIA = CHỦ NHÀ TRỌ?!",
-    "caption": "Ngày 5 của Pô: có người gõ cửa xưng 大家です. Chữ viết y chang “đại gia”, Pô mừng quýnh… hóa ra là chủ nhà trọ tới đòi tiền nhà. Bạn đã gặp “đại gia” kiểu này chưa?",
-    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
+    "caption": "Có người gõ cửa xưng 大家です. Chữ viết y chang “đại gia”, Pô mừng quýnh… hóa ra là chủ nhà trọ tới đòi tiền nhà. Bạn đã gặp “đại gia” kiểu này chưa?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
     "pinnedComment": "Cho đủ ý: 大家 có nhiều cách đọc. おおや là chủ nhà cho thuê (hay gọi lịch sự là 大家さん). たいか là bậc thầy, chuyên gia đầu ngành, như 書道の大家. Còn たいけ là gia đình giàu có — nghĩa này gần “đại gia” tiếng Việt nhất nhưng ít gặp. Tớ để cả ba trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

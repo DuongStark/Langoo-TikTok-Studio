@@ -1,5 +1,5 @@
 import React from 'react';
-import { Img, interpolate, staticFile } from 'remotion';
+import { Img, Loop, OffthreadVideo, interpolate, staticFile } from 'remotion';
 import { StageProps } from './types';
 import { BLUE, Card, FONT, GREEN, HAND, INK, JP_SANS, JP_SERIF, L, Listening, ORANGE, PAPER, Pill, RED, YELLOW, fade, pop } from './ui';
 
@@ -299,6 +299,51 @@ export const List: React.FC<StageProps> = ({ f, fps, scene, els }) => {
   );
 };
 
+// ───────── photo: a real picture or short muted clip, taped into the notebook like a polaroid ─────────
+export const Photo: React.FC<StageProps> = ({ f, fps, scene }) => {
+  const { label, src, caption, video, durationSec } = scene.props;
+  const local = f - scene.from;
+  const p = pop(local, 2, fps, 170, 13);
+  const isVideo = video ?? /\.(mp4|webm|mov)$/i.test(src);
+  const frame: React.CSSProperties = { width: '100%', height: '100%', objectFit: 'cover', display: 'block' };
+  const loopFrames = Math.max(1, Math.floor((durationSec ?? 4) * fps));
+  return (
+    <Box>
+      <div
+        style={{
+          position: 'relative',
+          width: 860,
+          transform: `rotate(-2deg) scale(${interpolate(p, [0, 1], [0.82, 1])})`,
+          opacity: interpolate(p, [0, 0.3], [0, 1], { extrapolateRight: 'clamp' }),
+        }}
+      >
+        <Card style={{ padding: '18px 18px 12px' }} shadow={12} radius={22}>
+          <div style={{ width: '100%', height: 440, borderRadius: 10, overflow: 'hidden', border: `4px solid ${INK}`, backgroundColor: '#E9E2D2' }}>
+            {isVideo ? (
+              <Loop durationInFrames={loopFrames}>
+                <OffthreadVideo src={staticFile(src)} muted style={frame} />
+              </Loop>
+            ) : (
+              // slow push-in so a still photo never reads as a frozen frame
+              <Img src={staticFile(src)} style={{ ...frame, transform: `scale(${1 + 0.0012 * local})` }} />
+            )}
+          </div>
+          {caption && (
+            <div style={{ fontFamily: HAND, fontWeight: 700, fontSize: 46, lineHeight: 1.35, color: INK, textAlign: 'center', paddingTop: 8 }}>{caption}</div>
+          )}
+        </Card>
+        {/* strip of tape */}
+        <div style={{ position: 'absolute', left: '50%', top: -22, width: 190, height: 46, marginLeft: -95, backgroundColor: 'rgba(255, 214, 102, 0.85)', border: `3px solid ${INK}`, transform: 'rotate(3deg)' }} />
+        {label && (
+          <div style={{ position: 'absolute', left: -14, top: 26, transform: 'rotate(-4deg)' }}>
+            <Pill size={36}>{label}</Pill>
+          </div>
+        )}
+      </div>
+    </Box>
+  );
+};
+
 // ───────── langoo: the 3-second ending — the word is already saved on the product ─────────
 export const Langoo: React.FC<StageProps> = ({ f, fps, scene, tl }) => {
   const { teaser } = scene.props;
@@ -362,5 +407,6 @@ export const STAGES: Record<string, React.FC<StageProps>> = {
   versus: Versus,
   example: Example,
   list: List,
+  photo: Photo,
   langoo: Langoo,
 };

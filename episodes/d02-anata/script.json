@@ -15,7 +15,7 @@
       "stage": "statement",
       "tint": "midnight",
       "props": {
-        "kicker": "NGÀY 2 · QUÁN RAMEN",
+        "kicker": "QUÁN RAMEN",
         "lines": [
           {
             "t": "Tớ gọi chị chủ quán"
@@ -33,8 +33,24 @@
         {
           "id": "hook",
           "po": "shock",
-          "say": "Ngày 2. Tớ vừa *quê muốn độn thổ*.",
-          "tts": "Ngày hai. Tớ vừa quê muốn độn thổ."
+          "say": "Tớ vừa *quê muốn độn thổ*."
+        }
+      ]
+    },
+    {
+      "stage": "photo",
+      "tint": "peach",
+      "props": {
+        "label": "QUÁN RAMEN HÔM ĐÓ",
+        "src": "episodes/d02-anata/ramen-shop.jpg",
+        "caption": "tô ramen tớ gọi"
+      },
+      "beats": [
+        {
+          "id": "anh",
+          "po": "cheer",
+          "say": "Tớ vào quán, gọi một tô *ramen* thật to.",
+          "tts": "Tớ vào quán, gọi một tô ra men thật to."
         }
       ]
     },
@@ -166,7 +182,7 @@
       "stage": "langoo",
       "tint": "blue",
       "props": {
-        "teaser": "NGÀY 4 ▸ Bạn Nhật bảo “ちょっと…”"
+        "teaser": "TẬP SAU ▸ Bạn Nhật bảo “ちょっと…”"
       },
       "beats": [
         {
@@ -179,7 +195,7 @@
   ],
   "post": {
     "coverText": "ĐỪNG GỌI あなた",
-    "caption": "Ngày 2: Pô gọi chị chủ quán ramen là あなた và chị ấy đứng hình 3 giây. Bạn từng nói câu tiếng Nhật nào xong muốn độn thổ chưa?",
+    "caption": "Pô gọi chị chủ quán ramen là あなた và chị ấy đứng hình 3 giây. Bạn từng nói câu tiếng Nhật nào xong muốn độn thổ chưa?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",

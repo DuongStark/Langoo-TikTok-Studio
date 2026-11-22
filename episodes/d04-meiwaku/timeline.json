@@ -2,9 +2,9 @@
  "id": "d04-meiwaku",
  "day": 4,
  "fps": 30,
- "durationInFrames": 692,
+ "durationInFrames": 815,
  "audioSrc": "episodes/d04-meiwaku/audio.m4a",
- "tag": "GIẢI MÃ HÁN TỰ · NGÀY 4",
+ "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,7 +65,7 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 4 · TỚ HÁT KARAOKE",
+    "kicker": "TỚ HÁT KARAOKE",
     "lines": [
      {
       "t": "Hàng xóm Nhật"
@@ -85,14 +85,14 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 57,
+     "to": 92,
      "po": "shock",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Ngày 4. Tớ bị chê ",
+        "t": "Tớ bị chê ",
         "hl": false
        },
        {
@@ -107,38 +107,30 @@
       "marks": [
        [
         1,
-        4
+        2
        ],
        [
-        5,
-        7
+        6,
+        5
        ],
        [
-        11,
-        10
+        12,
+        9
        ],
        [
-        25,
-        13
+        17,
+        12
        ],
        [
-        32,
-        17
-       ],
-       [
-        38,
-        20
-       ],
-       [
-        44,
-        26
+        22,
+        18
        ]
       ],
-      "doneAt": 50
+      "doneAt": 29
      }
     }
    ],
-   "to": 57
+   "to": 92
   },
   {
    "stage": "word",
@@ -160,12 +152,12 @@
     "meaning": "PHIỀN"
    },
    "start": [],
-   "from": 57,
+   "from": 92,
    "beats": [
     {
      "id": "giay",
-     "from": 57,
-     "to": 161,
+     "from": 92,
+     "to": 210,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -223,14 +215,14 @@
       "doneAt": 72
      },
      "ja": {
-      "from": 133,
-      "to": 152
+      "from": 172,
+      "to": 191
      }
     },
     {
      "id": "hanviet",
-     "from": 161,
-     "to": 247,
+     "from": 210,
+     "to": 305,
      "po": "proud",
      "zoom": false,
      "show": [
@@ -298,8 +290,8 @@
     },
     {
      "id": "nghia",
-     "from": 247,
-     "to": 337,
+     "from": 305,
+     "to": 412,
      "po": "shock",
      "zoom": true,
      "show": [
@@ -367,11 +359,11 @@
      "stamp": {
       "text": "BỊ CHÊ",
       "tone": "red",
-      "at": 62
+      "at": 78
      }
     }
    ],
-   "to": 337
+   "to": 412
   },
   {
    "stage": "example",
@@ -384,12 +376,12 @@
     "vi": "thư rác"
    },
    "start": [],
-   "from": 337,
+   "from": 412,
    "beats": [
     {
      "id": "mail",
-     "from": 337,
-     "to": 441,
+     "from": 412,
+     "to": 530,
      "po": "think",
      "zoom": false,
      "show": [],
@@ -437,14 +429,14 @@
       "doneAt": 63
      },
      "ja": {
-      "from": 404,
-      "to": 432
+      "from": 482,
+      "to": 511
      }
     },
     {
      "id": "thurac",
-     "from": 441,
-     "to": 518,
+     "from": 530,
+     "to": 616,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -504,8 +496,8 @@
     },
     {
      "id": "hatnho",
-     "from": 518,
-     "to": 579,
+     "from": 616,
+     "to": 694,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -554,21 +546,21 @@
      }
     }
    ],
-   "to": 579
+   "to": 694
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 5 ▸ “Đại gia” gõ cửa nhà tớ"
+    "teaser": "TẬP SAU ▸ “Đại gia” gõ cửa nhà tớ"
    },
    "start": [],
-   "from": 579,
+   "from": 694,
    "beats": [
     {
      "id": "cta",
-     "from": 579,
-     "to": 692,
+     "from": 694,
+     "to": 815,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -637,12 +629,12 @@
      }
     }
    ],
-   "to": 692
+   "to": 815
   }
  ],
  "audio": {
   "lufs": -14.1,
-  "truePeakDb": -2.5,
+  "truePeakDb": -2.4,
   "bgm": "lobby_time"
  }
 }

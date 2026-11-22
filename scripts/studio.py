@@ -13,6 +13,7 @@ Một kịch bản (episodes/<id>/script.json) -> một video, không canh tay m
   studio post   <id>   sinh out/<id>/post.md (caption, hashtag, comment ghim, credit bắt buộc)
   studio all    <id>   chạy cả 7 bước, dừng ngay khi có lỗi
   studio plan          lịch đăng: mỗi ngày cần 2 tập nào, đã có gì, thiếu gì
+  studio media <id> <tên> "<từ khoá>" [--pick N]   tìm ảnh giấy phép tự do, xem ứng viên, cài ảnh số N
 
 Mọi con số nằm ở studio.config.json. Chạy qua wrapper `scripts/studio` (tự chọn đúng Python).
 """
@@ -45,6 +46,7 @@ STAGE_ELEMENTS = {
     "word": ["gloss", "kana", "meaning", "note", "strike"],
     "versus": ["strike", "bottom", "row1"],
     "list": ["row0", "row1", "row2", "row3"],
+    "photo": [],
     "example": ["vi"],
     "langoo": [],
 }
@@ -235,12 +237,12 @@ def beat_ids(script):
 
 
 # ───────────────────────── Japanese voice (VOICEVOX) ─────────────────────────
-def _get_json(url):
+def _get_json(url, ua="Mozilla/5.0"):
     """GET JSON; API miễn phí hay trả 429 -> chờ theo retryAfter rồi thử lại (tối đa ~2 phút)."""
     import urllib.error
     for attempt in range(14):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            req = urllib.request.Request(url, headers={"User-Agent": ua})
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.loads(r.read().decode())
         except urllib.error.HTTPError as e:
@@ -326,6 +328,10 @@ def plan(script, d, real_audio):
                     vdur = len(voice) / SR
                     units = align_units(units, voice) if units else units
             dur = vdur + PACE["afterVoiceSec"]
+            if si == 0 and bi == 0:
+                # the hook card must stay long enough to be READ while Pô says a different sentence
+                card_words = sum(len(l["t"].split()) for l in sc.get("props", {}).get("lines", []))
+                dur = max(dur, PACE["hookReadBaseSec"] + PACE["hookReadSecPerWord"] * card_words)
             ja = None
             if b.get("ja"):
                 spk = b["ja"].get("speakers", [2])
@@ -336,6 +342,8 @@ def plan(script, d, real_audio):
                 dur = max(dur, ja_start + ja_dur + PACE["jaTailSec"])
                 ja = {"start": ja_start, "dur": ja_dur, "clips": clips, "speakers": spk}
             dur = max(dur, PACE["beatMinSec"]) + b.get("hold", 0.0)
+            if bi == len(sc["beats"]) - 1 and si < len(script["scenes"]) - 1:
+                dur += PACE["sceneEndHoldSec"]  # let the last reveal sit before the page turns
             frames = math.ceil(dur * FPS)
             t0 = f / FPS
             beat = {"id": bid, "from": f, "to": f + frames, "po": b["po"],
@@ -366,7 +374,7 @@ def plan(script, d, real_audio):
     if missing:
         sys.exit(f"Thiếu giọng đọc cho {len(missing)} nhịp ({', '.join(missing)}). Chạy: ./scripts/studio voice {script['id']}")
     tl = {"id": script["id"], "day": script["day"], "fps": FPS, "durationInFrames": f,
-          "audioSrc": f"episodes/{script['id']}/audio.m4a", "tag": f"{CFG['series'][script['format']]['tag']} · NGÀY {script['day']}",
+          "audioSrc": f"episodes/{script['id']}/audio.m4a", "tag": CFG["series"][script["format"]]["tag"],
           "url": CFG["brand"]["url"], "ctaHint": CFG["brand"].get("ctaHint", ""), "word": script["word"], "moods": CFG["po"]["moods"], "scenes": scenes}
     return tl, events
 
@@ -381,6 +389,80 @@ def expected_series(day):
 def slot_of(script):
     sch = CFG["schedule"]
     return sch["slots"]["daily" if script["format"] == sch["daily"] else "alternate"]
+
+
+# ───────────────────────────── media (ảnh/clip minh hoạ) ─────────────────────────────
+def ep_dir_of(script):
+    return ROOT / "episodes" / script["id"]
+
+
+def load_media(d):
+    p = d / "media.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+
+def media_credit(m):
+    if m.get("license", "").lower() in ("cc0", "pdm", "own", "public domain"):
+        return None
+    lic = m.get("license", "").upper()
+    ver = f" {m['licenseVersion']}" if m.get("licenseVersion") else ""
+    return f"Ảnh: “{m.get('title', '')}” — {m.get('creator', '?')}, CC {lic}{ver} ({m.get('source', '')})"
+
+
+def cmd_media(ep, slug, query, pick=None):
+    """Tìm ảnh giấy phép tự do (Openverse: CC0 / public domain / CC BY / BY-SA).
+    Không có --pick: tải 8 ứng viên + 1 ảnh ghép để chọn bằng mắt. Có --pick N: cài ứng viên N vào tập."""
+    ep_id, d, out, pub = ep_paths(ep)
+    cand = ROOT / "out" / "media-candidates" / ep_id / slug
+    cand.mkdir(parents=True, exist_ok=True)
+    meta_path = cand / "meta.json"
+    if pick is None:
+        url = ("https://api.openverse.org/v1/images/?" + urllib.parse.urlencode(
+            {"q": query, "license": CFG["media"]["licenses"], "page_size": 20, "mature": "false"}))
+        res = _get_json(url, ua="langoo-tiktok-studio/4 (+https://langoo.org)").get("results", [])
+        meta, n = [], 0
+        for r in res:
+            if n >= 8:
+                break
+            w, h = r.get("width") or 0, r.get("height") or 0
+            if w < 640 or h > w * 1.15:  # too small, or portrait (the frame is landscape)
+                continue
+            try:
+                req = urllib.request.Request(r["url"], headers={"User-Agent": "langoo-tiktok-studio/4 (+https://langoo.org)"})
+                with urllib.request.urlopen(req, timeout=40) as resp:
+                    data = resp.read()
+            except Exception as e:
+                print(f"  (bỏ qua 1 ảnh không tải được: {type(e).__name__})")
+                continue
+            n += 1
+            (cand / f"{n:02d}.jpg").write_bytes(data)
+            meta.append({"n": n, "title": r.get("title") or "", "creator": r.get("creator") or "?", "license": r.get("license"),
+                         "licenseVersion": r.get("license_version"), "source": r.get("foreign_landing_url") or r.get("url")})
+        meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+        if not meta:
+            print("  ✖ không tìm được ảnh nào — đổi từ khoá (tiếng Anh thường ra nhiều hơn)")
+            return False
+        for m in meta:  # same-size numbered thumbnails first (candidates differ in size/format), then one sheet
+            run(["ffmpeg", "-y", "-v", "error", "-i", str(cand / f"{m['n']:02d}.jpg"), "-frames:v", "1", "-vf",
+                 "scale=480:320:force_original_aspect_ratio=increase,crop=480:320,"
+                 f"drawtext=text='{m['n']}':x=10:y=8:fontsize=44:fontcolor=white:box=1:boxcolor=black@0.7",
+                 str(cand / f"t{m['n']:02d}.png")])
+        run(["ffmpeg", "-y", "-v", "error", "-start_number", "1", "-i", str(cand / "t%02d.png"), "-vf", "tile=4x2",
+             "-frames:v", "1", "-q:v", "3", str(cand / "sheet.jpg")])
+        print(f"\n=== MEDIA: {len(meta)} ứng viên cho “{query}” -> {(cand / 'sheet.jpg').relative_to(ROOT)} (trái→phải, trên→dưới) ===")
+        for m in meta:
+            print(f"  {m['n']:2d}. {m['license']} {m['licenseVersion'] or ''} · {m['title'][:50]} — {m['creator']}")
+        print(f"  Chọn: ./scripts/studio media {ep_id} {slug} --pick N")
+        return True
+    meta = {m["n"]: m for m in json.loads(meta_path.read_text(encoding="utf-8"))}
+    m = meta[int(pick)]
+    dst = pub / f"{slug}.jpg"
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(cand / f"{int(pick):02d}.jpg"), "-vf", "scale='min(1600,iw)':-2", "-q:v", "3", str(dst)])
+    media = load_media(d)
+    media[dst.name] = {k: m[k] for k in ("title", "creator", "license", "licenseVersion", "source")}
+    (d / "media.json").write_text(json.dumps(media, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"  ✓ {dst.relative_to(ROOT)} · dùng trong script: \"src\": \"episodes/{ep_id}/{dst.name}\"")
+    return True
 
 
 # ───────────────────────────── lint ─────────────────────────────
@@ -463,7 +545,17 @@ def check(script, tl, rep):
     elif script["format"] not in expected_series(script["day"]):
         rep.err(f"ngày {script['day']} không có suất cho series '{script['format']}' — hôm đó đăng: {' + '.join(expected_series(script['day']))}")
     else:
-        rep.note(f"series {CFG['series'][script['format']]['tag']} · ngày {script['day']} · đăng {slot_of(script)}")
+        rep.note(f"series {CFG['series'][script['format']]['tag']} · suất đăng: ngày thứ {script['day']} của lịch, {slot_of(script)}")
+
+    # không nhắc "ngày mấy" ở bất cứ thứ gì người xem thấy/nghe (số ngày chỉ là suất trong lịch đăng)
+    DAY_RE = re.compile(r"(?i:\bngày\s*\d)|(?:^|[.!?…:]\s*)Ngày\s+(?:một|hai|ba|bốn|năm|sáu|bảy|tám|chín|mười)\b")
+    seen = list(all_strings(script["scenes"])) + [script.get("post", {}).get(k, "") for k in ("caption", "pinnedComment", "coverText")]
+    for text in seen:
+        if DAY_RE.search(text):
+            rep.err(f"có nhắc số ngày: “{text[:60]}” — bỏ “Ngày N” (teaser dùng “TẬP SAU ▸ …”)")
+    card_words = sum(len(l["t"].split()) for l in script["scenes"][0].get("props", {}).get("lines", []))
+    if card_words > LIM["hookCardMaxWords"]:
+        rep.err(f"thẻ hook {card_words} chữ (> {LIM['hookCardMaxWords']}) — người xem không đọc kịp")
 
     # nghĩa tiếng Việt hiện trên màn hình thì Pô phải ĐỌC lên (người xem không nhìn màn hình vẫn hiểu)
     norm = lambda x: re.sub(r"[^\w\s]", " ", x.lower()).split()
@@ -485,6 +577,14 @@ def check(script, tl, rep):
     for _, b, bid in beat_ids(script):
         if JP_RE.search(tts_text(b)):
             rep.err(f"[{bid}] câu thoại có chữ Nhật — thêm trường \"tts\" phiên âm kiểu Việt (vd “a na ta”) cho giọng đọc")
+    media = load_media(ep_dir_of(script))
+    for sc in script["scenes"]:
+        if sc["stage"] == "photo":
+            src = sc.get("props", {}).get("src", "")
+            if not src or not (ROOT / "public" / src).exists():
+                rep.err(f"ảnh/clip “{src}” không có trong public/ — chạy ./scripts/studio media … hoặc tự bỏ file vào")
+            elif Path(src).name not in media:
+                rep.err(f"“{Path(src).name}” chưa có ghi chú nguồn trong episodes/{script['id']}/media.json (nguồn, tác giả, giấy phép)")
     for k in ("jp", "kana", "meaning"):
         if not script.get("word", {}).get(k):
             rep.err(f"thiếu word.{k}")
@@ -660,6 +760,16 @@ def cmd_verify(arg):
     script = load_script(d)
     rep = Report(f"VERIFY (Whisper nghe lại): {ep_id}")
     results = []
+    # Tên file clip chứa hash nội dung -> đã nghe clip nào thì nhớ luôn, lần sau chỉ nghe clip mới/sửa.
+    cache_path = d / "voice" / "heard.json"
+    cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
+
+    def heard(p, lang, prompt=None):
+        key = f"{p.name}|{CFG['whisper'][lang]}|{'p' if prompt else '-'}"
+        if key not in cache:
+            cache[key] = hear(p, lang, prompt)
+        return cache[key]
+
     for sc in script["scenes"]:
         for b in sc["beats"]:
             if b.get("ja"):
@@ -669,13 +779,13 @@ def cmd_verify(arg):
                     wants.append(strip(b["ja"]["kanji"]))
                 for spk in b["ja"].get("speakers", [2]):
                     p = ja_cache_path(d, b["ja"]["text"], spk)
-                    heard = [hear(p, "ja", "これは ひらがな だけ で かいた ぶんしょう です。"), hear(p, "ja")]
-                    gots = [kana_norm(h).replace("う", "") for h in heard] + [strip(h) for h in heard]
+                    hs = [heard(p, "ja", "これは ひらがな だけ で かいた ぶんしょう です。"), heard(p, "ja")]
+                    gots = [kana_norm(h).replace("う", "") for h in hs] + [strip(h) for h in hs]
                     ratio = max(difflib.SequenceMatcher(None, w, g).ratio() for w in wants for g in gots if g) if any(gots) else 0.0
                     ok = ratio >= 0.8
                     state = "khớp" if ok else "LỆCH — nghe lại bằng tai"
-                    results.append({"text": b["ja"]["text"], "speaker": spk, "heard": " / ".join(heard), "match": round(ratio, 2), "state": state})
-                    (rep.note if ok else rep.warn)(f"s{spk} “{b['ja']['text']}” → máy nghe “{' / '.join(heard)}” ({ratio:.0%}){'' if ok else ' — NGHE LẠI BẰNG TAI'}")
+                    results.append({"text": b["ja"]["text"], "speaker": spk, "heard": " / ".join(hs), "match": round(ratio, 2), "state": state})
+                    (rep.note if ok else rep.warn)(f"s{spk} “{b['ja']['text']}” → máy nghe “{' / '.join(hs)}” ({ratio:.0%}){'' if ok else ' — NGHE LẠI BẰNG TAI'}")
     words = lambda x: re.sub(r"[^\w\s]", " ", x.lower()).split()
     url_words = words(CFG["brand"]["urlSpoken"])
     for _, b, bid in beat_ids(script):
@@ -684,7 +794,7 @@ def cmd_verify(arg):
             rep.err(f"[{bid}] thiếu clip giọng đọc")
             continue
         want = tts_text(b)
-        got = hear(p, "vi")
+        got = heard(p, "vi")
         # ASR writes the spelled-out domain back as "langoo.org" — fold both sides to the same token before comparing
         fold = lambda x: " ".join(words(x)).replace(" ".join(url_words), "URL")
         got_f = re.sub(r"\blan\w*\s*g\w*(\s+chấm)?\s+(org|o rờ gờ|o r g)\b", "URL", " ".join(words(got)))
@@ -712,6 +822,9 @@ def cmd_verify(arg):
         (rep.note if ok else rep.err)(f"master {i:.1f} LUFS (chuẩn {AUD['targetLufs']}±{AUD['lufsTolerance']}), peak {pk:.1f} dBFS (≤ {AUD['truePeakMaxDb']})")
         results.append({"lufs": i, "truePeakDb": pk})
     (out / "verify.json").write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding="utf-8")
+    live = {x.name for x in (d / "voice").glob("*.wav")}
+    cache = {k: v for k, v in cache.items() if k.split("|")[0] in live}
+    cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
     return rep.show()
 
 
@@ -802,16 +915,22 @@ def cmd_post(arg):
         # format required by the character terms: one "VOICEVOX:<name>" per voice, e.g. "VOICEVOX:四国めたん、VOICEVOX:青山龍星"
         credits.append("、".join(f"VOICEVOX:{CFG['voicevox'].get(str(s), f'speaker {s}')}" for s in speakers))
     credits.append(CFG["bgm"][script.get("bgm", "lobby_time")]["credit"])
+    media = load_media(d)
+    for sc in script["scenes"]:
+        if sc["stage"] == "photo":
+            c = media_credit(media.get(Path(sc["props"]["src"]).name, {}))
+            if c and c not in credits:
+                credits.append(c)
     qa = json.loads((out / "qa.json").read_text()) if (out / "qa.json").exists() else {}
     ver = json.loads((out / "verify.json").read_text()) if (out / "verify.json").exists() else []
     ja_lines = [f"- [ ] s{r['speaker']} “{r['text']}” — máy nghe “{r['heard']}” ({r['state']})" for r in ver if "speaker" in r]
     vi_flag = [f"- [ ] [{r['beat']}] “{r['want']}” — máy nghe “{r['heard']}” ({r['match']:.0%})"
                for r in ver if "beat" in r and (r["match"] < CFG["whisper"]["viWarnBelow"] or r.get("url") not in (None, "ok"))]
     w = script["word"]
-    md = f"""# {ep_id} — Ngày {script['day']}: {script['title']}
+    md = f"""# {ep_id} — {script['title']}
 
 Video: `out/{ep_id}/{ep_id}.mp4` · {qa.get('durationSec', 0):.1f}s · {qa.get('lufs', 0):.1f} LUFS
-Series: **{CFG['series'][script['format']]['playlist']}** (thêm vào playlist cùng tên) · đăng **ngày {script['day']} lúc {slot_of(script)}**
+Series: **{CFG['series'][script['format']]['playlist']}** (thêm vào playlist cùng tên) · suất đăng: **ngày thứ {script['day']} của lịch, {slot_of(script)}**
 
 ## Caption (dán nguyên khối)
 
@@ -868,25 +987,22 @@ def cmd_plan(_arg=None):
         print(f"  NGÀY {day:2d} │ {cells[0]:42s} │ {cells[1]}")
     print(f"  {'✓ đủ tập' if not missing else f'✖ thiếu {missing} tập'} cho các ngày 1–{last}")
 
-    # teaser chain: each episode's teaser must name the day of the NEXT episode of the same series
+    # teaser chain: within a series, each teaser announces the next episode ("TẬP SAU ▸ …")
     by_series = {}
     for (day, key), ids in eps.items():
         for i in ids:
             by_series.setdefault(key, []).append((day, i))
     bad = []
+    print("\n  Chuỗi nhá hàng (đọc lướt xem teaser có đúng tập kế không):")
     for key, lst in by_series.items():
         lst.sort()
         for n, (day, i) in enumerate(lst):
             sc = json.loads((ROOT / "episodes" / i / "script.json").read_text(encoding="utf-8"))
             teaser = next((s.get("props", {}).get("teaser", "") for s in sc["scenes"] if s["stage"] == "langoo"), "")
-            m = re.search(r"NGÀY\s+(\d+)", teaser)
-            want = lst[n + 1][0] if n + 1 < len(lst) else None
-            if not m:
-                bad.append(f"{i}: không có teaser “NGÀY N ▸ …”")
-            elif want is not None and int(m.group(1)) != want:
-                bad.append(f"{i}: teaser ghi ngày {m.group(1)}, nhưng tập {CFG['series'][key]['tag']} kế tiếp là ngày {want}")
-            elif want is None:
-                bad.append(f"{i}: teaser trỏ tới ngày {m.group(1)} — chưa có tập đó (viết tập đó hoặc sửa teaser)")
+            nxt = lst[n + 1][1] if n + 1 < len(lst) else "(chưa có tập kế)"
+            print(f"    {i:16s} → {nxt:18s} {teaser}")
+            if not teaser.startswith("TẬP SAU ▸"):
+                bad.append(f"{i}: teaser phải có dạng “TẬP SAU ▸ …”")
     for b in bad:
         print(f"  ⚠ {b}")
     return True
@@ -902,7 +1018,12 @@ def cmd_all(arg):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["lint", "voice", "build", "verify", "render", "qa", "post", "all", "plan"])
+    ap.add_argument("cmd", choices=["lint", "voice", "build", "verify", "render", "qa", "post", "all", "plan", "media"])
     ap.add_argument("episode", nargs="?", default="", help="id tập (vd d01-benkyou) hoặc đường dẫn tới thư mục/script.json")
+    ap.add_argument("slug", nargs="?", help="(media) tên file ảnh, vd ramen-shop")
+    ap.add_argument("query", nargs="?", help="(media) từ khoá tìm ảnh")
+    ap.add_argument("--pick", type=int, help="(media) cài ứng viên số N")
     a = ap.parse_args()
+    if a.cmd == "media":
+        sys.exit(0 if cmd_media(a.episode, a.slug, a.query, a.pick) else 1)
     sys.exit(0 if globals()[f"cmd_{a.cmd}"](a.episode) else 1)

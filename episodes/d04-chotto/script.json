@@ -4,63 +4,171 @@
   "title": "ちょっと… — người Nhật nói “một chút” mà nghĩa là “không”",
   "format": "noi-nhu-nguoi-nhat",
   "bgm": "local_forecast",
-  "word": { "jp": "ちょっと…", "kana": "ちょっと", "romaji": "chotto…", "meaning": "từ chối khéo" },
+  "word": {
+    "jp": "ちょっと…",
+    "kana": "ちょっと",
+    "romaji": "chotto…",
+    "meaning": "từ chối khéo"
+  },
   "scenes": [
     {
-      "stage": "statement", "tint": "midnight",
+      "stage": "statement",
+      "tint": "midnight",
       "props": {
-        "kicker": "NGÀY 4 · RỦ ĐI ĂN",
-        "lines": [ { "t": "Bạn Nhật bảo" }, { "t": "“ちょっと…”" }, { "t": "Tớ đợi cả buổi.", "accent": true } ]
+        "kicker": "RỦ ĐI ĂN",
+        "lines": [
+          {
+            "t": "Bạn Nhật bảo"
+          },
+          {
+            "t": "“ちょっと…”"
+          },
+          {
+            "t": "Tớ đợi cả buổi.",
+            "accent": true
+          }
+        ]
       },
       "beats": [
-        { "id": "hook", "po": "shock", "say": "Ngày 4. Tớ bị từ chối mà *không biết*.", "tts": "Ngày bốn. Tớ bị từ chối mà không biết." }
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ bị từ chối mà *không biết*."
+        }
       ]
     },
     {
-      "stage": "versus", "tint": "cream",
+      "stage": "versus",
+      "tint": "cream",
       "props": {
-        "top": { "tone": "bad", "label": "SÁCH DẠY", "jp": "ちょっと", "romaji": "chotto", "vi": "= một chút" },
+        "top": {
+          "tone": "bad",
+          "label": "SÁCH DẠY",
+          "jp": "ちょっと",
+          "romaji": "chotto",
+          "vi": "= một chút"
+        },
         "bottom": {
-          "tone": "good", "label": "KHI ĐƯỢC RỦ",
-          "rows": [ { "jp": "あしたはちょっと…", "vi": "= không đi đâu" } ]
+          "tone": "good",
+          "label": "KHI ĐƯỢC RỦ",
+          "rows": [
+            {
+              "jp": "あしたはちょっと…",
+              "vi": "= không đi đâu"
+            }
+          ]
         }
       },
       "beats": [
-        { "id": "sach", "po": "think", "say": "Sách ghi chữ này là *một chút*.",
-          "ja": { "text": "ちょっと", "speakers": [13] } },
-        { "id": "ru", "po": "point", "show": ["bottom"], "say": "Tớ rủ mai đi ăn ramen. Bạn đáp vầy.",
+        {
+          "id": "sach",
+          "po": "think",
+          "say": "Sách ghi chữ này là *một chút*.",
+          "ja": {
+            "text": "ちょっと",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "ru",
+          "po": "point",
+          "show": [
+            "bottom"
+          ],
+          "say": "Tớ rủ mai đi ăn ramen. Bạn đáp vầy.",
           "tts": "Tớ rủ mai đi ăn ra men. Bạn đáp vầy.",
-          "ja": { "text": "あしたは、ちょっと。", "kanji": "明日はちょっと", "speakers": [2] } },
-        { "id": "khongdi", "po": "shock", "zoom": true, "show": ["strike"], "stamp": { "text": "BỊ TỪ CHỐI", "tone": "red" },
-          "say": "Tớ tưởng đợi một chút. Ai dè là *không đi đâu*." }
+          "ja": {
+            "text": "あしたは、ちょっと。",
+            "kanji": "明日はちょっと",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "khongdi",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "strike"
+          ],
+          "stamp": {
+            "text": "BỊ TỪ CHỐI",
+            "tone": "red"
+          },
+          "say": "Tớ tưởng đợi một chút. Ai dè là *không đi đâu*."
+        }
       ]
     },
     {
-      "stage": "example", "tint": "sage",
+      "stage": "example",
+      "tint": "sage",
       "props": {
         "label": "CHIÊU NÉ CỦA TỚ",
-        "jp": "今日はちょっと…", "kana": "きょうはちょっと", "romaji": "Kyō wa chotto…",
+        "jp": "今日はちょっと…",
+        "kana": "きょうはちょっと",
+        "romaji": "Kyō wa chotto…",
         "vi": "Hôm nay thì hơi kẹt…"
       },
       "beats": [
-        { "id": "ne", "po": "eureka", "say": "Giờ ai rủ chạy bộ, tớ học luôn câu này.",
-          "ja": { "text": "きょうは、ちょっと。", "kanji": "今日はちょっと", "speakers": [13] } },
-        { "id": "nghia", "po": "cheer", "show": ["vi"], "say": "*Hôm nay thì hơi kẹt.* Khỏi cần lý do." },
-        { "id": "luoi", "po": "sleepy", "stamp": { "text": "KHỎI CHẠY", "tone": "green" }, "say": "Lười mà vẫn *lịch sự*." }
+        {
+          "id": "ne",
+          "po": "eureka",
+          "say": "Giờ ai rủ chạy bộ, tớ học luôn câu này.",
+          "ja": {
+            "text": "きょうは、ちょっと。",
+            "kanji": "今日はちょっと",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghia",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Hôm nay thì hơi kẹt.* Khỏi cần lý do."
+        },
+        {
+          "id": "luoi",
+          "po": "sleepy",
+          "stamp": {
+            "text": "KHỎI CHẠY",
+            "tone": "green"
+          },
+          "say": "Lười mà vẫn *lịch sự*."
+        }
       ]
     },
     {
-      "stage": "langoo", "tint": "blue",
-      "props": { "teaser": "NGÀY 6 ▸ 結構です: có hay không?" },
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ 結構です: có hay không?"
+      },
       "beats": [
-        { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Né cho chuẩn." }
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Né cho chuẩn."
+        }
       ]
     }
   ],
   "post": {
     "coverText": "ちょっと… = KHÔNG ĐI",
-    "caption": "Ngày 4: Pô rủ bạn Nhật đi ăn ramen, bạn đáp “明日はちょっと…”. Pô tưởng “đợi một chút” nên ngồi chờ cả buổi. Bạn đã từng bị từ chối khéo tới mức không nhận ra chưa?",
-    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tiengnhatgiaotiep", "langoo"],
+    "caption": "Pô rủ bạn Nhật đi ăn ramen, bạn đáp “明日はちょっと…”. Pô tưởng “đợi một chút” nên ngồi chờ cả buổi. Bạn đã từng bị từ chối khéo tới mức không nhận ra chưa?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tiengnhatgiaotiep",
+      "langoo"
+    ],
     "pinnedComment": "Cho đủ ý: ちょっと nghĩa gốc là “một chút, một lát” (ちょっと待って = đợi chút). Nhưng khi được rủ hay được nhờ mà đáp “〜はちょっと…” rồi bỏ lửng, người nghe hiểu là từ chối nhẹ nhàng. Với bạn thân nói thẳng cũng được; với người mới quen câu này an toàn hơn. Tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

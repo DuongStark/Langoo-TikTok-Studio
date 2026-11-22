@@ -2,9 +2,9 @@
  "id": "d01-benkyou",
  "day": 1,
  "fps": 30,
- "durationInFrames": 779,
+ "durationInFrames": 904,
  "audioSrc": "episodes/d01-benkyou/audio.m4a",
- "tag": "GIẢI MÃ HÁN TỰ · NGÀY 1",
+ "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,7 +65,7 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 1 HỌC TIẾNG NHẬT",
+    "kicker": "TỚ MỞ SÁCH TIẾNG NHẬT",
     "lines": [
      {
       "t": "Người Nhật gọi"
@@ -85,14 +85,14 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 76,
+     "to": 101,
      "po": "shock",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Ngày 1. Tớ mở sách ra và ",
+        "t": "Tớ mở sách ra và ",
         "hl": false
        },
        {
@@ -107,46 +107,38 @@
       "marks": [
        [
         1,
-        4
+        2
        ],
        [
-        5,
-        7
+        7,
+        5
        ],
        [
-        11,
+        13,
         10
        ],
        [
-        27,
+        25,
         13
        ],
        [
-        32,
-        18
+        40,
+        16
        ],
        [
-        43,
-        21
+        46,
+        20
        ],
        [
-        49,
-        24
-       ],
-       [
-        55,
-        28
-       ],
-       [
-        62,
-        35
+        56,
+        27
        ]
       ],
-      "doneAt": 69
+      "doneAt": 64
      }
     }
    ],
-   "to": 76
+   "to": 101
   },
   {
    "stage": "word",
@@ -168,12 +160,12 @@
     "meaning": "HỌC"
    },
    "start": [],
-   "from": 76,
+   "from": 101,
    "beats": [
     {
      "id": "hanviet",
-     "from": 76,
-     "to": 161,
+     "from": 101,
+     "to": 194,
      "po": "point",
      "zoom": false,
      "show": [
@@ -241,8 +233,8 @@
     },
     {
      "id": "nghia",
-     "from": 161,
-     "to": 293,
+     "from": 194,
+     "to": 339,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -301,14 +293,14 @@
       "doneAt": 74
      },
      "ja": {
-      "from": 239,
-      "to": 284
+      "from": 275,
+      "to": 321
      }
     },
     {
      "id": "punch",
-     "from": 293,
-     "to": 378,
+     "from": 339,
+     "to": 441,
      "po": "eureka",
      "zoom": true,
      "show": [],
@@ -378,11 +370,11 @@
      "stamp": {
       "text": "CHUẨN LUÔN",
       "tone": "red",
-      "at": 57
+      "at": 73
      }
     }
    ],
-   "to": 378
+   "to": 441
   },
   {
    "stage": "example",
@@ -395,12 +387,12 @@
     "vi": "Không muốn học đâu."
    },
    "start": [],
-   "from": 378,
+   "from": 441,
    "beats": [
     {
      "id": "vidu",
-     "from": 378,
-     "to": 488,
+     "from": 441,
+     "to": 574,
      "po": "sleepy",
      "zoom": false,
      "show": [
@@ -454,12 +446,12 @@
       "doneAt": 62
      },
      "ja": {
-      "from": 444,
-      "to": 479
+      "from": 511,
+      "to": 546
      }
     }
    ],
-   "to": 488
+   "to": 574
   },
   {
    "stage": "example",
@@ -472,12 +464,12 @@
     "vi": "Giảm giá cho đó!"
    },
    "start": [],
-   "from": 488,
+   "from": 574,
    "beats": [
     {
      "id": "cho",
-     "from": 488,
-     "to": 603,
+     "from": 574,
+     "to": 703,
      "po": "think",
      "zoom": false,
      "show": [],
@@ -537,14 +529,14 @@
       "doneAt": 69
      },
      "ja": {
-      "from": 561,
-      "to": 594
+      "from": 650,
+      "to": 684
      }
     },
     {
      "id": "giamgia",
-     "from": 603,
-     "to": 662,
+     "from": 703,
+     "to": 779,
      "po": "cheer",
      "zoom": true,
      "show": [
@@ -604,25 +596,25 @@
      "stamp": {
       "text": "GIẢM GIÁ!",
       "tone": "green",
-      "at": 31
+      "at": 47
      }
     }
    ],
-   "to": 662
+   "to": 779
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 2 ▸ “Đại trượng phu” giữa đường"
+    "teaser": "TẬP SAU ▸ “Đại trượng phu” giữa đường"
    },
    "start": [],
-   "from": 662,
+   "from": 779,
    "beats": [
     {
      "id": "cta",
-     "from": 662,
-     "to": 779,
+     "from": 779,
+     "to": 904,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -691,7 +683,7 @@
      }
     }
    ],
-   "to": 779
+   "to": 904
   }
  ],
  "audio": {

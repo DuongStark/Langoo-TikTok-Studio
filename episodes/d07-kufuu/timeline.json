@@ -2,9 +2,9 @@
  "id": "d07-kufuu",
  "day": 7,
  "fps": 30,
- "durationInFrames": 720,
+ "durationInFrames": 830,
  "audioSrc": "episodes/d07-kufuu/audio.m4a",
- "tag": "GIẢI MÃ HÁN TỰ · NGÀY 7",
+ "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,7 +65,7 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 7 · TỚ THAN HỌC MỆT",
+    "kicker": "TỚ THAN HỌC MỆT",
     "lines": [
      {
       "t": "Bạn Nhật bảo tớ"
@@ -85,14 +85,14 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 77,
+     "to": 101,
      "po": "shock",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Ngày 7. Tớ bị bảo phải ",
+        "t": "Tớ bị bảo phải ",
         "hl": false
        },
        {
@@ -107,46 +107,38 @@
       "marks": [
        [
         1,
-        4
+        2
        ],
        [
-        6,
-        7
+        7,
+        5
        ],
        [
-        11,
-        10
+        14,
+        9
+       ],
+       [
+        19,
+        14
        ],
        [
         28,
-        13
+        20
        ],
        [
-        33,
-        17
+        37,
+        25
        ],
        [
-        40,
-        22
-       ],
-       [
-        47,
-        28
-       ],
-       [
-        55,
-        33
-       ],
-       [
-        63,
-        38
+        45,
+        30
        ]
       ],
-      "doneAt": 70
+      "doneAt": 53
      }
     }
    ],
-   "to": 77
+   "to": 101
   },
   {
    "stage": "word",
@@ -168,12 +160,12 @@
     "meaning": "NGHĨ RA CÁCH HAY"
    },
    "start": [],
-   "from": 77,
+   "from": 101,
    "beats": [
     {
      "id": "ban",
-     "from": 77,
-     "to": 174,
+     "from": 101,
+     "to": 211,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -227,14 +219,14 @@
       "doneAt": 69
      },
      "ja": {
-      "from": 150,
-      "to": 165
+      "from": 178,
+      "to": 193
      }
     },
     {
      "id": "hanviet",
-     "from": 174,
-     "to": 259,
+     "from": 211,
+     "to": 305,
      "po": "think",
      "zoom": false,
      "show": [
@@ -306,8 +298,8 @@
     },
     {
      "id": "nghia",
-     "from": 259,
-     "to": 343,
+     "from": 305,
+     "to": 406,
      "po": "eureka",
      "zoom": true,
      "show": [
@@ -375,11 +367,11 @@
      "stamp": {
       "text": "KHỎI KHỔ",
       "tone": "green",
-      "at": 56
+      "at": 72
      }
     }
    ],
-   "to": 343
+   "to": 406
   },
   {
    "stage": "example",
@@ -392,12 +384,12 @@
     "vi": "Thử nghĩ cách xem."
    },
    "start": [],
-   "from": 343,
+   "from": 406,
    "beats": [
     {
      "id": "cau",
-     "from": 343,
-     "to": 446,
+     "from": 406,
+     "to": 522,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -445,14 +437,14 @@
       "doneAt": 63
      },
      "ja": {
-      "from": 409,
-      "to": 437
+      "from": 476,
+      "to": 504
      }
     },
     {
      "id": "nghiacau",
-     "from": 446,
-     "to": 520,
+     "from": 522,
+     "to": 605,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -508,8 +500,8 @@
     },
     {
      "id": "tulanh",
-     "from": 520,
-     "to": 597,
+     "from": 605,
+     "to": 699,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -570,21 +562,21 @@
      }
     }
    ],
-   "to": 597
+   "to": 699
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 8 ▸ Tớ bị gọi là “nhân gian”"
+    "teaser": "TẬP SAU ▸ Tớ bị gọi là “nhân gian”"
    },
    "start": [],
-   "from": 597,
+   "from": 699,
    "beats": [
     {
      "id": "cta",
-     "from": 597,
-     "to": 720,
+     "from": 699,
+     "to": 830,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -653,12 +645,12 @@
      }
     }
    ],
-   "to": 720
+   "to": 830
   }
  ],
  "audio": {
   "lufs": -14.1,
-  "truePeakDb": -2.3,
+  "truePeakDb": -2.6,
   "bgm": "lobby_time"
  }
 }

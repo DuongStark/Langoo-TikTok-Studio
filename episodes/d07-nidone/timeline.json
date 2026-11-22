@@ -2,9 +2,9 @@
  "id": "d07-nidone",
  "day": 7,
  "fps": 30,
- "durationInFrames": 803,
+ "durationInFrames": 936,
  "audioSrc": "episodes/d07-nidone/audio.m4a",
- "tag": "GÓI GỌN MỘT TỪ · NGÀY 7",
+ "tag": "GÓI GỌN MỘT TỪ",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,7 +65,7 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 7 · BÁO THỨC KÊU",
+    "kicker": "BÁO THỨC KÊU",
     "lines": [
      {
       "t": "Dậy rồi,"
@@ -85,14 +85,14 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 83,
+     "to": 101,
      "po": "proud",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Ngày 7. Môn thể thao của tớ ",
+        "t": "Môn thể thao của tớ ",
         "hl": false
        },
        {
@@ -107,50 +107,42 @@
       "marks": [
        [
         1,
-        4
+        3
        ],
        [
         5,
         7
        ],
        [
-        11,
-        11
+        13,
+        12
        ],
        [
-        26,
-        15
+        21,
+        16
        ],
        [
-        32,
-        20
+        29,
+        19
        ],
        [
-        40,
-        24
+        36,
+        22
        ],
        [
-        47,
-        27
+        43,
+        26
        ],
        [
-        55,
-        30
-       ],
-       [
-        62,
-        34
-       ],
-       [
-        68,
-        39
+        49,
+        31
        ]
       ],
-      "doneAt": 75
+      "doneAt": 56
      }
     }
    ],
-   "to": 83
+   "to": 101
   },
   {
    "stage": "word",
@@ -176,12 +168,12 @@
     "meaning": "DẬY RỒI LẠI NGỦ TIẾP"
    },
    "start": [],
-   "from": 83,
+   "from": 101,
    "beats": [
     {
      "id": "gap",
-     "from": 83,
-     "to": 208,
+     "from": 101,
+     "to": 239,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -235,14 +227,14 @@
       "doneAt": 72
      },
      "ja": {
-      "from": 158,
-      "to": 199
+      "from": 180,
+      "to": 221
      }
     },
     {
      "id": "nghiaden",
-     "from": 208,
-     "to": 254,
+     "from": 239,
+     "to": 294,
      "po": "point",
      "zoom": false,
      "show": [
@@ -294,8 +286,8 @@
     },
     {
      "id": "nghia",
-     "from": 254,
-     "to": 339,
+     "from": 294,
+     "to": 397,
      "po": "proud",
      "zoom": true,
      "show": [
@@ -363,11 +355,11 @@
      "stamp": {
       "text": "SỞ TRƯỜNG",
       "tone": "green",
-      "at": 58
+      "at": 74
      }
     }
    ],
-   "to": 339
+   "to": 397
   },
   {
    "stage": "list",
@@ -390,12 +382,12 @@
     ]
    },
    "start": [],
-   "from": 339,
+   "from": 397,
    "beats": [
     {
      "id": "bay",
-     "from": 339,
-     "to": 393,
+     "from": 397,
+     "to": 460,
      "po": "think",
      "zoom": false,
      "show": [
@@ -435,8 +427,8 @@
     },
     {
      "id": "baymot",
-     "from": 393,
-     "to": 432,
+     "from": 460,
+     "to": 508,
      "po": "sleepy",
      "zoom": false,
      "show": [
@@ -480,8 +472,8 @@
     },
     {
      "id": "chinruoi",
-     "from": 432,
-     "to": 475,
+     "from": 508,
+     "to": 568,
      "po": "shock",
      "zoom": false,
      "show": [
@@ -524,7 +516,7 @@
      }
     }
    ],
-   "to": 475
+   "to": 568
   },
   {
    "stage": "example",
@@ -537,12 +529,12 @@
     "vi": "Lại ngủ tiếp mất rồi."
    },
    "start": [],
-   "from": 475,
+   "from": 568,
    "beats": [
     {
      "id": "cau",
-     "from": 475,
-     "to": 597,
+     "from": 568,
+     "to": 703,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -590,14 +582,14 @@
       "doneAt": 61
      },
      "ja": {
-      "from": 540,
-      "to": 588
+      "from": 637,
+      "to": 685
      }
     },
     {
      "id": "nghiacau",
-     "from": 597,
-     "to": 678,
+     "from": 703,
+     "to": 802,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -656,21 +648,21 @@
      }
     }
    ],
-   "to": 678
+   "to": 802
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 9 ▸ Tớ mua sách để… ngắm"
+    "teaser": "TẬP SAU ▸ Tớ mua sách để… ngắm"
    },
    "start": [],
-   "from": 678,
+   "from": 802,
    "beats": [
     {
      "id": "cta",
-     "from": 678,
-     "to": 803,
+     "from": 802,
+     "to": 936,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -739,12 +731,12 @@
      }
     }
    ],
-   "to": 803
+   "to": 936
   }
  ],
  "audio": {
   "lufs": -14.1,
-  "truePeakDb": -2.6,
+  "truePeakDb": -2.5,
   "bgm": "study_and_relax"
  }
 }

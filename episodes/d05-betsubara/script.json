@@ -4,70 +4,203 @@
   "title": "別腹 — tiếng Nhật có hẳn “bụng riêng” cho đồ ngọt",
   "format": "goi-gon-mot-tu",
   "bgm": "study_and_relax",
-  "word": { "jp": "別腹", "kana": "べつばら", "romaji": "betsubara", "meaning": "còn chỗ cho đồ ngọt" },
+  "word": {
+    "jp": "別腹",
+    "kana": "べつばら",
+    "romaji": "betsubara",
+    "meaning": "còn chỗ cho đồ ngọt"
+  },
   "scenes": [
     {
-      "stage": "statement", "tint": "midnight",
+      "stage": "statement",
+      "tint": "midnight",
       "props": {
-        "kicker": "NGÀY 5 · TỚ NO RỒI MÀ",
-        "lines": [ { "t": "No căng bụng" }, { "t": "vẫn ăn được bánh." }, { "t": "“BỤNG RIÊNG”", "accent": true } ]
+        "kicker": "TỚ NO RỒI MÀ",
+        "lines": [
+          {
+            "t": "No căng bụng"
+          },
+          {
+            "t": "vẫn ăn được bánh."
+          },
+          {
+            "t": "“BỤNG RIÊNG”",
+            "accent": true
+          }
+        ]
       },
       "beats": [
-        { "id": "hook", "po": "shock", "say": "Ngày 5. Tiếng Nhật *bao che cho tớ*.", "tts": "Ngày năm. Tiếng Nhật bao che cho tớ." }
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tiếng Nhật *bao che cho tớ*."
+        }
       ]
     },
     {
-      "stage": "word", "tint": "peach",
+      "stage": "word",
+      "tint": "peach",
       "props": {
         "label": "TỪ NÀY NÈ",
-        "chars": [ { "c": "別", "gloss": "RIÊNG" }, { "c": "腹", "gloss": "BỤNG" } ],
-        "kana": "べつばら", "romaji": "betsubara", "meaning": "CÒN CHỖ CHO ĐỒ NGỌT"
+        "chars": [
+          {
+            "c": "別",
+            "gloss": "RIÊNG"
+          },
+          {
+            "c": "腹",
+            "gloss": "BỤNG"
+          }
+        ],
+        "kana": "べつばら",
+        "romaji": "betsubara",
+        "meaning": "CÒN CHỖ CHO ĐỒ NGỌT"
       },
       "beats": [
-        { "id": "gap", "po": "stare", "show": ["kana"], "say": "Ăn xong bữa tối, bạn Nhật nói từ này.",
-          "ja": { "text": "べつばら", "kanji": "別腹", "speakers": [2, 13] } },
-        { "id": "nghiaden", "po": "point", "show": ["gloss"], "say": "Nghĩa đen là *bụng riêng*." },
-        { "id": "nghia", "po": "eureka", "zoom": true, "show": ["meaning"], "stamp": { "text": "CHÂN LÝ", "tone": "green" },
-          "say": "No rồi mà *vẫn còn chỗ cho đồ ngọt*. Đúng tớ!" }
+        {
+          "id": "gap",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Ăn xong bữa tối, bạn Nhật nói từ này.",
+          "ja": {
+            "text": "べつばら",
+            "kanji": "別腹",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiaden",
+          "po": "point",
+          "show": [
+            "gloss"
+          ],
+          "say": "Nghĩa đen là *bụng riêng*."
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "CHÂN LÝ",
+            "tone": "green"
+          },
+          "say": "No rồi mà *vẫn còn chỗ cho đồ ngọt*. Đúng tớ!"
+        }
       ]
     },
     {
-      "stage": "list", "tint": "cream",
+      "stage": "list",
+      "tint": "cream",
       "props": {
         "label": "CÁC NGĂN BỤNG CỦA TỚ",
-        "rows": [ { "l": "Ngăn 1", "r": "cơm" }, { "l": "Ngăn 2", "r": "trà sữa" }, { "l": "Ngăn 3", "r": "bánh flan" } ]
+        "rows": [
+          {
+            "l": "Ngăn 1",
+            "r": "cơm"
+          },
+          {
+            "l": "Ngăn 2",
+            "r": "trà sữa"
+          },
+          {
+            "l": "Ngăn 3",
+            "r": "bánh flan"
+          }
+        ]
       },
       "beats": [
-        { "id": "ngan1", "po": "think", "show": ["row0"], "say": "Ngăn một: cơm." },
-        { "id": "ngan2", "po": "cheer", "show": ["row1"], "say": "Ngăn hai: *trà sữa*." },
-        { "id": "ngan3", "po": "proud", "show": ["row2"], "say": "Ngăn ba: *bánh flan*. Luôn trống." }
+        {
+          "id": "ngan1",
+          "po": "think",
+          "show": [
+            "row0"
+          ],
+          "say": "Ngăn một: cơm."
+        },
+        {
+          "id": "ngan2",
+          "po": "cheer",
+          "show": [
+            "row1"
+          ],
+          "say": "Ngăn hai: *trà sữa*."
+        },
+        {
+          "id": "ngan3",
+          "po": "proud",
+          "show": [
+            "row2"
+          ],
+          "say": "Ngăn ba: *bánh flan*. Luôn trống."
+        }
       ]
     },
     {
-      "stage": "example", "tint": "sage",
+      "stage": "example",
+      "tint": "sage",
       "props": {
         "label": "CÂU CỬA MIỆNG",
-        "jp": "甘い物は別腹。", "kana": "あまいものはべつばら", "romaji": "Amai mono wa betsubara.",
+        "jp": "甘い物は別腹。",
+        "kana": "あまいものはべつばら",
+        "romaji": "Amai mono wa betsubara.",
         "vi": "Đồ ngọt là bụng riêng."
       },
       "beats": [
-        { "id": "cau", "po": "point", "say": "Người Nhật hay nói nguyên câu này.",
-          "ja": { "text": "あまいものは、べつばら。", "kanji": "甘い物は別腹", "speakers": [13] } },
-        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Đồ ngọt là bụng riêng.* Tớ chép vào tim." }
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Người Nhật hay nói nguyên câu này.",
+          "ja": {
+            "text": "あまいものは、べつばら。",
+            "kanji": "甘い物は別腹",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Đồ ngọt là bụng riêng.* Tớ chép vào tim."
+        }
       ]
     },
     {
-      "stage": "langoo", "tint": "blue",
-      "props": { "teaser": "NGÀY 7 ▸ Tớ ngủ hiệp hai" },
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Tớ ngủ hiệp hai"
+      },
       "beats": [
-        { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Đi ăn bánh đây!" }
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Đi ăn bánh đây!"
+        }
       ]
     }
   ],
   "post": {
     "coverText": "NO RỒI VẪN ĂN BÁNH = 別腹",
-    "caption": "Ngày 5 của Pô: ăn ba bát cơm xong vẫn còn chỗ cho bánh flan — tiếng Nhật gọi đó là 別腹 (betsubara), nghĩa đen là “bụng riêng”. Ngăn bụng riêng của bạn dành cho món gì?",
-    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tuvungtiengnhat", "langoo"],
+    "caption": "Ăn ba bát cơm xong vẫn còn chỗ cho bánh flan — tiếng Nhật gọi đó là 別腹 (betsubara), nghĩa đen là “bụng riêng”. Ngăn bụng riêng của bạn dành cho món gì?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tuvungtiengnhat",
+      "langoo"
+    ],
     "pinnedComment": "Cho đủ ý: 別腹 (べつばら) là từ đời thường, chỉ việc ăn no rồi vẫn còn chỗ cho một món khác — hay gặp nhất là đồ ngọt, nên có câu 甘い物は別腹. Nó cũng có thể dùng cho món mình mê khác, không chỉ đồ ngọt. Từ này tớ để trong bộ thẻ ôn “Nhật ký Pô” trên langoo.org."
   }
 }

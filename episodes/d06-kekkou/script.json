@@ -4,62 +4,167 @@
   "title": "結構です — tớ tưởng là “tốt quá”, hóa ra là “thôi khỏi”",
   "format": "noi-nhu-nguoi-nhat",
   "bgm": "local_forecast",
-  "word": { "jp": "結構です", "kana": "けっこうです", "romaji": "kekkō desu", "meaning": "thôi, không cần" },
+  "word": {
+    "jp": "結構です",
+    "kana": "けっこうです",
+    "romaji": "kekkō desu",
+    "meaning": "thôi, không cần"
+  },
   "scenes": [
     {
-      "stage": "statement", "tint": "midnight",
+      "stage": "statement",
+      "tint": "midnight",
       "props": {
-        "kicker": "NGÀY 6 · Ở CỬA HÀNG",
-        "lines": [ { "t": "Tớ nói" }, { "t": "“けっこうです”" }, { "t": "Mất luôn cái túi.", "accent": true } ]
+        "kicker": "Ở CỬA HÀNG",
+        "lines": [
+          {
+            "t": "Tớ nói"
+          },
+          {
+            "t": "“けっこうです”"
+          },
+          {
+            "t": "Mất luôn cái túi.",
+            "accent": true
+          }
+        ]
       },
       "beats": [
-        { "id": "hook", "po": "shock", "say": "Ngày 6. Tớ ôm *mười món đồ* về nhà.", "tts": "Ngày sáu. Tớ ôm mười món đồ về nhà." }
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ ôm *mười món đồ* về nhà."
+        }
       ]
     },
     {
-      "stage": "versus", "tint": "cream",
+      "stage": "versus",
+      "tint": "cream",
       "props": {
-        "top": { "tone": "bad", "label": "SÁCH DẠY", "jp": "けっこう", "romaji": "kekkō", "vi": "= tuyệt, tốt" },
+        "top": {
+          "tone": "bad",
+          "label": "SÁCH DẠY",
+          "jp": "けっこう",
+          "romaji": "kekkō",
+          "vi": "= tuyệt, tốt"
+        },
         "bottom": {
-          "tone": "good", "label": "KHI ĐƯỢC MỜI",
-          "rows": [ { "jp": "けっこうです", "vi": "= thôi, không cần" } ]
+          "tone": "good",
+          "label": "KHI ĐƯỢC MỜI",
+          "rows": [
+            {
+              "jp": "けっこうです",
+              "vi": "= thôi, không cần"
+            }
+          ]
         }
       },
       "beats": [
-        { "id": "sach", "po": "think", "say": "Sách ghi chữ này là *tuyệt, tốt*.",
-          "ja": { "text": "けっこう", "kanji": "結構", "speakers": [13] } },
-        { "id": "hoi", "po": "point", "show": ["bottom"], "say": "Thu ngân hỏi lấy túi không. Tớ đáp vầy.",
-          "ja": { "text": "けっこうです。", "kanji": "結構です", "speakers": [2] } },
-        { "id": "khong", "po": "shock", "zoom": true, "show": ["strike"], "stamp": { "text": "MẤT TÚI", "tone": "red" },
-          "say": "Ai dè là *thôi, không cần*. Thế là ôm tay." }
+        {
+          "id": "sach",
+          "po": "think",
+          "say": "Sách ghi chữ này là *tuyệt, tốt*.",
+          "ja": {
+            "text": "けっこう",
+            "kanji": "結構",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "hoi",
+          "po": "point",
+          "show": [
+            "bottom"
+          ],
+          "say": "Thu ngân hỏi lấy túi không. Tớ đáp vầy.",
+          "ja": {
+            "text": "けっこうです。",
+            "kanji": "結構です",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "khong",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "strike"
+          ],
+          "stamp": {
+            "text": "MẤT TÚI",
+            "tone": "red"
+          },
+          "say": "Ai dè là *thôi, không cần*. Thế là ôm tay."
+        }
       ]
     },
     {
-      "stage": "example", "tint": "sage",
+      "stage": "example",
+      "tint": "sage",
       "props": {
         "label": "MUỐN LẤY THÌ NÓI",
-        "jp": "お願いします。", "kana": "おねがいします", "romaji": "Onegai shimasu.",
+        "jp": "お願いします。",
+        "kana": "おねがいします",
+        "romaji": "Onegai shimasu.",
         "vi": "Cho tớ xin ạ."
       },
       "beats": [
-        { "id": "xin", "po": "eureka", "say": "Muốn lấy túi thì nói câu này.",
-          "ja": { "text": "おねがいします。", "kanji": "お願いします", "speakers": [13] } },
-        { "id": "nghia", "po": "cheer", "show": ["vi"], "say": "*Cho tớ xin ạ.* Thế là có túi." },
-        { "id": "taymoi", "po": "sleepy", "say": "Còn hôm nay… *tay tớ mỏi rã*." }
+        {
+          "id": "xin",
+          "po": "eureka",
+          "say": "Muốn lấy túi thì nói câu này.",
+          "ja": {
+            "text": "おねがいします。",
+            "kanji": "お願いします",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghia",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Cho tớ xin ạ.* Thế là có túi."
+        },
+        {
+          "id": "taymoi",
+          "po": "sleepy",
+          "say": "Còn hôm nay… *tay tớ mỏi rã*."
+        }
       ]
     },
     {
-      "stage": "langoo", "tint": "blue",
-      "props": { "teaser": "NGÀY 8 ▸ Câu chào tớ không dịch nổi" },
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Câu chào tớ không dịch nổi"
+      },
       "beats": [
-        { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Lần sau có túi." }
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Lần sau có túi."
+        }
       ]
     }
   ],
   "post": {
     "coverText": "結構です = KHÔNG CẦN",
-    "caption": "Ngày 6: thu ngân hỏi có lấy túi không, Pô đáp 結構です vì tưởng là “tốt quá”. Kết quả: ôm mười món đồ về nhà bằng tay. Bạn từng mất gì vì một câu tiếng Nhật chưa?",
-    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tiengnhatgiaotiep", "langoo"],
+    "caption": "Thu ngân hỏi có lấy túi không, Pô đáp 結構です vì tưởng là “tốt quá”. Kết quả: ôm mười món đồ về nhà bằng tay. Bạn từng mất gì vì một câu tiếng Nhật chưa?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tiengnhatgiaotiep",
+      "langoo"
+    ],
     "pinnedComment": "Cho đủ ý: 結構 vẫn có nghĩa “tốt, tuyệt” (結構な景色 = cảnh đẹp) và “khá” (結構おいしい = khá ngon). Nhưng khi đáp lại lời mời hay đề nghị, 結構です thường là từ chối lịch sự: “thôi, không cần ạ”. Muốn nhận thì nói お願いします. Tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

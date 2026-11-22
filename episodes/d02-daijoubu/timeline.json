@@ -2,9 +2,9 @@
  "id": "d02-daijoubu",
  "day": 2,
  "fps": 30,
- "durationInFrames": 758,
+ "durationInFrames": 884,
  "audioSrc": "episodes/d02-daijoubu/audio.m4a",
- "tag": "GIẢI MÃ HÁN TỰ · NGÀY 2",
+ "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,7 +65,7 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 2 · TỚ TÉ GIỮA ĐƯỜNG",
+    "kicker": "TỚ TÉ GIỮA ĐƯỜNG",
     "lines": [
      {
       "t": "Chữ"
@@ -88,14 +88,14 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 88,
+     "to": 126,
      "po": "shock",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Ngày 2. Tớ té, được gọi là ",
+        "t": "Tớ té, được gọi là ",
         "hl": false
        },
        {
@@ -110,50 +110,42 @@
       "marks": [
        [
         1,
-        4
+        2
        ],
        [
-        5,
-        7
+        8,
+        6
        ],
        [
-        11,
-        10
+        14,
+        11
        ],
        [
-        16,
-        14
+        27,
+        15
        ],
        [
-        37,
-        19
+        34,
+        18
        ],
        [
-        41,
-        23
+        38,
+        22
        ],
        [
-        50,
-        26
+        46,
+        29
        ],
        [
-        57,
-        30
-       ],
-       [
-        64,
-        37
-       ],
-       [
-        74,
-        42
+        55,
+        34
        ]
       ],
-      "doneAt": 81
+      "doneAt": 62
      }
     }
    ],
-   "to": 88
+   "to": 126
   },
   {
    "stage": "word",
@@ -179,12 +171,12 @@
     "meaning": "KHÔNG SAO"
    },
    "start": [],
-   "from": 88,
+   "from": 126,
    "beats": [
     {
      "id": "hanviet",
-     "from": 88,
-     "to": 176,
+     "from": 126,
+     "to": 223,
      "po": "point",
      "zoom": false,
      "show": [
@@ -252,8 +244,8 @@
     },
     {
      "id": "nghe",
-     "from": 176,
-     "to": 281,
+     "from": 223,
+     "to": 342,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -307,14 +299,14 @@
       "doneAt": 67
      },
      "ja": {
-      "from": 247,
-      "to": 272
+      "from": 298,
+      "to": 323
      }
     },
     {
      "id": "nghia",
-     "from": 281,
-     "to": 375,
+     "from": 342,
+     "to": 454,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -377,7 +369,7 @@
      }
     }
    ],
-   "to": 375
+   "to": 454
   },
   {
    "stage": "example",
@@ -390,12 +382,12 @@
     "vi": "Thôi, đủ rồi ạ."
    },
    "start": [],
-   "from": 375,
+   "from": 454,
    "beats": [
     {
      "id": "com",
-     "from": 375,
-     "to": 486,
+     "from": 454,
+     "to": 579,
      "po": "think",
      "zoom": false,
      "show": [],
@@ -447,14 +439,14 @@
       "doneAt": 70
      },
      "ja": {
-      "from": 449,
-      "to": 477
+      "from": 532,
+      "to": 560
      }
     },
     {
      "id": "matcom",
-     "from": 486,
-     "to": 554,
+     "from": 579,
+     "to": 655,
      "po": "shock",
      "zoom": true,
      "show": [
@@ -518,13 +510,13 @@
      "stamp": {
       "text": "MẤT CƠM",
       "tone": "red",
-      "at": 40
+      "at": 49
      }
     },
     {
      "id": "doi",
-     "from": 554,
-     "to": 614,
+     "from": 655,
+     "to": 732,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -573,21 +565,21 @@
      }
     }
    ],
-   "to": 614
+   "to": 732
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 3 ▸ “Giai đoạn” khó nhất của tớ"
+    "teaser": "TẬP SAU ▸ “Giai đoạn” khó nhất của tớ"
    },
    "start": [],
-   "from": 614,
+   "from": 732,
    "beats": [
     {
      "id": "cta",
-     "from": 614,
-     "to": 758,
+     "from": 732,
+     "to": 884,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -660,11 +652,11 @@
      }
     }
    ],
-   "to": 758
+   "to": 884
   }
  ],
  "audio": {
-  "lufs": -14.0,
+  "lufs": -14.1,
   "truePeakDb": -2.5,
   "bgm": "lobby_time"
  }

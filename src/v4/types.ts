@@ -1,6 +1,6 @@
 // Timeline = output of `scripts/studio build` (episodes/<id>/timeline.json). All times are absolute frames.
 
-export type StageKind = 'statement' | 'word' | 'versus' | 'example' | 'list' | 'langoo';
+export type StageKind = 'statement' | 'word' | 'versus' | 'example' | 'list' | 'photo' | 'langoo';
 export type Tint = 'cream' | 'peach' | 'sage' | 'midnight' | 'blue';
 
 export interface SaySeg {

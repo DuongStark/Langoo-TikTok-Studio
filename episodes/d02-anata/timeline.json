@@ -2,9 +2,9 @@
  "id": "d02-anata",
  "day": 2,
  "fps": 30,
- "durationInFrames": 786,
+ "durationInFrames": 1038,
  "audioSrc": "episodes/d02-anata/audio.m4a",
- "tag": "NÓI NHƯ NGƯỜI NHẬT · NGÀY 2",
+ "tag": "NÓI NHƯ NGƯỜI NHẬT",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,7 +65,7 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 2 · QUÁN RAMEN",
+    "kicker": "QUÁN RAMEN",
     "lines": [
      {
       "t": "Tớ gọi chị chủ quán"
@@ -85,14 +85,14 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 69,
+     "to": 126,
      "po": "shock",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Ngày 2. Tớ vừa ",
+        "t": "Tớ vừa ",
         "hl": false
        },
        {
@@ -107,42 +107,111 @@
       "marks": [
        [
         1,
-        4
+        2
        ],
        [
-        5,
-        7
+        7,
+        6
        ],
        [
-        11,
+        13,
         10
        ],
        [
-        16,
-        14
+        21,
+        15
        ],
        [
-        32,
-        18
+        27,
+        19
        ],
        [
-        39,
-        23
-       ],
-       [
-        44,
-        27
-       ],
-       [
-        52,
-        32
+        35,
+        24
        ]
       ],
-      "doneAt": 62
+      "doneAt": 43
      }
     }
    ],
-   "to": 69
+   "to": 126
+  },
+  {
+   "stage": "photo",
+   "tint": "peach",
+   "props": {
+    "label": "QUÁN RAMEN HÔM ĐÓ",
+    "src": "episodes/d02-anata/ramen-shop.jpg",
+    "caption": "tô ramen tớ gọi"
+   },
+   "start": [],
+   "from": 126,
+   "beats": [
+    {
+     "id": "anh",
+     "from": 126,
+     "to": 223,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vào quán, gọi một tô ",
+        "hl": false
+       },
+       {
+        "t": "ramen",
+        "hl": true
+       },
+       {
+        "t": " thật to.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        16,
+        12
+       ],
+       [
+        22,
+        16
+       ],
+       [
+        35,
+        20
+       ],
+       [
+        43,
+        23
+       ],
+       [
+        49,
+        29
+       ],
+       [
+        54,
+        34
+       ],
+       [
+        65,
+        38
+       ]
+      ],
+      "doneAt": 73
+     }
+    }
+   ],
+   "to": 223
   },
   {
    "stage": "versus",
@@ -171,12 +240,12 @@
     }
    },
    "start": [],
-   "from": 69,
+   "from": 223,
    "beats": [
     {
      "id": "sach",
-     "from": 69,
-     "to": 180,
+     "from": 223,
+     "to": 348,
      "po": "think",
      "zoom": false,
      "show": [],
@@ -248,14 +317,14 @@
       "doneAt": 84
      },
      "ja": {
-      "from": 157,
-      "to": 171
+      "from": 315,
+      "to": 329
      }
     },
     {
      "id": "minhoi",
-     "from": 180,
-     "to": 289,
+     "from": 348,
+     "to": 465,
      "po": "shock",
      "zoom": true,
      "show": [
@@ -339,13 +408,13 @@
      "stamp": {
       "text": "“MÌNH ƠI”?!",
       "tone": "red",
-      "at": 81
+      "at": 89
      }
     },
     {
      "id": "san",
-     "from": 289,
-     "to": 382,
+     "from": 465,
+     "to": 572,
      "po": "point",
      "zoom": false,
      "show": [
@@ -403,14 +472,14 @@
       "doneAt": 60
      },
      "ja": {
-      "from": 353,
-      "to": 373
+      "from": 532,
+      "to": 553
      }
     },
     {
      "id": "sumimasen",
-     "from": 382,
-     "to": 486,
+     "from": 572,
+     "to": 698,
      "po": "eureka",
      "zoom": false,
      "show": [
@@ -476,12 +545,12 @@
       "doneAt": 67
      },
      "ja": {
-      "from": 452,
-      "to": 477
+      "from": 646,
+      "to": 671
      }
     }
    ],
-   "to": 486
+   "to": 698
   },
   {
    "stage": "example",
@@ -494,12 +563,12 @@
     "vi": "(Bạn) ăn không?"
    },
    "start": [],
-   "from": 486,
+   "from": 698,
    "beats": [
     {
      "id": "bochungu",
-     "from": 486,
-     "to": 610,
+     "from": 698,
+     "to": 835,
      "po": "point",
      "zoom": false,
      "show": [
@@ -569,14 +638,14 @@
       "doneAt": 85
      },
      "ja": {
-      "from": 574,
-      "to": 601
+      "from": 790,
+      "to": 817
      }
     },
     {
      "id": "luoi",
-     "from": 610,
-     "to": 676,
+     "from": 835,
+     "to": 919,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -630,25 +699,25 @@
      "stamp": {
       "text": "DUYỆT",
       "tone": "green",
-      "at": 39
+      "at": 55
      }
     }
    ],
-   "to": 676
+   "to": 919
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 4 ▸ Bạn Nhật bảo “ちょっと…”"
+    "teaser": "TẬP SAU ▸ Bạn Nhật bảo “ちょっと…”"
    },
    "start": [],
-   "from": 676,
+   "from": 919,
    "beats": [
     {
      "id": "cta",
-     "from": 676,
-     "to": 786,
+     "from": 919,
+     "to": 1038,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -713,12 +782,12 @@
      }
     }
    ],
-   "to": 786
+   "to": 1038
   }
  ],
  "audio": {
-  "lufs": -14.0,
-  "truePeakDb": -2.5,
+  "lufs": -14.1,
+  "truePeakDb": -2.4,
   "bgm": "local_forecast"
  }
 }

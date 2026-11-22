@@ -44,13 +44,13 @@ Cảnh báo `⚠` không chặn pipeline nhưng **phải** được nhắc lại
 ```jsonc
 {
   "id": "d01-benkyou",
-  "day": 1,                               // số ngày trong nhật ký — hiện trên tag góc trái suốt video
+  "day": 1,                               // suất trong lịch đăng (ngày thứ mấy) — KHÔNG hiện trên video, không nhắc trong thoại
   "title": "…", "format": "giai-ma-han-tu", // series: giai-ma-han-tu | noi-nhu-nguoi-nhat | goi-gon-mot-tu (PLAYBOOK §4)
   "bgm": "lobby_time",                    // khóa trong studio.config.json → bgm
   "word": { "jp": "勉強", "kana": "べんきょう", "romaji": "benkyō", "meaning": "học" }, // hiện trên thẻ ở cảnh cuối
   "scenes": [
     { "stage": "statement", "tint": "midnight", "props": { … }, "start": [],
-      "beats": [ { "id": "hook", "po": "shock", "say": "Ngày 1. Tớ mở sách ra và *sốc ngang*." } ] }
+      "beats": [ { "id": "hook", "po": "shock", "say": "Tớ mở sách ra và *sốc ngang*." } ] }
   ],
   "post": { "coverText": "…", "caption": "…", "hashtags": ["…"], "pinnedComment": "…" }
 }
@@ -78,7 +78,8 @@ Cảnh báo `⚠` không chặn pipeline nhưng **phải** được nhắc lại
 | `versus` | `top: {label, jp, romaji, vi}`, `bottom: {label, rows: [{jp, vi}]}` | `strike` `bottom` `row1` |
 | `example` | `label`, `jp`, `kana`, `romaji`, `vi` | `vi` |
 | `list` | `label`, `rows: [{l, r}]` — mỗi dòng bật lên ở một nhịp | `row0` `row1` `row2` `row3` |
-| `langoo` | `teaser: "NGÀY N ▸ …"` (dùng `word` của tập) | — |
+| `photo` | `label`, `src` (ảnh hoặc clip ngắn trong `public/`), `caption` — khung polaroid dán vào sổ; cần `media.json` ghi nguồn (xem §4b) | — |
+| `langoo` | `teaser: "TẬP SAU ▸ …"` — tập kế tiếp **cùng series** (dùng `word` của tập) | — |
 
 Phần tử nào muốn có sẵn từ đầu cảnh thì liệt kê trong `scene.start`. `tint`: `cream` `peach` `sage` `midnight` `blue`.
 
@@ -87,6 +88,7 @@ Phần tử nào muốn có sẵn từ đầu cảnh thì liệt kê trong `scen
 * Cảnh đầu là `statement` — chữ hook và Pô hiện đủ ngay frame 0 (đó cũng là ảnh bìa).
 * Tiếng Nhật phải lên hình sớm; cảnh cuối là `langoo`, ngắn, và câu thoại có `langoo.org`.
 * `format` phải là một series trong `studio.config.json → series` và đúng suất của ngày đó (`schedule`).
+* **Không nhắc “Ngày N”** ở bất cứ thứ gì người xem thấy/nghe (kicker, thoại, teaser, caption). Thẻ hook tối đa `limits.hookCardMaxWords` chữ.
 * Nghĩa tiếng Việt hiện trên stage (`example.vi`, `word.meaning`) phải có **nguyên văn** trong câu thoại của cảnh đó — Pô đọc nghĩa lên, không chỉ hiện chữ. (`allowSilentMeaning` chỉ dành cho d01, d03 làm trước khi có luật này.)
 * `ja.text` không được chứa kanji (VOICEVOX hay đọc sai kanji).
 * Có đủ `post.caption`, `post.hashtags`, `post.pinnedComment`.
@@ -154,6 +156,21 @@ Thu từng câu, lưu đúng tên file mà `studio voice` báo thiếu — phầ
 * **四国めたん** (`2`): thương mại được, chỉ cần credit. Cấm dùng cho chính trị/tôn giáo, 情報商材, tin giả.
 * **青山龍星** (`13`): cá nhân dùng thương mại được với credit; **doanh nghiệp, hộ kinh doanh hoặc người làm cho doanh nghiệp phải đăng ký trước với ななはぴ**, kể cả khi không có doanh thu. Langoo hiện do 2 cá nhân làm nên chỉ cần credit — nếu Langoo đăng ký kinh doanh thì phải xin phép hoặc đổi giọng nam khác trước khi đăng tiếp.
 * Nguồn: điều khoản 四国めたん (zunko.jp/con_ongen_kiyaku.html), điều khoản giọng VOICEVOX (github.com/VOICEVOX/voicevox_vvm).
+
+## 4b. Ảnh và clip minh hoạ (stage `photo`)
+
+Một ảnh thật giúp người xem hiểu ngay tình huống (bát phở bốc khói, cầu thang, quán ramen). Dùng khi nó làm rõ nghĩa hoặc làm trò đùa mạnh hơn — không chèn cho có.
+
+```bash
+./scripts/studio media <id> <tên> "<từ khoá tiếng Anh>"     # tải ≤8 ứng viên + out/media-candidates/<id>/<tên>/sheet.jpg
+# MỞ sheet.jpg ra xem, chọn ảnh đúng nội dung, rõ, không có mặt người nhận ra được
+./scripts/studio media <id> <tên> --pick N                   # cài vào public/episodes/<id>/<tên>.jpg + ghi nguồn vào episodes/<id>/media.json
+```
+
+* Nguồn: Openverse, chỉ giấy phép **CC0 / public domain / CC BY / CC BY-SA**. Ảnh CC BY / BY-SA bắt buộc ghi nguồn — `studio post` tự thêm dòng “Ảnh: …” vào caption.
+* Ảnh/clip tự có (tự chụp, quay màn hình langoo.org, meme tự làm bằng Pô): bỏ file vào `public/episodes/<id>/` và thêm một mục vào `episodes/<id>/media.json` với `"license": "own"`.
+* **Không lấy meme, ảnh phim, ảnh người nổi tiếng trên mạng:** hầu hết có bản quyền, kênh quảng bá sản phẩm dùng là rủi ro bị gỡ. Muốn “meme” thì dùng Pô + chữ — đó mới là meme của kênh.
+* Clip ngắn (`.mp4`, `.webm`) dùng được như ảnh: thêm `"durationSec"` vào `props` để lặp đúng độ dài; clip luôn tắt tiếng.
 
 ## 5. Luật render (giữ từ v3)
 

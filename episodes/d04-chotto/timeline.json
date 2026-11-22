@@ -2,9 +2,9 @@
  "id": "d04-chotto",
  "day": 4,
  "fps": 30,
- "durationInFrames": 754,
+ "durationInFrames": 869,
  "audioSrc": "episodes/d04-chotto/audio.m4a",
- "tag": "NÓI NHƯ NGƯỜI NHẬT · NGÀY 4",
+ "tag": "NÓI NHƯ NGƯỜI NHẬT",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,7 +65,7 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 4 · RỦ ĐI ĂN",
+    "kicker": "RỦ ĐI ĂN",
     "lines": [
      {
       "t": "Bạn Nhật bảo"
@@ -85,14 +85,14 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 78,
+     "to": 101,
      "po": "shock",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Ngày 4. Tớ bị từ chối mà ",
+        "t": "Tớ bị từ chối mà ",
         "hl": false
        },
        {
@@ -107,46 +107,38 @@
       "marks": [
        [
         1,
-        4
+        2
        ],
        [
         7,
-        7
+        5
        ],
        [
-        12,
-        10
+        14,
+        8
        ],
        [
-        17,
+        19,
         13
        ],
        [
-        35,
+        26,
         16
        ],
        [
-        44,
-        21
+        32,
+        22
        ],
        [
-        51,
-        24
-       ],
-       [
-        56,
-        30
-       ],
-       [
-        65,
-        36
+        41,
+        28
        ]
       ],
-      "doneAt": 71
+      "doneAt": 48
      }
     }
    ],
-   "to": 78
+   "to": 101
   },
   {
    "stage": "versus",
@@ -171,12 +163,12 @@
     }
    },
    "start": [],
-   "from": 78,
+   "from": 101,
    "beats": [
     {
      "id": "sach",
-     "from": 78,
-     "to": 151,
+     "from": 101,
+     "to": 188,
      "po": "think",
      "zoom": false,
      "show": [],
@@ -228,14 +220,14 @@
       "doneAt": 44
      },
      "ja": {
-      "from": 126,
-      "to": 142
+      "from": 153,
+      "to": 169
      }
     },
     {
      "id": "ru",
-     "from": 151,
-     "to": 275,
+     "from": 188,
+     "to": 326,
      "po": "point",
      "zoom": false,
      "show": [
@@ -289,14 +281,14 @@
       "doneAt": 72
      },
      "ja": {
-      "from": 227,
-      "to": 266
+      "from": 268,
+      "to": 307
      }
     },
     {
      "id": "khongdi",
-     "from": 275,
-     "to": 363,
+     "from": 326,
+     "to": 432,
      "po": "shock",
      "zoom": true,
      "show": [
@@ -368,11 +360,11 @@
      "stamp": {
       "text": "BỊ TỪ CHỐI",
       "tone": "red",
-      "at": 61
+      "at": 77
      }
     }
    ],
-   "to": 363
+   "to": 432
   },
   {
    "stage": "example",
@@ -385,12 +377,12 @@
     "vi": "Hôm nay thì hơi kẹt…"
    },
    "start": [],
-   "from": 363,
+   "from": 432,
    "beats": [
     {
      "id": "ne",
-     "from": 363,
-     "to": 500,
+     "from": 432,
+     "to": 582,
      "po": "eureka",
      "zoom": false,
      "show": [],
@@ -446,14 +438,14 @@
       "doneAt": 84
      },
      "ja": {
-      "from": 451,
-      "to": 491
+      "from": 524,
+      "to": 564
      }
     },
     {
      "id": "nghia",
-     "from": 500,
-     "to": 574,
+     "from": 582,
+     "to": 664,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -513,8 +505,8 @@
     },
     {
      "id": "luoi",
-     "from": 574,
-     "to": 619,
+     "from": 664,
+     "to": 726,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -560,25 +552,25 @@
      "stamp": {
       "text": "KHỎI CHẠY",
       "tone": "green",
-      "at": 17
+      "at": 33
      }
     }
    ],
-   "to": 619
+   "to": 726
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 6 ▸ 結構です: có hay không?"
+    "teaser": "TẬP SAU ▸ 結構です: có hay không?"
    },
    "start": [],
-   "from": 619,
+   "from": 726,
    "beats": [
     {
      "id": "cta",
-     "from": 619,
-     "to": 754,
+     "from": 726,
+     "to": 869,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -647,7 +639,7 @@
      }
     }
    ],
-   "to": 754
+   "to": 869
   }
  ],
  "audio": {

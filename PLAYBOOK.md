@@ -11,7 +11,7 @@ Ba tập v3 (ep01–03) đúng kỹ thuật nhưng là *bài giảng có dán st
 | Vấn đề đo được ở v3 | v4 xử lý thế nào |
 |---|---|
 | Từ/đáp án chỉ xuất hiện ở giây 10–15 | Tiếng Nhật lên hình trong vài giây đầu; lint chặn nếu trễ |
-| Thẻ “chuyên mục” chiếm 3–4 giây ngay sau hook | Bỏ. Thay bằng tag `NHẬT KÝ PÔ · NGÀY N` nằm cố định suốt video |
+| Thẻ “chuyên mục” chiếm 3–4 giây ngay sau hook | Bỏ. Thay bằng tag tên series nằm cố định suốt video |
 | CTA 5.6–6.6 giây, giọng quảng cáo | Một câu trong vai Pô, vài giây, lint chặn nếu dài |
 | 40–57% màn hình là nền trống, Pô nhỏ ở góc | Pô đứng giữa, to; stage + hộp thoại lấp khung hình; QA đo tỉ lệ trống |
 | 5–6 lần đổi hình trong 30 giây | Mỗi nhịp là một lần đổi hình; QA đo đoạn đứng hình dài nhất |
@@ -33,7 +33,7 @@ Kênh không phải “kênh dạy tiếng Nhật có linh vật”. Kênh là *
 * **Xưng hô:** Pô xưng **“tớ”**, gọi người xem là **“bạn” / “mọi người”**. Không bao giờ “ông”, “các bạn thân mến”.
 * **Pô không bao giờ:** giảng bài, liệt kê tính năng, nói “hãy”, khen sản phẩm. Pô chỉ kể chuyện của Pô.
 * **Quan hệ với Langoo:** langoo.org là *cuốn sổ thẻ ôn của Pô*. Pô nhắc tới nó như người ta nhắc tới cái bút của mình.
-* **Mạch dài kỳ (lý do để follow):** bộ đếm `NGÀY N`. Mỗi tập kết bằng một lời nhá hàng cho ngày mai. Câu hỏi treo suốt kênh: *Pô có bỏ cuộc không?*
+* **Mạch dài kỳ (lý do để follow):** mỗi tập kết bằng lời nhá hàng “TẬP SAU ▸ …” cho tập kế tiếp của **cùng series**. Câu hỏi treo suốt kênh: *Pô có bỏ cuộc không?* (Không dùng bộ đếm “Ngày N” trên video.)
 * **Trò đùa lặp lại (fan sẽ nhắc trong comment):** Pô ngủ gật chảy dãi khi gặp ngữ pháp · con dấu đỏ đập xuống mỗi lần Pô nhận ra sự thật phũ · mọi ví dụ đều dính tới ăn.
 
 ---
@@ -41,7 +41,7 @@ Kênh không phải “kênh dạy tiếng Nhật có linh vật”. Kênh là *
 ## 3. Cấu trúc một tập
 
 1. **Frame 0 — một câu khẳng định gây khựng**, chữ to, đọc được khi tắt tiếng. Không câu hỏi tu từ, không chào.
-2. **Pô phản ứng** (1 nhịp) — đặt bối cảnh “hôm nay là ngày mấy, tớ vừa bị gì”.
+2. **Pô phản ứng** (1 nhịp) — “tớ vừa bị gì”. Không nói “ngày mấy”: mỗi tập phải xem riêng lẻ vẫn hiểu.
 3. **Tiếng Nhật lên hình + giọng bản xứ.**
 4. **Một ý**, mở ra qua 2–3 nhịp. Nhịp mạnh nhất có cận mặt + con dấu.
 5. **Lượt hai — cho tập đủ dày:** một cú lật, một ví dụ dùng được ngay, hoặc một màn tự thú của Pô (danh sách `list`). Lượt hai phải *đẩy cùng ý đó đi xa hơn*, không mở ý mới.
@@ -51,9 +51,18 @@ Mỗi nhịp phải làm ít nhất một việc: lộ thông tin mới, đổi 
 
 ---
 
+## 3b. Nhịp độ: đừng gò thời lượng
+
+Bản đầu (25 giây) bị chủ kênh nhận xét “khó hiểu, nhịp quá nhanh”. Đo lại thì đúng: sau mỗi câu chỉ nghỉ 0,24 giây, sau tiếng Nhật 0,30 giây, thẻ hook 8–13 chữ chỉ hiện ~2,3 giây trong lúc Pô nói một câu khác. Giọng đọc không nhanh (3,9 tiếng/giây) — thiếu là **khoảng thở**.
+
+* Mỗi câu có khoảng nghỉ; sau tiếng Nhật nghỉ lâu hơn; cuối cảnh dừng thêm một nhịp; thẻ hook ở lại đủ lâu để đọc hết (các số ở `studio.config.json → pacing`).
+* **Thời lượng là hệ quả, không phải mục tiêu.** Tập dài 30–40 giây mà dễ theo vẫn tốt hơn 25 giây mà phải tua lại. Đừng cắt ý hay nói dồn để ngắn hơn.
+* Mỗi nhịp chỉ đưa **một** thứ mới. Người xem vừa nghe vừa đọc: thẻ hook ≤ 11 chữ, mỗi câu thoại một ý.
+* Ảnh thật giúp hiểu nhanh hơn chữ: xem stage `photo` (AGENTS §4b).
+
 ## 4. Ba series và lịch đăng
 
-Mỗi ngày đăng **2 video**. Một series ngày nào cũng có; hai series còn lại xen kẽ nhau. Cả hai video trong ngày dùng chung bộ đếm `NGÀY N` của nhật ký.
+Mỗi ngày đăng **2 video**. Một series ngày nào cũng có; hai series còn lại xen kẽ nhau.
 
 | Series (`format`) | Nhịp đăng | Cốt lõi | Người xem làm gì | Ví dụ |
 |---|---|---|---|---|
@@ -62,7 +71,7 @@ Mỗi ngày đăng **2 video**. Một series ngày nào cũng có; hai series c�
 | **Gói Gọn Một Từ** `goi-gon-mot-tu` | ngày lẻ | Cả một tình huống, cảm giác hay thói quen đời thường (thường là “bệnh” của Pô) mà tiếng Nhật gói trong một từ | tag bạn | `d03` 三日坊主 |
 
 * **Vì sao Giải Mã Hán Tự là series hằng ngày:** đây là góc chỉ người Việt mới có (không kênh tiếng Anh nào làm được), kho chữ gần như vô tận, và là loại nội dung người học hay lưu lại nhất. Đây là lựa chọn ban đầu, chưa có số liệu: sau khoảng 2 tuần, nếu series khác thắng rõ trong `metrics.csv` thì đổi `schedule.daily` trong `studio.config.json`.
-* **Nhận diện:** tag góc trái mỗi video ghi `<TÊN SERIES> · NGÀY N`; mỗi series là một playlist TikTok cùng tên.
+* **Nhận diện:** tag góc trái mỗi video ghi tên series; mỗi series là một playlist TikTok cùng tên. Video **không** ghi “ngày mấy” (chủ kênh bỏ ngày 22/11) — số ngày chỉ còn là suất trong lịch đăng.
 * **Giờ đăng** (`schedule.slots`): series xen kẽ **11:30**, series hằng ngày **19:30** (giờ Việt Nam). Cơ sở và cách kiểm lại ở §8.
 * **Kiểm lịch:** `./scripts/studio plan` in ra từng ngày cần 2 tập nào, đã có tập nào, còn thiếu gì. Lint chặn tập đặt sai ngày (ví dụ “Nói Như Người Nhật” vào ngày lẻ).
 * **Pô meme** (không dạy gì, chỉ một khoảnh khắc lười học) không còn là series cố định: để dành làm video thứ ba khi có trend.
@@ -111,7 +120,7 @@ Người ta không rời TikTok vì một câu “miễn phí tại…”. Họ 
 
 * `out/<id>/post.md` có sẵn caption, hashtag, credit bắt buộc (VOICEVOX + nhạc CC BY) và comment ghim — dán nguyên khối.
 * Ảnh bìa = frame 0. Chữ bìa lấy từ `post.coverText`.
-* Đăng theo đúng thứ tự ngày và đúng suất trong `post.md` (2 video/ngày). Lỡ một ngày cũng là nội dung (“Ngày 5. Hôm qua tớ trốn.”).
+* Đăng theo đúng thứ tự ngày và đúng suất trong `post.md` (2 video/ngày). Vì video không ghi số ngày, lỡ một ngày thì cứ đăng tiếp theo thứ tự.
 * 30 phút đầu sau khi đăng: ghim comment, trả lời mọi comment bằng giọng của Pô.
 * Lên lịch trước bằng TikTok Studio bản web (đặt lịch được tối đa 30 ngày) — luôn giữ sẵn ít nhất một tuần tập đã render.
 

@@ -4,70 +4,219 @@
   "title": "猫舌 — tiếng Nhật gọi người sợ đồ nóng là “lưỡi mèo”",
   "format": "goi-gon-mot-tu",
   "bgm": "study_and_relax",
-  "word": { "jp": "猫舌", "kana": "ねこじた", "romaji": "nekojita", "meaning": "sợ đồ nóng" },
+  "word": {
+    "jp": "猫舌",
+    "kana": "ねこじた",
+    "romaji": "nekojita",
+    "meaning": "sợ đồ nóng"
+  },
   "scenes": [
     {
-      "stage": "statement", "tint": "midnight",
+      "stage": "statement",
+      "tint": "midnight",
       "props": {
-        "kicker": "NGÀY 1 · TỚ LÀ MÈO",
-        "lines": [ { "t": "Người sợ đồ nóng," }, { "t": "tiếng Nhật gọi là" }, { "t": "“LƯỠI MÈO”", "accent": true } ]
+        "kicker": "TỚ LÀ MÈO",
+        "lines": [
+          {
+            "t": "Người sợ đồ nóng,"
+          },
+          {
+            "t": "tiếng Nhật gọi là"
+          },
+          {
+            "t": "“LƯỠI MÈO”",
+            "accent": true
+          }
+        ]
       },
       "beats": [
-        { "id": "hook", "po": "shock", "say": "Ngày 1. Tiếng Nhật *nói xấu tớ*.", "tts": "Ngày một. Tiếng Nhật nói xấu tớ." }
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tiếng Nhật *nói xấu tớ*."
+        }
       ]
     },
     {
-      "stage": "word", "tint": "peach",
+      "stage": "word",
+      "tint": "peach",
       "props": {
         "label": "TỪ NÀY NÈ",
-        "chars": [ { "c": "猫", "gloss": "MÈO" }, { "c": "舌", "gloss": "LƯỠI" } ],
-        "kana": "ねこじた", "romaji": "nekojita", "meaning": "SỢ ĐỒ NÓNG"
+        "chars": [
+          {
+            "c": "猫",
+            "gloss": "MÈO"
+          },
+          {
+            "c": "舌",
+            "gloss": "LƯỠI"
+          }
+        ],
+        "kana": "ねこじた",
+        "romaji": "nekojita",
+        "meaning": "SỢ ĐỒ NÓNG"
       },
       "beats": [
-        { "id": "gap", "po": "stare", "show": ["kana"], "say": "Lật sách ra, gặp ngay từ này.",
-          "ja": { "text": "ねこじた", "kanji": "猫舌", "speakers": [2, 13] } },
-        { "id": "nghiaden", "po": "point", "show": ["gloss"], "say": "Nghĩa đen là *lưỡi mèo*." },
-        { "id": "nghia", "po": "shock", "zoom": true, "show": ["meaning"], "stamp": { "text": "GỌI TÊN TỚ", "tone": "red" },
-          "say": "Chỉ người *sợ đồ nóng*. Ủa, tớ mà?" }
+        {
+          "id": "gap",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Lật sách ra, gặp ngay từ này.",
+          "ja": {
+            "text": "ねこじた",
+            "kanji": "猫舌",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiaden",
+          "po": "point",
+          "show": [
+            "gloss"
+          ],
+          "say": "Nghĩa đen là *lưỡi mèo*."
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "GỌI TÊN TỚ",
+            "tone": "red"
+          },
+          "say": "Chỉ người *sợ đồ nóng*. Ủa, tớ mà?"
+        }
       ]
     },
     {
-      "stage": "list", "tint": "cream",
+      "stage": "photo",
+      "tint": "cream",
+      "props": {
+        "label": "KẺ THÙ CỦA TỚ",
+        "src": "episodes/d01-nekojita/pho.jpg",
+        "caption": "phở vừa bưng ra"
+      },
+      "beats": [
+        {
+          "id": "anh",
+          "po": "stare",
+          "say": "Như bát phở *bốc khói* này. Tớ chịu thua."
+        }
+      ]
+    },
+    {
+      "stage": "list",
+      "tint": "cream",
       "props": {
         "label": "HỒ SƠ ĂN NÓNG CỦA TỚ",
-        "rows": [ { "l": "Bát phở", "r": "thổi 15 phút" }, { "l": "Mì gói", "r": "thổi tới nở" }, { "l": "Bánh bao", "r": "chỉ dám ngắm" } ]
+        "rows": [
+          {
+            "l": "Bát phở",
+            "r": "thổi 15 phút"
+          },
+          {
+            "l": "Mì gói",
+            "r": "thổi tới nở"
+          },
+          {
+            "l": "Bánh bao",
+            "r": "chỉ dám ngắm"
+          }
+        ]
       },
       "beats": [
-        { "id": "pho", "po": "think", "show": ["row0"], "say": "Ăn phở, tớ ngồi thổi *mười lăm phút*." },
-        { "id": "mi", "po": "sleepy", "show": ["row1"], "say": "Mì gói thì thổi tới lúc *nở bung*." },
-        { "id": "banhbao", "po": "proud", "show": ["row2"], "say": "Bánh bao nóng thì… *chỉ dám ngắm*." }
+        {
+          "id": "pho",
+          "po": "think",
+          "show": [
+            "row0"
+          ],
+          "say": "Ăn phở, tớ ngồi thổi *mười lăm phút*."
+        },
+        {
+          "id": "mi",
+          "po": "sleepy",
+          "show": [
+            "row1"
+          ],
+          "say": "Mì gói thì thổi tới lúc *nở bung*."
+        },
+        {
+          "id": "banhbao",
+          "po": "proud",
+          "show": [
+            "row2"
+          ],
+          "say": "Bánh bao nóng thì… *chỉ dám ngắm*."
+        }
       ]
     },
     {
-      "stage": "example", "tint": "sage",
+      "stage": "example",
+      "tint": "sage",
       "props": {
         "label": "CÂU CỨU MẠNG Ở QUÁN",
-        "jp": "私、猫舌なんです。", "kana": "わたし、ねこじたなんです", "romaji": "Watashi, nekojita nan desu.",
+        "jp": "私、猫舌なんです。",
+        "kana": "わたし、ねこじたなんです",
+        "romaji": "Watashi, nekojita nan desu.",
         "vi": "Mình sợ đồ nóng lắm."
       },
       "beats": [
-        { "id": "cau", "po": "point", "say": "Ra quán Nhật, tớ chỉ cần câu này.",
-          "ja": { "text": "わたし、ねこじたなんです。", "kanji": "私、猫舌なんです", "speakers": [13] } },
-        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Mình sợ đồ nóng lắm.* Nói xong được ăn nguội." }
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Ra quán Nhật, tớ chỉ cần câu này.",
+          "ja": {
+            "text": "わたし、ねこじたなんです。",
+            "kanji": "私、猫舌なんです",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Mình sợ đồ nóng lắm.* Nói xong được ăn nguội."
+        }
       ]
     },
     {
-      "stage": "langoo", "tint": "blue",
-      "props": { "teaser": "NGÀY 3 ▸ Tớ định bỏ học" },
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Tớ định bỏ học"
+      },
       "beats": [
-        { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Đi thổi phở đây!" }
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Đi thổi phở đây!"
+        }
       ]
     }
   ],
   "post": {
     "coverText": "SỢ ĐỒ NÓNG = LƯỠI MÈO",
-    "caption": "Ngày 1 của Pô: tiếng Nhật có hẳn một từ cho đứa ăn phở phải thổi 15 phút — 猫舌 (nekojita), nghĩa đen là “lưỡi mèo”. Tag đứa bạn lúc nào cũng ăn sau cùng vì chờ nguội.",
-    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tuvungtiengnhat", "langoo"],
+    "caption": "Tiếng Nhật có hẳn một từ cho đứa ăn phở phải thổi 15 phút — 猫舌 (nekojita), nghĩa đen là “lưỡi mèo”. Tag đứa bạn lúc nào cũng ăn sau cùng vì chờ nguội.",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tuvungtiengnhat",
+      "langoo"
+    ],
     "pinnedComment": "Nói cho đủ: 猫舌 (ねこじた) là từ đời thường, chỉ người không ăn uống được đồ quá nóng — không phải từ chê bai. Câu 猫舌なんです hay dùng để giải thích vì sao mình ăn chậm hoặc xin đồ bớt nóng. Từ này tớ để trong bộ thẻ ôn “Nhật ký Pô” trên langoo.org nha."
   }
 }

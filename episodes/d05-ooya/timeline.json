@@ -2,9 +2,9 @@
  "id": "d05-ooya",
  "day": 5,
  "fps": 30,
- "durationInFrames": 734,
+ "durationInFrames": 856,
  "audioSrc": "episodes/d05-ooya/audio.m4a",
- "tag": "GIẢI MÃ HÁN TỰ · NGÀY 5",
+ "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,7 +65,7 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 5 · CÓ NGƯỜI GÕ CỬA",
+    "kicker": "CÓ NGƯỜI GÕ CỬA",
     "lines": [
      {
       "t": "“ĐẠI GIA”",
@@ -85,16 +85,12 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 73,
+     "to": 109,
      "po": "shock",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
-       {
-        "t": "Ngày 5. ",
-        "hl": false
-       },
        {
         "t": "Đại gia",
         "hl": true
@@ -107,7 +103,7 @@
       "marks": [
        [
         2,
-        4
+        3
        ],
        [
         8,
@@ -115,34 +111,26 @@
        ],
        [
         14,
-        11
+        10
        ],
        [
-        29,
-        15
+        22,
+        14
        ],
        [
-        36,
+        31,
         18
        ],
        [
-        43,
+        39,
         22
-       ],
-       [
-        50,
-        26
-       ],
-       [
-        58,
-        30
        ]
       ],
-      "doneAt": 65
+      "doneAt": 46
      }
     }
    ],
-   "to": 73
+   "to": 109
   },
   {
    "stage": "word",
@@ -164,12 +152,12 @@
     "meaning": "CHỦ NHÀ TRỌ"
    },
    "start": [],
-   "from": 73,
+   "from": 109,
    "beats": [
     {
      "id": "xung",
-     "from": 73,
-     "to": 179,
+     "from": 109,
+     "to": 229,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -219,14 +207,14 @@
       "doneAt": 71
      },
      "ja": {
-      "from": 148,
-      "to": 170
+      "from": 188,
+      "to": 210
      }
     },
     {
      "id": "hanviet",
-     "from": 179,
-     "to": 249,
+     "from": 229,
+     "to": 307,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -286,8 +274,8 @@
     },
     {
      "id": "nghia",
-     "from": 249,
-     "to": 343,
+     "from": 307,
+     "to": 418,
      "po": "shock",
      "zoom": true,
      "show": [
@@ -359,11 +347,11 @@
      "stamp": {
       "text": "ĐÒI TIỀN NHÀ",
       "tone": "red",
-      "at": 66
+      "at": 82
      }
     }
    ],
-   "to": 343
+   "to": 418
   },
   {
    "stage": "example",
@@ -376,12 +364,12 @@
     "vi": "bậc thầy thư pháp"
    },
    "start": [],
-   "from": 343,
+   "from": 418,
    "beats": [
     {
      "id": "taika",
-     "from": 343,
-     "to": 468,
+     "from": 418,
+     "to": 556,
      "po": "think",
      "zoom": false,
      "show": [],
@@ -433,14 +421,14 @@
       "doneAt": 82
      },
      "ja": {
-      "from": 429,
-      "to": 459
+      "from": 507,
+      "to": 538
      }
     },
     {
      "id": "bacthay",
-     "from": 468,
-     "to": 534,
+     "from": 556,
+     "to": 630,
      "po": "eureka",
      "zoom": false,
      "show": [
@@ -492,8 +480,8 @@
     },
     {
      "id": "no",
-     "from": 534,
-     "to": 604,
+     "from": 630,
+     "to": 718,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -550,21 +538,21 @@
      }
     }
    ],
-   "to": 604
+   "to": 718
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 6 ▸ Tớ được khen “đinh ninh”"
+    "teaser": "TẬP SAU ▸ Tớ được khen “đinh ninh”"
    },
    "start": [],
-   "from": 604,
+   "from": 718,
    "beats": [
     {
      "id": "cta",
-     "from": 604,
-     "to": 734,
+     "from": 718,
+     "to": 856,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -637,12 +625,12 @@
      }
     }
    ],
-   "to": 734
+   "to": 856
   }
  ],
  "audio": {
-  "lufs": -14.1,
-  "truePeakDb": -2.6,
+  "lufs": -14.0,
+  "truePeakDb": -2.5,
   "bgm": "lobby_time"
  }
 }

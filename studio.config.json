@@ -8,13 +8,13 @@
   },
   "limits": {
     "durationSec": [
-      18,
-      32
+      20,
+      45
     ],
-    "hookBeatMaxSec": 3.6,
-    "firstJapaneseBySec": 4.0,
-    "beatMaxSec": 6.0,
-    "ctaMaxSec": 5.0,
+    "hookBeatMaxSec": 5.2,
+    "firstJapaneseBySec": 5.5,
+    "beatMaxSec": 6.8,
+    "ctaMaxSec": 5.6,
     "sayMaxChars": 78,
     "minBeats": 6,
     "maxStaticSec": 3.0,
@@ -22,14 +22,15 @@
     "hashtags": [
       3,
       6
-    ]
+    ],
+    "hookCardMaxWords": 11
   },
   "pacing": {
     "viSylPerSec": 4.0,
-    "afterVoiceSec": 0.22,
+    "afterVoiceSec": 0.5,
     "beatMinSec": 1.3,
-    "jaLeadSec": 0.12,
-    "jaTailSec": 0.28,
+    "jaLeadSec": 0.25,
+    "jaTailSec": 0.6,
     "jaDuoGapSec": 0.28,
     "jaTempo": 0.93,
     "pauses": {
@@ -40,7 +41,11 @@
       "?": 0.17,
       "…": 0.2
     },
-    "_note": "viSylPerSec + pauses chỉ dùng để lint ước lượng; đã cân theo 25 clip thật của giọng clone (≈3.6 tiếng/giây kể cả ngắt nghỉ). Build luôn dùng độ dài clip thật."
+    "_note": "viSylPerSec + pauses chỉ dùng để lint ước lượng; đã cân theo 25 clip thật của giọng clone (≈3.6 tiếng/giây kể cả ngắt nghỉ). Build luôn dùng độ dài clip thật.",
+    "sceneEndHoldSec": 0.3,
+    "hookReadBaseSec": 0.8,
+    "hookReadSecPerWord": 0.28,
+    "_note2": "Nhịp thở (22/11): bản đầu chỉ nghỉ 0,24s sau mỗi câu và 0,30s sau tiếng Nhật, thẻ hook 8–13 chữ chỉ hiện ~2,3s → người xem thấy khó theo. Thẻ hook giờ ở lại đủ lâu để đọc hết (hookRead*), mỗi câu có khoảng nghỉ, cuối cảnh dừng thêm một nhịp."
   },
   "audio": {
     "targetLufs": -14,
@@ -147,6 +152,7 @@
     "versus",
     "example",
     "list",
+    "photo",
     "langoo"
   ],
   "tints": [
@@ -230,5 +236,9 @@
       "alternate": "11:30",
       "_note": "Giờ Việt Nam. Cơ sở và cách kiểm lại: PLAYBOOK §8. Khi kênh có ≥100 follower, đổi theo biểu đồ Follower activity (đăng ở đỉnh hoặc trước đỉnh tối đa 2 giờ)."
     }
+  },
+  "media": {
+    "licenses": "cc0,pdm,by,by-sa",
+    "_note": "studio media chỉ tìm ảnh có giấy phép tự do qua Openverse. CC BY / BY-SA bắt buộc ghi nguồn — studio post tự thêm vào caption."
   }
 }

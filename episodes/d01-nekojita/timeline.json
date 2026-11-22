@@ -2,9 +2,9 @@
  "id": "d01-nekojita",
  "day": 1,
  "fps": 30,
- "durationInFrames": 827,
+ "durationInFrames": 1096,
  "audioSrc": "episodes/d01-nekojita/audio.m4a",
- "tag": "GÓI GỌN MỘT TỪ · NGÀY 1",
+ "tag": "GÓI GỌN MỘT TỪ",
  "url": "langoo.org",
  "ctaHint": "miễn phí\ngõ vào trình duyệt",
  "word": {
@@ -65,7 +65,7 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "NGÀY 1 · TỚ LÀ MÈO",
+    "kicker": "TỚ LÀ MÈO",
     "lines": [
      {
       "t": "Người sợ đồ nóng,"
@@ -85,14 +85,14 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 60,
+     "to": 118,
      "po": "shock",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Ngày 1. Tiếng Nhật ",
+        "t": "Tiếng Nhật ",
         "hl": false
        },
        {
@@ -107,38 +107,30 @@
       "marks": [
        [
         1,
-        4
+        5
        ],
        [
-        6,
-        7
+        7,
+        10
        ],
        [
-        22,
-        13
+        14,
+        14
        ],
        [
-        27,
+        20,
         18
        ],
        [
-        34,
+        28,
         22
-       ],
-       [
-        39,
-        26
-       ],
-       [
-        46,
-        30
        ]
       ],
-      "doneAt": 53
+      "doneAt": 35
      }
     }
    ],
-   "to": 60
+   "to": 118
   },
   {
    "stage": "word",
@@ -160,12 +152,12 @@
     "meaning": "SỢ ĐỒ NÓNG"
    },
    "start": [],
-   "from": 60,
+   "from": 118,
    "beats": [
     {
      "id": "gap",
-     "from": 60,
-     "to": 172,
+     "from": 118,
+     "to": 243,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -211,14 +203,14 @@
       "doneAt": 51
      },
      "ja": {
-      "from": 114,
-      "to": 163
+      "from": 176,
+      "to": 225
      }
     },
     {
      "id": "nghiaden",
-     "from": 172,
-     "to": 215,
+     "from": 243,
+     "to": 295,
      "po": "point",
      "zoom": false,
      "show": [
@@ -266,8 +258,8 @@
     },
     {
      "id": "nghia",
-     "from": 215,
-     "to": 289,
+     "from": 295,
+     "to": 387,
      "po": "shock",
      "zoom": true,
      "show": [
@@ -327,11 +319,88 @@
      "stamp": {
       "text": "GỌI TÊN TỚ",
       "tone": "red",
-      "at": 47
+      "at": 63
      }
     }
    ],
-   "to": 289
+   "to": 387
+  },
+  {
+   "stage": "photo",
+   "tint": "cream",
+   "props": {
+    "label": "KẺ THÙ CỦA TỚ",
+    "src": "episodes/d01-nekojita/pho.jpg",
+    "caption": "phở vừa bưng ra"
+   },
+   "start": [],
+   "from": 387,
+   "beats": [
+    {
+     "id": "anh",
+     "from": 387,
+     "to": 485,
+     "po": "stare",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Như bát phở ",
+        "hl": false
+       },
+       {
+        "t": "bốc khói",
+        "hl": true
+       },
+       {
+        "t": " này. Tớ chịu thua.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        19,
+        15
+       ],
+       [
+        28,
+        20
+       ],
+       [
+        33,
+        25
+       ],
+       [
+        38,
+        28
+       ],
+       [
+        56,
+        33
+       ],
+       [
+        66,
+        39
+       ]
+      ],
+      "doneAt": 74
+     }
+    }
+   ],
+   "to": 485
   },
   {
    "stage": "list",
@@ -354,12 +423,12 @@
     ]
    },
    "start": [],
-   "from": 289,
+   "from": 485,
    "beats": [
     {
      "id": "pho",
-     "from": 289,
-     "to": 357,
+     "from": 485,
+     "to": 562,
      "po": "think",
      "zoom": false,
      "show": [
@@ -419,8 +488,8 @@
     },
     {
      "id": "mi",
-     "from": 357,
-     "to": 418,
+     "from": 562,
+     "to": 631,
      "po": "sleepy",
      "zoom": false,
      "show": [
@@ -480,8 +549,8 @@
     },
     {
      "id": "banhbao",
-     "from": 418,
-     "to": 481,
+     "from": 631,
+     "to": 712,
      "po": "proud",
      "zoom": false,
      "show": [
@@ -536,7 +605,7 @@
      }
     }
    ],
-   "to": 481
+   "to": 712
   },
   {
    "stage": "example",
@@ -549,12 +618,12 @@
     "vi": "Mình sợ đồ nóng lắm."
    },
    "start": [],
-   "from": 481,
+   "from": 712,
    "beats": [
     {
      "id": "cau",
-     "from": 481,
-     "to": 612,
+     "from": 712,
+     "to": 856,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -602,14 +671,14 @@
       "doneAt": 62
      },
      "ja": {
-      "from": 547,
-      "to": 603
+      "from": 781,
+      "to": 838
      }
     },
     {
      "id": "nghiacau",
-     "from": 612,
-     "to": 698,
+     "from": 856,
+     "to": 959,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -672,21 +741,21 @@
      }
     }
    ],
-   "to": 698
+   "to": 959
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "NGÀY 3 ▸ Tớ định bỏ học"
+    "teaser": "TẬP SAU ▸ Tớ định bỏ học"
    },
    "start": [],
-   "from": 698,
+   "from": 959,
    "beats": [
     {
      "id": "cta",
-     "from": 698,
-     "to": 827,
+     "from": 959,
+     "to": 1096,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -759,7 +828,7 @@
      }
     }
    ],
-   "to": 827
+   "to": 1096
   }
  ],
  "audio": {
