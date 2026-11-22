@@ -130,7 +130,7 @@
         {
           "id": "lo",
           "po": "sleepy",
-          "say": "Sở thích của tớ là ăn. *Ăn xong thì ngủ*."
+          "say": "Sở thích của tớ là ăn. *Ăn xong thì ăn tiếp*."
         }
       ]
     },
@@ -151,7 +151,7 @@
   ],
   "post": {
     "coverText": "THÚ VỊ = SỞ THÍCH",
-    "caption": "Bạn Nhật hỏi Pô 趣味は何？ — 趣味 đọc Hán Việt là “thú vị”, Pô nghĩ mãi không ra mình có gì thú vị. Hóa ra là “sở thích của cậu là gì?”. Sở thích của Pô là ngủ. Còn của bạn?",
+    "caption": "Bạn Nhật hỏi Pô 趣味って何？ — 趣味 đọc Hán Việt là “thú vị”, Pô nghĩ mãi không ra mình có gì thú vị. Hóa ra là “sở thích của cậu là gì?”. Sở thích của Pô là ăn, ăn xong thì ăn tiếp. Còn của bạn?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",

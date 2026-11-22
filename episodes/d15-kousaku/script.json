@@ -63,7 +63,7 @@
           "show": [
             "kana"
           ],
-          "say": "Bạn ấy gọi điện, rủ tớ bằng từ này.",
+          "say": "Bạn ấy nhắn rủ tớ bằng từ này.",
           "ja": {
             "text": "こうさく",
             "kanji": "工作",

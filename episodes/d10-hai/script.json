@@ -15,13 +15,13 @@
       "stage": "statement",
       "tint": "midnight",
       "props": {
-        "kicker": "TỚ KỂ CHUYỆN CHO ANH KHÓA TRÊN",
+        "kicker": "TỚ KỂ CHUYỆN CHO EM KHÓA DƯỚI",
         "lines": [
           {
             "t": "Tớ nói gì"
           },
           {
-            "t": "anh ấy cũng"
+            "t": "em ấy cũng"
           },
           {
             "t": "“VÂNG”",
@@ -33,7 +33,7 @@
         {
           "id": "hook",
           "po": "shock",
-          "say": "Thế là anh ấy *đồng ý hết* à?"
+          "say": "Thế là em ấy *đồng ý hết* à?"
         }
       ]
     },
@@ -78,7 +78,7 @@
           "show": [
             "bottom"
           ],
-          "say": "Tớ kể, rồi chèn luôn: cho tớ cái bánh nhé.",
+          "say": "Tớ kể chuyện bánh, kể nhỏ: ước gì có ai cho tớ một cái.",
           "ja": {
             "text": "はい。",
             "kanji": "はい",
@@ -106,7 +106,7 @@
       "stage": "example",
       "tint": "sage",
       "props": {
-        "label": "ANH ẤY GIẢI THÍCH",
+        "label": "EM ẤY GIẢI THÍCH",
         "jp": "はい、聞いてます。",
         "kana": "はい、きいてます",
         "romaji": "Hai, kiitemasu.",
@@ -116,7 +116,7 @@
         {
           "id": "cau",
           "po": "eureka",
-          "say": "Anh ấy bảo, ý đầy đủ là thế này.",
+          "say": "Em ấy bảo, ý đầy đủ là thế này.",
           "ja": {
             "text": "はい、きいてます。",
             "kanji": "はい、聞いてます",
@@ -157,7 +157,7 @@
   ],
   "post": {
     "coverText": "はい ≠ ĐỒNG Ý",
-    "caption": "Pô kể chuyện cho anh khóa trên, anh ấy cứ はい — Pô tưởng anh ấy đồng ý hết, kể cả cho bánh. Hóa ra はい lúc đó chỉ là “vâng, đang nghe”. Bạn đã từng hiểu nhầm cái gật đầu của người Nhật chưa?",
+    "caption": "Pô kể chuyện cho em khóa dưới, em ấy cứ はい — Pô tưởng em ấy đồng ý hết, kể cả chuyện cho bánh. Hóa ra はい lúc đó chỉ là “vâng, đang nghe”. Bạn đã từng hiểu nhầm cái gật đầu của người Nhật chưa?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",

@@ -140,8 +140,8 @@
         "label": "TỚ TỪNG NGỦ RỚT KHI",
         "rows": [
           {
-            "l": "Gọi điện",
-            "r": "giữa câu"
+            "l": "Ôn bài",
+            "r": "thẻ thứ hai"
           },
           {
             "l": "Xem phim",
@@ -160,7 +160,7 @@
           "show": [
             "row0"
           ],
-          "say": "Đang gọi điện, tớ ngủ *giữa câu*."
+          "say": "Ôn bài, tớ ngủ *ở thẻ thứ hai*."
         },
         {
           "id": "r1",

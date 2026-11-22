@@ -63,7 +63,7 @@
           "show": [
             "kana"
           ],
-          "say": "Chị ấy chỉ tấm biển trong bếp, đọc từ này.",
+          "say": "Chị ấy chỉ vào bếp, nói từ này.",
           "ja": {
             "text": "しゅじん",
             "kanji": "主人",
@@ -151,7 +151,7 @@
   ],
   "post": {
     "coverText": "CHỦ NHÂN = CHỒNG",
-    "caption": "Chị chủ quán mì nói 主人が作ります, Pô nghe Hán Việt “chủ nhân” mà run… hóa ra là “chồng tôi nấu đấy”. Từ Hán Việt nào từng làm bạn hiểu nhầm khi học tiếng Nhật?",
+    "caption": "Chị chủ quán mì nói 主人が作ります, Pô nghe Hán Việt “chủ nhân”, tưởng quán định nuôi mình… hóa ra là “chồng tôi nấu đấy”. Từ Hán Việt nào từng làm bạn hiểu nhầm khi học tiếng Nhật?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",

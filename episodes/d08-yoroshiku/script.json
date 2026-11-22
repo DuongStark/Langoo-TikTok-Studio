@@ -95,7 +95,7 @@
             "text": "BỊ NHỜ",
             "tone": "red"
           },
-          "say": "Đọc tiếp tin nhắn: *nhờ cậu nhé*. Làm quen gì đâu!"
+          "say": "Hiểu lại cả tin: *nhờ cậu nhé*. Làm quen gì đâu!"
         }
       ]
     },
@@ -104,9 +104,9 @@
       "tint": "sage",
       "props": {
         "label": "GIỜ TỚ CŨNG NHỜ",
-        "jp": "これ、よろしくお願いします。",
-        "kana": "これ、よろしくおねがいします",
-        "romaji": "Kore, yoroshiku onegai shimasu.",
+        "jp": "これ、よろしく！",
+        "kana": "これよろしく",
+        "romaji": "Kore, yoroshiku!",
         "vi": "Cái này, nhờ bạn nhé."
       },
       "beats": [
@@ -115,8 +115,8 @@
           "po": "eureka",
           "say": "Tớ đưa bài tập cho bạn, nói y câu đó.",
           "ja": {
-            "text": "これ、よろしくおねがいします。",
-            "kanji": "これ、よろしくお願いします",
+            "text": "これ、よろしく！",
+            "kanji": "これ、よろしく",
             "speakers": [
               2
             ]
@@ -162,6 +162,6 @@
       "tiengnhatgiaotiep",
       "langoo"
     ],
-    "pinnedComment": "Cho đủ ý: よろしくお願いします không có bản dịch gọn. Lúc mới gặp, nó là “rất vui được làm quen, mong được giúp đỡ”. Lúc nhờ việc, nó là “nhờ bạn nhé”; cuối email công việc thì như “trân trọng, mong anh chị giúp”. Với bạn thân thì nói gọn よろしく(ね). Với bạn thân, nói これ、よろしく！ là đủ. Tớ để câu này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+    "pinnedComment": "Cho đủ ý: よろしくお願いします không có bản dịch gọn. Lúc mới gặp, nó là “rất vui được làm quen, mong được giúp đỡ”. Lúc nhờ việc, nó là “nhờ bạn nhé”; cuối email công việc thì như “trân trọng, mong anh chị giúp”. Với bạn thân, nói これ、よろしく！ là đủ. Tớ để câu này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }
