@@ -1,0 +1,656 @@
+{
+ "id": "d19-nekoze",
+ "day": 19,
+ "fps": 30,
+ "durationInFrames": 859,
+ "audioSrc": "episodes/d19-nekoze/audio.m4a",
+ "tag": "GÓI GỌN MỘT TỪ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "猫背",
+  "kana": "ねこぜ",
+  "romaji": "nekoze",
+  "meaning": "gù lưng"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "NGỒI HỌC CẠNH BẠN NHẬT",
+    "lines": [
+     {
+      "t": "Bạn ấy than"
+     },
+     {
+      "t": "mình có"
+     },
+     {
+      "t": "LƯNG MÈO",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 92,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Người mà ",
+        "hl": false
+       },
+       {
+        "t": "có lưng mèo",
+        "hl": true
+       },
+       {
+        "t": "?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        25,
+        21
+       ]
+      ],
+      "doneAt": 33
+     }
+    }
+   ],
+   "to": 92
+  },
+  {
+   "stage": "word",
+   "tint": "peach",
+   "props": {
+    "label": "TỪ NÀY NÈ",
+    "chars": [
+     {
+      "c": "猫",
+      "gloss": "MÈO"
+     },
+     {
+      "c": "背",
+      "gloss": "LƯNG"
+     }
+    ],
+    "kana": "ねこぜ",
+    "romaji": "nekoze",
+    "meaning": "GÙ LƯNG"
+   },
+   "start": [],
+   "from": 92,
+   "beats": [
+    {
+     "id": "gap",
+     "from": 92,
+     "to": 217,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy vươn vai, than đúng từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        18,
+        16
+       ],
+       [
+        24,
+        21
+       ],
+       [
+        37,
+        26
+       ],
+       [
+        42,
+        29
+       ],
+       [
+        49,
+        34
+       ]
+      ],
+      "doneAt": 56
+     },
+     "ja": {
+      "from": 155,
+      "to": 198
+     }
+    },
+    {
+     "id": "nghiaden",
+     "from": 217,
+     "to": 324,
+     "po": "proud",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Nghĩa đen là ",
+        "hl": false
+       },
+       {
+        "t": "lưng mèo",
+        "hl": true
+       },
+       {
+        "t": ". Lưỡi mèo xong giờ tới lưng mèo.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        7,
+        9
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        19,
+        17
+       ],
+       [
+        25,
+        22
+       ],
+       [
+        31,
+        27
+       ],
+       [
+        50,
+        31
+       ],
+       [
+        55,
+        36
+       ],
+       [
+        62,
+        40
+       ],
+       [
+        68,
+        44
+       ],
+       [
+        76,
+        49
+       ],
+       [
+        82,
+        54
+       ]
+      ],
+      "doneAt": 91
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 324,
+     "to": 415,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ý là ",
+        "hl": false
+       },
+       {
+        "t": "gù lưng",
+        "hl": true
+       },
+       {
+        "t": ". Lấy tớ ra làm ví dụ!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        1
+       ],
+       [
+        6,
+        4
+       ],
+       [
+        11,
+        7
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        21,
+        17
+       ],
+       [
+        26,
+        20
+       ],
+       [
+        41,
+        23
+       ],
+       [
+        49,
+        27
+       ],
+       [
+        55,
+        30
+       ],
+       [
+        60,
+        34
+       ]
+      ],
+      "doneAt": 67
+     },
+     "stamp": {
+      "text": "DÁNG XẤU?!",
+      "tone": "red",
+      "at": 62
+     }
+    }
+   ],
+   "to": 415
+  },
+  {
+   "stage": "example",
+   "tint": "sage",
+   "props": {
+    "label": "BẠN ẤY CÒN NÓI",
+    "jp": "猫背を直したい。",
+    "kana": "ねこぜをなおしたい",
+    "romaji": "Nekoze o naoshitai.",
+    "vi": "Tớ muốn hết gù lưng."
+   },
+   "start": [],
+   "from": 415,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 415,
+     "to": 530,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy còn nói câu này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        15,
+        10
+       ],
+       [
+        21,
+        14
+       ],
+       [
+        28,
+        18
+       ],
+       [
+        34,
+        23
+       ]
+      ],
+      "doneAt": 43
+     },
+     "ja": {
+      "from": 466,
+      "to": 511
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 530,
+     "to": 615,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ muốn hết gù lưng.",
+        "hl": true
+       },
+       {
+        "t": " Tớ cũng thử ngồi thẳng.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        22,
+        20
+       ],
+       [
+        41,
+        23
+       ],
+       [
+        46,
+        28
+       ],
+       [
+        52,
+        32
+       ],
+       [
+        57,
+        37
+       ],
+       [
+        62,
+        44
+       ]
+      ],
+      "doneAt": 70
+     }
+    },
+    {
+     "id": "lo",
+     "from": 615,
+     "to": 723,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mèo cong lưng là ",
+        "hl": false
+       },
+       {
+        "t": "dáng chuẩn",
+        "hl": true
+       },
+       {
+        "t": ". Tớ khỏi sửa.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        13,
+        13
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        24,
+        21
+       ],
+       [
+        29,
+        28
+       ],
+       [
+        37,
+        31
+       ],
+       [
+        67,
+        36
+       ],
+       [
+        72,
+        41
+       ]
+      ],
+      "doneAt": 83
+     }
+    }
+   ],
+   "to": 723
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Nắng lọt qua lá cũng có tên"
+   },
+   "start": [],
+   "from": 723,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 723,
+     "to": 859,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Ngồi cong mà ôn.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        12,
+        10
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        22,
+        17
+       ],
+       [
+        29,
+        21
+       ],
+       [
+        36,
+        24
+       ],
+       [
+        41,
+        29
+       ],
+       [
+        46,
+        41
+       ],
+       [
+        79,
+        46
+       ],
+       [
+        101,
+        51
+       ],
+       [
+        108,
+        54
+       ],
+       [
+        113,
+        58
+       ]
+      ],
+      "doneAt": 120
+     }
+    }
+   ],
+   "to": 859
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.5,
+  "bgm": "study_and_relax"
+ }
+}

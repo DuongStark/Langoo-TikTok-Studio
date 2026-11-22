@@ -1,0 +1,656 @@
+{
+ "id": "d20-shumi",
+ "day": 20,
+ "fps": 30,
+ "durationInFrames": 845,
+ "audioSrc": "episodes/d20-shumi/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "趣味",
+  "kana": "しゅみ",
+  "romaji": "shumi",
+  "meaning": "sở thích"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "BẠN NHẬT HỎI TỚ",
+    "lines": [
+     {
+      "t": "“Thú vị” của cậu"
+     },
+     {
+      "t": "là"
+     },
+     {
+      "t": "GÌ THẾ?",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 92,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ ",
+        "hl": false
+       },
+       {
+        "t": "có gì thú vị",
+        "hl": true
+       },
+       {
+        "t": " đâu?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        13,
+        8
+       ],
+       [
+        21,
+        12
+       ],
+       [
+        26,
+        15
+       ],
+       [
+        32,
+        20
+       ]
+      ],
+      "doneAt": 40
+     }
+    }
+   ],
+   "to": 92
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "趣",
+      "gloss": "THÚ"
+     },
+     {
+      "c": "味",
+      "gloss": "VỊ"
+     }
+    ],
+    "kana": "しゅみ",
+    "romaji": "shumi",
+    "meaning": "SỞ THÍCH"
+   },
+   "start": [],
+   "from": 92,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 92,
+     "to": 202,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy hỏi tớ bằng từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        22,
+        13
+       ],
+       [
+        27,
+        18
+       ],
+       [
+        32,
+        21
+       ],
+       [
+        39,
+        26
+       ]
+      ],
+      "doneAt": 46
+     },
+     "ja": {
+      "from": 146,
+      "to": 183
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 202,
+     "to": 305,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "thú vị",
+        "hl": true
+       },
+       {
+        "t": ". Tớ nghĩ mãi không ra.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        27,
+        18
+       ],
+       [
+        34,
+        22
+       ],
+       [
+        56,
+        25
+       ],
+       [
+        61,
+        30
+       ],
+       [
+        66,
+        34
+       ],
+       [
+        74,
+        40
+       ],
+       [
+        79,
+        44
+       ]
+      ],
+      "doneAt": 87
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 305,
+     "to": 401,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy chỉ cây đàn của mình. Là ",
+        "hl": false
+       },
+       {
+        "t": "sở thích",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        3,
+        3
+       ],
+       [
+        10,
+        6
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        21,
+        14
+       ],
+       [
+        28,
+        18
+       ],
+       [
+        33,
+        22
+       ],
+       [
+        39,
+        28
+       ],
+       [
+        44,
+        31
+       ],
+       [
+        57,
+        34
+       ],
+       [
+        64,
+        41
+       ]
+      ],
+      "doneAt": 72
+     },
+     "stamp": {
+      "text": "CÓ NGAY",
+      "tone": "green",
+      "at": 67
+     }
+    }
+   ],
+   "to": 401
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "CÂU HỎI ĐẦY ĐỦ",
+    "jp": "趣味って何？",
+    "kana": "しゅみってなに",
+    "romaji": "Shumi tte nani?",
+    "vi": "Sở thích của cậu là gì?"
+   },
+   "start": [],
+   "from": 401,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 401,
+     "to": 508,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Câu hỏi đầy đủ là vầy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        4,
+        3
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        24,
+        17
+       ],
+       [
+        31,
+        22
+       ]
+      ],
+      "doneAt": 38
+     },
+     "ja": {
+      "from": 446,
+      "to": 490
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 508,
+     "to": 591,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Sở thích của cậu là gì?",
+        "hl": true
+       },
+       {
+        "t": " Câu này dễ!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        20,
+        12
+       ],
+       [
+        24,
+        16
+       ],
+       [
+        29,
+        19
+       ],
+       [
+        33,
+        23
+       ],
+       [
+        50,
+        27
+       ],
+       [
+        55,
+        31
+       ],
+       [
+        59,
+        35
+       ]
+      ],
+      "doneAt": 68
+     }
+    },
+    {
+     "id": "lo",
+     "from": 591,
+     "to": 694,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Sở thích của tớ là ăn. ",
+        "hl": false
+       },
+       {
+        "t": "Ăn xong thì ăn tiếp",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        2
+       ],
+       [
+        9,
+        8
+       ],
+       [
+        16,
+        12
+       ],
+       [
+        22,
+        15
+       ],
+       [
+        26,
+        18
+       ],
+       [
+        32,
+        22
+       ],
+       [
+        37,
+        25
+       ],
+       [
+        58,
+        30
+       ],
+       [
+        62,
+        34
+       ],
+       [
+        67,
+        37
+       ],
+       [
+        71,
+        43
+       ]
+      ],
+      "doneAt": 78
+     }
+    }
+   ],
+   "to": 694
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ “Học sinh” này học đại học"
+   },
+   "start": [],
+   "from": 694,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 694,
+     "to": 845,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ cất nó vào thẻ ôn ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Ôn thẻ cũng là sở thích.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        16,
+        9
+       ],
+       [
+        23,
+        13
+       ],
+       [
+        31,
+        17
+       ],
+       [
+        37,
+        20
+       ],
+       [
+        42,
+        32
+       ],
+       [
+        78,
+        35
+       ],
+       [
+        83,
+        39
+       ],
+       [
+        103,
+        44
+       ],
+       [
+        110,
+        47
+       ],
+       [
+        118,
+        50
+       ],
+       [
+        123,
+        57
+       ]
+      ],
+      "doneAt": 136
+     }
+    }
+   ],
+   "to": 845
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.2,
+  "bgm": "lobby_time"
+ }
+}
