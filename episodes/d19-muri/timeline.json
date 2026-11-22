@@ -1,0 +1,644 @@
+{
+ "id": "d19-muri",
+ "day": 19,
+ "fps": 30,
+ "durationInFrames": 808,
+ "audioSrc": "episodes/d19-muri/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "無理",
+  "kana": "むり",
+  "romaji": "muri",
+  "meaning": "quá sức"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "TỚ ÔM CẢ THÙNG BÁNH",
+    "lines": [
+     {
+      "t": "Bạn Nhật nói tớ"
+     },
+     {
+      "t": "là"
+     },
+     {
+      "t": "“VÔ LÝ”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 92,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ ",
+        "hl": false
+       },
+       {
+        "t": "vô lý chỗ nào",
+        "hl": true
+       },
+       {
+        "t": "?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        5
+       ],
+       [
+        12,
+        8
+       ],
+       [
+        19,
+        12
+       ],
+       [
+        24,
+        17
+       ]
+      ],
+      "doneAt": 32
+     }
+    }
+   ],
+   "to": 92
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "無",
+      "gloss": "VÔ"
+     },
+     {
+      "c": "理",
+      "gloss": "LÝ"
+     }
+    ],
+    "kana": "むり",
+    "romaji": "muri",
+    "meaning": "QUÁ SỨC"
+   },
+   "start": [],
+   "from": 92,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 92,
+     "to": 232,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Thấy tớ ôm thùng bánh, bạn ấy nói từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        26,
+        22
+       ],
+       [
+        31,
+        26
+       ],
+       [
+        36,
+        29
+       ],
+       [
+        49,
+        33
+       ],
+       [
+        55,
+        36
+       ],
+       [
+        61,
+        41
+       ]
+      ],
+      "doneAt": 68
+     },
+     "ja": {
+      "from": 167,
+      "to": 213
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 232,
+     "to": 311,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "vô lý",
+        "hl": true
+       },
+       {
+        "t": ". Tớ giận đỏ mặt.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        23,
+        17
+       ],
+       [
+        28,
+        21
+       ],
+       [
+        32,
+        24
+       ],
+       [
+        46,
+        29
+       ],
+       [
+        52,
+        32
+       ],
+       [
+        57,
+        37
+       ]
+      ],
+      "doneAt": 63
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 311,
+     "to": 405,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy đỡ hộ nửa thùng. Ý là ",
+        "hl": false
+       },
+       {
+        "t": "quá sức",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        17,
+        12
+       ],
+       [
+        22,
+        16
+       ],
+       [
+        28,
+        23
+       ],
+       [
+        34,
+        25
+       ],
+       [
+        50,
+        28
+       ],
+       [
+        55,
+        32
+       ],
+       [
+        62,
+        37
+       ]
+      ],
+      "doneAt": 69
+     },
+     "stamp": {
+      "text": "LÀ LO CHO TỚ",
+      "tone": "green",
+      "at": 65
+     }
+    }
+   ],
+   "to": 405
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "BẠN ẤY DẶN THÊM",
+    "jp": "無理しないでね。",
+    "kana": "むりしないでね",
+    "romaji": "Muri shinaide ne.",
+    "vi": "Đừng cố quá sức nhé."
+   },
+   "start": [],
+   "from": 405,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 405,
+     "to": 518,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy dặn thêm câu này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        25,
+        15
+       ],
+       [
+        31,
+        19
+       ],
+       [
+        37,
+        24
+       ]
+      ],
+      "doneAt": 44
+     },
+     "ja": {
+      "from": 457,
+      "to": 499
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 518,
+     "to": 607,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Đừng cố quá sức nhé.",
+        "hl": true
+       },
+       {
+        "t": " Nghe mà ấm lòng.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        20,
+        15
+       ],
+       [
+        28,
+        20
+       ],
+       [
+        49,
+        25
+       ],
+       [
+        54,
+        28
+       ],
+       [
+        59,
+        31
+       ],
+       [
+        65,
+        37
+       ]
+      ],
+      "doneAt": 73
+     }
+    },
+    {
+     "id": "lo",
+     "from": 607,
+     "to": 678,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Từ đó tớ ",
+        "hl": false
+       },
+       {
+        "t": "không cố gì nữa",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        5
+       ],
+       [
+        12,
+        8
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        28,
+        17
+       ],
+       [
+        34,
+        20
+       ],
+       [
+        39,
+        25
+       ]
+      ],
+      "doneAt": 47
+     }
+    }
+   ],
+   "to": 678
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Bạn Nhật hỏi “thú vị” của tớ"
+   },
+   "start": [],
+   "from": 678,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 678,
+     "to": 808,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Từ này vào thẻ ôn ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " của tớ rồi. Ôn vừa sức thôi.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        21,
+        17
+       ],
+       [
+        26,
+        28
+       ],
+       [
+        58,
+        32
+       ],
+       [
+        63,
+        35
+       ],
+       [
+        71,
+        40
+       ],
+       [
+        76,
+        43
+       ],
+       [
+        92,
+        47
+       ],
+       [
+        98,
+        51
+       ],
+       [
+        104,
+        57
+       ]
+      ],
+      "doneAt": 115
+     }
+    }
+   ],
+   "to": 808
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.5,
+  "bgm": "lobby_time"
+ }
+}

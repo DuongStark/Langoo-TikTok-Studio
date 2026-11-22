@@ -1,0 +1,680 @@
+{
+ "id": "d17-genki",
+ "day": 17,
+ "fps": 30,
+ "durationInFrames": 951,
+ "audioSrc": "episodes/d17-genki/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "元気",
+  "kana": "げんき",
+  "romaji": "genki",
+  "meaning": "khỏe"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "BẠN NHẬT HỎI THĂM",
+    "lines": [
+     {
+      "t": "Bạn Nhật hỏi tớ"
+     },
+     {
+      "t": "còn"
+     },
+     {
+      "t": "“NGUYÊN KHÍ” không?",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 101,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ có phải ",
+        "hl": false
+       },
+       {
+        "t": "hiền tài",
+        "hl": true
+       },
+       {
+        "t": " đâu!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        5
+       ],
+       [
+        16,
+        10
+       ],
+       [
+        23,
+        15
+       ],
+       [
+        31,
+        19
+       ],
+       [
+        36,
+        24
+       ]
+      ],
+      "doneAt": 43
+     }
+    }
+   ],
+   "to": 101
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "元",
+      "gloss": "NGUYÊN"
+     },
+     {
+      "c": "気",
+      "gloss": "KHÍ"
+     }
+    ],
+    "kana": "げんき",
+    "romaji": "genki",
+    "meaning": "KHỎE"
+   },
+   "start": [],
+   "from": 101,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 101,
+     "to": 228,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Gặp tớ ở cổng, bạn ấy hỏi từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        15,
+        8
+       ],
+       [
+        22,
+        14
+       ],
+       [
+        26,
+        18
+       ],
+       [
+        34,
+        21
+       ],
+       [
+        40,
+        25
+       ],
+       [
+        49,
+        28
+       ],
+       [
+        53,
+        33
+       ]
+      ],
+      "doneAt": 60
+     },
+     "ja": {
+      "from": 169,
+      "to": 209
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 228,
+     "to": 332,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "nguyên khí",
+        "hl": true
+       },
+       {
+        "t": ". Như hiền tài là nguyên khí?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        34,
+        26
+       ],
+       [
+        39,
+        30
+       ],
+       [
+        53,
+        35
+       ],
+       [
+        59,
+        39
+       ],
+       [
+        67,
+        42
+       ],
+       [
+        72,
+        49
+       ],
+       [
+        81,
+        54
+       ]
+      ],
+      "doneAt": 88
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 332,
+     "to": 422,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy chỉ hỏi tớ có ",
+        "hl": false
+       },
+       {
+        "t": "khỏe",
+        "hl": true
+       },
+       {
+        "t": " không thôi.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        25,
+        17
+       ],
+       [
+        35,
+        20
+       ],
+       [
+        44,
+        25
+       ],
+       [
+        52,
+        31
+       ],
+       [
+        57,
+        37
+       ]
+      ],
+      "doneAt": 65
+     },
+     "stamp": {
+      "text": "HỎI THĂM THÔI",
+      "tone": "green",
+      "at": 61
+     }
+    }
+   ],
+   "to": 422
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "BẠN ẤY HỎI NGUYÊN VĂN",
+    "jp": "元気？最近どう？",
+    "kana": "げんき、さいきんどう",
+    "romaji": "Genki? Saikin dō?",
+    "vi": "Khỏe không? Dạo này sao rồi?"
+   },
+   "start": [],
+   "from": 422,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 422,
+     "to": 554,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Câu hỏi đầy đủ là vầy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        25,
+        17
+       ],
+       [
+        32,
+        22
+       ]
+      ],
+      "doneAt": 41
+     },
+     "ja": {
+      "from": 471,
+      "to": 536
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 554,
+     "to": 649,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Khỏe không? Dạo này sao rồi?",
+        "hl": true
+       },
+       {
+        "t": " Tớ trả lời ngay.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        7,
+        11
+       ],
+       [
+        25,
+        15
+       ],
+       [
+        31,
+        19
+       ],
+       [
+        36,
+        23
+       ],
+       [
+        41,
+        28
+       ],
+       [
+        55,
+        31
+       ],
+       [
+        61,
+        35
+       ],
+       [
+        67,
+        39
+       ],
+       [
+        72,
+        45
+       ]
+      ],
+      "doneAt": 80
+     }
+    },
+    {
+     "id": "lo",
+     "from": 649,
+     "to": 818,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ đáp げんきだよ. ",
+        "hl": false
+       },
+       {
+        "t": "Ăn được, ngủ được",
+        "hl": true
+       },
+       {
+        "t": ", học thì chưa.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        13,
+        8
+       ],
+       [
+        19,
+        9
+       ],
+       [
+        24,
+        10
+       ],
+       [
+        29,
+        11
+       ],
+       [
+        34,
+        13
+       ],
+       [
+        50,
+        16
+       ],
+       [
+        55,
+        22
+       ],
+       [
+        60,
+        26
+       ],
+       [
+        73,
+        32
+       ],
+       [
+        77,
+        36
+       ],
+       [
+        96,
+        40
+       ],
+       [
+        103,
+        46
+       ]
+      ],
+      "doneAt": 112
+     },
+     "ja": {
+      "from": 769,
+      "to": 791
+     }
+    }
+   ],
+   "to": 818
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ “Gia tộc” của bạn Nhật có ba người"
+   },
+   "start": [],
+   "from": 818,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 818,
+     "to": 951,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Từ này vào thẻ ôn ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " của tớ rồi. Ôn cho khỏe.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        24,
+        17
+       ],
+       [
+        29,
+        28
+       ],
+       [
+        64,
+        32
+       ],
+       [
+        71,
+        35
+       ],
+       [
+        78,
+        40
+       ],
+       [
+        83,
+        43
+       ],
+       [
+        101,
+        47
+       ],
+       [
+        107,
+        53
+       ]
+      ],
+      "doneAt": 117
+     }
+    }
+   ],
+   "to": 951
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.4,
+  "bgm": "lobby_time"
+ }
+}

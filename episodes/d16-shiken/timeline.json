@@ -1,0 +1,644 @@
+{
+ "id": "d16-shiken",
+ "day": 16,
+ "fps": 30,
+ "durationInFrames": 823,
+ "audioSrc": "episodes/d16-shiken/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "試験",
+  "kana": "しけん",
+  "romaji": "shiken",
+  "meaning": "kỳ thi"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "BẠN NHẬT NHẮC TỚ",
+    "lines": [
+     {
+      "t": "Mai tớ phải"
+     },
+     {
+      "t": "đi"
+     },
+     {
+      "t": "“THÍ NGHIỆM”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 84,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ thành ",
+        "hl": false
+       },
+       {
+        "t": "mèo thí nghiệm",
+        "hl": true
+       },
+       {
+        "t": " à?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        23,
+        23
+       ],
+       [
+        28,
+        26
+       ]
+      ],
+      "doneAt": 41
+     }
+    }
+   ],
+   "to": 84
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "試",
+      "gloss": "THÍ"
+     },
+     {
+      "c": "験",
+      "gloss": "NGHIỆM"
+     }
+    ],
+    "kana": "しけん",
+    "romaji": "shiken",
+    "meaning": "KỲ THI"
+   },
+   "start": [],
+   "from": 84,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 84,
+     "to": 194,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy nhắn tớ đúng từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        24,
+        19
+       ],
+       [
+        29,
+        22
+       ],
+       [
+        35,
+        27
+       ]
+      ],
+      "doneAt": 44
+     },
+     "ja": {
+      "from": 135,
+      "to": 175
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 194,
+     "to": 287,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "thí nghiệm",
+        "hl": true
+       },
+       {
+        "t": ". Tớ giả chết luôn.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        26,
+        18
+       ],
+       [
+        31,
+        26
+       ],
+       [
+        50,
+        29
+       ],
+       [
+        56,
+        33
+       ],
+       [
+        63,
+        38
+       ],
+       [
+        70,
+        44
+       ]
+      ],
+      "doneAt": 77
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 287,
+     "to": 382,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy ném sách vào gầm. Là ",
+        "hl": false
+       },
+       {
+        "t": "kỳ thi",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        18,
+        15
+       ],
+       [
+        23,
+        19
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        37,
+        27
+       ],
+       [
+        56,
+        30
+       ],
+       [
+        63,
+        35
+       ]
+      ],
+      "doneAt": 71
+     },
+     "stamp": {
+      "text": "CÒN TỆ HƠN",
+      "tone": "red",
+      "at": 66
+     }
+    }
+   ],
+   "to": 382
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "TIN NHẮN CỦA BẠN ẤY",
+    "jp": "明日、試験だよ！",
+    "kana": "あした、しけんだよ",
+    "romaji": "Ashita, shiken da yo!",
+    "vi": "Mai thi rồi đấy!"
+   },
+   "start": [],
+   "from": 382,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 382,
+     "to": 497,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tin nhắn đầy đủ là vầy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        20,
+        15
+       ],
+       [
+        26,
+        18
+       ],
+       [
+        32,
+        23
+       ]
+      ],
+      "doneAt": 43
+     },
+     "ja": {
+      "from": 432,
+      "to": 479
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 497,
+     "to": 590,
+     "po": "shock",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Mai thi rồi đấy!",
+        "hl": true
+       },
+       {
+        "t": " Tớ chưa mở sách.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        25,
+        19
+       ],
+       [
+        55,
+        24
+       ],
+       [
+        62,
+        27
+       ],
+       [
+        68,
+        33
+       ]
+      ],
+      "doneAt": 78
+     }
+    },
+    {
+     "id": "lo",
+     "from": 590,
+     "to": 692,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ xin làm mèo thí nghiệm thay. ",
+        "hl": false
+       },
+       {
+        "t": "Bạn ấy không cho",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        20,
+        18
+       ],
+       [
+        28,
+        25
+       ],
+       [
+        32,
+        31
+       ],
+       [
+        41,
+        35
+       ],
+       [
+        59,
+        38
+       ],
+       [
+        66,
+        44
+       ],
+       [
+        71,
+        49
+       ]
+      ],
+      "doneAt": 78
+     }
+    }
+   ],
+   "to": 692
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Bạn Nhật hỏi tớ còn “nguyên khí” không"
+   },
+   "start": [],
+   "from": 692,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 692,
+     "to": 823,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Từ này vào thẻ ôn ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " của tớ rồi. Ôn thi bằng thẻ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        22,
+        17
+       ],
+       [
+        28,
+        28
+       ],
+       [
+        60,
+        32
+       ],
+       [
+        65,
+        35
+       ],
+       [
+        74,
+        40
+       ],
+       [
+        79,
+        43
+       ],
+       [
+        94,
+        47
+       ],
+       [
+        102,
+        52
+       ],
+       [
+        107,
+        57
+       ]
+      ],
+      "doneAt": 116
+     }
+    }
+   ],
+   "to": 823
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "lobby_time"
+ }
+}

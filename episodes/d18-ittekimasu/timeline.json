@@ -1,0 +1,628 @@
+{
+ "id": "d18-ittekimasu",
+ "day": 18,
+ "fps": 30,
+ "durationInFrames": 837,
+ "audioSrc": "episodes/d18-ittekimasu/audio.m4a",
+ "tag": "NÓI NHƯ NGƯỜI NHẬT",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "行ってきます",
+  "kana": "いってきます",
+  "romaji": "ittekimasu",
+  "meaning": "tớ đi đây, lát về"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "Ở NHỜ NHÀ BẠN NHẬT",
+    "lines": [
+     {
+      "t": "Tớ lặng lẽ ra cửa,"
+     },
+     {
+      "t": "bác gái"
+     },
+     {
+      "t": "GỌI GIẬT LẠI",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 118,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ ",
+        "hl": false
+       },
+       {
+        "t": "quên gì",
+        "hl": true
+       },
+       {
+        "t": " à?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        10,
+        7
+       ],
+       [
+        15,
+        10
+       ],
+       [
+        20,
+        13
+       ]
+      ],
+      "doneAt": 29
+     }
+    }
+   ],
+   "to": 118
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CÂU NÀY NÈ",
+    "chars": [
+     {
+      "c": "行って",
+      "gloss": "ĐI"
+     },
+     {
+      "c": "きます",
+      "gloss": "QUAY VỀ"
+     }
+    ],
+    "kana": "いってきます",
+    "romaji": "ittekimasu",
+    "meaning": "TỚ ĐI ĐÂY, LÁT VỀ"
+   },
+   "start": [],
+   "from": 118,
+   "beats": [
+    {
+     "id": "goi",
+     "from": 118,
+     "to": 230,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bác ấy dạy tớ nói câu này trước khi đi.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        18,
+        13
+       ],
+       [
+        26,
+        17
+       ],
+       [
+        31,
+        21
+       ],
+       [
+        37,
+        25
+       ],
+       [
+        42,
+        31
+       ],
+       [
+        48,
+        35
+       ],
+       [
+        56,
+        39
+       ]
+      ],
+      "doneAt": 63
+     },
+     "ja": {
+      "from": 188,
+      "to": 212
+     }
+    },
+    {
+     "id": "nghiaden",
+     "from": 230,
+     "to": 303,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Từng phần là ",
+        "hl": false
+       },
+       {
+        "t": "đi, rồi quay về",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        4,
+        4
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        16,
+        12
+       ],
+       [
+        22,
+        16
+       ],
+       [
+        35,
+        20
+       ],
+       [
+        43,
+        25
+       ],
+       [
+        50,
+        29
+       ]
+      ],
+      "doneAt": 58
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 303,
+     "to": 426,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "tớ đi đây, lát về",
+        "hl": true
+       },
+       {
+        "t": ". Người Nhật hay nói lắm.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        18,
+        14
+       ],
+       [
+        28,
+        19
+       ],
+       [
+        33,
+        23
+       ],
+       [
+        46,
+        27
+       ],
+       [
+        56,
+        33
+       ],
+       [
+        73,
+        38
+       ],
+       [
+        79,
+        42
+       ],
+       [
+        86,
+        46
+       ],
+       [
+        91,
+        51
+       ]
+      ],
+      "doneAt": 99
+     },
+     "stamp": {
+      "text": "PHẢI BÁO",
+      "tone": "green",
+      "at": 94
+     }
+    }
+   ],
+   "to": 426
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "BÁC ẤY ĐÁP LẠI",
+    "jp": "行ってらっしゃい！",
+    "kana": "いってらっしゃい",
+    "romaji": "Itterasshai!",
+    "vi": "Đi cẩn thận nhé!"
+   },
+   "start": [],
+   "from": 426,
+   "beats": [
+    {
+     "id": "dap",
+     "from": 426,
+     "to": 530,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Rồi bác ấy đáp lại vầy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        21,
+        14
+       ],
+       [
+        28,
+        18
+       ],
+       [
+        35,
+        23
+       ]
+      ],
+      "doneAt": 50
+     },
+     "ja": {
+      "from": 484,
+      "to": 512
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 530,
+     "to": 605,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Đi cẩn thận nhé!",
+        "hl": true
+       },
+       {
+        "t": " Nghe ấm ghê.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        37,
+        21
+       ],
+       [
+        43,
+        24
+       ],
+       [
+        50,
+        29
+       ]
+      ],
+      "doneAt": 59
+     }
+    },
+    {
+     "id": "lo",
+     "from": 605,
+     "to": 693,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ nói xong, rồi ",
+        "hl": false
+       },
+       {
+        "t": "quay vào ngủ tiếp",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        17,
+        16
+       ],
+       [
+        35,
+        21
+       ],
+       [
+        43,
+        25
+       ],
+       [
+        49,
+        29
+       ],
+       [
+        54,
+        35
+       ]
+      ],
+      "doneAt": 63
+     }
+    }
+   ],
+   "to": 693
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Vào nhà bạn mà xin “làm phiền”"
+   },
+   "start": [],
+   "from": 693,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 693,
+     "to": 837,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Đi ôn đây.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        19,
+        13
+       ],
+       [
+        25,
+        17
+       ],
+       [
+        32,
+        21
+       ],
+       [
+        40,
+        24
+       ],
+       [
+        47,
+        29
+       ],
+       [
+        52,
+        41
+       ],
+       [
+        88,
+        44
+       ],
+       [
+        115,
+        47
+       ],
+       [
+        121,
+        52
+       ]
+      ],
+      "doneAt": 128
+     }
+    }
+   ],
+   "to": 837
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.4,
+  "bgm": "local_forecast"
+ }
+}

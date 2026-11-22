@@ -1,0 +1,630 @@
+{
+ "id": "d17-hitomishiri",
+ "day": 17,
+ "fps": 30,
+ "durationInFrames": 731,
+ "audioSrc": "episodes/d17-hitomishiri/audio.m4a",
+ "tag": "GÓI GỌN MỘT TỪ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "人見知り",
+  "kana": "ひとみしり",
+  "romaji": "hitomishiri",
+  "meaning": "ngại người lạ"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "TIỆC NHÀ BẠN NHẬT",
+    "lines": [
+     {
+      "t": "Gặp người lạ,"
+     },
+     {
+      "t": "tớ nấp sau"
+     },
+     {
+      "t": "RÈM CỬA",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 101,
+     "po": "stare",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ không trốn, ",
+        "hl": false
+       },
+       {
+        "t": "tớ quan sát",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        31,
+        22
+       ],
+       [
+        39,
+        27
+       ]
+      ],
+      "doneAt": 46
+     }
+    }
+   ],
+   "to": 101
+  },
+  {
+   "stage": "word",
+   "tint": "peach",
+   "props": {
+    "label": "TỪ NÀY NÈ",
+    "chars": [
+     {
+      "c": "人",
+      "gloss": "NGƯỜI"
+     },
+     {
+      "c": "見",
+      "gloss": "NHÌN"
+     },
+     {
+      "c": "知り",
+      "gloss": "BIẾT"
+     }
+    ],
+    "kana": "ひとみしり",
+    "romaji": "hitomishiri",
+    "meaning": "NGẠI NGƯỜI LẠ"
+   },
+   "start": [],
+   "from": 101,
+   "beats": [
+    {
+     "id": "gap",
+     "from": 101,
+     "to": 223,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy giới thiệu tớ thế này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        16,
+        17
+       ],
+       [
+        25,
+        20
+       ],
+       [
+        32,
+        24
+       ],
+       [
+        38,
+        29
+       ]
+      ],
+      "doneAt": 45
+     },
+     "ja": {
+      "from": 154,
+      "to": 205
+     }
+    },
+    {
+     "id": "nghiaden",
+     "from": 223,
+     "to": 294,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Từng chữ là ",
+        "hl": false
+       },
+       {
+        "t": "người, nhìn, biết",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        10,
+        8
+       ],
+       [
+        17,
+        11
+       ],
+       [
+        24,
+        18
+       ],
+       [
+        36,
+        24
+       ],
+       [
+        43,
+        30
+       ]
+      ],
+      "doneAt": 56
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 294,
+     "to": 396,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Là ",
+        "hl": false
+       },
+       {
+        "t": "ngại người lạ",
+        "hl": true
+       },
+       {
+        "t": ". Nhìn xem quen chưa rồi mới ra.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        17,
+        17
+       ],
+       [
+        34,
+        22
+       ],
+       [
+        39,
+        26
+       ],
+       [
+        46,
+        31
+       ],
+       [
+        52,
+        36
+       ],
+       [
+        58,
+        40
+       ],
+       [
+        64,
+        44
+       ],
+       [
+        69,
+        48
+       ]
+      ],
+      "doneAt": 77
+     },
+     "stamp": {
+      "text": "BỊ NÓI TRÚNG",
+      "tone": "red",
+      "at": 73
+     }
+    }
+   ],
+   "to": 396
+  },
+  {
+   "stage": "list",
+   "tint": "sage",
+   "props": {
+    "label": "TỚ NGẠI NGƯỜI LẠ, TRỪ KHI",
+    "rows": [
+     {
+      "l": "Cầm bánh",
+      "r": "ra ngay"
+     },
+     {
+      "l": "Cầm cá",
+      "r": "ra nhanh hơn"
+     },
+     {
+      "l": "Gọi tên tớ",
+      "r": "trốn tiếp"
+     }
+    ]
+   },
+   "start": [],
+   "from": 396,
+   "beats": [
+    {
+     "id": "r0",
+     "from": 396,
+     "to": 463,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "row0"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Người lạ cầm bánh: ",
+        "hl": false
+       },
+       {
+        "t": "tớ ra ngay",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        15,
+        12
+       ],
+       [
+        21,
+        18
+       ],
+       [
+        27,
+        21
+       ],
+       [
+        38,
+        24
+       ],
+       [
+        44,
+        30
+       ]
+      ],
+      "doneAt": 51
+     }
+    },
+    {
+     "id": "r1",
+     "from": 463,
+     "to": 530,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "row1"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Cầm cá: ",
+        "hl": false
+       },
+       {
+        "t": "tớ ra nhanh hơn",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        10,
+        7
+       ],
+       [
+        16,
+        10
+       ],
+       [
+        29,
+        13
+       ],
+       [
+        37,
+        19
+       ],
+       [
+        44,
+        24
+       ]
+      ],
+      "doneAt": 52
+     }
+    },
+    {
+     "id": "r2",
+     "from": 530,
+     "to": 609,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [
+      "row2"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Gọi tên tớ: ",
+        "hl": false
+       },
+       {
+        "t": "tớ trốn tiếp",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        15,
+        11
+       ],
+       [
+        22,
+        14
+       ],
+       [
+        39,
+        19
+       ],
+       [
+        46,
+        25
+       ]
+      ],
+      "doneAt": 55
+     }
+    }
+   ],
+   "to": 609
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Người cũng có “lưng mèo”"
+   },
+   "start": [],
+   "from": 609,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 609,
+     "to": 731,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ cất nó vào ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " để ôn. Thẻ thì không lạ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        10,
+        6
+       ],
+       [
+        15,
+        9
+       ],
+       [
+        21,
+        13
+       ],
+       [
+        25,
+        24
+       ],
+       [
+        56,
+        27
+       ],
+       [
+        62,
+        31
+       ],
+       [
+        68,
+        35
+       ],
+       [
+        73,
+        39
+       ],
+       [
+        88,
+        45
+       ],
+       [
+        97,
+        49
+       ]
+      ],
+      "doneAt": 106
+     }
+    }
+   ],
+   "to": 731
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "study_and_relax"
+ }
+}

@@ -1,0 +1,666 @@
+{
+ "id": "d15-harahachibu",
+ "day": 15,
+ "fps": 30,
+ "durationInFrames": 792,
+ "audioSrc": "episodes/d15-harahachibu/audio.m4a",
+ "tag": "GÓI GỌN MỘT TỪ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "腹八分目",
+  "kana": "はらはちぶんめ",
+  "romaji": "hara hachibunme",
+  "meaning": "ăn no tám phần"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "BÀ CHỦ NHÀ DẶN TỚ",
+    "lines": [
+     {
+      "t": "Ăn no"
+     },
+     {
+      "t": "tám phần"
+     },
+     {
+      "t": "LÀ DỪNG?!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 84,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Hai phần còn lại ",
+        "hl": false
+       },
+       {
+        "t": "ai ăn cho",
+        "hl": true
+       },
+       {
+        "t": "?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        16,
+        12
+       ],
+       [
+        21,
+        16
+       ],
+       [
+        33,
+        19
+       ],
+       [
+        38,
+        22
+       ],
+       [
+        44,
+        27
+       ]
+      ],
+      "doneAt": 51
+     }
+    }
+   ],
+   "to": 84
+  },
+  {
+   "stage": "word",
+   "tint": "peach",
+   "props": {
+    "label": "TỪ NÀY NÈ",
+    "chars": [
+     {
+      "c": "腹",
+      "gloss": "BỤNG"
+     },
+     {
+      "c": "八",
+      "gloss": "TÁM"
+     },
+     {
+      "c": "分",
+      "gloss": "PHẦN"
+     },
+     {
+      "c": "目",
+      "gloss": "MỨC"
+     }
+    ],
+    "kana": "はらはちぶんめ",
+    "romaji": "hara hachibunme",
+    "meaning": "ĂN NO TÁM PHẦN"
+   },
+   "start": [],
+   "from": 84,
+   "beats": [
+    {
+     "id": "gap",
+     "from": 84,
+     "to": 248,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ xin thêm cơm, bà ấy nói từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        25,
+        19
+       ],
+       [
+        40,
+        22
+       ],
+       [
+        46,
+        26
+       ],
+       [
+        51,
+        29
+       ],
+       [
+        59,
+        34
+       ]
+      ],
+      "doneAt": 68
+     },
+     "ja": {
+      "from": 160,
+      "to": 229
+     }
+    },
+    {
+     "id": "nghiaden",
+     "from": 248,
+     "to": 327,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Từng chữ là ",
+        "hl": false
+       },
+       {
+        "t": "bụng, tám phần, mức",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        17,
+        17
+       ],
+       [
+        41,
+        21
+       ],
+       [
+        48,
+        27
+       ],
+       [
+        53,
+        32
+       ]
+      ],
+      "doneAt": 64
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 327,
+     "to": 441,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ý là ",
+        "hl": false
+       },
+       {
+        "t": "ăn no tám phần",
+        "hl": true
+       },
+       {
+        "t": " là dừng. Tớ chưa dừng bao giờ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        1
+       ],
+       [
+        5,
+        4
+       ],
+       [
+        11,
+        7
+       ],
+       [
+        16,
+        10
+       ],
+       [
+        24,
+        14
+       ],
+       [
+        28,
+        19
+       ],
+       [
+        35,
+        22
+       ],
+       [
+        40,
+        28
+       ],
+       [
+        45,
+        31
+       ],
+       [
+        65,
+        36
+       ],
+       [
+        71,
+        41
+       ],
+       [
+        76,
+        45
+       ],
+       [
+        81,
+        50
+       ]
+      ],
+      "doneAt": 90
+     },
+     "stamp": {
+      "text": "CẤM BÁT BA",
+      "tone": "red",
+      "at": 85
+     }
+    }
+   ],
+   "to": 441
+  },
+  {
+   "stage": "list",
+   "tint": "sage",
+   "props": {
+    "label": "TỚ TÍNH THỬ",
+    "rows": [
+     {
+      "l": "Bát một",
+      "r": "no năm phần"
+     },
+     {
+      "l": "Bát hai",
+      "r": "no tám phần"
+     },
+     {
+      "l": "Bát ba",
+      "r": "bị cấm"
+     }
+    ]
+   },
+   "start": [],
+   "from": 441,
+   "beats": [
+    {
+     "id": "r0",
+     "from": 441,
+     "to": 509,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "row0"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bát một, tớ mới ",
+        "hl": false
+       },
+       {
+        "t": "no năm phần",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        22,
+        11
+       ],
+       [
+        28,
+        15
+       ],
+       [
+        32,
+        18
+       ],
+       [
+        38,
+        22
+       ],
+       [
+        46,
+        28
+       ]
+      ],
+      "doneAt": 53
+     }
+    },
+    {
+     "id": "r1",
+     "from": 509,
+     "to": 566,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "row1"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bát hai là vừa ",
+        "hl": false
+       },
+       {
+        "t": "tám phần",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        20,
+        14
+       ],
+       [
+        27,
+        18
+       ],
+       [
+        34,
+        24
+       ]
+      ],
+      "doneAt": 42
+     }
+    },
+    {
+     "id": "r2",
+     "from": 566,
+     "to": 649,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [
+      "row2"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bát ba thì… ",
+        "hl": false
+       },
+       {
+        "t": "tớ ăn lén",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        10,
+        6
+       ],
+       [
+        19,
+        11
+       ],
+       [
+        26,
+        14
+       ],
+       [
+        41,
+        17
+       ],
+       [
+        49,
+        22
+       ]
+      ],
+      "doneAt": 58
+     }
+    }
+   ],
+   "to": 649
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Gặp người lạ là tớ trốn"
+   },
+   "start": [],
+   "from": 649,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 649,
+     "to": 792,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ cất nó vào thẻ ôn ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Thẻ thì ôn đủ mười phần.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        10,
+        6
+       ],
+       [
+        15,
+        9
+       ],
+       [
+        21,
+        13
+       ],
+       [
+        28,
+        17
+       ],
+       [
+        33,
+        20
+       ],
+       [
+        38,
+        32
+       ],
+       [
+        70,
+        36
+       ],
+       [
+        95,
+        40
+       ],
+       [
+        104,
+        43
+       ],
+       [
+        109,
+        46
+       ],
+       [
+        114,
+        51
+       ],
+       [
+        121,
+        57
+       ]
+      ],
+      "doneAt": 127
+     }
+    }
+   ],
+   "to": 792
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.5,
+  "bgm": "study_and_relax"
+ }
+}

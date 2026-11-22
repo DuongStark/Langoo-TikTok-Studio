@@ -1,0 +1,652 @@
+{
+ "id": "d18-kazoku",
+ "day": 18,
+ "fps": 30,
+ "durationInFrames": 899,
+ "audioSrc": "episodes/d18-kazoku/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "家族",
+  "kana": "かぞく",
+  "romaji": "kazoku",
+  "meaning": "gia đình"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "BẠN NHẬT CHO XEM ẢNH",
+    "lines": [
+     {
+      "t": "“Gia tộc” của tớ đây"
+     },
+     {
+      "t": "trong ảnh có"
+     },
+     {
+      "t": "BA NGƯỜI",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 118,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Gia tộc gì mà ",
+        "hl": false
+       },
+       {
+        "t": "ít người thế",
+        "hl": true
+       },
+       {
+        "t": "?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        16,
+        10
+       ],
+       [
+        20,
+        13
+       ],
+       [
+        26,
+        16
+       ],
+       [
+        32,
+        22
+       ],
+       [
+        37,
+        27
+       ]
+      ],
+      "doneAt": 46
+     }
+    }
+   ],
+   "to": 118
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "家",
+      "gloss": "GIA"
+     },
+     {
+      "c": "族",
+      "gloss": "TỘC"
+     }
+    ],
+    "kana": "かぞく",
+    "romaji": "kazoku",
+    "meaning": "GIA ĐÌNH"
+   },
+   "start": [],
+   "from": 118,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 118,
+     "to": 247,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy chỉ vào ảnh, nói từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        16,
+        10
+       ],
+       [
+        22,
+        14
+       ],
+       [
+        28,
+        19
+       ],
+       [
+        33,
+        23
+       ],
+       [
+        48,
+        26
+       ],
+       [
+        55,
+        31
+       ]
+      ],
+      "doneAt": 64
+     },
+     "ja": {
+      "from": 189,
+      "to": 229
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 247,
+     "to": 343,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "gia tộc",
+        "hl": true
+       },
+       {
+        "t": ". Tớ tưởng phải cả họ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        20,
+        18
+       ],
+       [
+        30,
+        23
+       ],
+       [
+        35,
+        26
+       ],
+       [
+        41,
+        32
+       ],
+       [
+        58,
+        37
+       ],
+       [
+        64,
+        40
+       ],
+       [
+        71,
+        44
+       ]
+      ],
+      "doneAt": 80
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 343,
+     "to": 470,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy chỉ từng người: bố, mẹ, mình. Là ",
+        "hl": false
+       },
+       {
+        "t": "gia đình",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        17,
+        10
+       ],
+       [
+        23,
+        15
+       ],
+       [
+        30,
+        22
+       ],
+       [
+        46,
+        26
+       ],
+       [
+        52,
+        30
+       ],
+       [
+        58,
+        36
+       ],
+       [
+        70,
+        39
+       ],
+       [
+        88,
+        43
+       ],
+       [
+        94,
+        49
+       ]
+      ],
+      "doneAt": 102
+     },
+     "stamp": {
+      "text": "BỐ, MẸ, CON",
+      "tone": "green",
+      "at": 98
+     }
+    }
+   ],
+   "to": 470
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "BẠN ẤY KỂ THÊM",
+    "jp": "家族と住んでいます。",
+    "kana": "かぞくとすんでいます",
+    "romaji": "Kazoku to sunde imasu.",
+    "vi": "Tớ sống cùng gia đình."
+   },
+   "start": [],
+   "from": 470,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 470,
+     "to": 588,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy kể thêm câu này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        13,
+        9
+       ],
+       [
+        20,
+        14
+       ],
+       [
+        26,
+        18
+       ],
+       [
+        31,
+        23
+       ]
+      ],
+      "doneAt": 40
+     },
+     "ja": {
+      "from": 518,
+      "to": 569
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 588,
+     "to": 675,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ sống cùng gia đình.",
+        "hl": true
+       },
+       {
+        "t": " Nghe ấm áp ghê.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        25,
+        22
+       ],
+       [
+        30,
+        27
+       ],
+       [
+        49,
+        30
+       ],
+       [
+        55,
+        33
+       ],
+       [
+        64,
+        38
+       ]
+      ],
+      "doneAt": 72
+     }
+    },
+    {
+     "id": "lo",
+     "from": 675,
+     "to": 750,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn nhà tớ là ",
+        "hl": false
+       },
+       {
+        "t": "tớ với cái gối",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        19,
+        13
+       ],
+       [
+        27,
+        16
+       ],
+       [
+        32,
+        20
+       ],
+       [
+        38,
+        24
+       ],
+       [
+        44,
+        29
+       ]
+      ],
+      "doneAt": 51
+     }
+    }
+   ],
+   "to": 750
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Bạn Nhật bảo tớ “vô lý”"
+   },
+   "start": [],
+   "from": 750,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 750,
+     "to": 899,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ cất nó vào thẻ ôn ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Gối cũng là gia đình.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        15,
+        9
+       ],
+       [
+        22,
+        13
+       ],
+       [
+        28,
+        17
+       ],
+       [
+        34,
+        20
+       ],
+       [
+        40,
+        32
+       ],
+       [
+        82,
+        36
+       ],
+       [
+        107,
+        41
+       ],
+       [
+        115,
+        44
+       ],
+       [
+        120,
+        48
+       ],
+       [
+        125,
+        54
+       ]
+      ],
+      "doneAt": 133
+     }
+    }
+   ],
+   "to": 899
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "lobby_time"
+ }
+}

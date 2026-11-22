@@ -1,0 +1,677 @@
+{
+ "id": "d16-gochisousama",
+ "day": 16,
+ "fps": 30,
+ "durationInFrames": 1001,
+ "audioSrc": "episodes/d16-gochisousama/audio.m4a",
+ "tag": "NÓI NHƯ NGƯỜI NHẬT",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "ごちそうさまでした",
+  "kana": "ごちそうさまでした",
+  "romaji": "gochisōsama deshita",
+  "meaning": "tôi ăn xong rồi, cảm ơn"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "ĂN Ở NHÀ BẠN NHẬT",
+    "lines": [
+     {
+      "t": "Đang ăn dở,"
+     },
+     {
+      "t": "tớ nói một câu,"
+     },
+     {
+      "t": "BÁT BAY MẤT",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 118,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ ",
+        "hl": false
+       },
+       {
+        "t": "chưa ăn xong",
+        "hl": true
+       },
+       {
+        "t": " mà!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        21,
+        15
+       ],
+       [
+        26,
+        19
+       ]
+      ],
+      "doneAt": 35
+     }
+    }
+   ],
+   "to": 118
+  },
+  {
+   "stage": "versus",
+   "tint": "cream",
+   "props": {
+    "top": {
+     "tone": "bad",
+     "label": "TỚ TƯỞNG",
+     "jp": "ごちそうさま",
+     "romaji": "gochisōsama",
+     "vi": "= ngon quá"
+    },
+    "bottom": {
+     "tone": "good",
+     "label": "NGƯỜI NHẬT HIỂU",
+     "rows": [
+      {
+       "jp": "ごちそうさまでした",
+       "vi": "= tôi ăn xong rồi, cảm ơn"
+      }
+     ]
+    }
+   },
+   "start": [],
+   "from": 118,
+   "beats": [
+    {
+     "id": "khen",
+     "from": 118,
+     "to": 246,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn tớ nói câu này, tớ đoán là ",
+        "hl": false
+       },
+       {
+        "t": "ngon quá",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        10,
+        6
+       ],
+       [
+        16,
+        10
+       ],
+       [
+        23,
+        14
+       ],
+       [
+        28,
+        19
+       ],
+       [
+        44,
+        22
+       ],
+       [
+        50,
+        27
+       ],
+       [
+        55,
+        30
+       ],
+       [
+        61,
+        35
+       ],
+       [
+        67,
+        40
+       ]
+      ],
+      "doneAt": 75
+     },
+     "ja": {
+      "from": 201,
+      "to": 228
+     }
+    },
+    {
+     "id": "noi",
+     "from": 246,
+     "to": 361,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "bottom"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ ăn được nửa bát cũng nói theo.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        23,
+        18
+       ],
+       [
+        28,
+        23
+       ],
+       [
+        38,
+        27
+       ],
+       [
+        46,
+        33
+       ]
+      ],
+      "doneAt": 54
+     },
+     "ja": {
+      "from": 307,
+      "to": 343
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 361,
+     "to": 486,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "strike"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Mẹ bạn ấy dọn luôn. Là ",
+        "hl": false
+       },
+       {
+        "t": "tôi ăn xong rồi, cảm ơn",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        14,
+        9
+       ],
+       [
+        20,
+        13
+       ],
+       [
+        27,
+        19
+       ],
+       [
+        32,
+        22
+       ],
+       [
+        56,
+        26
+       ],
+       [
+        62,
+        29
+       ],
+       [
+        68,
+        34
+       ],
+       [
+        74,
+        39
+       ],
+       [
+        80,
+        43
+       ],
+       [
+        92,
+        47
+       ]
+      ],
+      "doneAt": 100
+     },
+     "stamp": {
+      "text": "DỌN BÁT",
+      "tone": "red",
+      "at": 96
+     }
+    }
+   ],
+   "to": 486
+  },
+  {
+   "stage": "example",
+   "tint": "sage",
+   "props": {
+    "label": "GIỜ TỚ NÓI ĐÚNG LÚC",
+    "jp": "ごちそうさまでした。おいしかったです！",
+    "kana": "ごちそうさまでした、おいしかったです",
+    "romaji": "Gochisōsama deshita. Oishikatta desu!",
+    "vi": "Cảm ơn bữa ăn, ngon lắm ạ!"
+   },
+   "start": [],
+   "from": 486,
+   "beats": [
+    {
+     "id": "dung",
+     "from": 486,
+     "to": 645,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Giờ tớ ăn sạch rồi mới nói thế này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        13,
+        9
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        24,
+        18
+       ],
+       [
+        33,
+        22
+       ],
+       [
+        38,
+        26
+       ],
+       [
+        44,
+        30
+       ],
+       [
+        51,
+        35
+       ]
+      ],
+      "doneAt": 59
+     },
+     "ja": {
+      "from": 553,
+      "to": 627
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 645,
+     "to": 746,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Cảm ơn bữa ăn, ngon lắm ạ!",
+        "hl": true
+       },
+       {
+        "t": " Bát sạch bóng.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        12,
+        10
+       ],
+       [
+        18,
+        14
+       ],
+       [
+        24,
+        19
+       ],
+       [
+        40,
+        23
+       ],
+       [
+        46,
+        26
+       ],
+       [
+        51,
+        30
+       ],
+       [
+        70,
+        35
+       ],
+       [
+        78,
+        41
+       ]
+      ],
+      "doneAt": 85
+     }
+    },
+    {
+     "id": "lo",
+     "from": 746,
+     "to": 858,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nói xong là hết xin thêm. ",
+        "hl": false
+       },
+       {
+        "t": "Tớ nhớ đời rồi",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        18,
+        15
+       ],
+       [
+        31,
+        19
+       ],
+       [
+        38,
+        25
+       ],
+       [
+        44,
+        28
+       ],
+       [
+        68,
+        32
+       ],
+       [
+        74,
+        36
+       ],
+       [
+        79,
+        41
+       ]
+      ],
+      "doneAt": 87
+     }
+    }
+   ],
+   "to": 858
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Ra khỏi nhà phải nói câu gì?"
+   },
+   "start": [],
+   "from": 858,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 858,
+     "to": 1001,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Ôn xong mới nói.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        19,
+        13
+       ],
+       [
+        26,
+        17
+       ],
+       [
+        34,
+        21
+       ],
+       [
+        40,
+        24
+       ],
+       [
+        46,
+        29
+       ],
+       [
+        51,
+        41
+       ],
+       [
+        103,
+        44
+       ],
+       [
+        109,
+        49
+       ],
+       [
+        114,
+        53
+       ],
+       [
+        120,
+        58
+       ]
+      ],
+      "doneAt": 128
+     }
+    }
+   ],
+   "to": 1001
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "local_forecast"
+ }
+}
