@@ -1,0 +1,173 @@
+{
+  "id": "d23-tabehoudai",
+  "day": 23,
+  "title": "食べ放題 — ăn bao nhiêu cũng một giá",
+  "format": "goi-gon-mot-tu",
+  "bgm": "study_and_relax",
+  "word": {
+    "jp": "食べ放題",
+    "kana": "たべほうだい",
+    "romaji": "tabehōdai",
+    "meaning": "ăn thả ga"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "QUÁN CÓ TẤM BIỂN",
+        "lines": [
+          {
+            "t": "Ăn bao nhiêu"
+          },
+          {
+            "t": "cũng"
+          },
+          {
+            "t": "MỘT GIÁ",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "cheer",
+          "say": "Đây là *thiên đường* của tớ!"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "peach",
+      "props": {
+        "label": "TỪ NÀY NÈ",
+        "chars": [
+          {
+            "c": "食べ",
+            "gloss": "ĂN"
+          },
+          {
+            "c": "放題",
+            "gloss": "THẢ CỬA"
+          }
+        ],
+        "kana": "たべほうだい",
+        "romaji": "tabehōdai",
+        "meaning": "ĂN THẢ GA"
+      },
+      "beats": [
+        {
+          "id": "bien",
+          "po": "stare",
+          "say": "Biển trước quán ghi đúng từ này.",
+          "show": [
+            "kana"
+          ],
+          "ja": {
+            "text": "たべほうだい",
+            "kanji": "食べ放題",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiaden",
+          "po": "point",
+          "say": "Từng phần là *ăn, thả cửa*.",
+          "show": [
+            "gloss"
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "say": "Là *ăn thả ga*. Tớ vào ngay!",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "VÀO NGAY",
+            "tone": "red"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "list",
+      "tint": "sage",
+      "props": {
+        "label": "TỚ Ở QUÁN ĂN THẢ GA",
+        "rows": [
+          {
+            "l": "Đĩa đầu",
+            "r": "ăn thịt"
+          },
+          {
+            "l": "Đĩa sau",
+            "r": "ăn thịt nữa"
+          },
+          {
+            "l": "Đĩa cuối",
+            "r": "ngồi nhìn thịt"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "r0",
+          "po": "cheer",
+          "say": "Đĩa đầu: *ăn thịt*.",
+          "show": [
+            "row0"
+          ]
+        },
+        {
+          "id": "r1",
+          "po": "point",
+          "say": "Đĩa sau: *ăn thịt nữa*.",
+          "show": [
+            "row1"
+          ]
+        },
+        {
+          "id": "r2",
+          "po": "sleepy",
+          "say": "Đĩa cuối: tớ *ngồi nhìn thịt*. Hết chỗ chứa.",
+          "show": [
+            "row2"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Bận đến mức mượn cả tay mèo"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ vừa lưu nó vào thẻ ôn trên *langoo.org*. Ôn thả ga."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĂN THẢ GA = 食べ放題",
+    "caption": "Thấy biển 食べ放題 là Pô vào ngay: ăn thả ga, một giá. Đĩa đầu ăn thịt, đĩa sau ăn thịt nữa, đĩa cuối… ngồi nhìn thịt. Bạn ăn được mấy đĩa?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tuvungtiengnhat",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 食べ放題 (たべほうだい) là ăn thả ga trả một giá, thường có giới hạn giờ. 放題 gắn sau động từ nghĩa là làm thoải mái bao nhiêu cũng được: 飲み放題 = uống thả ga. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

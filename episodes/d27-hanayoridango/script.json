@@ -1,0 +1,176 @@
+{
+  "id": "d27-hanayoridango",
+  "day": 27,
+  "title": "花より団子 — đi ngắm hoa, tớ ngắm bánh",
+  "format": "goi-gon-mot-tu",
+  "bgm": "study_and_relax",
+  "word": {
+    "jp": "花より団子",
+    "kana": "はなよりだんご",
+    "romaji": "hana yori dango",
+    "meaning": "chuộng ăn hơn ngắm"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "ĐI NGẮM HOA ANH ĐÀO",
+        "lines": [
+          {
+            "t": "Cả công viên ngắm hoa,"
+          },
+          {
+            "t": "tớ ngắm"
+          },
+          {
+            "t": "XIÊN BÁNH",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "stare",
+          "say": "Hoa thì *ăn được đâu*?"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "peach",
+      "props": {
+        "label": "CÂU NÀY NÈ",
+        "chars": [
+          {
+            "c": "花",
+            "gloss": "HOA"
+          },
+          {
+            "c": "より",
+            "gloss": "SO VỚI"
+          },
+          {
+            "c": "団子",
+            "gloss": "BÁNH"
+          }
+        ],
+        "kana": "はなよりだんご",
+        "romaji": "hana yori dango",
+        "meaning": "CHUỘNG ĂN HƠN NGẮM"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "say": "Bạn Nhật nhìn tớ, cười, nói câu này.",
+          "show": [
+            "kana"
+          ],
+          "ja": {
+            "text": "はなより、だんご。",
+            "kanji": "花より団子",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiaden",
+          "po": "point",
+          "say": "Từng phần là *hoa, so với, bánh*.",
+          "show": [
+            "gloss"
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "say": "Là *chuộng ăn hơn ngắm*. Nói trúng tớ.",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "BỊ ĐIỂM MẶT",
+            "tone": "red"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "list",
+      "tint": "sage",
+      "props": {
+        "label": "BUỔI NGẮM HOA CỦA TỚ",
+        "rows": [
+          {
+            "l": "Xiên đầu",
+            "r": "ngắm hoa một chút"
+          },
+          {
+            "l": "Xiên hai",
+            "r": "quên luôn hoa"
+          },
+          {
+            "l": "Xiên ba",
+            "r": "hoa rơi lên bánh"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "r0",
+          "po": "cheer",
+          "say": "Xiên đầu: tớ *ngắm hoa một chút*.",
+          "show": [
+            "row0"
+          ]
+        },
+        {
+          "id": "r1",
+          "po": "point",
+          "say": "Xiên hai: *quên luôn hoa*.",
+          "show": [
+            "row1"
+          ]
+        },
+        {
+          "id": "r2",
+          "po": "stare",
+          "say": "Xiên ba: cánh hoa rơi lên bánh. *Coi như đã ngắm*.",
+          "show": [
+            "row2"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Gặp một lần trong đời"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Từ này vào thẻ ôn *langoo.org* của tớ rồi. Ôn xong ăn bánh."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "CHUỘNG ĂN HƠN NGẮM = 花より団子",
+    "caption": "Đi ngắm hoa anh đào, cả công viên ngắm hoa, Pô ngắm xiên bánh. Bạn Nhật trêu: 花より団子 — chuộng ăn hơn ngắm. Xiên ba thì cánh hoa rơi lên bánh, coi như đã ngắm. Bạn thuộc phe hoa hay phe bánh?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tuvungtiengnhat",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 花より団子 là thành ngữ: chuộng cái thiết thực (bánh) hơn cái đẹp (hoa), hay dùng để trêu người đi ngắm hoa mà chỉ lo ăn. 団子 (だんご) là bánh viên xiên que. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

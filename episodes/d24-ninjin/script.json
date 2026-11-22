@@ -1,0 +1,162 @@
+{
+  "id": "d24-ninjin",
+  "day": 24,
+  "title": "人参 — bạn Nhật gắp cho tớ “nhân sâm”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "人参",
+    "kana": "にんじん",
+    "romaji": "ninjin",
+    "meaning": "cà rốt"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "BẠN NHẬT MỜI CƠM",
+        "lines": [
+          {
+            "t": "Bạn ấy gắp cho tớ"
+          },
+          {
+            "t": "“NHÂN SÂM”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ được *bồi bổ* à?"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "人",
+            "gloss": "NHÂN"
+          },
+          {
+            "c": "参",
+            "gloss": "SÂM"
+          }
+        ],
+        "kana": "にんじん",
+        "romaji": "ninjin",
+        "meaning": "CÀ RỐT"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "say": "Bạn ấy gắp miếng cam cam, nói từ này.",
+          "show": [
+            "kana"
+          ],
+          "ja": {
+            "text": "にんじん",
+            "kanji": "人参",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "say": "Âm Hán Việt là *nhân sâm*. Tớ sắp khỏe như hổ?",
+          "show": [
+            "gloss"
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "say": "Là *cà rốt*. Củ cam cam thôi.",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "HẾT BỔ",
+            "tone": "red"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY HỎI NGUYÊN CÂU",
+        "jp": "人参、好き？",
+        "kana": "にんじんすき",
+        "romaji": "Ninjin, suki?",
+        "vi": "Cậu thích cà rốt không?"
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Rồi bạn ấy hỏi tớ vầy.",
+          "ja": {
+            "text": "にんじん、すき？",
+            "kanji": "人参、好き",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "say": "*Cậu thích cà rốt không?* Mèo thì không.",
+          "show": [
+            "vi"
+          ]
+        },
+        {
+          "id": "lo",
+          "po": "stare",
+          "say": "Tớ gạt ra mép đĩa. *Nhân sâm để dành*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Món “đắc ý” của bạn Nhật"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ vừa lưu nó vào thẻ ôn trên *langoo.org*. Bổ hơn cà rốt."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NHÂN SÂM = CÀ RỐT",
+    "caption": "Bạn Nhật gắp cho Pô 人参 — Hán Việt “nhân sâm”, Pô tưởng được bồi bổ. Hóa ra là cà rốt. Pô gạt ra mép đĩa, “để dành”. Bạn có ăn cà rốt không?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 人参 (にんじん) hằng ngày là cà rốt. Ngày xưa 人参 là củ sâm; giờ sâm thường gọi là 高麗人参 (こうらいにんじん) hoặc 朝鮮人参. Tiếng Việt “nhân sâm” dùng đúng hai chữ 人参 này. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "d27-dougu",
+  "day": 27,
+  "title": "道具 — đồ làm bếp mà là “đạo cụ”?",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "道具",
+    "kana": "どうぐ",
+    "romaji": "dōgu",
+    "meaning": "dụng cụ"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "BẠN NHẬT DỌN BẾP",
+        "lines": [
+          {
+            "t": "Bạn ấy gọi nồi niêu là"
+          },
+          {
+            "t": "“ĐẠO CỤ”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Bếp này *diễn kịch* à?"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "道",
+            "gloss": "ĐẠO"
+          },
+          {
+            "c": "具",
+            "gloss": "CỤ"
+          }
+        ],
+        "kana": "どうぐ",
+        "romaji": "dōgu",
+        "meaning": "DỤNG CỤ"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "say": "Bạn ấy chỉ tủ đồ bếp, nói từ này.",
+          "show": [
+            "kana"
+          ],
+          "ja": {
+            "text": "どうぐ",
+            "kanji": "道具",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "say": "Âm Hán Việt là *đạo cụ*, đồ để diễn trên sân khấu.",
+          "show": [
+            "gloss"
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Ở đây là *dụng cụ*. Nồi chảo thật hẳn hoi.",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "ĐỒ THẬT",
+            "tone": "green"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY NHỜ NGUYÊN CÂU",
+        "jp": "道具を貸して。",
+        "kana": "どうぐをかして",
+        "romaji": "Dōgu o kashite.",
+        "vi": "Cho tớ mượn dụng cụ nhé."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Rồi bạn ấy nhờ tớ vầy.",
+          "ja": {
+            "text": "どうぐを、かして。",
+            "kanji": "道具を貸して",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "say": "*Cho tớ mượn dụng cụ nhé.* Tớ đưa ngay.",
+          "show": [
+            "vi"
+          ]
+        },
+        {
+          "id": "lo",
+          "po": "stare",
+          "say": "Tớ đưa cái *muôi múc lẩu*. Đạo cụ yêu thích."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Bạn Nhật rủ tớ chụp “tả chân”"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ cất nó vào *langoo.org* để ôn. Đồ nghề của tớ đấy."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐẠO CỤ = DỤNG CỤ",
+    "caption": "Bạn Nhật gọi nồi niêu là 道具 — Hán Việt “đạo cụ”, Pô tưởng bếp sắp diễn kịch. Hóa ra là “dụng cụ, đồ nghề”. Được nhờ đưa dụng cụ, Pô đưa ngay cái muôi múc lẩu. Đồ nghề yêu thích của bạn là gì?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 道具 (どうぐ) là dụng cụ, đồ nghề nói chung: 料理道具 = đồ làm bếp, 掃除道具 = đồ dọn dẹp. Tiếng Việt “đạo cụ” viết bằng đúng hai chữ này nhưng chỉ đồ dùng để diễn trên sân khấu; tiếng Nhật gọi cái đó là 小道具 (こどうぐ). Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

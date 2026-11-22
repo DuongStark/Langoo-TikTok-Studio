@@ -1,0 +1,160 @@
+{
+  "id": "d24-itadakimasu",
+  "day": 24,
+  "title": "いただきます — trước khi ăn, cả nhà chắp tay",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "local_forecast",
+  "word": {
+    "jp": "いただきます",
+    "kana": "いただきます",
+    "romaji": "itadakimasu",
+    "meaning": "cảm ơn, mình xin ăn"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "BỮA CƠM NHÀ BẠN NHẬT",
+        "lines": [
+          {
+            "t": "Cả nhà chắp tay,"
+          },
+          {
+            "t": "tớ tưởng"
+          },
+          {
+            "t": "SẮP CẦU NGUYỆN",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ *gắp dở* rồi mà?"
+        }
+      ]
+    },
+    {
+      "stage": "versus",
+      "tint": "cream",
+      "props": {
+        "top": {
+          "tone": "bad",
+          "label": "TỚ TƯỞNG",
+          "jp": "いただきます",
+          "romaji": "itadakimasu",
+          "vi": "= một câu cầu nguyện"
+        },
+        "bottom": {
+          "tone": "good",
+          "label": "NGƯỜI NHẬT NÓI",
+          "rows": [
+            {
+              "jp": "いただきます",
+              "vi": "= cảm ơn, mình xin ăn"
+            }
+          ]
+        }
+      },
+      "beats": [
+        {
+          "id": "nghe",
+          "po": "think",
+          "say": "Cả nhà chắp tay, cùng nói câu này.",
+          "ja": {
+            "text": "いただきます。",
+            "kanji": "いただきます",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "tuong",
+          "po": "shock",
+          "say": "Tớ tưởng *cầu nguyện*, đặt đũa xuống ngay."
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Thật ra là *cảm ơn, mình xin ăn*.",
+          "zoom": true,
+          "show": [
+            "bottom"
+          ],
+          "stamp": {
+            "text": "TRƯỚC KHI ĂN",
+            "tone": "green"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "ĐƯỢC MỜI BÁNH CŨNG NÓI",
+        "jp": "じゃあ、いただきます。",
+        "kana": "じゃあいただきます",
+        "romaji": "Jā, itadakimasu.",
+        "vi": "Vậy, em xin nhận ạ."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Được mời bánh, cũng nói vầy.",
+          "ja": {
+            "text": "じゃあ、いただきます。",
+            "kanji": "じゃあ、いただきます",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "say": "*Vậy, em xin nhận ạ.* Câu tớ thích nhất.",
+          "show": [
+            "vi"
+          ]
+        },
+        {
+          "id": "lo",
+          "po": "proud",
+          "say": "Giờ ai đưa gì, tớ cũng *xin nhận* liền."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Về trước mà phải xin lỗi"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Từ này vào thẻ ôn *langoo.org* của tớ rồi. Xin nhận luôn."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "TRƯỚC KHI ĂN: いただきます",
+    "caption": "Bữa cơm nhà bạn Nhật, cả nhà chắp tay nói いただきます — Pô tưởng cầu nguyện nên đặt đũa xuống. Thật ra là “cảm ơn, mình xin ăn”. Được mời bánh cũng nói じゃあ、いただきます. Nhà bạn trước bữa ăn có nói gì không?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tiengnhatgiaotiep",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: いただきます là dạng khiêm nhường của “nhận”. Trước bữa ăn, nó là lời cảm ơn người nấu và đồ ăn, không phải lời cầu nguyện tôn giáo. Khi được mời đồ ăn hay quà, じゃあ、いただきます nghĩa là “vậy em xin nhận ạ”. Ăn xong thì nói ごちそうさまでした. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

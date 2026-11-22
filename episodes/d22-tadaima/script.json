@@ -1,0 +1,167 @@
+{
+  "id": "d22-tadaima",
+  "day": 22,
+  "title": "ただいま — về nhà trống, tớ vẫn chào",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "local_forecast",
+  "word": {
+    "jp": "ただいま",
+    "kana": "ただいま",
+    "romaji": "tadaima",
+    "meaning": "tớ về rồi đây"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "VỀ NHÀ, KHÔNG AI Ở NHÀ",
+        "lines": [
+          {
+            "t": "Tớ vẫn mở cửa"
+          },
+          {
+            "t": "chào to:"
+          },
+          {
+            "t": "“TỚ VỀ RỒI ĐÂY”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "stare",
+          "say": "Chào cái *tủ lạnh* à?"
+        }
+      ]
+    },
+    {
+      "stage": "versus",
+      "tint": "cream",
+      "props": {
+        "top": {
+          "tone": "bad",
+          "label": "TỚ TƯỞNG",
+          "jp": "こんにちは",
+          "romaji": "konnichiwa",
+          "vi": "= xin chào"
+        },
+        "bottom": {
+          "tone": "good",
+          "label": "VỀ NHÀ THÌ NÓI",
+          "rows": [
+            {
+              "jp": "ただいま！",
+              "vi": "= tớ về rồi đây"
+            }
+          ]
+        }
+      },
+      "beats": [
+        {
+          "id": "sach",
+          "po": "think",
+          "say": "Lần đầu về nhà bạn Nhật, tớ chào câu này.",
+          "ja": {
+            "text": "こんにちは。",
+            "kanji": "こんにちは",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "cuoi",
+          "po": "shock",
+          "say": "Cả nhà *cười nghiêng ngả*. Tớ chào như khách."
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Về nhà phải nói *tớ về rồi đây*.",
+          "zoom": true,
+          "show": [
+            "bottom"
+          ],
+          "stamp": {
+            "text": "VỀ NHÀ",
+            "tone": "green"
+          },
+          "ja": {
+            "text": "ただいま！",
+            "kanji": "ただいま",
+            "speakers": [
+              13
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "NGƯỜI Ở NHÀ ĐÁP",
+        "jp": "おかえり！",
+        "kana": "おかえり",
+        "romaji": "Okaeri!",
+        "vi": "Về rồi à!"
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Người ở nhà đáp lại vầy.",
+          "ja": {
+            "text": "おかえり！",
+            "kanji": "おかえり",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "say": "*Về rồi à!* Nghe là thấy ấm.",
+          "show": [
+            "vi"
+          ]
+        },
+        {
+          "id": "lo",
+          "po": "stare",
+          "say": "Nhà trống, tớ vẫn chào. *Tủ lạnh không đáp*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Trước khi ăn, cả nhà chắp tay"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Từ này vào thẻ ôn *langoo.org* của tớ rồi. Về là ôn."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "VỀ NHÀ: ただいま",
+    "caption": "Lần đầu về nhà bạn Nhật, Pô chào こんにちは như khách. Về nhà phải nói ただいま — “tớ về rồi đây”, người ở nhà đáp おかえり. Giờ nhà trống Pô vẫn chào… tủ lạnh không đáp. Bạn có chào khi về nhà không?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tiengnhatgiaotiep",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: ただいま (只今) nghĩa gốc là “ngay bây giờ”; khi về nhà nó là “tớ về rồi đây”. Người ở nhà đáp おかえり (lịch sự hơn: おかえりなさい). Nhiều người sống một mình vẫn nói ただいま khi mở cửa, như một thói quen. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

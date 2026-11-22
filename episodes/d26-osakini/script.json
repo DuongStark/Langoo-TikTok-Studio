@@ -1,0 +1,160 @@
+{
+  "id": "d26-osakini",
+  "day": 26,
+  "title": "お先に失礼します — về trước mà phải xin lỗi",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "local_forecast",
+  "word": {
+    "jp": "お先に失礼します",
+    "kana": "おさきにしつれいします",
+    "romaji": "osaki ni shitsurei shimasu",
+    "meaning": "tôi xin phép về trước"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "LÀM THÊM Ở TIỆM BÁNH",
+        "lines": [
+          {
+            "t": "Ai về trước"
+          },
+          {
+            "t": "cũng"
+          },
+          {
+            "t": "XIN LỖI",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Về sớm *có tội* à?"
+        }
+      ]
+    },
+    {
+      "stage": "versus",
+      "tint": "cream",
+      "props": {
+        "top": {
+          "tone": "bad",
+          "label": "TỚ TƯỞNG",
+          "jp": "失礼します",
+          "romaji": "shitsurei shimasu",
+          "vi": "= xin lỗi, tôi thất lễ"
+        },
+        "bottom": {
+          "tone": "good",
+          "label": "KHI VỀ TRƯỚC",
+          "rows": [
+            {
+              "jp": "お先に失礼します",
+              "vi": "= tôi xin phép về trước"
+            }
+          ]
+        }
+      },
+      "beats": [
+        {
+          "id": "nghe",
+          "po": "think",
+          "say": "Hết ca, chị ấy cúi đầu nói câu này.",
+          "ja": {
+            "text": "おさきに、しつれいします。",
+            "kanji": "お先に失礼します",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "tuong",
+          "po": "shock",
+          "say": "Tớ nghe *thất lễ*, tưởng chị ấy làm sai gì."
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Thật ra là *tôi xin phép về trước*.",
+          "zoom": true,
+          "show": [
+            "bottom"
+          ],
+          "stamp": {
+            "text": "VỀ TRƯỚC",
+            "tone": "green"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "NGƯỜI Ở LẠI ĐÁP",
+        "jp": "お疲れさまです。",
+        "kana": "おつかれさまです",
+        "romaji": "Otsukaresama desu.",
+        "vi": "Chị vất vả rồi."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Người ở lại đáp vầy.",
+          "ja": {
+            "text": "おつかれさまです。",
+            "kanji": "お疲れさまです",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "say": "*Chị vất vả rồi.* Câu này tớ thuộc rồi.",
+          "show": [
+            "vi"
+          ]
+        },
+        {
+          "id": "lo",
+          "po": "sleepy",
+          "say": "Giờ tớ nói câu đó *sớm nhất tiệm*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Chẳng ai giúp vẫn cảm ơn"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ vừa lưu nó vào thẻ ôn trên *langoo.org*. Ôn xong mới về."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "VỀ TRƯỚC: お先に失礼します",
+    "caption": "Hết ca ở tiệm bánh, chị đồng nghiệp cúi đầu お先に失礼します — Pô nghe “thất lễ”, tưởng chị làm sai gì. Thật ra là “tôi xin phép về trước”, người ở lại đáp お疲れさまです. Giờ Pô nói câu đó sớm nhất tiệm. Chỗ bạn làm có nói câu này không?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tiengnhatgiaotiep",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: お先に失礼します nói khi về trước người khác ở chỗ làm hay ở trường, nghĩa là “tôi xin phép về trước”. 失礼 là thất lễ, nhưng ở đây chỉ là phép lịch sự. Người ở lại thường đáp お疲れさまです (hoặc お疲れさまでした). Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

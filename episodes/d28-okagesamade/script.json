@@ -1,0 +1,160 @@
+{
+  "id": "d28-okagesamade",
+  "day": 28,
+  "title": "おかげさまで — chẳng ai giúp vẫn cảm ơn",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "local_forecast",
+  "word": {
+    "jp": "おかげさまで",
+    "kana": "おかげさまで",
+    "romaji": "okagesama de",
+    "meaning": "nhờ trời, mọi thứ ổn"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "GẶP LẠI BẠN NHẬT",
+        "lines": [
+          {
+            "t": "Bạn ấy cảm ơn tớ,"
+          },
+          {
+            "t": "mà tớ có"
+          },
+          {
+            "t": "GIÚP GÌ ĐÂU",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "think",
+          "say": "Cảm ơn *nhầm mèo* à?"
+        }
+      ]
+    },
+    {
+      "stage": "versus",
+      "tint": "cream",
+      "props": {
+        "top": {
+          "tone": "bad",
+          "label": "TỚ TƯỞNG",
+          "jp": "おかげさまで",
+          "romaji": "okagesama de",
+          "vi": "= nhờ cậu cả đấy"
+        },
+        "bottom": {
+          "tone": "good",
+          "label": "NGƯỜI NHẬT NÓI",
+          "rows": [
+            {
+              "jp": "おかげさまで",
+              "vi": "= nhờ trời, mọi thứ ổn"
+            }
+          ]
+        }
+      },
+      "beats": [
+        {
+          "id": "hoi",
+          "po": "think",
+          "say": "Tớ hỏi dạo này sao, bạn ấy đáp câu này.",
+          "ja": {
+            "text": "おかげさまで。",
+            "kanji": "お陰様で",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "tuong",
+          "po": "shock",
+          "say": "Tớ nghe *nhờ cậu cả*, giật cả mình."
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Thật ra là *nhờ trời, mọi thứ ổn*.",
+          "zoom": true,
+          "show": [
+            "bottom"
+          ],
+          "stamp": {
+            "text": "KHIÊM TỐN",
+            "tone": "green"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "CÂU ĐẦY ĐỦ",
+        "jp": "おかげさまで、元気です。",
+        "kana": "おかげさまでげんきです",
+        "romaji": "Okagesama de, genki desu.",
+        "vi": "Nhờ trời, tớ vẫn khỏe."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Câu đầy đủ thường là vầy.",
+          "ja": {
+            "text": "おかげさまで、げんきです。",
+            "kanji": "おかげさまで、元気です",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "say": "*Nhờ trời, tớ vẫn khỏe.* Nghe hiền ghê.",
+          "show": [
+            "vi"
+          ]
+        },
+        {
+          "id": "lo",
+          "po": "proud",
+          "say": "Lần sau ai nói câu này, tớ *nhận công* luôn."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Vào tiệm, cả tiệm hét lên"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Từ này vào thẻ ôn *langoo.org* của tớ rồi. Nhờ trời, ôn đều."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "おかげさまで = NHỜ TRỜI",
+    "caption": "Pô hỏi bạn Nhật dạo này sao, bạn ấy đáp おかげさまで — Pô nghe “nhờ cậu cả”, giật mình vì chẳng giúp gì. Thật ra là “nhờ trời, mọi thứ ổn”, một cách nói khiêm tốn. Lần sau Pô định nhận công luôn. Bạn hay đáp thế nào khi được hỏi thăm?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tiengnhatgiaotiep",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: おかげさまで (お陰様で) nghĩa gốc là “nhờ ơn (người khác, trời đất)”. Khi được hỏi thăm sức khỏe hay công việc, người Nhật hay đáp おかげさまで dù người hỏi chẳng giúp gì, như một cách nói khiêm tốn, lịch sự. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

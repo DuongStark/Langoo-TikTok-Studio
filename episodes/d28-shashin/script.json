@@ -1,0 +1,165 @@
+{
+  "id": "d28-shashin",
+  "day": 28,
+  "title": "写真 — bạn Nhật rủ tớ chụp “tả chân”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "写真",
+    "kana": "しゃしん",
+    "romaji": "shashin",
+    "meaning": "ảnh"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "BẠN NHẬT CẦM ĐIỆN THOẠI",
+        "lines": [
+          {
+            "t": "Bạn ấy rủ tớ"
+          },
+          {
+            "t": "làm một tấm"
+          },
+          {
+            "t": "“TẢ CHÂN”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "think",
+          "say": "Tớ phải *viết văn* à?"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "写",
+            "gloss": "TẢ"
+          },
+          {
+            "c": "真",
+            "gloss": "CHÂN"
+          }
+        ],
+        "kana": "しゃしん",
+        "romaji": "shashin",
+        "meaning": "ẢNH"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "say": "Bạn ấy giơ điện thoại, nói từ này.",
+          "show": [
+            "kana"
+          ],
+          "ja": {
+            "text": "しゃしん",
+            "kanji": "写真",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "say": "Âm Hán Việt là *tả chân*, lối văn tả thực. Tớ dốt văn lắm.",
+          "show": [
+            "gloss"
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Là *ảnh* thôi. Chụp một tấm.",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "CHỤP THÔI",
+            "tone": "green"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY NÓI NGUYÊN CÂU",
+        "jp": "写真、撮ろう！",
+        "kana": "しゃしんとろう",
+        "romaji": "Shashin, torō!",
+        "vi": "Chụp ảnh nào!"
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Nguyên câu bạn ấy nói là vầy.",
+          "ja": {
+            "text": "しゃしん、とろう！",
+            "kanji": "写真、撮ろう",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "say": "*Chụp ảnh nào!* Tớ chỉnh ria ngay.",
+          "show": [
+            "vi"
+          ]
+        },
+        {
+          "id": "lo",
+          "po": "stare",
+          "say": "Ảnh ra *rất tả chân*: tớ đang ngáp."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Bạn Nhật bảo tớ “hạ thủ”"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ vừa lưu nó vào thẻ ôn trên *langoo.org*. Chụp lại làm kỷ niệm."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "TẢ CHÂN = ẢNH",
+    "caption": "Bạn Nhật rủ Pô 写真 — Hán Việt “tả chân”, Pô tưởng phải viết văn tả thực. Hóa ra chỉ là “ảnh”: 写真、撮ろう！ = chụp ảnh nào! Ảnh ra rất tả chân: Pô đang ngáp. Bạn có tấm ảnh nào “tả chân” quá không?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 写真 (しゃしん) là ảnh, bức ảnh: 写真を撮る = chụp ảnh. Tiếng Việt “tả chân” viết bằng đúng hai chữ này nhưng là lối văn tả thực, giờ ít dùng. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

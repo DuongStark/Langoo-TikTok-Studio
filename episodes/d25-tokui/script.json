@@ -1,0 +1,165 @@
+{
+  "id": "d25-tokui",
+  "day": 25,
+  "title": "得意 — món “đắc ý” của bạn Nhật",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "得意",
+    "kana": "とくい",
+    "romaji": "tokui",
+    "meaning": "sở trường"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "BẠN NHẬT NẤU CƠM",
+        "lines": [
+          {
+            "t": "Bạn ấy bảo đây là"
+          },
+          {
+            "t": "món"
+          },
+          {
+            "t": "“ĐẮC Ý”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "stare",
+          "say": "Chưa ăn đã *khen mình* rồi?"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "得",
+            "gloss": "ĐẮC"
+          },
+          {
+            "c": "意",
+            "gloss": "Ý"
+          }
+        ],
+        "kana": "とくい",
+        "romaji": "tokui",
+        "meaning": "SỞ TRƯỜNG"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "say": "Bạn ấy bưng đĩa trứng, nói từ này.",
+          "show": [
+            "kana"
+          ],
+          "ja": {
+            "text": "とくい",
+            "kanji": "得意",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "say": "Âm Hán Việt là *đắc ý*. Tự khen sớm thế?",
+          "show": [
+            "gloss"
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Ở đây là *sở trường*, món nấu giỏi nhất.",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "MÓN TỦ",
+            "tone": "green"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY NÓI NGUYÊN CÂU",
+        "jp": "卵焼きが得意なんだ。",
+        "kana": "たまごやきがとくいなんだ",
+        "romaji": "Tamagoyaki ga tokui nanda.",
+        "vi": "Tớ giỏi làm trứng cuộn lắm."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Nguyên câu bạn ấy nói là vầy.",
+          "ja": {
+            "text": "たまごやきが、とくいなんだ。",
+            "kanji": "卵焼きが得意なんだ",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "say": "*Tớ giỏi làm trứng cuộn lắm.* Ngon thật.",
+          "show": [
+            "vi"
+          ]
+        },
+        {
+          "id": "lo",
+          "po": "proud",
+          "say": "Sở trường của tớ: *ăn sạch đĩa*. Rất đắc ý."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Bạn Nhật dặn tớ phải “dụng tâm”"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ cất nó vào *langoo.org* để ôn. Ôn là sở trường."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐẮC Ý = SỞ TRƯỜNG",
+    "caption": "Bạn Nhật bưng đĩa trứng cuộn, bảo là món 得意 — Hán Việt “đắc ý”, Pô tưởng bạn tự khen sớm. Hóa ra là “sở trường, món tủ”. Sở trường của Pô: ăn sạch đĩa. Món tủ của bạn là gì?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 得意 (とくい) hay dùng nhất với nghĩa giỏi, sở trường: 料理が得意 = nấu ăn giỏi, 得意料理 = món tủ. Nó cũng có nghĩa hài lòng, vênh vang như “đắc ý” tiếng Việt (得意げな顔 = mặt đắc ý), còn お得意様 là khách quen. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

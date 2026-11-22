@@ -1,0 +1,165 @@
+{
+  "id": "d23-shinsetsu",
+  "day": 23,
+  "title": "親切 — người lạ mà “thân thiết”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "親切",
+    "kana": "しんせつ",
+    "romaji": "shinsetsu",
+    "meaning": "tử tế"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "TỚ HỎI ĐƯỜNG",
+        "lines": [
+          {
+            "t": "Người lạ chỉ đường,"
+          },
+          {
+            "t": "bạn tớ bảo họ"
+          },
+          {
+            "t": "“THÂN THIẾT”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ *quen người ta* bao giờ?"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "親",
+            "gloss": "THÂN"
+          },
+          {
+            "c": "切",
+            "gloss": "THIẾT"
+          }
+        ],
+        "kana": "しんせつ",
+        "romaji": "shinsetsu",
+        "meaning": "TỬ TẾ"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "say": "Bạn tớ khen người đó bằng từ này.",
+          "show": [
+            "kana"
+          ],
+          "ja": {
+            "text": "しんせつ",
+            "kanji": "親切",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "say": "Âm Hán Việt là *thân thiết*. Gặp có một lần mà?",
+          "show": [
+            "gloss"
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Là *tử tế*. Khen người ta tốt bụng.",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "LỜI KHEN",
+            "tone": "green"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN TỚ NÓI NGUYÊN CÂU",
+        "jp": "親切な人だね。",
+        "kana": "しんせつなひとだね",
+        "romaji": "Shinsetsu na hito da ne.",
+        "vi": "Người tử tế ghê."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Nguyên câu bạn ấy nói là vầy.",
+          "ja": {
+            "text": "しんせつな、ひとだね。",
+            "kanji": "親切な人だね",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "say": "*Người tử tế ghê.* Đúng thật.",
+          "show": [
+            "vi"
+          ]
+        },
+        {
+          "id": "lo",
+          "po": "stare",
+          "say": "Người đó còn cho tớ kẹo. *Giờ thì thân thiết thật*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Bạn Nhật gắp cho tớ “nhân sâm”"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Từ này vào thẻ ôn *langoo.org* của tớ rồi. Ôn cho tử tế."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "THÂN THIẾT = TỬ TẾ",
+    "caption": "Người lạ chỉ đường cho Pô, bạn Nhật khen 親切 — Hán Việt “thân thiết”, Pô ngơ ngác vì mới gặp lần đầu. Hóa ra là “tử tế”. Được cho kẹo xong thì thân thiết thật. Bạn từng gặp người Nhật 親切 chưa?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 親切 (しんせつ) là tử tế, tốt bụng, ân cần: 親切な人 = người tử tế, ご親切にありがとうございます = cảm ơn lòng tốt của anh chị. Tiếng Việt “thân thiết” viết bằng đúng hai chữ này nhưng là gần gũi, tình cảm, chỉ dùng cho người đã thân. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

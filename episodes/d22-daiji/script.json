@@ -1,0 +1,165 @@
+{
+  "id": "d22-daiji",
+  "day": 22,
+  "title": "大事 — chuyện “đại sự” của bạn Nhật",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "大事",
+    "kana": "だいじ",
+    "romaji": "daiji",
+    "meaning": "quan trọng"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "BẠN NHẬT CHO TỚ MƯỢN SÁCH",
+        "lines": [
+          {
+            "t": "Bạn ấy dặn"
+          },
+          {
+            "t": "đây là"
+          },
+          {
+            "t": "“ĐẠI SỰ”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Một cuốn sách mà *đại sự* à?"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "大",
+            "gloss": "ĐẠI"
+          },
+          {
+            "c": "事",
+            "gloss": "SỰ"
+          }
+        ],
+        "kana": "だいじ",
+        "romaji": "daiji",
+        "meaning": "QUAN TRỌNG"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "say": "Bạn ấy viết chữ này lên bìa sách.",
+          "show": [
+            "kana"
+          ],
+          "ja": {
+            "text": "だいじ",
+            "kanji": "大事",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "say": "Âm Hán Việt là *đại sự*, việc lớn. Tớ hồi hộp ghê.",
+          "show": [
+            "gloss"
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Ở đây là *quan trọng*. Sách quý, giữ cẩn thận.",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "SÁCH QUÝ",
+            "tone": "green"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY DẶN NGUYÊN CÂU",
+        "jp": "大事な本だよ。",
+        "kana": "だいじなほんだよ",
+        "romaji": "Daiji na hon da yo.",
+        "vi": "Sách quý đấy nhé."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Nguyên câu bạn ấy dặn là vầy.",
+          "ja": {
+            "text": "だいじな、ほんだよ。",
+            "kanji": "大事な本だよ",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "say": "*Sách quý đấy nhé.* Tớ gật đầu ngay.",
+          "show": [
+            "vi"
+          ]
+        },
+        {
+          "id": "lo",
+          "po": "stare",
+          "say": "Tớ giữ kỹ lắm. *Chỉ dính tí mỡ hành*."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Người lạ mà “thân thiết” với tớ"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ cất nó vào *langoo.org* để ôn. Chuyện đại sự đấy."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐẠI SỰ = QUAN TRỌNG",
+    "caption": "Bạn Nhật dặn Pô cuốn sách là 大事 — Hán Việt “đại sự”, Pô tưởng việc lớn lắm. Hóa ra là “quan trọng, quý, giữ cẩn thận”. Cuốn sách về tay Pô… dính tí mỡ hành. Bạn có món đồ 大事 nào không?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 大事 (だいじ) hằng ngày là quan trọng, quý: 大事な本 = cuốn sách quý, 大事にしてね = giữ gìn nhé. Nghĩa “chuyện lớn, chuyện nghiêm trọng” vẫn có trong tiếng Nhật, giống “đại sự” của tiếng Việt. Người ốm thì được chúc お大事に = giữ gìn sức khỏe nhé. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

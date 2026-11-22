@@ -1,0 +1,165 @@
+{
+  "id": "d26-youjin",
+  "day": 26,
+  "title": "用心 — bạn Nhật dặn tớ phải “dụng tâm”",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "用心",
+    "kana": "ようじん",
+    "romaji": "yōjin",
+    "meaning": "cẩn thận"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "TỐI RA PHỐ CÙNG BẠN NHẬT",
+        "lines": [
+          {
+            "t": "Bạn ấy dặn tớ"
+          },
+          {
+            "t": "phải"
+          },
+          {
+            "t": "“DỤNG TÂM”",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ có *ý đồ gì* đâu!"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [
+          {
+            "c": "用",
+            "gloss": "DỤNG"
+          },
+          {
+            "c": "心",
+            "gloss": "TÂM"
+          }
+        ],
+        "kana": "ようじん",
+        "romaji": "yōjin",
+        "meaning": "CẨN THẬN"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "say": "Bạn ấy chỉ biển góc phố, đọc chữ này.",
+          "show": [
+            "kana"
+          ],
+          "ja": {
+            "text": "ようじん",
+            "kanji": "用心",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "say": "Âm Hán Việt là *dụng tâm*. Nghe như có ý đồ xấu.",
+          "show": [
+            "gloss"
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Ở đây là *cẩn thận*, coi chừng.",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "COI CHỪNG",
+            "tone": "green"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "TẤM BIỂN GHI",
+        "jp": "火の用心",
+        "kana": "ひのようじん",
+        "romaji": "Hi no yōjin",
+        "vi": "Cẩn thận lửa."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Tấm biển ghi đầy đủ là vầy.",
+          "ja": {
+            "text": "ひのようじん。",
+            "kanji": "火の用心",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "say": "*Cẩn thận lửa.* Biển nhắc phòng cháy.",
+          "show": [
+            "vi"
+          ]
+        },
+        {
+          "id": "lo",
+          "po": "stare",
+          "say": "Tớ cẩn thận nhất với *nồi lẩu*. Có dụng tâm thật."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Đồ làm bếp mà là “đạo cụ”?"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Từ này vào thẻ ôn *langoo.org* của tớ rồi. Ôn cẩn thận."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "DỤNG TÂM = CẨN THẬN",
+    "caption": "Bạn Nhật chỉ biển 火の用心 — 用心 đọc Hán Việt là “dụng tâm”, Pô tưởng bị nghi có ý đồ. Hóa ra là “cẩn thận, coi chừng”: 火の用心 = cẩn thận lửa. Pô thì chỉ dụng tâm với nồi lẩu. Bạn từng thấy biển này chưa?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 用心 (ようじん) là cẩn thận, đề phòng: 火の用心 = cẩn thận lửa (khẩu hiệu phòng cháy), 用心して = cẩn thận nhé. Tiếng Việt “dụng tâm” viết bằng đúng hai chữ này nhưng là cố ý, có ý đồ riêng, thường mang nghĩa xấu. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

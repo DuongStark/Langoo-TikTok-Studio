@@ -1,0 +1,176 @@
+{
+  "id": "d25-nekonote",
+  "day": 25,
+  "title": "猫の手も借りたい — bận đến mức mượn cả tay mèo",
+  "format": "goi-gon-mot-tu",
+  "bgm": "study_and_relax",
+  "word": {
+    "jp": "猫の手も借りたい",
+    "kana": "ねこのてもかりたい",
+    "romaji": "neko no te mo karitai",
+    "meaning": "bận tối mắt"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "TIỆM BÁNH BẠN NHẬT ĐÔNG KHÁCH",
+        "lines": [
+          {
+            "t": "Bạn ấy bảo"
+          },
+          {
+            "t": "muốn mượn"
+          },
+          {
+            "t": "TAY MÈO",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "cheer",
+          "say": "Cuối cùng *tay tớ* cũng có giá!"
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "peach",
+      "props": {
+        "label": "CÂU NÀY NÈ",
+        "chars": [
+          {
+            "c": "猫の手",
+            "gloss": "TAY MÈO"
+          },
+          {
+            "c": "も",
+            "gloss": "CŨNG"
+          },
+          {
+            "c": "借りたい",
+            "gloss": "MUỐN MƯỢN"
+          }
+        ],
+        "kana": "ねこのてもかりたい",
+        "romaji": "neko no te mo karitai",
+        "meaning": "BẬN TỐI MẮT"
+      },
+      "beats": [
+        {
+          "id": "ban",
+          "po": "stare",
+          "say": "Bạn ấy vừa chạy vừa than câu này.",
+          "show": [
+            "kana"
+          ],
+          "ja": {
+            "text": "ねこのても、かりたい。",
+            "kanji": "猫の手も借りたい",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiaden",
+          "po": "point",
+          "say": "Từng phần là *tay mèo, cũng, muốn mượn*.",
+          "show": [
+            "gloss"
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "say": "Là *bận tối mắt*, tay mèo cũng cần.",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "BẬN QUÁ",
+            "tone": "red"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "list",
+      "tint": "sage",
+      "props": {
+        "label": "TAY MÈO CỦA TỚ ĐÃ GIÚP",
+        "rows": [
+          {
+            "l": "Bưng bánh",
+            "r": "ăn mất một cái"
+          },
+          {
+            "l": "Đếm tiền",
+            "r": "ngủ quên"
+          },
+          {
+            "l": "Đứng quầy",
+            "r": "khách vào vuốt tớ"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "r0",
+          "po": "cheer",
+          "say": "Bưng bánh: *ăn mất một cái*.",
+          "show": [
+            "row0"
+          ]
+        },
+        {
+          "id": "r1",
+          "po": "sleepy",
+          "say": "Đếm tiền: *ngủ quên*.",
+          "show": [
+            "row1"
+          ]
+        },
+        {
+          "id": "r2",
+          "po": "proud",
+          "say": "Đứng quầy: khách vào *chỉ để vuốt tớ*. Đông hơn.",
+          "show": [
+            "row2"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Đi ngắm hoa, tớ ngắm bánh"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Từ này vào thẻ ôn *langoo.org* của tớ rồi. Tay mèo ôn bài."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "BẬN TỐI MẮT = 猫の手も借りたい",
+    "caption": "Tiệm bánh đông khách, bạn Nhật than 猫の手も借りたい — bận đến mức muốn mượn cả tay mèo. Pô ra giúp: bưng bánh thì ăn mất một cái, đếm tiền thì ngủ quên… nhưng khách vào để vuốt Pô nên tiệm đông hơn. Bạn bận tới mức nào rồi?",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tuvungtiengnhat",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 猫の手も借りたい là thành ngữ: bận đến mức muốn mượn cả tay mèo, dù mèo chẳng giúp được gì. Hay nói: 忙しくて猫の手も借りたい = bận quá, tay mèo cũng muốn mượn. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}
