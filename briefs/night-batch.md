@@ -17,7 +17,9 @@ Sanity check before writing anything new: `./scripts/studio build d01-benkyou &&
 
 ## 2. Goal
 
-Fill the posting schedule **in day order**: first the 3 missing slots of days 1–3, then days 4–7 (2 episodes per day: the daily series `giai-ma-han-tu` + the alternating series for that day, see `studio plan`). That is 11 episodes. If time and quota remain, continue to day 10, then day 14. Stop starting new episodes when you have less than ~30 minutes of quota/time left; finishing and delivering what you have matters more than one more episode.
+Fill the posting schedule **in day order**, 2 episodes per day (the daily series `giai-ma-han-tu` + that day's alternating series — `./scripts/studio plan` shows exactly which slots are missing). Start at the first missing slot.
+
+**Keep going until day 14 is complete, or until quota/time is about to run out — whichever comes first.** Finishing an earlier target (e.g. "day 7") is NOT a reason to stop. Only stop starting new episodes when you estimate less than ~30 minutes of quota/time remain; then deliver.
 
 ## 3. For each episode
 
@@ -27,28 +29,32 @@ Fill the posting schedule **in day order**: first the 3 missing slots of days 1�
    - Pô speaks first person ("tớ"), short spoken sentences, a bit lazy/greedy/self-mocking, never lecturing, never advertising.
    - Every Vietnamese meaning shown on screen is also **spoken verbatim** by Pô right after the Japanese voice.
    - Any Japanese inside a Vietnamese line needs a `tts` field with Vietnamese phonetics (`a na ta`, `xan`, `su mi ma xen`); numbers spelled out (`Ngày bốn`).
-   - Aim for 25–30 s. `teaser` = the next episode **of the same series** with its real day number ("NGÀY 6 ▸ …").
+   - Aim for 25–30 s. `teaser` = the next episode **of the same series** with its real day number ("NGÀY 6 ▸ …"). Decide the next topic of that series before writing the teaser, and actually make that episode in this run if possible.
    - CTA line mentions `langoo.org` and one real thing Pô did there ("lưu vào thẻ ôn"). Do not invent site features.
 4. **Run `./scripts/studio all <id>`** and fix whatever it blocks on.
 5. **Voice retries.** If `verify` flags a Vietnamese line (`⚠ … NGHE LẠI BẰNG TAI`), delete that clip (`episodes/<id>/voice/vi_<beat>_*.wav`) and rerun `./scripts/studio voice <id> && ./scripts/studio all <id>` — VieNeu samples differently each time. Max 3 retries per line; if it still flags, rewrite the line more simply (shorter words, fewer loanwords) once, then accept and list it in the report.
 6. **Look at `out/<id>/sheet.jpg` and `frame0.jpg`.** Text cut off, overlapping, unreadable → fix the script (shorter strings) and rerun.
 
-## 4. Deliver (do this incrementally — after every 2–3 finished episodes, not only at the end)
+## 4. Before delivering the last batch
+
+Run `./scripts/studio plan`. It warns about every teaser that points to the wrong day or to an episode that does not exist. The last episode of each series may point to a future day you did not make — list those in the report with the planned topic, so the next run can make exactly that episode. Every other teaser warning must be fixed (edit the teaser, rebuild + render that episode).
+
+## 5. Deliver (do this incrementally — after every 2–3 finished episodes, not only at the end)
 
 - Commit `episodes/<id>/` (script.json, timeline.json, voice/) and `public/episodes/<id>/audio.m4a` to branch `night/<YYYY-MM-DD>` and push.
 - Create (or update) a GitHub **pre-release** `night-<YYYY-MM-DD>` and upload, per episode: `<id>.mp4`, `<id>.post.md` (copy of `out/<id>/post.md`), `<id>.sheet.jpg`.
 - Open (or update) one pull request into `main` titled `Nhật ký Pô — đêm <YYYY-MM-DD>` whose description is the report below, **written in Vietnamese** for the owner.
 
-## 5. Report (PR description, Vietnamese)
+## 6. Report (PR description, Vietnamese)
 
 1. Table: ngày · series · id · từ · thời lượng · lint/verify/qa · cờ cần người kiểm.
 2. For every episode: the dictionary source URL(s) and any claim you were less than sure about.
 3. Every line still flagged by `verify`, with what Whisper heard.
 4. What failed or was skipped, and why. Environment changes you had to make.
 
-## 6. Never
+## 7. Never
 
 - Post anything to TikTok or any social network.
-- Change `studio.config.json` limits, the three existing d01–d03 episodes, `src/` layout, or the voice provider.
+- Change `studio.config.json` limits, episodes that already exist on `main`, `src/` layout, or the voice provider.
 - Use voice clones of real people/characters, or VOICEVOX speakers other than 2 and 13.
 - Force-push, rewrite `main`, or commit secrets.

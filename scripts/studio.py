@@ -644,6 +644,8 @@ def whisper(lang):
 def hear(path, lang, prompt=None):
     a = np.frombuffer(run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"]).stdout,
                       dtype=np.float32)
+    pad = np.zeros(8000, dtype=np.float32)  # 0.5 s of silence each side: very short clips are otherwise misheard
+    a = np.concatenate([pad, a, pad])
     segs, _ = whisper(lang).transcribe(a, language=lang, beam_size=5, initial_prompt=prompt, condition_on_previous_text=False)
     return "".join(s.text for s in segs).strip()
 
@@ -865,6 +867,28 @@ def cmd_plan(_arg=None):
             cells.append(f"{slot} {CFG['series'][key]['tag']:13s} {'✓ ' + have[0] if have else ('✖ THIẾU' if day <= last else '· chưa viết')}")
         print(f"  NGÀY {day:2d} │ {cells[0]:42s} │ {cells[1]}")
     print(f"  {'✓ đủ tập' if not missing else f'✖ thiếu {missing} tập'} cho các ngày 1–{last}")
+
+    # teaser chain: each episode's teaser must name the day of the NEXT episode of the same series
+    by_series = {}
+    for (day, key), ids in eps.items():
+        for i in ids:
+            by_series.setdefault(key, []).append((day, i))
+    bad = []
+    for key, lst in by_series.items():
+        lst.sort()
+        for n, (day, i) in enumerate(lst):
+            sc = json.loads((ROOT / "episodes" / i / "script.json").read_text(encoding="utf-8"))
+            teaser = next((s.get("props", {}).get("teaser", "") for s in sc["scenes"] if s["stage"] == "langoo"), "")
+            m = re.search(r"NGÀY\s+(\d+)", teaser)
+            want = lst[n + 1][0] if n + 1 < len(lst) else None
+            if not m:
+                bad.append(f"{i}: không có teaser “NGÀY N ▸ …”")
+            elif want is not None and int(m.group(1)) != want:
+                bad.append(f"{i}: teaser ghi ngày {m.group(1)}, nhưng tập {CFG['series'][key]['tag']} kế tiếp là ngày {want}")
+            elif want is None:
+                bad.append(f"{i}: teaser trỏ tới ngày {m.group(1)} — chưa có tập đó (viết tập đó hoặc sửa teaser)")
+    for b in bad:
+        print(f"  ⚠ {b}")
     return True
 
 

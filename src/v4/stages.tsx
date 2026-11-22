@@ -194,20 +194,23 @@ export const Versus: React.FC<StageProps> = ({ f, fps, scene, els, jaOn }) => {
           {bottom.rows.map((r: any, i: number) => {
             const at = i === 0 ? els.bottom : els[`row${i}`];
             const p = pop(f, at, fps);
+            const len = [...r.jp].length;
+            const stacked = len > 6; // long phrase: Japanese on its own line, meaning underneath
             return (
               <div
                 key={i}
                 style={{
                   display: 'flex',
-                  alignItems: 'baseline',
-                  gap: 26,
+                  flexDirection: stacked ? 'column' : 'row',
+                  alignItems: stacked ? 'flex-start' : 'baseline',
+                  gap: stacked ? 0 : 26,
                   marginTop: 8,
                   opacity: fade(f, at, 4),
                   transform: `translateX(${interpolate(p, [0, 1], [50, 0])}px)`,
                 }}
               >
-                <span style={{ fontFamily: JP_SANS, fontWeight: 800, fontSize: 74, lineHeight: 1.25, color: INK }}>{r.jp}</span>
-                <span style={{ fontFamily: FONT, fontWeight: 700, fontSize: 40, color: '#2F6B45' }}>{r.vi}</span>
+                <span style={{ fontFamily: JP_SANS, fontWeight: 800, fontSize: stacked ? Math.min(74, Math.floor(840 / len)) : 74, lineHeight: 1.25, color: INK, whiteSpace: 'nowrap' }}>{r.jp}</span>
+                <span style={{ fontFamily: FONT, fontWeight: 700, fontSize: stacked ? 44 : 40, color: '#2F6B45', whiteSpace: 'nowrap' }}>{r.vi}</span>
               </div>
             );
           })}
