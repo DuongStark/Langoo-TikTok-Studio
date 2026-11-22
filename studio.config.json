@@ -17,13 +17,14 @@
     "ctaMaxSec": 5.6,
     "sayMaxChars": 78,
     "minBeats": 6,
-    "maxStaticSec": 3.0,
+    "maxStaticSec": 4.5,
     "blankRowsWarnPct": 38,
     "hashtags": [
       3,
       6
     ],
-    "hookCardMaxWords": 11
+    "hookCardMaxWords": 11,
+    "_maxStaticNote": "3.0s là ngưỡng của nhịp cũ (quá nhanh). Với nhịp có khoảng thở, thẻ hook và câu tiếng Nhật được phép đứng yên tới 4,5s (Pô vẫn cử động)."
   },
   "pacing": {
     "viSylPerSec": 4.0,
