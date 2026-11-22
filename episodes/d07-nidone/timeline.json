@@ -2,7 +2,7 @@
  "id": "d07-nidone",
  "day": 7,
  "fps": 30,
- "durationInFrames": 936,
+ "durationInFrames": 940,
  "audioSrc": "episodes/d07-nidone/audio.m4a",
  "tag": "GÓI GỌN MỘT TỪ",
  "url": "langoo.org",
@@ -473,7 +473,7 @@
     {
      "id": "chinruoi",
      "from": 508,
-     "to": 568,
+     "to": 572,
      "po": "shock",
      "zoom": false,
      "show": [
@@ -500,11 +500,11 @@
         4
        ],
        [
-        9,
+        8,
         10
        ],
        [
-        21,
+        16,
         16
        ],
        [
@@ -512,11 +512,11 @@
         21
        ]
       ],
-      "doneAt": 36
+      "doneAt": 39
      }
     }
    ],
-   "to": 568
+   "to": 572
   },
   {
    "stage": "example",
@@ -529,12 +529,12 @@
     "vi": "Lại ngủ tiếp mất rồi."
    },
    "start": [],
-   "from": 568,
+   "from": 572,
    "beats": [
     {
      "id": "cau",
-     "from": 568,
-     "to": 703,
+     "from": 572,
+     "to": 707,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -582,14 +582,14 @@
       "doneAt": 61
      },
      "ja": {
-      "from": 637,
-      "to": 685
+      "from": 641,
+      "to": 689
      }
     },
     {
      "id": "nghiacau",
-     "from": 703,
-     "to": 802,
+     "from": 707,
+     "to": 806,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -648,7 +648,7 @@
      }
     }
    ],
-   "to": 802
+   "to": 806
   },
   {
    "stage": "langoo",
@@ -657,12 +657,12 @@
     "teaser": "TẬP SAU ▸ Tớ mua sách để… ngắm"
    },
    "start": [],
-   "from": 802,
+   "from": 806,
    "beats": [
     {
      "id": "cta",
-     "from": 802,
-     "to": 936,
+     "from": 806,
+     "to": 940,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -731,7 +731,7 @@
      }
     }
    ],
-   "to": 936
+   "to": 940
   }
  ],
  "audio": {
