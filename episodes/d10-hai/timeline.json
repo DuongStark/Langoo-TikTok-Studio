@@ -1,0 +1,709 @@
+{
+ "id": "d10-hai",
+ "day": 10,
+ "fps": 30,
+ "durationInFrames": 927,
+ "audioSrc": "episodes/d10-hai/audio.m4a",
+ "tag": "NÓI NHƯ NGƯỜI NHẬT",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "はい",
+  "kana": "はい",
+  "romaji": "hai",
+  "meaning": "vâng, đang nghe"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "TỚ KỂ CHUYỆN CHO EM KHÓA DƯỚI",
+    "lines": [
+     {
+      "t": "Tớ nói gì"
+     },
+     {
+      "t": "em ấy cũng"
+     },
+     {
+      "t": "“VÂNG”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 92,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Thế là em ấy ",
+        "hl": false
+       },
+       {
+        "t": "đồng ý hết",
+        "hl": true
+       },
+       {
+        "t": " à?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        3,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        14,
+        9
+       ],
+       [
+        19,
+        12
+       ],
+       [
+        28,
+        17
+       ],
+       [
+        34,
+        19
+       ],
+       [
+        39,
+        23
+       ],
+       [
+        44,
+        26
+       ]
+      ],
+      "doneAt": 54
+     }
+    }
+   ],
+   "to": 92
+  },
+  {
+   "stage": "versus",
+   "tint": "cream",
+   "props": {
+    "top": {
+     "tone": "bad",
+     "label": "SÁCH DẠY",
+     "jp": "はい",
+     "romaji": "hai",
+     "vi": "= vâng (tớ tưởng là đồng ý)"
+    },
+    "bottom": {
+     "tone": "good",
+     "label": "KHI NGHE KỂ",
+     "rows": [
+      {
+       "jp": "はい。",
+       "vi": "= vâng, đang nghe"
+      }
+     ]
+    }
+   },
+   "start": [],
+   "from": 92,
+   "beats": [
+    {
+     "id": "sach",
+     "from": 92,
+     "to": 210,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Sách dạy từ này là ",
+        "hl": false
+       },
+       {
+        "t": "vâng",
+        "hl": true
+       },
+       {
+        "t": ". Tớ tưởng là đồng ý.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        4,
+        4
+       ],
+       [
+        10,
+        8
+       ],
+       [
+        19,
+        11
+       ],
+       [
+        23,
+        15
+       ],
+       [
+        29,
+        18
+       ],
+       [
+        35,
+        24
+       ],
+       [
+        52,
+        27
+       ],
+       [
+        58,
+        33
+       ],
+       [
+        64,
+        36
+       ],
+       [
+        68,
+        41
+       ],
+       [
+        74,
+        44
+       ]
+      ],
+      "doneAt": 81
+     },
+     "ja": {
+      "from": 181,
+      "to": 191
+     }
+    },
+    {
+     "id": "ke",
+     "from": 210,
+     "to": 346,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "bottom"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ kể chuyện bánh, kể nhỏ: ước gì có ai cho tớ một cái.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        5
+       ],
+       [
+        15,
+        12
+       ],
+       [
+        20,
+        18
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        36,
+        26
+       ],
+       [
+        41,
+        30
+       ],
+       [
+        46,
+        33
+       ],
+       [
+        56,
+        36
+       ],
+       [
+        63,
+        39
+       ],
+       [
+        71,
+        43
+       ],
+       [
+        76,
+        46
+       ],
+       [
+        82,
+        50
+       ],
+       [
+        90,
+        55
+       ]
+      ],
+      "doneAt": 97
+     },
+     "ja": {
+      "from": 314,
+      "to": 328
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 346,
+     "to": 459,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "strike"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Hết chuyện, bánh không có. Là ",
+        "hl": false
+       },
+       {
+        "t": "vâng, đang nghe",
+        "hl": true
+       },
+       {
+        "t": " thôi!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        22,
+        16
+       ],
+       [
+        29,
+        22
+       ],
+       [
+        37,
+        26
+       ],
+       [
+        56,
+        29
+       ],
+       [
+        62,
+        35
+       ],
+       [
+        68,
+        40
+       ],
+       [
+        74,
+        45
+       ],
+       [
+        80,
+        51
+       ]
+      ],
+      "doneAt": 89
+     },
+     "stamp": {
+      "text": "CHỈ NGHE",
+      "tone": "red",
+      "at": 84
+     }
+    }
+   ],
+   "to": 459
+  },
+  {
+   "stage": "example",
+   "tint": "sage",
+   "props": {
+    "label": "EM ẤY GIẢI THÍCH",
+    "jp": "はい、聞いてます。",
+    "kana": "はい、きいてます",
+    "romaji": "Hai, kiitemasu.",
+    "vi": "Vâng, em đang nghe ạ."
+   },
+   "start": [],
+   "from": 459,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 459,
+     "to": 584,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Em ấy bảo, ý đầy đủ là thế này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        25,
+        12
+       ],
+       [
+        29,
+        16
+       ],
+       [
+        34,
+        19
+       ],
+       [
+        38,
+        22
+       ],
+       [
+        44,
+        26
+       ],
+       [
+        49,
+        31
+       ]
+      ],
+      "doneAt": 56
+     },
+     "ja": {
+      "from": 522,
+      "to": 565
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 584,
+     "to": 676,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Vâng, em đang nghe ạ.",
+        "hl": true
+       },
+       {
+        "t": " Không phải gật đầu.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        10,
+        13
+       ],
+       [
+        25,
+        18
+       ],
+       [
+        30,
+        21
+       ],
+       [
+        35,
+        27
+       ],
+       [
+        54,
+        32
+       ],
+       [
+        62,
+        36
+       ],
+       [
+        70,
+        41
+       ]
+      ],
+      "doneAt": 77
+     }
+    },
+    {
+     "id": "lo",
+     "from": 676,
+     "to": 780,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Lần sau tớ kể chuyện bánh cho ",
+        "hl": false
+       },
+       {
+        "t": "chú bán bánh",
+        "hl": true
+       },
+       {
+        "t": " nghe.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        20,
+        13
+       ],
+       [
+        29,
+        20
+       ],
+       [
+        36,
+        25
+       ],
+       [
+        44,
+        29
+       ],
+       [
+        51,
+        33
+       ],
+       [
+        59,
+        37
+       ],
+       [
+        64,
+        42
+       ],
+       [
+        70,
+        48
+       ]
+      ],
+      "doneAt": 79
+     }
+    }
+   ],
+   "to": 780
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Chưa làm gì đã bị bảo “vất vả rồi”"
+   },
+   "start": [],
+   "from": 780,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 780,
+     "to": 927,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Lần này hiểu thật.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        19,
+        13
+       ],
+       [
+        23,
+        17
+       ],
+       [
+        30,
+        21
+       ],
+       [
+        37,
+        24
+       ],
+       [
+        42,
+        29
+       ],
+       [
+        48,
+        41
+       ],
+       [
+        87,
+        45
+       ],
+       [
+        92,
+        49
+       ],
+       [
+        116,
+        54
+       ],
+       [
+        122,
+        60
+       ]
+      ],
+      "doneAt": 131
+     }
+    }
+   ],
+   "to": 927
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "local_forecast"
+ }
+}

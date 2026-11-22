@@ -1,0 +1,672 @@
+{
+ "id": "d10-shujin",
+ "day": 10,
+ "fps": 30,
+ "durationInFrames": 887,
+ "audioSrc": "episodes/d10-shujin/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "主人",
+  "kana": "しゅじん",
+  "romaji": "shujin",
+  "meaning": "chồng"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "TỚ ĐI ĂN MÌ",
+    "lines": [
+     {
+      "t": "Chị chủ quán bảo"
+     },
+     {
+      "t": "có"
+     },
+     {
+      "t": "“CHỦ NHÂN”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 92,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Quán mì này ",
+        "hl": false
+       },
+       {
+        "t": "có bí mật",
+        "hl": true
+       },
+       {
+        "t": " à?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        22,
+        17
+       ],
+       [
+        26,
+        21
+       ],
+       [
+        31,
+        24
+       ]
+      ],
+      "doneAt": 43
+     }
+    }
+   ],
+   "to": 92
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "主",
+      "gloss": "CHỦ"
+     },
+     {
+      "c": "人",
+      "gloss": "NHÂN"
+     }
+    ],
+    "kana": "しゅじん",
+    "romaji": "shujin",
+    "meaning": "CHỒNG"
+   },
+   "start": [],
+   "from": 92,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 92,
+     "to": 225,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Chị ấy chỉ vào bếp, nói từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        12,
+        10
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        25,
+        19
+       ],
+       [
+        45,
+        23
+       ],
+       [
+        50,
+        26
+       ],
+       [
+        57,
+        31
+       ]
+      ],
+      "doneAt": 65
+     },
+     "ja": {
+      "from": 164,
+      "to": 206
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 225,
+     "to": 329,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "chủ nhân",
+        "hl": true
+       },
+       {
+        "t": ". Quán này định nuôi tớ à?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        23,
+        18
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        36,
+        29
+       ],
+       [
+        57,
+        33
+       ],
+       [
+        62,
+        38
+       ],
+       [
+        69,
+        43
+       ],
+       [
+        74,
+        46
+       ],
+       [
+        80,
+        49
+       ]
+      ],
+      "doneAt": 88
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 329,
+     "to": 432,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Anh đầu bếp vẫy tay. Là ",
+        "hl": false
+       },
+       {
+        "t": "chồng",
+        "hl": true
+       },
+       {
+        "t": " chị ấy đấy!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        21,
+        15
+       ],
+       [
+        28,
+        20
+       ],
+       [
+        49,
+        23
+       ],
+       [
+        54,
+        29
+       ],
+       [
+        61,
+        33
+       ],
+       [
+        66,
+        36
+       ],
+       [
+        71,
+        41
+       ]
+      ],
+      "doneAt": 78
+     },
+     "stamp": {
+      "text": "LÀ CHỒNG",
+      "tone": "green",
+      "at": 74
+     }
+    }
+   ],
+   "to": 432
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "CHỊ ẤY NÓI NGUYÊN CÂU",
+    "jp": "主人が作ります。",
+    "kana": "しゅじんがつくります",
+    "romaji": "Shujin ga tsukurimasu.",
+    "vi": "Chồng tôi nấu đấy."
+   },
+   "start": [],
+   "from": 432,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 432,
+     "to": 557,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nguyên câu của chị ấy là thế này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        6
+       ],
+       [
+        6,
+        10
+       ],
+       [
+        13,
+        14
+       ],
+       [
+        19,
+        18
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        32,
+        24
+       ],
+       [
+        37,
+        28
+       ],
+       [
+        45,
+        33
+       ]
+      ],
+      "doneAt": 53
+     },
+     "ja": {
+      "from": 492,
+      "to": 538
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 557,
+     "to": 644,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Chồng tôi nấu đấy.",
+        "hl": true
+       },
+       {
+        "t": " Chủ nhân nấu ngon thật.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        5
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        14,
+        13
+       ],
+       [
+        20,
+        18
+       ],
+       [
+        41,
+        22
+       ],
+       [
+        47,
+        27
+       ],
+       [
+        53,
+        31
+       ],
+       [
+        58,
+        36
+       ],
+       [
+        64,
+        42
+       ]
+      ],
+      "doneAt": 71
+     }
+    },
+    {
+     "id": "them",
+     "from": 644,
+     "to": 754,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Không bị nuôi. Nhưng tớ vẫn ",
+        "hl": false
+       },
+       {
+        "t": "xin thêm bát nữa",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        7,
+        5
+       ],
+       [
+        12,
+        8
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        23,
+        20
+       ],
+       [
+        46,
+        23
+       ],
+       [
+        52,
+        27
+       ],
+       [
+        57,
+        31
+       ],
+       [
+        65,
+        36
+       ],
+       [
+        71,
+        40
+       ],
+       [
+        78,
+        45
+       ]
+      ],
+      "doneAt": 85
+     }
+    }
+   ],
+   "to": 754
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Bạn Nhật hỏi tớ có “dụng ý” chưa"
+   },
+   "start": [],
+   "from": 754,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 754,
+     "to": 887,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Từ này vào thẻ ôn ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " của tớ rồi. Đi ăn tiếp đây.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        22,
+        17
+       ],
+       [
+        26,
+        28
+       ],
+       [
+        58,
+        32
+       ],
+       [
+        64,
+        35
+       ],
+       [
+        70,
+        40
+       ],
+       [
+        74,
+        43
+       ],
+       [
+        97,
+        46
+       ],
+       [
+        102,
+        51
+       ],
+       [
+        108,
+        56
+       ]
+      ],
+      "doneAt": 117
+     }
+    }
+   ],
+   "to": 887
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.4,
+  "bgm": "lobby_time"
+ }
+}

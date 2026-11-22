@@ -1,0 +1,656 @@
+{
+ "id": "d13-shusse",
+ "day": 13,
+ "fps": 30,
+ "durationInFrames": 821,
+ "audioSrc": "episodes/d13-shusse/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "出世",
+  "kana": "しゅっせ",
+  "romaji": "shusse",
+  "meaning": "thăng tiến"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "TỚ VỪA ĐƯỢC KHEN",
+    "lines": [
+     {
+      "t": "Bạn Nhật khen tớ"
+     },
+     {
+      "t": "vừa"
+     },
+     {
+      "t": "“XUẤT THẾ”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 92,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ ",
+        "hl": false
+       },
+       {
+        "t": "chưa muốn đi tu",
+        "hl": true
+       },
+       {
+        "t": " đâu!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        19,
+        15
+       ],
+       [
+        27,
+        18
+       ],
+       [
+        33,
+        23
+       ]
+      ],
+      "doneAt": 41
+     }
+    }
+   ],
+   "to": 92
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "出",
+      "gloss": "XUẤT"
+     },
+     {
+      "c": "世",
+      "gloss": "THẾ"
+     }
+    ],
+    "kana": "しゅっせ",
+    "romaji": "shusse",
+    "meaning": "THĂNG TIẾN"
+   },
+   "start": [],
+   "from": 92,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 92,
+     "to": 223,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy viết từ này lên thiệp chúc mừng.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        22,
+        14
+       ],
+       [
+        26,
+        18
+       ],
+       [
+        31,
+        22
+       ],
+       [
+        36,
+        28
+       ],
+       [
+        43,
+        33
+       ],
+       [
+        53,
+        39
+       ]
+      ],
+      "doneAt": 61
+     },
+     "ja": {
+      "from": 161,
+      "to": 205
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 223,
+     "to": 336,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "xuất thế",
+        "hl": true
+       },
+       {
+        "t": ": bỏ đời đi tu. Tớ chưa muốn!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        22,
+        14
+       ],
+       [
+        26,
+        19
+       ],
+       [
+        35,
+        24
+       ],
+       [
+        43,
+        27
+       ],
+       [
+        48,
+        31
+       ],
+       [
+        53,
+        34
+       ],
+       [
+        61,
+        38
+       ],
+       [
+        79,
+        41
+       ],
+       [
+        85,
+        46
+       ],
+       [
+        91,
+        52
+       ]
+      ],
+      "doneAt": 97
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 336,
+     "to": 430,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Cả nhóm vỗ tay. ",
+        "hl": false
+       },
+       {
+        "t": "Thăng tiến",
+        "hl": true
+       },
+       {
+        "t": " chứ đi tu gì!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        15
+       ],
+       [
+        22,
+        21
+       ],
+       [
+        38,
+        26
+       ],
+       [
+        44,
+        30
+       ],
+       [
+        50,
+        33
+       ],
+       [
+        56,
+        36
+       ],
+       [
+        61,
+        40
+       ]
+      ],
+      "doneAt": 69
+     },
+     "stamp": {
+      "text": "LÊN CHỨC",
+      "tone": "green",
+      "at": 65
+     }
+    }
+   ],
+   "to": 430
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "BẠN ẤY NÓI NGUYÊN CÂU",
+    "jp": "出世したね！",
+    "kana": "しゅっせしたね",
+    "romaji": "Shusse shita ne!",
+    "vi": "Cậu lên chức rồi nhỉ!"
+   },
+   "start": [],
+   "from": 430,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 430,
+     "to": 525,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Câu chúc của bạn ấy là vầy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        18,
+        16
+       ],
+       [
+        25,
+        19
+       ],
+       [
+        29,
+        22
+       ],
+       [
+        34,
+        27
+       ]
+      ],
+      "doneAt": 41
+     },
+     "ja": {
+      "from": 479,
+      "to": 507
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 525,
+     "to": 611,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Cậu lên chức rồi nhỉ!",
+        "hl": true
+       },
+       {
+        "t": " Tổ trưởng tổ ăn vặt.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        17,
+        16
+       ],
+       [
+        22,
+        21
+       ],
+       [
+        27,
+        24
+       ],
+       [
+        41,
+        31
+       ],
+       [
+        47,
+        34
+       ],
+       [
+        53,
+        37
+       ],
+       [
+        60,
+        42
+       ]
+      ],
+      "doneAt": 70
+     }
+    },
+    {
+     "id": "luong",
+     "from": 611,
+     "to": 671,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Lương thì ",
+        "hl": false
+       },
+       {
+        "t": "trả bằng bánh",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        7,
+        9
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        23,
+        18
+       ],
+       [
+        29,
+        24
+       ]
+      ],
+      "doneAt": 36
+     }
+    }
+   ],
+   "to": 671
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Câu hỏi “ý vị” làm tớ đói"
+   },
+   "start": [],
+   "from": 671,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 671,
+     "to": 821,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Từ này vào thẻ ôn ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " của tớ rồi. Tổ trưởng phải ôn.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        23,
+        17
+       ],
+       [
+        28,
+        28
+       ],
+       [
+        65,
+        32
+       ],
+       [
+        70,
+        35
+       ],
+       [
+        80,
+        40
+       ],
+       [
+        85,
+        43
+       ],
+       [
+        109,
+        50
+       ],
+       [
+        115,
+        55
+       ],
+       [
+        123,
+        59
+       ]
+      ],
+      "doneAt": 135
+     }
+    }
+   ],
+   "to": 821
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.2,
+  "bgm": "lobby_time"
+ }
+}

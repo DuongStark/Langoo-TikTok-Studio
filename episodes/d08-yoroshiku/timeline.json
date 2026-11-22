@@ -1,0 +1,710 @@
+{
+ "id": "d08-yoroshiku",
+ "day": 8,
+ "fps": 30,
+ "durationInFrames": 930,
+ "audioSrc": "episodes/d08-yoroshiku/audio.m4a",
+ "tag": "NÓI NHƯ NGƯỜI NHẬT",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "よろしくお願いします",
+  "kana": "よろしくおねがいします",
+  "romaji": "yoroshiku onegai shimasu",
+  "meaning": "nhờ bạn nhé"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "BẠN NHẮN NHỜ TỚ MUA BÁNH",
+    "lines": [
+     {
+      "t": "Cuối tin vẫn ghi"
+     },
+     {
+      "t": "“RẤT VUI ĐƯỢC LÀM QUEN”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 109,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ với bạn ấy ",
+        "hl": false
+       },
+       {
+        "t": "quen lâu rồi",
+        "hl": true
+       },
+       {
+        "t": " mà?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        25,
+        18
+       ],
+       [
+        29,
+        22
+       ],
+       [
+        34,
+        26
+       ],
+       [
+        38,
+        30
+       ]
+      ],
+      "doneAt": 46
+     }
+    }
+   ],
+   "to": 109
+  },
+  {
+   "stage": "versus",
+   "tint": "cream",
+   "props": {
+    "top": {
+     "tone": "bad",
+     "label": "SÁCH DẠY",
+     "jp": "よろしく",
+     "romaji": "yoroshiku",
+     "vi": "= rất vui được làm quen"
+    },
+    "bottom": {
+     "tone": "good",
+     "label": "KHI NHỜ VIỆC",
+     "rows": [
+      {
+       "jp": "よろしく！",
+       "vi": "= nhờ cậu nhé"
+      }
+     ]
+    }
+   },
+   "start": [],
+   "from": 109,
+   "beats": [
+    {
+     "id": "sach",
+     "from": 109,
+     "to": 243,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Sách dạy câu này khi mới gặp: ",
+        "hl": false
+       },
+       {
+        "t": "rất vui được làm quen",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        9,
+        8
+       ],
+       [
+        16,
+        12
+       ],
+       [
+        23,
+        16
+       ],
+       [
+        28,
+        20
+       ],
+       [
+        35,
+        24
+       ],
+       [
+        40,
+        29
+       ],
+       [
+        58,
+        33
+       ],
+       [
+        65,
+        37
+       ],
+       [
+        70,
+        42
+       ],
+       [
+        76,
+        46
+       ],
+       [
+        83,
+        52
+       ]
+      ],
+      "doneAt": 90
+     },
+     "ja": {
+      "from": 206,
+      "to": 225
+     }
+    },
+    {
+     "id": "nho",
+     "from": 243,
+     "to": 362,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "bottom"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy nhờ tớ mua bánh, cuối tin nhắn ghi vầy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        24,
+        17
+       ],
+       [
+        29,
+        23
+       ],
+       [
+        35,
+        28
+       ],
+       [
+        47,
+        32
+       ],
+       [
+        55,
+        37
+       ],
+       [
+        60,
+        41
+       ],
+       [
+        65,
+        46
+       ]
+      ],
+      "doneAt": 73
+     },
+     "ja": {
+      "from": 324,
+      "to": 343
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 362,
+     "to": 479,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "strike"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Hiểu lại cả tin: ",
+        "hl": false
+       },
+       {
+        "t": "nhờ cậu nhé",
+        "hl": true
+       },
+       {
+        "t": ". Làm quen gì đâu!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        19,
+        11
+       ],
+       [
+        25,
+        16
+       ],
+       [
+        33,
+        20
+       ],
+       [
+        40,
+        24
+       ],
+       [
+        47,
+        29
+       ],
+       [
+        65,
+        33
+       ],
+       [
+        72,
+        38
+       ],
+       [
+        77,
+        41
+       ],
+       [
+        83,
+        46
+       ]
+      ],
+      "doneAt": 92
+     },
+     "stamp": {
+      "text": "BỊ NHỜ",
+      "tone": "red",
+      "at": 88
+     }
+    }
+   ],
+   "to": 479
+  },
+  {
+   "stage": "example",
+   "tint": "sage",
+   "props": {
+    "label": "GIỜ TỚ CŨNG NHỜ",
+    "jp": "これ、よろしく！",
+    "kana": "これよろしく",
+    "romaji": "Kore, yoroshiku!",
+    "vi": "Cái này, nhờ bạn nhé."
+   },
+   "start": [],
+   "from": 479,
+   "beats": [
+    {
+     "id": "dua",
+     "from": 479,
+     "to": 609,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ đưa bài tập cho bạn, nói y câu đó.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        26,
+        18
+       ],
+       [
+        31,
+        23
+       ],
+       [
+        46,
+        27
+       ],
+       [
+        52,
+        29
+       ],
+       [
+        58,
+        33
+       ],
+       [
+        63,
+        37
+       ]
+      ],
+      "doneAt": 70
+     },
+     "ja": {
+      "from": 557,
+      "to": 591
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 609,
+     "to": 704,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Cái này, nhờ bạn nhé.",
+        "hl": true
+       },
+       {
+        "t": " Đẩy bài tập đi bằng một câu.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        21,
+        21
+       ],
+       [
+        26,
+        25
+       ],
+       [
+        32,
+        29
+       ],
+       [
+        47,
+        33
+       ],
+       [
+        52,
+        36
+       ],
+       [
+        60,
+        41
+       ],
+       [
+        65,
+        45
+       ],
+       [
+        72,
+        50
+       ]
+      ],
+      "doneAt": 79
+     }
+    },
+    {
+     "id": "lo",
+     "from": 704,
+     "to": 791,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Hôm sau bạn ấy đưa lại tớ ",
+        "hl": false
+       },
+       {
+        "t": "cả chồng vở",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        23,
+        18
+       ],
+       [
+        29,
+        22
+       ],
+       [
+        34,
+        25
+       ],
+       [
+        41,
+        28
+       ],
+       [
+        49,
+        34
+       ],
+       [
+        53,
+        38
+       ]
+      ],
+      "doneAt": 63
+     }
+    }
+   ],
+   "to": 791
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ “Vâng” mà không phải đồng ý"
+   },
+   "start": [],
+   "from": 791,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 791,
+     "to": 930,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ lưu vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi. Tự ôn, khỏi nhờ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        20,
+        14
+       ],
+       [
+        26,
+        17
+       ],
+       [
+        33,
+        22
+       ],
+       [
+        38,
+        33
+       ],
+       [
+        73,
+        38
+       ],
+       [
+        88,
+        41
+       ],
+       [
+        97,
+        45
+       ],
+       [
+        112,
+        50
+       ],
+       [
+        116,
+        55
+       ]
+      ],
+      "doneAt": 124
+     }
+    }
+   ],
+   "to": 930
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.4,
+  "bgm": "local_forecast"
+ }
+}
