@@ -2,7 +2,7 @@
  "id": "d03-mikkabouzu",
  "day": 3,
  "fps": 30,
- "durationInFrames": 968,
+ "durationInFrames": 971,
  "audioSrc": "episodes/d03-mikkabouzu/audio.m4a",
  "tag": "GÓI GỌN MỘT TỪ",
  "url": "langoo.org",
@@ -426,11 +426,11 @@
         2
        ],
        [
-        8,
+        5,
         6
        ],
        [
-        16,
+        14,
         10
        ],
        [
@@ -446,7 +446,7 @@
         24
        ]
       ],
-      "doneAt": 41
+      "doneAt": 42
      }
     },
     {
@@ -501,7 +501,7 @@
     {
      "id": "daysom",
      "from": 597,
-     "to": 673,
+     "to": 676,
      "po": "proud",
      "zoom": false,
      "show": [
@@ -528,7 +528,7 @@
         3
        ],
        [
-        9,
+        10,
         7
        ],
        [
@@ -536,19 +536,19 @@
         12
        ],
        [
-        23,
+        22,
         17
        ],
        [
-        42,
+        46,
         22
        ]
       ],
-      "doneAt": 52
+      "doneAt": 54
      }
     }
    ],
-   "to": 673
+   "to": 676
   },
   {
    "stage": "example",
@@ -561,12 +561,12 @@
     "vi": "Kiểu gì chả được ba bữa."
    },
    "start": [],
-   "from": 673,
+   "from": 676,
    "beats": [
     {
      "id": "me",
-     "from": 673,
-     "to": 824,
+     "from": 676,
+     "to": 827,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -632,12 +632,12 @@
       "doneAt": 68
      },
      "ja": {
-      "from": 749,
-      "to": 796
+      "from": 752,
+      "to": 799
      }
     }
    ],
-   "to": 824
+   "to": 827
   },
   {
    "stage": "langoo",
@@ -646,12 +646,12 @@
     "teaser": "TẬP SAU ▸ Bụng tớ có ngăn riêng"
    },
    "start": [],
-   "from": 824,
+   "from": 827,
    "beats": [
     {
      "id": "cta",
-     "from": 824,
-     "to": 968,
+     "from": 827,
+     "to": 971,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -720,7 +720,7 @@
      }
     }
    ],
-   "to": 968
+   "to": 971
   }
  ],
  "audio": {

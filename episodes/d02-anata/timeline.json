@@ -2,7 +2,7 @@
  "id": "d02-anata",
  "day": 2,
  "fps": 30,
- "durationInFrames": 1038,
+ "durationInFrames": 1024,
  "audioSrc": "episodes/d02-anata/audio.m4a",
  "tag": "NÓI NHƯ NGƯỜI NHẬT",
  "url": "langoo.org",
@@ -479,7 +479,7 @@
     {
      "id": "sumimasen",
      "from": 572,
-     "to": 698,
+     "to": 684,
      "po": "eureka",
      "zoom": false,
      "show": [
@@ -502,55 +502,55 @@
       ],
       "marks": [
        [
-        3,
+        1,
         4
        ],
        [
-        8,
+        5,
         9
        ],
        [
-        20,
+        10,
         13
        ],
        [
-        24,
+        17,
         17
        ],
        [
-        28,
+        22,
         20
        ],
        [
-        37,
+        28,
         22
        ],
        [
-        44,
+        33,
         23
        ],
        [
-        49,
+        37,
         24
        ],
        [
-        53,
+        41,
         25
        ],
        [
-        60,
+        46,
         27
        ]
       ],
-      "doneAt": 67
+      "doneAt": 53
      },
      "ja": {
-      "from": 646,
-      "to": 671
+      "from": 632,
+      "to": 657
      }
     }
    ],
-   "to": 698
+   "to": 684
   },
   {
    "stage": "example",
@@ -563,12 +563,12 @@
     "vi": "(Bạn) ăn không?"
    },
    "start": [],
-   "from": 698,
+   "from": 684,
    "beats": [
     {
      "id": "bochungu",
-     "from": 698,
-     "to": 835,
+     "from": 684,
+     "to": 821,
      "po": "point",
      "zoom": false,
      "show": [
@@ -638,14 +638,14 @@
       "doneAt": 85
      },
      "ja": {
-      "from": 790,
-      "to": 817
+      "from": 776,
+      "to": 803
      }
     },
     {
      "id": "luoi",
-     "from": 835,
-     "to": 919,
+     "from": 821,
+     "to": 905,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -703,7 +703,7 @@
      }
     }
    ],
-   "to": 919
+   "to": 905
   },
   {
    "stage": "langoo",
@@ -712,12 +712,12 @@
     "teaser": "TẬP SAU ▸ Bạn Nhật bảo “ちょっと…”"
    },
    "start": [],
-   "from": 919,
+   "from": 905,
    "beats": [
     {
      "id": "cta",
-     "from": 919,
-     "to": 1038,
+     "from": 905,
+     "to": 1024,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -782,12 +782,12 @@
      }
     }
    ],
-   "to": 1038
+   "to": 1024
   }
  ],
  "audio": {
   "lufs": -14.1,
-  "truePeakDb": -2.4,
+  "truePeakDb": -2.5,
   "bgm": "local_forecast"
  }
 }
