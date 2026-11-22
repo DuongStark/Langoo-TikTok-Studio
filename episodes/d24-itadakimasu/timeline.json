@@ -1,0 +1,623 @@
+{
+ "id": "d24-itadakimasu",
+ "day": 24,
+ "fps": 30,
+ "durationInFrames": 829,
+ "audioSrc": "episodes/d24-itadakimasu/audio.m4a",
+ "tag": "NÓI NHƯ NGƯỜI NHẬT",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "いただきます",
+  "kana": "いただきます",
+  "romaji": "itadakimasu",
+  "meaning": "cảm ơn, mình xin ăn"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "BỮA CƠM NHÀ BẠN NHẬT",
+    "lines": [
+     {
+      "t": "Cả nhà chắp tay,"
+     },
+     {
+      "t": "tớ tưởng"
+     },
+     {
+      "t": "SẮP CẦU NGUYỆN",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 109,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ ",
+        "hl": false
+       },
+       {
+        "t": "gắp dở",
+        "hl": true
+       },
+       {
+        "t": " rồi mà?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        13,
+        9
+       ],
+       [
+        18,
+        13
+       ],
+       [
+        23,
+        17
+       ]
+      ],
+      "doneAt": 31
+     }
+    }
+   ],
+   "to": 109
+  },
+  {
+   "stage": "versus",
+   "tint": "cream",
+   "props": {
+    "top": {
+     "tone": "bad",
+     "label": "TỚ TƯỞNG",
+     "jp": "いただきます",
+     "romaji": "itadakimasu",
+     "vi": "= một câu cầu nguyện"
+    },
+    "bottom": {
+     "tone": "good",
+     "label": "NGƯỜI NHẬT NÓI",
+     "rows": [
+      {
+       "jp": "いただきます",
+       "vi": "= cảm ơn, mình xin ăn"
+      }
+     ]
+    }
+   },
+   "start": [],
+   "from": 109,
+   "beats": [
+    {
+     "id": "nghe",
+     "from": 109,
+     "to": 217,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cả nhà chắp tay, cùng nói câu này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        37,
+        25
+       ],
+       [
+        43,
+        29
+       ],
+       [
+        49,
+        34
+       ]
+      ],
+      "doneAt": 58
+     },
+     "ja": {
+      "from": 174,
+      "to": 198
+     }
+    },
+    {
+     "id": "tuong",
+     "from": 217,
+     "to": 298,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ tưởng ",
+        "hl": false
+       },
+       {
+        "t": "cầu nguyện",
+        "hl": true
+       },
+       {
+        "t": ", đặt đũa xuống ngay.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        16,
+        12
+       ],
+       [
+        21,
+        20
+       ],
+       [
+        27,
+        24
+       ],
+       [
+        46,
+        28
+       ],
+       [
+        52,
+        34
+       ],
+       [
+        58,
+        40
+       ]
+      ],
+      "doneAt": 65
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 298,
+     "to": 380,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "bottom"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Thật ra là ",
+        "hl": false
+       },
+       {
+        "t": "cảm ơn, mình xin ăn",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        11,
+        7
+       ],
+       [
+        16,
+        10
+       ],
+       [
+        23,
+        14
+       ],
+       [
+        30,
+        18
+       ],
+       [
+        38,
+        23
+       ],
+       [
+        43,
+        27
+       ],
+       [
+        49,
+        31
+       ]
+      ],
+      "doneAt": 57
+     },
+     "stamp": {
+      "text": "TRƯỚC KHI ĂN",
+      "tone": "green",
+      "at": 53
+     }
+    }
+   ],
+   "to": 380
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "ĐƯỢC MỜI BÁNH CŨNG NÓI",
+    "jp": "じゃあ、いただきます。",
+    "kana": "じゃあいただきます",
+    "romaji": "Jā, itadakimasu.",
+    "vi": "Vậy, em xin nhận ạ."
+   },
+   "start": [],
+   "from": 380,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 380,
+     "to": 499,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Được mời bánh, cũng nói vầy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        13,
+        14
+       ],
+       [
+        19,
+        19
+       ],
+       [
+        34,
+        23
+       ],
+       [
+        40,
+        28
+       ]
+      ],
+      "doneAt": 47
+     },
+     "ja": {
+      "from": 434,
+      "to": 481
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 499,
+     "to": 593,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Vậy, em xin nhận ạ.",
+        "hl": true
+       },
+       {
+        "t": " Câu tớ thích nhất.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        17,
+        16
+       ],
+       [
+        22,
+        19
+       ],
+       [
+        28,
+        23
+       ],
+       [
+        34,
+        26
+       ],
+       [
+        58,
+        32
+       ],
+       [
+        66,
+        38
+       ]
+      ],
+      "doneAt": 79
+     }
+    },
+    {
+     "id": "lo",
+     "from": 593,
+     "to": 686,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Giờ ai đưa gì, tớ cũng ",
+        "hl": false
+       },
+       {
+        "t": "xin nhận",
+        "hl": true
+       },
+       {
+        "t": " liền.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        25,
+        17
+       ],
+       [
+        39,
+        22
+       ],
+       [
+        47,
+        26
+       ],
+       [
+        53,
+        31
+       ],
+       [
+        60,
+        37
+       ]
+      ],
+      "doneAt": 69
+     }
+    }
+   ],
+   "to": 686
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Về trước mà phải xin lỗi"
+   },
+   "start": [],
+   "from": 686,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 686,
+     "to": 829,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Xin nhận luôn.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        12,
+        10
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        22,
+        17
+       ],
+       [
+        28,
+        21
+       ],
+       [
+        36,
+        24
+       ],
+       [
+        41,
+        29
+       ],
+       [
+        47,
+        41
+       ],
+       [
+        85,
+        45
+       ],
+       [
+        114,
+        50
+       ],
+       [
+        121,
+        56
+       ]
+      ],
+      "doneAt": 128
+     }
+    }
+   ],
+   "to": 829
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "local_forecast"
+ }
+}

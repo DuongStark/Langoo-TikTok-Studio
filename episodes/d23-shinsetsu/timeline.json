@@ -1,0 +1,644 @@
+{
+ "id": "d23-shinsetsu",
+ "day": 23,
+ "fps": 30,
+ "durationInFrames": 889,
+ "audioSrc": "episodes/d23-shinsetsu/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "親切",
+  "kana": "しんせつ",
+  "romaji": "shinsetsu",
+  "meaning": "tử tế"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "TỚ HỎI ĐƯỜNG",
+    "lines": [
+     {
+      "t": "Người lạ chỉ đường,"
+     },
+     {
+      "t": "bạn tớ bảo họ"
+     },
+     {
+      "t": "“THÂN THIẾT”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 118,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ ",
+        "hl": false
+       },
+       {
+        "t": "quen người ta",
+        "hl": true
+       },
+       {
+        "t": " bao giờ?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        13,
+        13
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        25,
+        20
+       ],
+       [
+        31,
+        25
+       ]
+      ],
+      "doneAt": 38
+     }
+    }
+   ],
+   "to": 118
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "親",
+      "gloss": "THÂN"
+     },
+     {
+      "c": "切",
+      "gloss": "THIẾT"
+     }
+    ],
+    "kana": "しんせつ",
+    "romaji": "shinsetsu",
+    "meaning": "TỬ TẾ"
+   },
+   "start": [],
+   "from": 118,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 118,
+     "to": 246,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn tớ khen người đó bằng từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        16,
+        11
+       ],
+       [
+        21,
+        17
+       ],
+       [
+        26,
+        20
+       ],
+       [
+        32,
+        25
+       ],
+       [
+        37,
+        28
+       ],
+       [
+        43,
+        33
+       ]
+      ],
+      "doneAt": 50
+     },
+     "ja": {
+      "from": 176,
+      "to": 228
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 246,
+     "to": 353,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "thân thiết",
+        "hl": true
+       },
+       {
+        "t": ". Gặp có một lần mà?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        15,
+        14
+       ],
+       [
+        21,
+        19
+       ],
+       [
+        27,
+        26
+       ],
+       [
+        32,
+        30
+       ],
+       [
+        67,
+        33
+       ],
+       [
+        71,
+        37
+       ],
+       [
+        77,
+        41
+       ],
+       [
+        81,
+        45
+       ]
+      ],
+      "doneAt": 91
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 353,
+     "to": 446,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Là ",
+        "hl": false
+       },
+       {
+        "t": "tử tế",
+        "hl": true
+       },
+       {
+        "t": ". Khen người ta tốt bụng.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        5
+       ],
+       [
+        14,
+        9
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        23,
+        20
+       ],
+       [
+        44,
+        23
+       ],
+       [
+        50,
+        27
+       ],
+       [
+        56,
+        33
+       ]
+      ],
+      "doneAt": 68
+     },
+     "stamp": {
+      "text": "LỜI KHEN",
+      "tone": "green",
+      "at": 64
+     }
+    }
+   ],
+   "to": 446
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "BẠN TỚ NÓI NGUYÊN CÂU",
+    "jp": "親切な人だね。",
+    "kana": "しんせつなひとだね",
+    "romaji": "Shinsetsu na hito da ne.",
+    "vi": "Người tử tế ghê."
+   },
+   "start": [],
+   "from": 446,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 446,
+     "to": 567,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nguyên câu bạn ấy nói là vầy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        6
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        23,
+        17
+       ],
+       [
+        29,
+        21
+       ],
+       [
+        34,
+        24
+       ],
+       [
+        40,
+        29
+       ]
+      ],
+      "doneAt": 48
+     },
+     "ja": {
+      "from": 501,
+      "to": 548
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 567,
+     "to": 630,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Người tử tế ghê.",
+        "hl": true
+       },
+       {
+        "t": " Đúng thật.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        24,
+        21
+       ],
+       [
+        40,
+        27
+       ]
+      ],
+      "doneAt": 47
+     }
+    },
+    {
+     "id": "lo",
+     "from": 630,
+     "to": 747,
+     "po": "stare",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Người đó còn cho tớ kẹo. ",
+        "hl": false
+       },
+       {
+        "t": "Giờ thì thân thiết thật",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        17,
+        16
+       ],
+       [
+        23,
+        19
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        37,
+        28
+       ],
+       [
+        47,
+        32
+       ],
+       [
+        67,
+        37
+       ],
+       [
+        76,
+        43
+       ],
+       [
+        83,
+        49
+       ]
+      ],
+      "doneAt": 93
+     }
+    }
+   ],
+   "to": 747
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Bạn Nhật gắp cho tớ “nhân sâm”"
+   },
+   "start": [],
+   "from": 747,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 747,
+     "to": 889,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Ôn cho tử tế.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        19,
+        13
+       ],
+       [
+        23,
+        17
+       ],
+       [
+        30,
+        21
+       ],
+       [
+        37,
+        24
+       ],
+       [
+        44,
+        29
+       ],
+       [
+        50,
+        41
+       ],
+       [
+        85,
+        44
+       ],
+       [
+        90,
+        48
+       ],
+       [
+        108,
+        51
+       ],
+       [
+        120,
+        55
+       ]
+      ],
+      "doneAt": 127
+     }
+    }
+   ],
+   "to": 889
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.5,
+  "bgm": "lobby_time"
+ }
+}

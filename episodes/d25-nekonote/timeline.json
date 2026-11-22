@@ -1,0 +1,646 @@
+{
+ "id": "d25-nekonote",
+ "day": 25,
+ "fps": 30,
+ "durationInFrames": 761,
+ "audioSrc": "episodes/d25-nekonote/audio.m4a",
+ "tag": "GÓI GỌN MỘT TỪ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "猫の手も借りたい",
+  "kana": "ねこのてもかりたい",
+  "romaji": "neko no te mo karitai",
+  "meaning": "bận tối mắt"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "TIỆM BÁNH BẠN NHẬT ĐÔNG KHÁCH",
+    "lines": [
+     {
+      "t": "Bạn ấy bảo"
+     },
+     {
+      "t": "muốn mượn"
+     },
+     {
+      "t": "TAY MÈO",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 92,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cuối cùng ",
+        "hl": false
+       },
+       {
+        "t": "tay tớ",
+        "hl": true
+       },
+       {
+        "t": " cũng có giá!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        9,
+        9
+       ],
+       [
+        14,
+        13
+       ],
+       [
+        22,
+        16
+       ],
+       [
+        28,
+        21
+       ],
+       [
+        35,
+        24
+       ],
+       [
+        40,
+        29
+       ]
+      ],
+      "doneAt": 47
+     }
+    }
+   ],
+   "to": 92
+  },
+  {
+   "stage": "word",
+   "tint": "peach",
+   "props": {
+    "label": "CÂU NÀY NÈ",
+    "chars": [
+     {
+      "c": "猫の手",
+      "gloss": "TAY MÈO"
+     },
+     {
+      "c": "も",
+      "gloss": "CŨNG"
+     },
+     {
+      "c": "借りたい",
+      "gloss": "MUỐN MƯỢN"
+     }
+    ],
+    "kana": "ねこのてもかりたい",
+    "romaji": "neko no te mo karitai",
+    "meaning": "BẬN TỐI MẮT"
+   },
+   "start": [],
+   "from": 92,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 92,
+     "to": 218,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy vừa chạy vừa than câu này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        20,
+        15
+       ],
+       [
+        28,
+        19
+       ],
+       [
+        32,
+        24
+       ],
+       [
+        39,
+        28
+       ],
+       [
+        45,
+        33
+       ]
+      ],
+      "doneAt": 54
+     },
+     "ja": {
+      "from": 153,
+      "to": 200
+     }
+    },
+    {
+     "id": "nghiaden",
+     "from": 218,
+     "to": 308,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Từng phần là ",
+        "hl": false
+       },
+       {
+        "t": "tay mèo, cũng, muốn mượn",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        22,
+        16
+       ],
+       [
+        28,
+        21
+       ],
+       [
+        46,
+        27
+       ],
+       [
+        54,
+        32
+       ],
+       [
+        62,
+        38
+       ]
+      ],
+      "doneAt": 74
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 308,
+     "to": 401,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Là ",
+        "hl": false
+       },
+       {
+        "t": "bận tối mắt",
+        "hl": true
+       },
+       {
+        "t": ", tay mèo cũng cần.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        19,
+        15
+       ],
+       [
+        43,
+        19
+       ],
+       [
+        48,
+        23
+       ],
+       [
+        54,
+        28
+       ],
+       [
+        62,
+        33
+       ]
+      ],
+      "doneAt": 69
+     },
+     "stamp": {
+      "text": "BẬN QUÁ",
+      "tone": "red",
+      "at": 64
+     }
+    }
+   ],
+   "to": 401
+  },
+  {
+   "stage": "list",
+   "tint": "sage",
+   "props": {
+    "label": "TAY MÈO CỦA TỚ ĐÃ GIÚP",
+    "rows": [
+     {
+      "l": "Bưng bánh",
+      "r": "ăn mất một cái"
+     },
+     {
+      "l": "Đếm tiền",
+      "r": "ngủ quên"
+     },
+     {
+      "l": "Đứng quầy",
+      "r": "khách vào vuốt tớ"
+     }
+    ]
+   },
+   "start": [],
+   "from": 401,
+   "beats": [
+    {
+     "id": "r0",
+     "from": 401,
+     "to": 462,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "row0"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bưng bánh: ",
+        "hl": false
+       },
+       {
+        "t": "ăn mất một cái",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        10
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        24,
+        17
+       ],
+       [
+        31,
+        21
+       ],
+       [
+        38,
+        26
+       ]
+      ],
+      "doneAt": 45
+     }
+    },
+    {
+     "id": "r1",
+     "from": 462,
+     "to": 519,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [
+      "row1"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Đếm tiền: ",
+        "hl": false
+       },
+       {
+        "t": "ngủ quên",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        11,
+        9
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        33,
+        19
+       ]
+      ],
+      "doneAt": 42
+     }
+    },
+    {
+     "id": "r2",
+     "from": 519,
+     "to": 630,
+     "po": "proud",
+     "zoom": false,
+     "show": [
+      "row2"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Đứng quầy: khách vào ",
+        "hl": false
+       },
+       {
+        "t": "chỉ để vuốt tớ",
+        "hl": true
+       },
+       {
+        "t": ". Đông hơn.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        8,
+        10
+       ],
+       [
+        14,
+        16
+       ],
+       [
+        27,
+        20
+       ],
+       [
+        36,
+        24
+       ],
+       [
+        43,
+        27
+       ],
+       [
+        50,
+        32
+       ],
+       [
+        59,
+        36
+       ],
+       [
+        74,
+        41
+       ],
+       [
+        79,
+        46
+       ]
+      ],
+      "doneAt": 87
+     }
+    }
+   ],
+   "to": 630
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Đi ngắm hoa, tớ ngắm bánh"
+   },
+   "start": [],
+   "from": 630,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 630,
+     "to": 761,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Tay mèo ôn bài.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        29,
+        21
+       ],
+       [
+        35,
+        24
+       ],
+       [
+        40,
+        29
+       ],
+       [
+        45,
+        41
+       ],
+       [
+        92,
+        45
+       ],
+       [
+        97,
+        49
+       ],
+       [
+        103,
+        52
+       ],
+       [
+        107,
+        57
+       ]
+      ],
+      "doneAt": 115
+     }
+    }
+   ],
+   "to": 761
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "study_and_relax"
+ }
+}

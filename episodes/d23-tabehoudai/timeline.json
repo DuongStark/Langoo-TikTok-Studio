@@ -1,0 +1,598 @@
+{
+ "id": "d23-tabehoudai",
+ "day": 23,
+ "fps": 30,
+ "durationInFrames": 692,
+ "audioSrc": "episodes/d23-tabehoudai/audio.m4a",
+ "tag": "GÓI GỌN MỘT TỪ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "食べ放題",
+  "kana": "たべほうだい",
+  "romaji": "tabehōdai",
+  "meaning": "ăn thả ga"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "QUÁN CÓ TẤM BIỂN",
+    "lines": [
+     {
+      "t": "Ăn bao nhiêu"
+     },
+     {
+      "t": "cũng"
+     },
+     {
+      "t": "MỘT GIÁ",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 84,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đây là ",
+        "hl": false
+       },
+       {
+        "t": "thiên đường",
+        "hl": true
+       },
+       {
+        "t": " của tớ!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        19,
+        18
+       ],
+       [
+        23,
+        22
+       ],
+       [
+        31,
+        26
+       ]
+      ],
+      "doneAt": 38
+     }
+    }
+   ],
+   "to": 84
+  },
+  {
+   "stage": "word",
+   "tint": "peach",
+   "props": {
+    "label": "TỪ NÀY NÈ",
+    "chars": [
+     {
+      "c": "食べ",
+      "gloss": "ĂN"
+     },
+     {
+      "c": "放題",
+      "gloss": "THẢ CỬA"
+     }
+    ],
+    "kana": "たべほうだい",
+    "romaji": "tabehōdai",
+    "meaning": "ĂN THẢ GA"
+   },
+   "start": [],
+   "from": 84,
+   "beats": [
+    {
+     "id": "bien",
+     "from": 84,
+     "to": 215,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Biển trước quán ghi đúng từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        10
+       ],
+       [
+        15,
+        15
+       ],
+       [
+        20,
+        19
+       ],
+       [
+        26,
+        24
+       ],
+       [
+        32,
+        27
+       ],
+       [
+        39,
+        32
+       ]
+      ],
+      "doneAt": 48
+     },
+     "ja": {
+      "from": 139,
+      "to": 196
+     }
+    },
+    {
+     "id": "nghiaden",
+     "from": 215,
+     "to": 282,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Từng phần là ",
+        "hl": false
+       },
+       {
+        "t": "ăn, thả cửa",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        25,
+        20
+       ],
+       [
+        40,
+        25
+       ]
+      ],
+      "doneAt": 52
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 282,
+     "to": 359,
+     "po": "shock",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Là ",
+        "hl": false
+       },
+       {
+        "t": "ăn thả ga",
+        "hl": true
+       },
+       {
+        "t": ". Tớ vào ngay!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        5
+       ],
+       [
+        13,
+        9
+       ],
+       [
+        20,
+        13
+       ],
+       [
+        25,
+        16
+       ],
+       [
+        41,
+        20
+       ],
+       [
+        46,
+        26
+       ]
+      ],
+      "doneAt": 53
+     },
+     "stamp": {
+      "text": "VÀO NGAY",
+      "tone": "red",
+      "at": 48
+     }
+    }
+   ],
+   "to": 359
+  },
+  {
+   "stage": "list",
+   "tint": "sage",
+   "props": {
+    "label": "TỚ Ở QUÁN ĂN THẢ GA",
+    "rows": [
+     {
+      "l": "Thịt bò",
+      "r": "lấy năm đĩa"
+     },
+     {
+      "l": "Rau",
+      "r": "để trang trí"
+     },
+     {
+      "l": "Hết giờ",
+      "r": "tớ vẫn nhai"
+     }
+    ]
+   },
+   "start": [],
+   "from": 359,
+   "beats": [
+    {
+     "id": "r0",
+     "from": 359,
+     "to": 418,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "row0"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Thịt bò: ",
+        "hl": false
+       },
+       {
+        "t": "lấy năm đĩa",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        10,
+        8
+       ],
+       [
+        16,
+        12
+       ],
+       [
+        29,
+        16
+       ],
+       [
+        35,
+        21
+       ]
+      ],
+      "doneAt": 44
+     }
+    },
+    {
+     "id": "r1",
+     "from": 418,
+     "to": 471,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "row1"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Rau: ",
+        "hl": false
+       },
+       {
+        "t": "để trang trí",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        10,
+        7
+       ],
+       [
+        18,
+        13
+       ],
+       [
+        28,
+        18
+       ]
+      ],
+      "doneAt": 38
+     }
+    },
+    {
+     "id": "r2",
+     "from": 471,
+     "to": 546,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [
+      "row2"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Hết giờ rồi, ",
+        "hl": false
+       },
+       {
+        "t": "tớ vẫn nhai",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        10,
+        7
+       ],
+       [
+        16,
+        12
+       ],
+       [
+        21,
+        15
+       ],
+       [
+        37,
+        19
+       ],
+       [
+        43,
+        25
+       ]
+      ],
+      "doneAt": 50
+     }
+    }
+   ],
+   "to": 546
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Bận đến mức mượn cả tay mèo"
+   },
+   "start": [],
+   "from": 546,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 546,
+     "to": 692,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Ôn thả ga.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        23,
+        17
+       ],
+       [
+        29,
+        21
+       ],
+       [
+        38,
+        24
+       ],
+       [
+        44,
+        29
+       ],
+       [
+        50,
+        41
+       ],
+       [
+        89,
+        44
+       ],
+       [
+        115,
+        48
+       ],
+       [
+        122,
+        52
+       ]
+      ],
+      "doneAt": 130
+     }
+    }
+   ],
+   "to": 692
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.5,
+  "bgm": "study_and_relax"
+ }
+}

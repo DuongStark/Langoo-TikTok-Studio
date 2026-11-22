@@ -1,0 +1,656 @@
+{
+ "id": "d22-daiji",
+ "day": 22,
+ "fps": 30,
+ "durationInFrames": 865,
+ "audioSrc": "episodes/d22-daiji/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "大事",
+  "kana": "だいじ",
+  "romaji": "daiji",
+  "meaning": "quan trọng"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "BẠN NHẬT CHO TỚ MƯỢN SÁCH",
+    "lines": [
+     {
+      "t": "Bạn ấy dặn"
+     },
+     {
+      "t": "đây là"
+     },
+     {
+      "t": "“ĐẠI SỰ”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 92,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Một cuốn sách mà ",
+        "hl": false
+       },
+       {
+        "t": "đại sự",
+        "hl": true
+       },
+       {
+        "t": " à?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        15,
+        13
+       ],
+       [
+        21,
+        16
+       ],
+       [
+        29,
+        20
+       ],
+       [
+        35,
+        23
+       ],
+       [
+        41,
+        26
+       ]
+      ],
+      "doneAt": 53
+     }
+    }
+   ],
+   "to": 92
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "大",
+      "gloss": "ĐẠI"
+     },
+     {
+      "c": "事",
+      "gloss": "SỰ"
+     }
+    ],
+    "kana": "だいじ",
+    "romaji": "daiji",
+    "meaning": "QUAN TRỌNG"
+   },
+   "start": [],
+   "from": 92,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 92,
+     "to": 214,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy đưa sách, dặn từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        35,
+        20
+       ],
+       [
+        43,
+        23
+       ],
+       [
+        48,
+        28
+       ]
+      ],
+      "doneAt": 55
+     },
+     "ja": {
+      "from": 155,
+      "to": 195
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 214,
+     "to": 330,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "đại sự",
+        "hl": true
+       },
+       {
+        "t": ", việc lớn. Tớ hồi hộp ghê.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        25,
+        18
+       ],
+       [
+        31,
+        22
+       ],
+       [
+        43,
+        27
+       ],
+       [
+        50,
+        32
+       ],
+       [
+        55,
+        35
+       ],
+       [
+        79,
+        39
+       ],
+       [
+        84,
+        43
+       ],
+       [
+        93,
+        48
+       ]
+      ],
+      "doneAt": 101
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 330,
+     "to": 435,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ở đây là ",
+        "hl": false
+       },
+       {
+        "t": "quan trọng",
+        "hl": true
+       },
+       {
+        "t": ". Sách quý, giữ cẩn thận.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        1
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        11,
+        8
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        23,
+        20
+       ],
+       [
+        45,
+        25
+       ],
+       [
+        55,
+        30
+       ],
+       [
+        59,
+        34
+       ],
+       [
+        65,
+        38
+       ],
+       [
+        71,
+        44
+       ]
+      ],
+      "doneAt": 81
+     },
+     "stamp": {
+      "text": "SÁCH QUÝ",
+      "tone": "green",
+      "at": 76
+     }
+    }
+   ],
+   "to": 435
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "BẠN ẤY DẶN NGUYÊN CÂU",
+    "jp": "大事な本だよ。",
+    "kana": "だいじなほんだよ",
+    "romaji": "Daiji na hon da yo.",
+    "vi": "Sách quý đấy nhé."
+   },
+   "start": [],
+   "from": 435,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 435,
+     "to": 562,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nguyên câu bạn ấy dặn là vầy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        6
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        13,
+        14
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        26,
+        21
+       ],
+       [
+        45,
+        24
+       ],
+       [
+        50,
+        29
+       ]
+      ],
+      "doneAt": 58
+     },
+     "ja": {
+      "from": 501,
+      "to": 544
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 562,
+     "to": 635,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Sách quý đấy nhé.",
+        "hl": true
+       },
+       {
+        "t": " Tớ gật đầu ngay.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        17,
+        17
+       ],
+       [
+        22,
+        20
+       ],
+       [
+        38,
+        24
+       ],
+       [
+        47,
+        28
+       ],
+       [
+        51,
+        34
+       ]
+      ],
+      "doneAt": 58
+     }
+    },
+    {
+     "id": "lo",
+     "from": 635,
+     "to": 727,
+     "po": "stare",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ giữ kỹ lắm. ",
+        "hl": false
+       },
+       {
+        "t": "Chỉ dính tí mỡ hành",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        13,
+        9
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        39,
+        18
+       ],
+       [
+        44,
+        23
+       ],
+       [
+        50,
+        26
+       ],
+       [
+        55,
+        29
+       ],
+       [
+        60,
+        35
+       ]
+      ],
+      "doneAt": 68
+     }
+    }
+   ],
+   "to": 727
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Người lạ mà “thân thiết” với tớ"
+   },
+   "start": [],
+   "from": 727,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 727,
+     "to": 865,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Chuyện đại sự đấy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        23,
+        17
+       ],
+       [
+        29,
+        21
+       ],
+       [
+        37,
+        24
+       ],
+       [
+        42,
+        29
+       ],
+       [
+        47,
+        41
+       ],
+       [
+        83,
+        48
+       ],
+       [
+        104,
+        52
+       ],
+       [
+        110,
+        55
+       ],
+       [
+        116,
+        60
+       ]
+      ],
+      "doneAt": 122
+     }
+    }
+   ],
+   "to": 865
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "lobby_time"
+ }
+}

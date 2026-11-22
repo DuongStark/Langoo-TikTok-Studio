@@ -1,0 +1,665 @@
+{
+ "id": "d27-dougu",
+ "day": 27,
+ "fps": 30,
+ "durationInFrames": 896,
+ "audioSrc": "episodes/d27-dougu/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "道具",
+  "kana": "どうぐ",
+  "romaji": "dōgu",
+  "meaning": "dụng cụ"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "BẠN NHẬT DỌN BẾP",
+    "lines": [
+     {
+      "t": "Bạn ấy gọi nồi niêu là"
+     },
+     {
+      "t": "“ĐẠO CỤ”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 101,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Bếp này ",
+        "hl": false
+       },
+       {
+        "t": "diễn kịch",
+        "hl": true
+       },
+       {
+        "t": " à?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        17,
+        17
+       ],
+       [
+        23,
+        20
+       ]
+      ],
+      "doneAt": 34
+     }
+    }
+   ],
+   "to": 101
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "道",
+      "gloss": "ĐẠO"
+     },
+     {
+      "c": "具",
+      "gloss": "CỤ"
+     }
+    ],
+    "kana": "どうぐ",
+    "romaji": "dōgu",
+    "meaning": "DỤNG CỤ"
+   },
+   "start": [],
+   "from": 101,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 101,
+     "to": 229,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy chỉ tủ đồ bếp, nói từ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        18,
+        13
+       ],
+       [
+        25,
+        16
+       ],
+       [
+        31,
+        21
+       ],
+       [
+        44,
+        25
+       ],
+       [
+        49,
+        28
+       ],
+       [
+        55,
+        33
+       ]
+      ],
+      "doneAt": 63
+     },
+     "ja": {
+      "from": 171,
+      "to": 210
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 229,
+     "to": 341,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "đạo cụ",
+        "hl": true
+       },
+       {
+        "t": ", đồ để diễn trên sân khấu.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        24,
+        18
+       ],
+       [
+        34,
+        22
+       ],
+       [
+        59,
+        25
+       ],
+       [
+        64,
+        28
+       ],
+       [
+        71,
+        33
+       ],
+       [
+        76,
+        38
+       ],
+       [
+        83,
+        42
+       ],
+       [
+        90,
+        48
+       ]
+      ],
+      "doneAt": 97
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 341,
+     "to": 450,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ở đây là ",
+        "hl": false
+       },
+       {
+        "t": "dụng cụ",
+        "hl": true
+       },
+       {
+        "t": ". Nồi chảo thật hẳn hoi.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        1
+       ],
+       [
+        7,
+        5
+       ],
+       [
+        12,
+        8
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        26,
+        17
+       ],
+       [
+        46,
+        21
+       ],
+       [
+        52,
+        26
+       ],
+       [
+        61,
+        31
+       ],
+       [
+        69,
+        35
+       ],
+       [
+        76,
+        40
+       ]
+      ],
+      "doneAt": 84
+     },
+     "stamp": {
+      "text": "ĐỒ THẬT",
+      "tone": "green",
+      "at": 80
+     }
+    }
+   ],
+   "to": 450
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "BẠN ẤY NHỜ NGUYÊN CÂU",
+    "jp": "その道具、取って。",
+    "kana": "そのどうぐとって",
+    "romaji": "Sono dōgu, totte.",
+    "vi": "Đưa tớ cái dụng cụ đó."
+   },
+   "start": [],
+   "from": 450,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 450,
+     "to": 570,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Rồi bạn ấy nhờ tớ vầy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        26,
+        17
+       ],
+       [
+        32,
+        22
+       ]
+      ],
+      "doneAt": 40
+     },
+     "ja": {
+      "from": 498,
+      "to": 552
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 570,
+     "to": 658,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Đưa tớ cái dụng cụ đó.",
+        "hl": true
+       },
+       {
+        "t": " Tớ đưa ngay.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        15,
+        10
+       ],
+       [
+        22,
+        15
+       ],
+       [
+        28,
+        18
+       ],
+       [
+        33,
+        22
+       ],
+       [
+        53,
+        25
+       ],
+       [
+        58,
+        29
+       ],
+       [
+        64,
+        35
+       ]
+      ],
+      "doneAt": 72
+     }
+    },
+    {
+     "id": "lo",
+     "from": 658,
+     "to": 763,
+     "po": "stare",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ đưa cái ",
+        "hl": false
+       },
+       {
+        "t": "bát ăn của tớ",
+        "hl": true
+       },
+       {
+        "t": ". Đạo cụ xin cơm.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        25,
+        17
+       ],
+       [
+        31,
+        21
+       ],
+       [
+        37,
+        25
+       ],
+       [
+        42,
+        29
+       ],
+       [
+        61,
+        32
+       ],
+       [
+        67,
+        36
+       ],
+       [
+        74,
+        41
+       ]
+      ],
+      "doneAt": 80
+     }
+    }
+   ],
+   "to": 763
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Bạn Nhật rủ tớ chụp “tả chân”"
+   },
+   "start": [],
+   "from": 763,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 763,
+     "to": 896,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Đồ nghề của tớ đấy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        15,
+        13
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        26,
+        21
+       ],
+       [
+        34,
+        24
+       ],
+       [
+        38,
+        29
+       ],
+       [
+        43,
+        41
+       ],
+       [
+        74,
+        44
+       ],
+       [
+        79,
+        49
+       ],
+       [
+        98,
+        53
+       ],
+       [
+        103,
+        56
+       ],
+       [
+        111,
+        61
+       ]
+      ],
+      "doneAt": 118
+     }
+    }
+   ],
+   "to": 896
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.6,
+  "bgm": "lobby_time"
+ }
+}

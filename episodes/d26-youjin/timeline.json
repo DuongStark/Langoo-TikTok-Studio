@@ -1,0 +1,648 @@
+{
+ "id": "d26-youjin",
+ "day": 26,
+ "fps": 30,
+ "durationInFrames": 844,
+ "audioSrc": "episodes/d26-youjin/audio.m4a",
+ "tag": "GIẢI MÃ HÁN TỰ",
+ "url": "langoo.org",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "用心",
+  "kana": "ようじん",
+  "romaji": "yōjin",
+  "meaning": "cẩn thận"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  }
+ },
+ "scenes": [
+  {
+   "stage": "statement",
+   "tint": "midnight",
+   "props": {
+    "kicker": "TỐI RA PHỐ CÙNG BẠN NHẬT",
+    "lines": [
+     {
+      "t": "Bạn ấy dặn tớ"
+     },
+     {
+      "t": "phải"
+     },
+     {
+      "t": "“DỤNG TÂM”",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 92,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ có ",
+        "hl": false
+       },
+       {
+        "t": "ý đồ gì",
+        "hl": true
+       },
+       {
+        "t": " đâu!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        5
+       ],
+       [
+        14,
+        7
+       ],
+       [
+        19,
+        10
+       ],
+       [
+        23,
+        13
+       ],
+       [
+        28,
+        18
+       ]
+      ],
+      "doneAt": 35
+     }
+    }
+   ],
+   "to": 92
+  },
+  {
+   "stage": "word",
+   "tint": "cream",
+   "props": {
+    "label": "CHỮ NÀY NÈ",
+    "chars": [
+     {
+      "c": "用",
+      "gloss": "DỤNG"
+     },
+     {
+      "c": "心",
+      "gloss": "TÂM"
+     }
+    ],
+    "kana": "ようじん",
+    "romaji": "yōjin",
+    "meaning": "CẨN THẬN"
+   },
+   "start": [],
+   "from": 92,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 92,
+     "to": 229,
+     "po": "stare",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn ấy chỉ biển góc phố, đọc chữ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        19,
+        15
+       ],
+       [
+        26,
+        19
+       ],
+       [
+        35,
+        24
+       ],
+       [
+        41,
+        28
+       ],
+       [
+        50,
+        32
+       ],
+       [
+        56,
+        37
+       ]
+      ],
+      "doneAt": 66
+     },
+     "ja": {
+      "from": 165,
+      "to": 211
+     }
+    },
+    {
+     "id": "hanviet",
+     "from": 229,
+     "to": 332,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Âm Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "dụng tâm",
+        "hl": true
+       },
+       {
+        "t": ". Nghe như có ý đồ xấu.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        24,
+        19
+       ],
+       [
+        33,
+        24
+       ],
+       [
+        53,
+        29
+       ],
+       [
+        58,
+        33
+       ],
+       [
+        65,
+        36
+       ],
+       [
+        70,
+        38
+       ],
+       [
+        76,
+        41
+       ],
+       [
+        81,
+        46
+       ]
+      ],
+      "doneAt": 87
+     }
+    },
+    {
+     "id": "nghia",
+     "from": 332,
+     "to": 420,
+     "po": "eureka",
+     "zoom": true,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Ở đây là ",
+        "hl": false
+       },
+       {
+        "t": "cẩn thận",
+        "hl": true
+       },
+       {
+        "t": ", coi chừng.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        1
+       ],
+       [
+        7,
+        5
+       ],
+       [
+        13,
+        8
+       ],
+       [
+        22,
+        12
+       ],
+       [
+        28,
+        18
+       ],
+       [
+        50,
+        22
+       ],
+       [
+        56,
+        29
+       ]
+      ],
+      "doneAt": 64
+     },
+     "stamp": {
+      "text": "COI CHỪNG",
+      "tone": "green",
+      "at": 59
+     }
+    }
+   ],
+   "to": 420
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "TẤM BIỂN GHI",
+    "jp": "火の用心",
+    "kana": "ひのようじん",
+    "romaji": "Hi no yōjin",
+    "vi": "Cẩn thận lửa."
+   },
+   "start": [],
+   "from": 420,
+   "beats": [
+    {
+     "id": "cau",
+     "from": 420,
+     "to": 515,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tấm biển ghi đầy đủ là vầy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        17,
+        16
+       ],
+       [
+        22,
+        19
+       ],
+       [
+        28,
+        22
+       ],
+       [
+        33,
+        27
+       ]
+      ],
+      "doneAt": 44
+     },
+     "ja": {
+      "from": 471,
+      "to": 496
+     }
+    },
+    {
+     "id": "nghiacau",
+     "from": 515,
+     "to": 592,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Cẩn thận lửa.",
+        "hl": true
+       },
+       {
+        "t": " Biển nhắc phòng cháy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        15,
+        13
+       ],
+       [
+        21,
+        18
+       ],
+       [
+        37,
+        23
+       ],
+       [
+        46,
+        29
+       ],
+       [
+        53,
+        35
+       ]
+      ],
+      "doneAt": 61
+     }
+    },
+    {
+     "id": "lo",
+     "from": 592,
+     "to": 698,
+     "po": "stare",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ cẩn thận nhất với ",
+        "hl": false
+       },
+       {
+        "t": "đĩa cá",
+        "hl": true
+       },
+       {
+        "t": ". Dụng tâm cả đấy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        28,
+        20
+       ],
+       [
+        32,
+        24
+       ],
+       [
+        38,
+        28
+       ],
+       [
+        58,
+        33
+       ],
+       [
+        65,
+        37
+       ],
+       [
+        70,
+        40
+       ],
+       [
+        74,
+        45
+       ]
+      ],
+      "doneAt": 81
+     }
+    }
+   ],
+   "to": 698
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Đồ làm bếp mà là “đạo cụ”?"
+   },
+   "start": [],
+   "from": 698,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 698,
+     "to": 844,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ vừa lưu nó vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Ôn cẩn thận.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        12,
+        10
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        23,
+        17
+       ],
+       [
+        29,
+        21
+       ],
+       [
+        40,
+        24
+       ],
+       [
+        46,
+        29
+       ],
+       [
+        52,
+        41
+       ],
+       [
+        95,
+        44
+       ],
+       [
+        115,
+        48
+       ],
+       [
+        121,
+        54
+       ]
+      ],
+      "doneAt": 130
+     }
+    }
+   ],
+   "to": 844
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "lobby_time"
+ }
+}
