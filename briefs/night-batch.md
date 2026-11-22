@@ -19,7 +19,7 @@ Sanity check before writing anything new: `./scripts/studio build d01-benkyou &&
 
 Fill the posting schedule **in day order**, 2 episodes per day (the daily series `giai-ma-han-tu` + that day's alternating series — `./scripts/studio plan` shows exactly which slots are missing). Start at the first missing slot.
 
-**Keep going until day 14 is complete, or until quota/time is about to run out — whichever comes first.** Finishing an earlier target (e.g. "day 7") is NOT a reason to stop. Only stop starting new episodes when you estimate less than ~30 minutes of quota/time remain; then deliver.
+**Keep going until day 21 is complete, or until quota/time is about to run out — whichever comes first.** Finishing an earlier target (e.g. "day 14") is NOT a reason to stop. If day 21 is done and quota remains, continue to day 28. Only stop starting new episodes when you estimate less than ~30 minutes of quota/time remain; then deliver.
 
 ## 3. For each episode
 
@@ -35,6 +35,10 @@ Fill the posting schedule **in day order**, 2 episodes per day (the daily series
 4. **Run `./scripts/studio all <id>`** and fix whatever it blocks on.
 5. **Voice retries.** If `verify` flags a Vietnamese line (`⚠ … NGHE LẠI BẰNG TAI`), delete that clip (`episodes/<id>/voice/vi_<beat>_*.wav`) and rerun `./scripts/studio voice <id> && ./scripts/studio all <id>` — VieNeu samples differently each time. Max 3 retries per line; if it still flags, rewrite the line more simply (shorter words, fewer loanwords) once, then accept and list it in the report.
 6. **Look at `out/<id>/sheet.jpg` and `frame0.jpg`.** Text cut off, overlapping, unreadable → fix the script (shorter strings) and rerun.
+
+## 3b. Cross-review every batch (mandatory)
+
+Before delivering each batch of 2–3 episodes, run the separate review pass described in `briefs/review-checklist.md` and act on it. The owner cannot check anything until the run is over, so this pass is the only quality gate. Include the scores and reviewer notes in the report.
 
 ## 4. Before delivering the last batch
 
