@@ -44,8 +44,8 @@
         "top": {
           "tone": "bad",
           "label": "SÁCH DẠY",
-          "jp": "お疲れ様",
-          "romaji": "otsukaresama",
+          "jp": "お疲れ",
+          "romaji": "otsukare",
           "vi": "= cậu vất vả rồi"
         },
         "bottom": {
@@ -65,8 +65,8 @@
           "po": "think",
           "say": "Sách dịch câu này là *cậu vất vả rồi*.",
           "ja": {
-            "text": "おつかれさま。",
-            "kanji": "お疲れ様",
+            "text": "おつかれ。",
+            "kanji": "お疲れ",
             "speakers": [
               2
             ]
