@@ -63,7 +63,7 @@
           "show": [
             "kana"
           ],
-          "say": "Thấy tớ cầm đũa ăn mì, bạn ấy nói chữ này.",
+          "say": "Bạn ấy viết chữ này lên giấy ăn.",
           "ja": {
             "text": "にんげん",
             "kanji": "人間",
@@ -130,7 +130,7 @@
         {
           "id": "liem",
           "po": "sleepy",
-          "say": "Rồi tớ ăn xong, *liếm sạch cái bát*."
+          "say": "Rồi tớ liếm sạch bát. Bạn ấy *rút lại chữ đó*."
         }
       ]
     },
@@ -144,7 +144,7 @@
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Ôn như người."
+          "say": "Từ này vào thẻ ôn *langoo.org* của tớ rồi. Ôn như người."
         }
       ]
     }
@@ -160,6 +160,6 @@
       "hanviet",
       "langoo"
     ],
-    "pinnedComment": "Cho đủ ý: 人間 (にんげん) là con người, loài người; cũng dùng để nói tính cách, con người của ai đó. Tiếng Việt “nhân gian” (cõi người, cõi đời) dùng đúng hai chữ này — trong tiếng Nhật nghĩa “cõi đời” chỉ còn ở cách đọc じんかん, rất hiếm gặp. まるで〜みたい = y như là… Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+    "pinnedComment": "Cho đủ ý: 人間 (にんげん) là con người, loài người; cũng dùng để nói tính cách, con người của ai đó. Tiếng Việt “nhân gian” (cõi người, cõi đời) dùng đúng hai chữ này — trong tiếng Nhật nghĩa “cõi đời” giờ chỉ còn trong văn cổ, như câu 人間五十年, hoặc cách đọc じんかん. まるで〜みたい = y như là… Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

@@ -63,7 +63,7 @@
           "show": [
             "kana"
           ],
-          "say": "Bạn ấy đứng ở cửa, hỏi tớ từ này.",
+          "say": "Bạn ấy nhắn tin, có đúng từ này.",
           "ja": {
             "text": "ようい",
             "kanji": "用意",
@@ -130,7 +130,7 @@
         {
           "id": "them",
           "po": "sleepy",
-          "say": "Còn quần áo thì *chưa xếp gì*."
+          "say": "Ba lô của tớ: toàn bim bim, *không một cái áo*."
         }
       ]
     },
@@ -144,7 +144,7 @@
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Cái này chuẩn bị xong."
+          "say": "Tớ cất nó vào thẻ ôn *langoo.org*. Cái này chuẩn bị xong."
         }
       ]
     }

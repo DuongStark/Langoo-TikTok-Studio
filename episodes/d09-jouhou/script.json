@@ -92,7 +92,7 @@
             "text": "THỞ PHÀO",
             "tone": "green"
           },
-          "say": "Bạn ấy phì cười: là *thông tin* thôi mà."
+          "say": "Tớ khai luôn: tủ lạnh còn hộp kem. Bạn ấy cười: *thông tin* thôi."
         }
       ]
     },
@@ -101,10 +101,10 @@
       "tint": "peach",
       "props": {
         "label": "BẠN ẤY HỎI NGUYÊN CÂU",
-        "jp": "ラーメンの情報ある？",
-        "kana": "らーめんのじょうほうある",
-        "romaji": "Rāmen no jōhō aru?",
-        "vi": "Có tin quán mì nào không?"
+        "jp": "おいしいラーメン屋の情報ない？",
+        "kana": "おいしいらーめんやのじょうほうない",
+        "romaji": "Oishii rāmen-ya no jōhō nai?",
+        "vi": "Có tin quán mì ngon nào không?"
       },
       "beats": [
         {
@@ -112,8 +112,8 @@
           "po": "point",
           "say": "Bạn ấy chỉ vào điện thoại, hỏi thế này.",
           "ja": {
-            "text": "らーめんの、じょうほう、ある？",
-            "kanji": "ラーメンの情報ある",
+            "text": "おいしい、らーめんやの、じょうほう、ない？",
+            "kanji": "美味しいラーメン屋の情報ない",
             "speakers": [
               13
             ]
@@ -125,12 +125,12 @@
           "show": [
             "vi"
           ],
-          "say": "*Có tin quán mì nào không?* Hỏi đúng người!"
+          "say": "*Có tin quán mì ngon nào không?* Hỏi đúng người!"
         },
         {
           "id": "nam",
           "po": "proud",
-          "say": "Tin về đồ ăn thì *tớ nắm hết*."
+          "say": "Tin quán mì thì tớ nắm hết. Chỉ là *tớ ăn trước*."
         }
       ]
     },
@@ -144,7 +144,7 @@
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Tin mật đấy."
+          "say": "Tớ vừa lưu nó vào thẻ ôn trên *langoo.org*. Tin mật đấy."
         }
       ]
     }

@@ -4,51 +4,162 @@
   "title": "無理 — bạn Nhật bảo tớ “vô lý”",
   "format": "giai-ma-han-tu",
   "bgm": "lobby_time",
-  "word": { "jp": "無理", "kana": "むり", "romaji": "muri", "meaning": "quá sức" },
+  "word": {
+    "jp": "無理",
+    "kana": "むり",
+    "romaji": "muri",
+    "meaning": "quá sức"
+  },
   "scenes": [
     {
-      "stage": "statement", "tint": "midnight",
+      "stage": "statement",
+      "tint": "midnight",
       "props": {
         "kicker": "TỚ ÔM CẢ THÙNG BÁNH",
-        "lines": [ { "t": "Bạn Nhật nói tớ" }, { "t": "là" }, { "t": "“VÔ LÝ”", "accent": true } ]
+        "lines": [
+          {
+            "t": "Bạn Nhật nói tớ"
+          },
+          {
+            "t": "là"
+          },
+          {
+            "t": "“VÔ LÝ”",
+            "accent": true
+          }
+        ]
       },
-      "beats": [ { "id": "hook", "po": "shock", "say": "Tớ *vô lý chỗ nào*?" } ]
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ *vô lý chỗ nào*?"
+        }
+      ]
     },
     {
-      "stage": "word", "tint": "cream",
+      "stage": "word",
+      "tint": "cream",
       "props": {
         "label": "CHỮ NÀY NÈ",
-        "chars": [ { "c": "無", "gloss": "VÔ" }, { "c": "理", "gloss": "LÝ" } ],
-        "kana": "むり", "romaji": "muri", "meaning": "QUÁ SỨC"
+        "chars": [
+          {
+            "c": "無",
+            "gloss": "VÔ"
+          },
+          {
+            "c": "理",
+            "gloss": "LÝ"
+          }
+        ],
+        "kana": "むり",
+        "romaji": "muri",
+        "meaning": "QUÁ SỨC"
       },
       "beats": [
-        { "id": "ban", "po": "stare", "show": ["kana"], "say": "Thấy tớ ôm thùng bánh, bạn ấy nói từ này.",
-          "ja": { "text": "むり", "kanji": "無理", "speakers": [2, 13] } },
-        { "id": "hanviet", "po": "think", "show": ["gloss"], "say": "Âm Hán Việt là *vô lý*. Tớ giận đỏ mặt." },
-        { "id": "nghia", "po": "eureka", "zoom": true, "show": ["meaning"], "stamp": { "text": "LÀ LO CHO TỚ", "tone": "green" },
-          "say": "Bạn ấy đỡ hộ nửa thùng. Ý là *quá sức*!" }
+        {
+          "id": "ban",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Thấy tớ ôm thùng bánh, bạn ấy nói từ này.",
+          "ja": {
+            "text": "むりだよ！",
+            "kanji": "無理だよ",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "show": [
+            "gloss"
+          ],
+          "say": "Âm Hán Việt là *vô lý*. Tớ giận đỏ mặt."
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "LÀ LO CHO TỚ",
+            "tone": "green"
+          },
+          "say": "Bạn ấy đỡ hộ nửa thùng. Ý là *quá sức*!"
+        }
       ]
     },
     {
-      "stage": "example", "tint": "peach",
-      "props": { "label": "BẠN ẤY DẶN THÊM", "jp": "無理しないでね。", "kana": "むりしないでね", "romaji": "Muri shinaide ne.", "vi": "Đừng cố quá sức nhé." },
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY DẶN THÊM",
+        "jp": "無理しないでね。",
+        "kana": "むりしないでね",
+        "romaji": "Muri shinaide ne.",
+        "vi": "Đừng cố quá sức nhé."
+      },
       "beats": [
-        { "id": "cau", "po": "point", "say": "Bạn ấy dặn thêm câu này.",
-          "ja": { "text": "むり、しないでね。", "kanji": "無理しないでね", "speakers": [13] } },
-        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Đừng cố quá sức nhé.* Nghe mà ấm lòng." },
-        { "id": "lo", "po": "sleepy", "say": "Từ đó tớ *không cố gì nữa*." }
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Bạn ấy dặn thêm câu này.",
+          "ja": {
+            "text": "むり、しないでね。",
+            "kanji": "無理しないでね",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Đừng cố quá sức nhé.* Nghe mà ấm lòng."
+        },
+        {
+          "id": "lo",
+          "po": "sleepy",
+          "say": "Từ đó tớ *không cố gì nữa*."
+        }
       ]
     },
     {
-      "stage": "langoo", "tint": "blue",
-      "props": { "teaser": "TẬP SAU ▸ Bạn Nhật hỏi “thú vị” của tớ" },
-      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Ôn vừa sức thôi." } ]
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Bạn Nhật hỏi “thú vị” của tớ"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Từ này vào thẻ ôn *langoo.org* của tớ rồi. Ôn vừa sức thôi."
+        }
+      ]
     }
   ],
   "post": {
     "coverText": "VÔ LÝ = QUÁ SỨC",
     "caption": "Pô ôm cả thùng bánh, bạn Nhật nói 無理 — Hán Việt là “vô lý”, Pô giận đỏ mặt. Hóa ra là “quá sức”, rồi còn dặn 無理しないでね: đừng cố quá sức nhé. Dạo này bạn có đang cố quá sức không?",
-    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
     "pinnedComment": "Cho đủ ý: 無理 (むり) hằng ngày là quá sức, không làm được: 無理です = không được đâu, 無理しないで = đừng cố quá. Nghĩa “vô lý, trái lẽ” cũng có (無理を言う = đòi hỏi vô lý), nhưng nghe nhiều nhất vẫn là nghĩa “quá sức, không thể”. Tiếng Việt “vô lý” viết bằng đúng hai chữ 無理 này. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

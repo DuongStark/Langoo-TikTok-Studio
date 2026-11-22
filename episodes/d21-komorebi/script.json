@@ -4,56 +4,181 @@
   "title": "木漏れ日 — nắng lọt qua lá cũng có tên",
   "format": "goi-gon-mot-tu",
   "bgm": "study_and_relax",
-  "word": { "jp": "木漏れ日", "kana": "こもれび", "romaji": "komorebi", "meaning": "nắng xuyên kẽ lá" },
+  "word": {
+    "jp": "木漏れ日",
+    "kana": "こもれび",
+    "romaji": "komorebi",
+    "meaning": "nắng xuyên kẽ lá"
+  },
   "scenes": [
     {
-      "stage": "statement", "tint": "midnight",
+      "stage": "statement",
+      "tint": "midnight",
       "props": {
         "kicker": "NGỦ TRƯA DƯỚI GỐC CÂY",
-        "lines": [ { "t": "Nắng lọt qua lá" }, { "t": "cũng có" }, { "t": "TÊN RIÊNG", "accent": true } ]
+        "lines": [
+          {
+            "t": "Nắng lọt qua lá"
+          },
+          {
+            "t": "cũng có"
+          },
+          {
+            "t": "TÊN RIÊNG",
+            "accent": true
+          }
+        ]
       },
-      "beats": [ { "id": "hook", "po": "stare", "say": "Tiếng Nhật *đặt tên cho cả nắng*." } ]
+      "beats": [
+        {
+          "id": "hook",
+          "po": "stare",
+          "say": "Tiếng Nhật *đặt tên cho cả nắng*."
+        }
+      ]
     },
     {
-      "stage": "word", "tint": "sage",
+      "stage": "word",
+      "tint": "sage",
       "props": {
         "label": "TỪ NÀY NÈ",
-        "chars": [ { "c": "木", "gloss": "CÂY" }, { "c": "漏れ", "gloss": "LỌT QUA" }, { "c": "日", "gloss": "NẮNG" } ],
-        "kana": "こもれび", "romaji": "komorebi", "meaning": "NẮNG XUYÊN KẼ LÁ"
+        "chars": [
+          {
+            "c": "木",
+            "gloss": "CÂY"
+          },
+          {
+            "c": "漏れ",
+            "gloss": "LỌT QUA"
+          },
+          {
+            "c": "日",
+            "gloss": "NẮNG"
+          }
+        ],
+        "kana": "こもれび",
+        "romaji": "komorebi",
+        "meaning": "NẮNG XUYÊN KẼ LÁ"
       },
       "beats": [
-        { "id": "gap", "po": "stare", "show": ["kana"], "say": "Bạn Nhật chỉ lên tán cây, nói từ này.",
-          "ja": { "text": "こもれび", "kanji": "木漏れ日", "speakers": [2, 13] } },
-        { "id": "nghiaden", "po": "point", "show": ["gloss"], "say": "Từng chữ là *cây, lọt qua, nắng*." },
-        { "id": "nghia", "po": "eureka", "zoom": true, "show": ["meaning"], "stamp": { "text": "MỘT TỪ THÔI", "tone": "green" },
-          "say": "Là *nắng xuyên kẽ lá*. Gói gọn một từ!" }
+        {
+          "id": "gap",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Bạn Nhật chỉ lên tán cây, nói từ này.",
+          "ja": {
+            "text": "こもれび",
+            "kanji": "木漏れ日",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiaden",
+          "po": "point",
+          "show": [
+            "gloss"
+          ],
+          "say": "Từng chữ là *cây, lọt qua, nắng*."
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "MỘT TỪ THÔI",
+            "tone": "green"
+          },
+          "say": "Là *nắng xuyên kẽ lá*. Gói gọn một từ!"
+        }
       ]
     },
     {
-      "stage": "photo", "tint": "cream",
-      "props": { "label": "CHỖ TỚ NẰM", "src": "episodes/d21-komorebi/light.jpg", "caption": "đây là こもれび" },
-      "beats": [ { "id": "anh", "po": "sleepy", "say": "Chỗ tớ nằm trưa nay *trông thế này*." } ]
-    },
-    {
-      "stage": "example", "tint": "peach",
-      "props": { "label": "TỚ NÓI THỬ", "jp": "木漏れ日が気持ちいい。", "kana": "こもれびがきもちいい", "romaji": "Komorebi ga kimochi ii.", "vi": "Nắng xuyên kẽ lá dễ chịu ghê." },
+      "stage": "photo",
+      "tint": "cream",
+      "props": {
+        "label": "CHỖ TỚ NẰM",
+        "src": "episodes/d21-komorebi/light.jpg",
+        "caption": "đây là こもれび"
+      },
       "beats": [
-        { "id": "cau", "po": "point", "say": "Tớ nói thử một câu.",
-          "ja": { "text": "こもれびが、きもちいい。", "kanji": "木漏れ日が気持ちいい", "speakers": [2] } },
-        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Nắng xuyên kẽ lá dễ chịu ghê.*" },
-        { "id": "lo", "po": "sleepy", "say": "Dễ chịu đến mức *tớ ngủ tới chiều*." }
+        {
+          "id": "anh",
+          "po": "sleepy",
+          "say": "Chỗ tớ nằm trưa nay. *Gối là rễ cây*."
+        }
       ]
     },
     {
-      "stage": "langoo", "tint": "blue",
-      "props": { "teaser": "TẬP SAU ▸ Ăn bao nhiêu cũng một giá" },
-      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Ôn dưới gốc cây." } ]
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "TỚ NÓI THỬ",
+        "jp": "木漏れ日が気持ちいい。",
+        "kana": "こもれびがきもちいい",
+        "romaji": "Komorebi ga kimochi ii.",
+        "vi": "Nắng xuyên kẽ lá dễ chịu ghê."
+      },
+      "beats": [
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Tớ nói thử một câu.",
+          "ja": {
+            "text": "こもれびが、きもちいい。",
+            "kanji": "木漏れ日が気持ちいい",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Nắng xuyên kẽ lá dễ chịu ghê.*"
+        },
+        {
+          "id": "lo",
+          "po": "sleepy",
+          "say": "Nắng lốm đốm như *bánh mì nướng*. Tớ đói rồi."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Ăn bao nhiêu cũng một giá"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ vừa lưu nó vào thẻ ôn trên *langoo.org*. Ôn dưới gốc cây."
+        }
+      ]
     }
   ],
   "post": {
     "coverText": "NẮNG XUYÊN KẼ LÁ = 木漏れ日",
     "caption": "Tiếng Nhật có hẳn một từ cho nắng lọt qua tán lá: 木漏れ日 (こもれび). Pô nằm ngủ trưa dưới đó và… ngủ tới chiều. Bạn thích nắng sớm, nắng chiều hay nắng xuyên kẽ lá?",
-    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tuvungtiengnhat", "langoo"],
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tuvungtiengnhat",
+      "langoo"
+    ],
     "pinnedComment": "Cho đủ ý: 木漏れ日 (こもれび) là ánh nắng lọt qua kẽ lá của tán cây, ghép từ 木 (cây), 漏れ (lọt ra) và 日 (nắng). Hay được nhắc như một từ khó dịch gọn sang ngôn ngữ khác. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

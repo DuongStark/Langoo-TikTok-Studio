@@ -4,51 +4,161 @@
   "title": "猫背 — người cũng có “lưng mèo”",
   "format": "goi-gon-mot-tu",
   "bgm": "study_and_relax",
-  "word": { "jp": "猫背", "kana": "ねこぜ", "romaji": "nekoze", "meaning": "gù lưng" },
+  "word": {
+    "jp": "猫背",
+    "kana": "ねこぜ",
+    "romaji": "nekoze",
+    "meaning": "gù lưng"
+  },
   "scenes": [
     {
-      "stage": "statement", "tint": "midnight",
+      "stage": "statement",
+      "tint": "midnight",
       "props": {
         "kicker": "NGỒI HỌC CẠNH BẠN NHẬT",
-        "lines": [ { "t": "Bạn ấy than" }, { "t": "mình có" }, { "t": "LƯNG MÈO", "accent": true } ]
+        "lines": [
+          {
+            "t": "Bạn ấy than"
+          },
+          {
+            "t": "mình có"
+          },
+          {
+            "t": "LƯNG MÈO",
+            "accent": true
+          }
+        ]
       },
-      "beats": [ { "id": "hook", "po": "think", "say": "Người mà *có lưng mèo*?" } ]
+      "beats": [
+        {
+          "id": "hook",
+          "po": "think",
+          "say": "Người mà *có lưng mèo*?"
+        }
+      ]
     },
     {
-      "stage": "word", "tint": "peach",
+      "stage": "word",
+      "tint": "peach",
       "props": {
         "label": "TỪ NÀY NÈ",
-        "chars": [ { "c": "猫", "gloss": "MÈO" }, { "c": "背", "gloss": "LƯNG" } ],
-        "kana": "ねこぜ", "romaji": "nekoze", "meaning": "GÙ LƯNG"
+        "chars": [
+          {
+            "c": "猫",
+            "gloss": "MÈO"
+          },
+          {
+            "c": "背",
+            "gloss": "LƯNG"
+          }
+        ],
+        "kana": "ねこぜ",
+        "romaji": "nekoze",
+        "meaning": "GÙ LƯNG"
       },
       "beats": [
-        { "id": "gap", "po": "stare", "show": ["kana"], "say": "Bạn ấy vươn vai, than đúng từ này.",
-          "ja": { "text": "ねこぜ", "kanji": "猫背", "speakers": [2, 13] } },
-        { "id": "nghiaden", "po": "proud", "show": ["gloss"], "say": "Nghĩa đen là *lưng mèo*. Tớ tự hào ghê." },
-        { "id": "nghia", "po": "shock", "zoom": true, "show": ["meaning"], "stamp": { "text": "LẤY TỚ LÀM MẪU", "tone": "red" },
-          "say": "Ý là *gù lưng*. Lấy tớ ra làm ví dụ!" }
+        {
+          "id": "gap",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Bạn ấy vươn vai, than đúng từ này.",
+          "ja": {
+            "text": "ねこぜ",
+            "kanji": "猫背",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiaden",
+          "po": "proud",
+          "show": [
+            "gloss"
+          ],
+          "say": "Nghĩa đen là *lưng mèo*. Tớ tự hào ghê."
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "DÁNG XẤU?!",
+            "tone": "red"
+          },
+          "say": "Ý là *gù lưng*. Lấy tớ ra làm ví dụ!"
+        }
       ]
     },
     {
-      "stage": "example", "tint": "sage",
-      "props": { "label": "BẠN ẤY CÒN NÓI", "jp": "猫背を直したい。", "kana": "ねこぜをなおしたい", "romaji": "Nekoze o naoshitai.", "vi": "Tớ muốn hết gù lưng." },
+      "stage": "example",
+      "tint": "sage",
+      "props": {
+        "label": "BẠN ẤY CÒN NÓI",
+        "jp": "猫背を直したい。",
+        "kana": "ねこぜをなおしたい",
+        "romaji": "Nekoze o naoshitai.",
+        "vi": "Tớ muốn hết gù lưng."
+      },
       "beats": [
-        { "id": "cau", "po": "point", "say": "Bạn ấy còn nói câu này.",
-          "ja": { "text": "ねこぜを、なおしたい。", "kanji": "猫背を直したい", "speakers": [13] } },
-        { "id": "nghiacau", "po": "think", "show": ["vi"], "say": "*Tớ muốn hết gù lưng.* Tớ cũng thử ngồi thẳng." },
-        { "id": "lo", "po": "sleepy", "say": "Được chốc lát, *tớ lại cong như cũ*." }
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Bạn ấy còn nói câu này.",
+          "ja": {
+            "text": "ねこぜを、なおしたい。",
+            "kanji": "猫背を直したい",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "think",
+          "show": [
+            "vi"
+          ],
+          "say": "*Tớ muốn hết gù lưng.* Tớ cũng thử ngồi thẳng."
+        },
+        {
+          "id": "lo",
+          "po": "sleepy",
+          "say": "Mèo cong lưng là *dáng chuẩn*. Tớ khỏi sửa."
+        }
       ]
     },
     {
-      "stage": "langoo", "tint": "blue",
-      "props": { "teaser": "TẬP SAU ▸ Nắng lọt qua lá cũng có tên" },
-      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Ngồi cong mà ôn." } ]
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Nắng lọt qua lá cũng có tên"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ vừa lưu nó vào thẻ ôn trên *langoo.org*. Ngồi cong mà ôn."
+        }
+      ]
     }
   ],
   "post": {
     "coverText": "LƯNG MÈO = GÙ LƯNG",
     "caption": "Tiếng Nhật gọi dáng gù lưng là 猫背 — “lưng mèo”. Pô vừa tự hào vừa thấy bị lôi ra làm ví dụ. Bạn đang ngồi thẳng hay đang 猫背 khi xem video này?",
-    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tuvungtiengnhat", "langoo"],
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tuvungtiengnhat",
+      "langoo"
+    ],
     "pinnedComment": "Cho đủ ý: 猫背 (ねこぜ) là dáng gù lưng, lưng cong về phía trước như mèo cuộn người, dùng cho người: 猫背になる = bị gù, 猫背を直す = sửa dáng gù. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

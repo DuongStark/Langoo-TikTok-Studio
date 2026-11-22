@@ -4,51 +4,167 @@
   "title": "ごちそうさま — khen một câu mà mất bát cơm",
   "format": "noi-nhu-nguoi-nhat",
   "bgm": "local_forecast",
-  "word": { "jp": "ごちそうさまでした", "kana": "ごちそうさまでした", "romaji": "gochisōsama deshita", "meaning": "tôi ăn xong rồi, cảm ơn" },
+  "word": {
+    "jp": "ごちそうさまでした",
+    "kana": "ごちそうさまでした",
+    "romaji": "gochisōsama deshita",
+    "meaning": "tôi ăn xong rồi, cảm ơn"
+  },
   "scenes": [
     {
-      "stage": "statement", "tint": "midnight",
+      "stage": "statement",
+      "tint": "midnight",
       "props": {
         "kicker": "ĂN Ở NHÀ BẠN NHẬT",
-        "lines": [ { "t": "Tớ khen một câu," }, { "t": "thế là" }, { "t": "MẤT BÁT CƠM", "accent": true } ]
+        "lines": [
+          {
+            "t": "Đang ăn dở,"
+          },
+          {
+            "t": "tớ nói một câu,"
+          },
+          {
+            "t": "BÁT BAY MẤT",
+            "accent": true
+          }
+        ]
       },
-      "beats": [ { "id": "hook", "po": "shock", "say": "Tớ *chưa ăn xong* mà!" } ]
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Tớ *chưa ăn xong* mà!"
+        }
+      ]
     },
     {
-      "stage": "versus", "tint": "cream",
+      "stage": "versus",
+      "tint": "cream",
       "props": {
-        "top": { "tone": "bad", "label": "TỚ TƯỞNG", "jp": "ごちそうさま", "romaji": "gochisōsama", "vi": "= ngon quá" },
-        "bottom": { "tone": "good", "label": "NGƯỜI NHẬT HIỂU", "rows": [ { "jp": "ごちそうさまでした", "vi": "= tôi ăn xong rồi, cảm ơn" } ] }
+        "top": {
+          "tone": "bad",
+          "label": "TỚ TƯỞNG",
+          "jp": "ごちそうさま",
+          "romaji": "gochisōsama",
+          "vi": "= ngon quá"
+        },
+        "bottom": {
+          "tone": "good",
+          "label": "NGƯỜI NHẬT HIỂU",
+          "rows": [
+            {
+              "jp": "ごちそうさまでした",
+              "vi": "= tôi ăn xong rồi, cảm ơn"
+            }
+          ]
+        }
       },
       "beats": [
-        { "id": "khen", "po": "think", "say": "Bạn tớ nói câu này, tớ đoán là *ngon quá*.",
-          "ja": { "text": "ごちそうさま。", "kanji": "ご馳走様", "speakers": [2] } },
-        { "id": "noi", "po": "point", "show": ["bottom"], "say": "Tớ ăn được nửa bát cũng nói theo.",
-          "ja": { "text": "ごちそうさまでした。", "kanji": "ご馳走様でした", "speakers": [13] } },
-        { "id": "nghia", "po": "shock", "zoom": true, "show": ["strike"], "stamp": { "text": "DỌN BÁT", "tone": "red" },
-          "say": "Bác chủ nhà dọn luôn. Là *tôi ăn xong rồi, cảm ơn*!" }
+        {
+          "id": "khen",
+          "po": "think",
+          "say": "Bạn tớ nói câu này, tớ đoán là *ngon quá*.",
+          "ja": {
+            "text": "ごちそうさま。",
+            "kanji": "ご馳走様",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "noi",
+          "po": "point",
+          "show": [
+            "bottom"
+          ],
+          "say": "Tớ ăn được nửa bát cũng nói theo.",
+          "ja": {
+            "text": "ごちそうさまでした。",
+            "kanji": "ご馳走様でした",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "strike"
+          ],
+          "stamp": {
+            "text": "DỌN BÁT",
+            "tone": "red"
+          },
+          "say": "Mẹ bạn ấy dọn luôn. Là *tôi ăn xong rồi, cảm ơn*!"
+        }
       ]
     },
     {
-      "stage": "example", "tint": "sage",
-      "props": { "label": "GIỜ TỚ NÓI ĐÚNG LÚC", "jp": "ごちそうさまでした。おいしかったです！", "kana": "ごちそうさまでした、おいしかったです", "romaji": "Gochisōsama deshita. Oishikatta desu!", "vi": "Cảm ơn bữa ăn, ngon lắm ạ!" },
+      "stage": "example",
+      "tint": "sage",
+      "props": {
+        "label": "GIỜ TỚ NÓI ĐÚNG LÚC",
+        "jp": "ごちそうさまでした。おいしかったです！",
+        "kana": "ごちそうさまでした、おいしかったです",
+        "romaji": "Gochisōsama deshita. Oishikatta desu!",
+        "vi": "Cảm ơn bữa ăn, ngon lắm ạ!"
+      },
       "beats": [
-        { "id": "dung", "po": "eureka", "say": "Giờ tớ ăn sạch rồi mới nói thế này.",
-          "ja": { "text": "ごちそうさまでした。おいしかったです！", "kanji": "ご馳走様でした。美味しかったです", "speakers": [2] } },
-        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Cảm ơn bữa ăn, ngon lắm ạ!* Bát sạch bóng." },
-        { "id": "lo", "po": "proud", "say": "Thế là bác ấy *xới thêm bát nữa*." }
+        {
+          "id": "dung",
+          "po": "eureka",
+          "say": "Giờ tớ ăn sạch rồi mới nói thế này.",
+          "ja": {
+            "text": "ごちそうさまでした。おいしかったです！",
+            "kanji": "ご馳走様でした。美味しかったです",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Cảm ơn bữa ăn, ngon lắm ạ!* Bát sạch bóng."
+        },
+        {
+          "id": "lo",
+          "po": "proud",
+          "say": "Nói xong là hết xin thêm. *Tớ nhớ đời rồi*."
+        }
       ]
     },
     {
-      "stage": "langoo", "tint": "blue",
-      "props": { "teaser": "TẬP SAU ▸ Chào kiểu này là chia tay luôn" },
-      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Ôn xong mới nói câu đó." } ]
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Ra khỏi nhà phải nói câu gì?"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ vừa lưu nó vào thẻ ôn trên *langoo.org*. Ôn xong mới nói."
+        }
+      ]
     }
   ],
   "post": {
     "coverText": "ごちそうさま = ĂN XONG RỒI",
     "caption": "Pô tưởng ごちそうさま là “ngon quá”, ăn nửa bát đã nói theo… thế là bị dọn bát. Hóa ra câu này là “tôi ăn xong rồi, cảm ơn”. Bạn đã bao giờ nói nhầm lúc đang ăn chưa?",
-    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tiengnhatgiaotiep", "langoo"],
-    "pinnedComment": "Cho đủ ý: ごちそうさま(でした) nói sau khi ăn xong, để cảm ơn người nấu, người mời, nên nói ra cũng là báo mình đã ăn xong. Trước khi ăn thì nói いただきます. Người Nhật còn nói đùa ごちそうさま khi nghe ai kể chuyện yêu đương ngọt ngào. Tớ để câu này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tiengnhatgiaotiep",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: ごちそうさま(でした) nói sau khi ăn xong, để cảm ơn người nấu, người mời, nên nói ra cũng là báo mình đã ăn xong. Trước khi ăn thì nói いただきます. Người Nhật còn nói đùa ごちそうさま khi nghe ai kể chuyện yêu đương ngọt ngào. ごちそうさま là dạng thân mật, thêm でした cho lịch sự. Tớ để câu này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

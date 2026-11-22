@@ -8,23 +8,23 @@
     "jp": "はい",
     "kana": "はい",
     "romaji": "hai",
-    "meaning": "ừ, đang nghe"
+    "meaning": "vâng, đang nghe"
   },
   "scenes": [
     {
       "stage": "statement",
       "tint": "midnight",
       "props": {
-        "kicker": "TỚ KỂ CHUYỆN",
+        "kicker": "TỚ KỂ CHUYỆN CHO ANH KHÓA TRÊN",
         "lines": [
           {
             "t": "Tớ nói gì"
           },
           {
-            "t": "bạn Nhật cũng"
+            "t": "anh ấy cũng"
           },
           {
-            "t": "“VÂNG, VÂNG”",
+            "t": "“VÂNG”",
             "accent": true
           }
         ]
@@ -33,7 +33,7 @@
         {
           "id": "hook",
           "po": "shock",
-          "say": "Thế là bạn ấy *đồng ý hết* à?"
+          "say": "Thế là anh ấy *đồng ý hết* à?"
         }
       ]
     },
@@ -43,18 +43,18 @@
       "props": {
         "top": {
           "tone": "bad",
-          "label": "TỚ TƯỞNG",
+          "label": "SÁCH DẠY",
           "jp": "はい",
           "romaji": "hai",
-          "vi": "= vâng, đồng ý"
+          "vi": "= vâng (tớ tưởng là đồng ý)"
         },
         "bottom": {
           "tone": "good",
           "label": "KHI NGHE KỂ",
           "rows": [
             {
-              "jp": "はい、はい",
-              "vi": "= ừ, đang nghe"
+              "jp": "はい。",
+              "vi": "= vâng, đang nghe"
             }
           ]
         }
@@ -63,7 +63,7 @@
         {
           "id": "sach",
           "po": "think",
-          "say": "Sách dạy từ này là *vâng, đồng ý*.",
+          "say": "Sách dạy từ này là *vâng*. Tớ tưởng là đồng ý.",
           "ja": {
             "text": "はい。",
             "kanji": "はい",
@@ -78,12 +78,12 @@
           "show": [
             "bottom"
           ],
-          "say": "Tớ kể chuyện ăn vụng, bạn ấy cứ đáp vầy.",
+          "say": "Tớ kể, rồi chèn luôn: cho tớ cái bánh nhé.",
           "ja": {
-            "text": "はい、はい。",
-            "kanji": "はい、はい",
+            "text": "はい。",
+            "kanji": "はい",
             "speakers": [
-              2
+              13
             ]
           }
         },
@@ -98,7 +98,7 @@
             "text": "CHỈ NGHE",
             "tone": "red"
           },
-          "say": "Kể xong xin bánh, bạn ấy lắc đầu. *Ừ, đang nghe* thôi!"
+          "say": "Hết chuyện, bánh không có. Là *vâng, đang nghe* thôi!"
         }
       ]
     },
@@ -106,17 +106,17 @@
       "stage": "example",
       "tint": "sage",
       "props": {
-        "label": "BẠN ẤY GIẢI THÍCH",
+        "label": "ANH ẤY GIẢI THÍCH",
         "jp": "はい、聞いてます。",
         "kana": "はい、きいてます",
         "romaji": "Hai, kiitemasu.",
-        "vi": "Ừ, mình đang nghe đây."
+        "vi": "Vâng, em đang nghe ạ."
       },
       "beats": [
         {
           "id": "cau",
           "po": "eureka",
-          "say": "Bạn ấy bảo, ý đầy đủ là thế này.",
+          "say": "Anh ấy bảo, ý đầy đủ là thế này.",
           "ja": {
             "text": "はい、きいてます。",
             "kanji": "はい、聞いてます",
@@ -131,7 +131,7 @@
           "show": [
             "vi"
           ],
-          "say": "*Ừ, mình đang nghe đây.* Không phải gật đầu."
+          "say": "*Vâng, em đang nghe ạ.* Không phải gật đầu."
         },
         {
           "id": "lo",
@@ -150,14 +150,14 @@
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Lần này hiểu thật."
+          "say": "Tớ vừa lưu nó vào thẻ ôn trên *langoo.org*. Lần này hiểu thật."
         }
       ]
     }
   ],
   "post": {
     "coverText": "はい ≠ ĐỒNG Ý",
-    "caption": "Pô kể chuyện, bạn Nhật cứ はい、はい — Pô tưởng bạn ấy đồng ý hết, kể cả chia bánh. Hóa ra はい lúc đó chỉ là “ừ, đang nghe”. Bạn đã từng hiểu nhầm cái gật đầu của người Nhật chưa?",
+    "caption": "Pô kể chuyện cho anh khóa trên, anh ấy cứ はい — Pô tưởng anh ấy đồng ý hết, kể cả cho bánh. Hóa ra はい lúc đó chỉ là “vâng, đang nghe”. Bạn đã từng hiểu nhầm cái gật đầu của người Nhật chưa?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",
@@ -165,6 +165,6 @@
       "tiengnhatgiaotiep",
       "langoo"
     ],
-    "pinnedComment": "Cho đủ ý: はい đúng là “vâng/dạ”, nhưng khi nghe người khác kể, người Nhật hay chen はい、はい (với bạn thân là うん、うん) để báo “mình đang nghe”. Kiểu đáp này gọi là 相槌 (あいづち), không có nghĩa là đồng ý. Muốn biết người ta có đồng ý không thì nghe hết câu. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+    "pinnedComment": "Cho đủ ý: はい là “vâng/dạ”. Khi nghe người khác kể, người Nhật hay chen はい (với bạn thân là うん、うん) để báo “mình đang nghe”. Kiểu đáp này gọi là 相槌 (あいづち), không có nghĩa là đồng ý. Cẩn thận: はいはい nói nhanh có thể nghe như “rồi rồi, biết rồi”. Tớ để từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

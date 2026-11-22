@@ -79,7 +79,7 @@
           "show": [
             "gloss"
           ],
-          "say": "Âm Hán Việt là *kiểm thảo*. Tớ toát mồ hôi."
+          "say": "Âm Hán Việt là *kiểm thảo*. Tớ phải viết bản tự kiểm à?"
         },
         {
           "id": "nghia",
@@ -92,7 +92,7 @@
             "text": "KHÔNG PHẠT",
             "tone": "green"
           },
-          "say": "Chú ấy đưa tớ bánh nếm thử. *Cân nhắc* thôi!"
+          "say": "Chú ấy cười: không phạt đâu, *cân nhắc* thôi!"
         }
       ]
     },
@@ -144,7 +144,7 @@
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Khỏi cần cân nhắc."
+          "say": "Tớ vừa lưu nó vào thẻ ôn trên *langoo.org*. Khỏi cần cân nhắc."
         }
       ]
     }

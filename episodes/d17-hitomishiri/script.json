@@ -1,0 +1,53 @@
+{
+  "id": "d17-hitomishiri",
+  "day": 17,
+  "title": "人見知り — gặp người lạ là tớ trốn",
+  "format": "goi-gon-mot-tu",
+  "bgm": "study_and_relax",
+  "word": { "jp": "人見知り", "kana": "ひとみしり", "romaji": "hitomishiri", "meaning": "ngại người lạ" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "TIỆC NHÀ BẠN NHẬT",
+        "lines": [ { "t": "Gặp người lạ," }, { "t": "tớ chui vào" }, { "t": "GẦM BÀN", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "stare", "say": "Tớ không trốn, *tớ quan sát*." } ]
+    },
+    {
+      "stage": "word", "tint": "peach",
+      "props": {
+        "label": "TỪ NÀY NÈ",
+        "chars": [ { "c": "人", "gloss": "NGƯỜI" }, { "c": "見", "gloss": "NHÌN" }, { "c": "知り", "gloss": "BIẾT" } ],
+        "kana": "ひとみしり", "romaji": "hitomishiri", "meaning": "NGẠI NGƯỜI LẠ"
+      },
+      "beats": [
+        { "id": "gap", "po": "stare", "show": ["kana"], "say": "Bạn ấy giới thiệu tớ bằng từ này.",
+          "ja": { "text": "ひとみしり", "kanji": "人見知り", "speakers": [2, 13] } },
+        { "id": "nghiaden", "po": "point", "show": ["gloss"], "say": "Từng chữ là *người, nhìn, biết*." },
+        { "id": "nghia", "po": "shock", "zoom": true, "show": ["meaning"], "stamp": { "text": "BỊ NÓI TRÚNG", "tone": "red" },
+          "say": "Là *ngại người lạ*. Nhìn xem quen chưa rồi mới ra." }
+      ]
+    },
+    {
+      "stage": "list", "tint": "sage",
+      "props": { "label": "TỚ NGẠI NGƯỜI LẠ, TRỪ KHI", "rows": [ { "l": "Cầm bánh", "r": "ra ngay" }, { "l": "Cầm cá", "r": "ra nhanh hơn" }, { "l": "Gọi tên tớ", "r": "trốn tiếp" } ] },
+      "beats": [
+        { "id": "r0", "po": "think", "show": ["row0"], "say": "Người lạ cầm bánh: *tớ ra ngay*." },
+        { "id": "r1", "po": "cheer", "show": ["row1"], "say": "Cầm cá: *tớ ra nhanh hơn*." },
+        { "id": "r2", "po": "sleepy", "show": ["row2"], "say": "Gọi tên tớ: *tớ trốn tiếp*." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ Người cũng có “lưng mèo”" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ cất nó vào thẻ ôn *langoo.org*. Thẻ thì không lạ." } ]
+    }
+  ],
+  "post": {
+    "coverText": "NGẠI NGƯỜI LẠ = 人見知り",
+    "caption": "Tiệc nhà bạn Nhật, Pô chui vào gầm bàn và được giới thiệu là 人見知り — ngại người lạ. Nhưng ai cầm bánh thì Pô ra ngay. Bạn có phải người 人見知り không?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tuvungtiengnhat", "langoo"],
+    "pinnedComment": "Cho đủ ý: 人見知り (ひとみしり) là ngại, rụt rè khi gặp người lạ; em bé lạ người cũng gọi vậy. Hay nói 人見知りなんです = tớ hơi ngại người lạ. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

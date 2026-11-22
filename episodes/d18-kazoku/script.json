@@ -4,51 +4,162 @@
   "title": "家族 — “gia tộc” của bạn Nhật có ba người",
   "format": "giai-ma-han-tu",
   "bgm": "lobby_time",
-  "word": { "jp": "家族", "kana": "かぞく", "romaji": "kazoku", "meaning": "gia đình" },
+  "word": {
+    "jp": "家族",
+    "kana": "かぞく",
+    "romaji": "kazoku",
+    "meaning": "gia đình"
+  },
   "scenes": [
     {
-      "stage": "statement", "tint": "midnight",
+      "stage": "statement",
+      "tint": "midnight",
       "props": {
         "kicker": "BẠN NHẬT CHO XEM ẢNH",
-        "lines": [ { "t": "“Gia tộc” của tớ đây" }, { "t": "trong ảnh có" }, { "t": "BA NGƯỜI", "accent": true } ]
+        "lines": [
+          {
+            "t": "“Gia tộc” của tớ đây"
+          },
+          {
+            "t": "trong ảnh có"
+          },
+          {
+            "t": "BA NGƯỜI",
+            "accent": true
+          }
+        ]
       },
-      "beats": [ { "id": "hook", "po": "shock", "say": "Gia tộc gì mà *ít người thế*?" } ]
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Gia tộc gì mà *ít người thế*?"
+        }
+      ]
     },
     {
-      "stage": "word", "tint": "cream",
+      "stage": "word",
+      "tint": "cream",
       "props": {
         "label": "CHỮ NÀY NÈ",
-        "chars": [ { "c": "家", "gloss": "GIA" }, { "c": "族", "gloss": "TỘC" } ],
-        "kana": "かぞく", "romaji": "kazoku", "meaning": "GIA ĐÌNH"
+        "chars": [
+          {
+            "c": "家",
+            "gloss": "GIA"
+          },
+          {
+            "c": "族",
+            "gloss": "TỘC"
+          }
+        ],
+        "kana": "かぞく",
+        "romaji": "kazoku",
+        "meaning": "GIA ĐÌNH"
       },
       "beats": [
-        { "id": "ban", "po": "stare", "show": ["kana"], "say": "Bạn ấy chỉ vào ảnh, nói từ này.",
-          "ja": { "text": "かぞく", "kanji": "家族", "speakers": [2, 13] } },
-        { "id": "hanviet", "po": "think", "show": ["gloss"], "say": "Âm Hán Việt là *gia tộc*. Tớ tưởng phải cả họ." },
-        { "id": "nghia", "po": "eureka", "zoom": true, "show": ["meaning"], "stamp": { "text": "BỐ, MẸ, CON", "tone": "green" },
-          "say": "Bạn ấy chỉ từng người: bố, mẹ, mình. Là *gia đình*!" }
+        {
+          "id": "ban",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Bạn ấy chỉ vào ảnh, nói từ này.",
+          "ja": {
+            "text": "かぞく",
+            "kanji": "家族",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "show": [
+            "gloss"
+          ],
+          "say": "Âm Hán Việt là *gia tộc*. Tớ tưởng phải cả họ."
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "BỐ, MẸ, CON",
+            "tone": "green"
+          },
+          "say": "Bạn ấy chỉ từng người: bố, mẹ, mình. Là *gia đình*!"
+        }
       ]
     },
     {
-      "stage": "example", "tint": "peach",
-      "props": { "label": "BẠN ẤY KỂ THÊM", "jp": "家族と住んでいます。", "kana": "かぞくとすんでいます", "romaji": "Kazoku to sunde imasu.", "vi": "Tớ sống cùng gia đình." },
+      "stage": "example",
+      "tint": "peach",
+      "props": {
+        "label": "BẠN ẤY KỂ THÊM",
+        "jp": "家族と住んでいます。",
+        "kana": "かぞくとすんでいます",
+        "romaji": "Kazoku to sunde imasu.",
+        "vi": "Tớ sống cùng gia đình."
+      },
       "beats": [
-        { "id": "cau", "po": "point", "say": "Bạn ấy kể thêm câu này.",
-          "ja": { "text": "かぞくと、すんでいます。", "kanji": "家族と住んでいます", "speakers": [13] } },
-        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Tớ sống cùng gia đình.* Nghe ấm áp ghê." },
-        { "id": "lo", "po": "sleepy", "say": "Còn nhà tớ là *tớ với cái gối*." }
+        {
+          "id": "cau",
+          "po": "point",
+          "say": "Bạn ấy kể thêm câu này.",
+          "ja": {
+            "text": "かぞくと、すんでいます。",
+            "kanji": "家族と住んでいます",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiacau",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "*Tớ sống cùng gia đình.* Nghe ấm áp ghê."
+        },
+        {
+          "id": "lo",
+          "po": "sleepy",
+          "say": "Còn nhà tớ là *tớ với cái gối*."
+        }
       ]
     },
     {
-      "stage": "langoo", "tint": "blue",
-      "props": { "teaser": "TẬP SAU ▸ Bạn Nhật bảo tớ “vô lý”" },
-      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Gối cũng là gia đình." } ]
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Bạn Nhật bảo tớ “vô lý”"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ cất nó vào thẻ ôn *langoo.org*. Gối cũng là gia đình."
+        }
+      ]
     }
   ],
   "post": {
     "coverText": "GIA TỘC = GIA ĐÌNH",
     "caption": "Bạn Nhật cho Pô xem ảnh 家族, Hán Việt là “gia tộc” — Pô tưởng cả họ, ai ngờ chỉ có bố, mẹ và bạn ấy. Nhà bạn có mấy người? Kể cả thú cưng nhé.",
-    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
-    "pinnedComment": "Cho đủ ý: 家族 (かぞく) là gia đình: những người ruột thịt gần, thường sống cùng nhà như bố mẹ, vợ chồng, con cái. Họ hàng rộng hơn gọi là 親戚 (しんせき). Tiếng Việt “gia tộc” viết bằng đúng hai chữ 家族 này nhưng chỉ cả dòng họ. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "kanji",
+      "hanviet",
+      "langoo"
+    ],
+    "pinnedComment": "Cho đủ ý: 家族 (かぞく) là gia đình: những người thân gần nhất, thường sống cùng nhà như bố mẹ, vợ chồng, con cái. Họ hàng rộng hơn gọi là 親戚 (しんせき). Tiếng Việt “gia tộc” viết bằng đúng hai chữ 家族 này nhưng chỉ cả dòng họ. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

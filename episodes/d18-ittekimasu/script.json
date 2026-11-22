@@ -1,0 +1,54 @@
+{
+  "id": "d18-ittekimasu",
+  "day": 18,
+  "title": "行ってきます — ra khỏi nhà phải nói câu gì?",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "local_forecast",
+  "word": { "jp": "行ってきます", "kana": "いってきます", "romaji": "ittekimasu", "meaning": "tớ đi đây, lát về" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "Ở NHỜ NHÀ BẠN NHẬT",
+        "lines": [ { "t": "Tớ lặng lẽ ra cửa," }, { "t": "bác gái" }, { "t": "GỌI GIẬT LẠI", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "shock", "say": "Tớ *quên gì* à?" } ]
+    },
+    {
+      "stage": "word", "tint": "cream",
+      "props": {
+        "label": "CÂU NÀY NÈ",
+        "chars": [ { "c": "行って", "gloss": "ĐI" }, { "c": "きます", "gloss": "RỒI VỀ" } ],
+        "kana": "いってきます", "romaji": "ittekimasu", "meaning": "TỚ ĐI ĐÂY, LÁT VỀ"
+      },
+      "beats": [
+        { "id": "goi", "po": "stare", "show": ["kana"], "say": "Bác ấy dạy tớ nói câu này trước khi đi.",
+          "ja": { "text": "いってきます！", "kanji": "行ってきます", "speakers": [13] } },
+        { "id": "nghiaden", "po": "point", "show": ["gloss"], "say": "Từng phần là *đi, rồi về*." },
+        { "id": "nghia", "po": "eureka", "zoom": true, "show": ["meaning"], "stamp": { "text": "PHẢI BÁO", "tone": "green" },
+          "say": "Nghĩa là *tớ đi đây, lát về*. Nhà nào cũng nói." }
+      ]
+    },
+    {
+      "stage": "example", "tint": "peach",
+      "props": { "label": "BÁC ẤY ĐÁP LẠI", "jp": "行ってらっしゃい！", "kana": "いってらっしゃい", "romaji": "Itterasshai!", "vi": "Đi nhé, về sớm nha!" },
+      "beats": [
+        { "id": "dap", "po": "point", "say": "Rồi bác ấy đáp lại vầy.",
+          "ja": { "text": "いってらっしゃい！", "kanji": "行ってらっしゃい", "speakers": [2] } },
+        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Đi nhé, về sớm nha!* Nghe ấm ghê." },
+        { "id": "lo", "po": "sleepy", "say": "Tớ nói xong, rồi *quay vào ngủ tiếp*." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ Vào nhà bạn mà xin “làm phiền”" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ vừa lưu nó vào thẻ ôn trên *langoo.org*. Đi ôn đây." } ]
+    }
+  ],
+  "post": {
+    "coverText": "RA KHỎI NHÀ: いってきます",
+    "caption": "Pô lặng lẽ ra cửa thì bị bác gái gọi giật lại: ở Nhật, ra khỏi nhà phải nói 行ってきます — “tớ đi đây, lát về”. Bác đáp 行ってらっしゃい. Pô nói xong thì… quay vào ngủ tiếp. Nhà bạn ra khỏi nhà có chào không?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tiengnhatgiaotiep", "langoo"],
+    "pinnedComment": "Cho đủ ý: 行ってきます (いってきます) nói khi ra khỏi nhà, nghĩa là “tớ đi rồi sẽ về”. Người ở nhà đáp 行ってらっしゃい. Về đến nhà thì nói ただいま, người ở nhà đáp おかえり. Tớ để câu này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

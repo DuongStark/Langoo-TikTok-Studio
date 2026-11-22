@@ -110,7 +110,7 @@
         "jp": "お疲れ様でした！",
         "kana": "おつかれさまでした",
         "romaji": "Otsukaresama deshita!",
-        "vi": "Hôm nay cảm ơn mọi người nhé!"
+        "vi": "Mọi người vất vả rồi, về nhé!"
       },
       "beats": [
         {
@@ -131,7 +131,7 @@
           "show": [
             "vi"
           ],
-          "say": "*Hôm nay cảm ơn mọi người nhé!* Nghe như tớ làm nhiều lắm."
+          "say": "*Mọi người vất vả rồi, về nhé!* Nghe như tớ làm nhiều lắm."
         },
         {
           "id": "lo",
@@ -150,7 +150,7 @@
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Giờ thì vất vả thật."
+          "say": "Tớ cất nó vào thẻ ôn *langoo.org*. Giờ thì vất vả thật."
         }
       ]
     }

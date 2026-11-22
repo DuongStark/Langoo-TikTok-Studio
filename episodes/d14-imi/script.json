@@ -18,13 +18,13 @@
         "kicker": "TỚ DẠY BẠN TIẾNG VIỆT",
         "lines": [
           {
-            "t": "Bạn Nhật hỏi tớ"
+            "t": "Tớ nói “phở”,"
           },
           {
-            "t": "từ đó"
+            "t": "bạn Nhật hỏi"
           },
           {
-            "t": "“Ý VỊ” gì",
+            "t": "“Ý VỊ” gì?",
             "accent": true
           }
         ]
@@ -79,7 +79,7 @@
           "show": [
             "gloss"
           ],
-          "say": "Âm Hán Việt là *ý vị*. Vị gì, vị bò à?"
+          "say": "Âm Hán Việt là *ý vị*, như câu văn ý vị. Vị bò à?"
         },
         {
           "id": "nghia",
@@ -130,7 +130,7 @@
         {
           "id": "lo",
           "po": "sleepy",
-          "say": "Giải thích xong thì *tớ ăn luôn*."
+          "say": "Giải thích xong, bát phở *hết sạch*. Bạn ấy vẫn chưa hiểu."
         }
       ]
     },
@@ -144,7 +144,7 @@
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Có cả nghĩa lẫn vị."
+          "say": "Tớ cất nó vào thẻ ôn *langoo.org*. Có cả nghĩa lẫn vị."
         }
       ]
     }

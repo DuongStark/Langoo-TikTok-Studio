@@ -4,50 +4,178 @@
   "title": "腹八分目 — ăn no tám phần là dừng?!",
   "format": "goi-gon-mot-tu",
   "bgm": "study_and_relax",
-  "word": { "jp": "腹八分目", "kana": "はらはちぶんめ", "romaji": "hara hachibunme", "meaning": "ăn no tám phần" },
+  "word": {
+    "jp": "腹八分目",
+    "kana": "はらはちぶんめ",
+    "romaji": "hara hachibunme",
+    "meaning": "ăn no tám phần"
+  },
   "scenes": [
     {
-      "stage": "statement", "tint": "midnight",
+      "stage": "statement",
+      "tint": "midnight",
       "props": {
         "kicker": "BÀ CHỦ NHÀ DẶN TỚ",
-        "lines": [ { "t": "Ăn no" }, { "t": "tám phần" }, { "t": "LÀ DỪNG?!", "accent": true } ]
+        "lines": [
+          {
+            "t": "Ăn no"
+          },
+          {
+            "t": "tám phần"
+          },
+          {
+            "t": "LÀ DỪNG?!",
+            "accent": true
+          }
+        ]
       },
-      "beats": [ { "id": "hook", "po": "shock", "say": "Hai phần còn lại *ai ăn cho*?" } ]
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Hai phần còn lại *ai ăn cho*?"
+        }
+      ]
     },
     {
-      "stage": "word", "tint": "peach",
+      "stage": "word",
+      "tint": "peach",
       "props": {
         "label": "TỪ NÀY NÈ",
-        "chars": [ { "c": "腹", "gloss": "BỤNG" }, { "c": "八", "gloss": "TÁM" }, { "c": "分", "gloss": "PHẦN" }, { "c": "目", "gloss": "·" } ],
-        "kana": "はらはちぶんめ", "romaji": "hara hachibunme", "meaning": "ĂN NO TÁM PHẦN"
+        "chars": [
+          {
+            "c": "腹",
+            "gloss": "BỤNG"
+          },
+          {
+            "c": "八",
+            "gloss": "TÁM"
+          },
+          {
+            "c": "分",
+            "gloss": "PHẦN"
+          },
+          {
+            "c": "目",
+            "gloss": "MỨC"
+          }
+        ],
+        "kana": "はらはちぶんめ",
+        "romaji": "hara hachibunme",
+        "meaning": "ĂN NO TÁM PHẦN"
       },
       "beats": [
-        { "id": "gap", "po": "stare", "show": ["kana"], "say": "Tớ xin thêm cơm, bà ấy nói từ này.",
-          "ja": { "text": "はらはちぶんめ", "kanji": "腹八分目", "speakers": [2, 13] } },
-        { "id": "nghiaden", "po": "point", "show": ["gloss"], "say": "Từng chữ là *bụng, tám, phần*." },
-        { "id": "nghia", "po": "shock", "zoom": true, "show": ["meaning"], "stamp": { "text": "CẤM BÁT BA", "tone": "red" },
-          "say": "Ý là *ăn no tám phần* là dừng. Tớ chưa dừng bao giờ." }
+        {
+          "id": "gap",
+          "po": "stare",
+          "show": [
+            "kana"
+          ],
+          "say": "Tớ xin thêm cơm, bà ấy nói từ này.",
+          "ja": {
+            "text": "はらはちぶんめ",
+            "kanji": "腹八分目",
+            "speakers": [
+              2,
+              13
+            ]
+          }
+        },
+        {
+          "id": "nghiaden",
+          "po": "point",
+          "show": [
+            "gloss"
+          ],
+          "say": "Từng chữ là *bụng, tám, phần*."
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "zoom": true,
+          "show": [
+            "meaning"
+          ],
+          "stamp": {
+            "text": "CẤM BÁT BA",
+            "tone": "red"
+          },
+          "say": "Ý là *ăn no tám phần* là dừng. Tớ chưa dừng bao giờ."
+        }
       ]
     },
     {
-      "stage": "list", "tint": "sage",
-      "props": { "label": "TỚ TÍNH THỬ", "rows": [ { "l": "Bát một", "r": "no năm phần" }, { "l": "Bát hai", "r": "no tám phần" }, { "l": "Bát ba", "r": "bị cấm" } ] },
+      "stage": "list",
+      "tint": "sage",
+      "props": {
+        "label": "TỚ TÍNH THỬ",
+        "rows": [
+          {
+            "l": "Bát một",
+            "r": "no năm phần"
+          },
+          {
+            "l": "Bát hai",
+            "r": "no tám phần"
+          },
+          {
+            "l": "Bát ba",
+            "r": "bị cấm"
+          }
+        ]
+      },
       "beats": [
-        { "id": "r0", "po": "think", "show": ["row0"], "say": "Bát một, tớ mới *no năm phần*." },
-        { "id": "r1", "po": "point", "show": ["row1"], "say": "Bát hai là vừa *tám phần*." },
-        { "id": "r2", "po": "sleepy", "show": ["row2"], "say": "Bát ba thì… *tớ ăn lén*." }
+        {
+          "id": "r0",
+          "po": "think",
+          "show": [
+            "row0"
+          ],
+          "say": "Bát một, tớ mới *no năm phần*."
+        },
+        {
+          "id": "r1",
+          "po": "point",
+          "show": [
+            "row1"
+          ],
+          "say": "Bát hai là vừa *tám phần*."
+        },
+        {
+          "id": "r2",
+          "po": "sleepy",
+          "show": [
+            "row2"
+          ],
+          "say": "Bát ba thì… *tớ ăn lén*."
+        }
       ]
     },
     {
-      "stage": "langoo", "tint": "blue",
-      "props": { "teaser": "TẬP SAU ▸ No rồi mà miệng vẫn buồn" },
-      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Thẻ thì ôn đủ mười phần." } ]
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Gặp người lạ là tớ trốn"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Tớ cất nó vào thẻ ôn *langoo.org*. Thẻ thì ôn đủ mười phần."
+        }
+      ]
     }
   ],
   "post": {
     "coverText": "ĂN NO TÁM PHẦN = 腹八分目",
     "caption": "Bà chủ nhà dặn Pô 腹八分目 — ăn no tám phần là dừng. Pô tính rồi: bát một no năm, bát hai no tám, bát ba… ăn lén. Bạn thường dừng ở bát thứ mấy?",
-    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "tuvungtiengnhat", "langoo"],
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "tuvungtiengnhat",
+      "langoo"
+    ],
     "pinnedComment": "Cho đủ ý: 腹八分目 (はらはちぶんめ), nói gọn là 腹八分, là ăn vừa no khoảng tám phần, không ăn căng bụng. Hay gặp trong câu 腹八分に医者いらず — ăn tám phần no thì khỏi cần bác sĩ. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

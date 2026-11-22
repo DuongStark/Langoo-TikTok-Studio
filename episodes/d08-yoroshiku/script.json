@@ -15,16 +15,13 @@
       "stage": "statement",
       "tint": "midnight",
       "props": {
-        "kicker": "BẠN NHẬT NHẮN TỚ",
+        "kicker": "BẠN NHẮN NHỜ TỚ MUA BÁNH",
         "lines": [
           {
-            "t": "“Rất vui được làm quen”"
+            "t": "Cuối tin vẫn ghi"
           },
           {
-            "t": "tớ nghe"
-          },
-          {
-            "t": "MỖI NGÀY.",
+            "t": "“RẤT VUI ĐƯỢC LÀM QUEN”",
             "accent": true
           }
         ]
@@ -44,8 +41,8 @@
         "top": {
           "tone": "bad",
           "label": "SÁCH DẠY",
-          "jp": "よろしく",
-          "romaji": "yoroshiku",
+          "jp": "よろしくお願いします",
+          "romaji": "yoroshiku onegai shimasu",
           "vi": "= rất vui được làm quen"
         },
         "bottom": {
@@ -63,7 +60,7 @@
         {
           "id": "sach",
           "po": "think",
-          "say": "Sách dịch câu này là *rất vui được làm quen*.",
+          "say": "Sách dạy câu này khi mới gặp: *rất vui được làm quen*.",
           "ja": {
             "text": "よろしくおねがいします。",
             "kanji": "よろしくお願いします",
@@ -131,12 +128,12 @@
           "show": [
             "vi"
           ],
-          "say": "*Cái này, nhờ bạn nhé.* Lười mà lịch sự."
+          "say": "*Cái này, nhờ bạn nhé.* Đẩy bài tập đi bằng một câu."
         },
         {
           "id": "lo",
           "po": "sleepy",
-          "say": "Bạn ấy giả vờ *không nghe thấy*."
+          "say": "Hôm sau bạn ấy đưa lại tớ *cả chồng vở*."
         }
       ]
     },
@@ -144,7 +141,7 @@
       "stage": "langoo",
       "tint": "blue",
       "props": {
-        "teaser": "TẬP SAU ▸ “はい” mà không phải “vâng”"
+        "teaser": "TẬP SAU ▸ “Vâng” mà không phải đồng ý"
       },
       "beats": [
         {
@@ -165,6 +162,6 @@
       "tiengnhatgiaotiep",
       "langoo"
     ],
-    "pinnedComment": "Cho đủ ý: よろしくお願いします không có bản dịch gọn. Lúc mới gặp, nó là “rất vui được làm quen, mong được giúp đỡ”. Lúc nhờ việc, nó là “nhờ bạn nhé”; cuối email công việc thì như “trân trọng, mong anh chị giúp”. Với bạn thân thì nói gọn よろしく(ね). Tớ để câu này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+    "pinnedComment": "Cho đủ ý: よろしくお願いします không có bản dịch gọn. Lúc mới gặp, nó là “rất vui được làm quen, mong được giúp đỡ”. Lúc nhờ việc, nó là “nhờ bạn nhé”; cuối email công việc thì như “trân trọng, mong anh chị giúp”. Với bạn thân thì nói gọn よろしく(ね). Với bạn thân, nói これ、よろしく！ là đủ. Tớ để câu này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

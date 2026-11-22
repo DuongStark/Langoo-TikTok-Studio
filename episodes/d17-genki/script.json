@@ -1,0 +1,54 @@
+{
+  "id": "d17-genki",
+  "day": 17,
+  "title": "元気 — bạn Nhật hỏi tớ còn “nguyên khí” không",
+  "format": "giai-ma-han-tu",
+  "bgm": "lobby_time",
+  "word": { "jp": "元気", "kana": "げんき", "romaji": "genki", "meaning": "khỏe" },
+  "scenes": [
+    {
+      "stage": "statement", "tint": "midnight",
+      "props": {
+        "kicker": "BẠN NHẬT HỎI THĂM",
+        "lines": [ { "t": "Bạn Nhật hỏi tớ" }, { "t": "còn" }, { "t": "“NGUYÊN KHÍ” không?", "accent": true } ]
+      },
+      "beats": [ { "id": "hook", "po": "shock", "say": "Tớ có phải *hiền tài* đâu!" } ]
+    },
+    {
+      "stage": "word", "tint": "cream",
+      "props": {
+        "label": "CHỮ NÀY NÈ",
+        "chars": [ { "c": "元", "gloss": "NGUYÊN" }, { "c": "気", "gloss": "KHÍ" } ],
+        "kana": "げんき", "romaji": "genki", "meaning": "KHỎE"
+      },
+      "beats": [
+        { "id": "ban", "po": "stare", "show": ["kana"], "say": "Sáng nay bạn ấy nhắn, có từ này.",
+          "ja": { "text": "げんき", "kanji": "元気", "speakers": [2, 13] } },
+        { "id": "hanviet", "po": "think", "show": ["gloss"], "say": "Âm Hán Việt là *nguyên khí*. Như hiền tài là nguyên khí?" },
+        { "id": "nghia", "po": "eureka", "zoom": true, "show": ["meaning"], "stamp": { "text": "HỎI THĂM THÔI", "tone": "green" },
+          "say": "Bạn ấy chỉ hỏi tớ có *khỏe* không thôi." }
+      ]
+    },
+    {
+      "stage": "example", "tint": "peach",
+      "props": { "label": "TIN NHẮN NGUYÊN VĂN", "jp": "元気？最近どう？", "kana": "げんき、さいきんどう", "romaji": "Genki? Saikin dō?", "vi": "Khỏe không? Dạo này sao rồi?" },
+      "beats": [
+        { "id": "cau", "po": "point", "say": "Tin nhắn nguyên văn là vầy.",
+          "ja": { "text": "げんき？さいきん、どう？", "kanji": "元気？最近どう", "speakers": [2] } },
+        { "id": "nghiacau", "po": "cheer", "show": ["vi"], "say": "*Khỏe không? Dạo này sao rồi?* Tớ trả lời ngay." },
+        { "id": "lo", "po": "sleepy", "say": "Khỏe lắm. *Ăn được, ngủ được*, học thì chưa." }
+      ]
+    },
+    {
+      "stage": "langoo", "tint": "blue",
+      "props": { "teaser": "TẬP SAU ▸ “Gia tộc” của bạn Nhật có ba người" },
+      "beats": [ { "id": "cta", "po": "proud", "say": "Từ này vào thẻ ôn *langoo.org* của tớ rồi. Ôn cho khỏe." } ]
+    }
+  ],
+  "post": {
+    "coverText": "NGUYÊN KHÍ = KHỎE KHÔNG?",
+    "caption": "Bạn Nhật nhắn Pô 元気？ — Hán Việt là “nguyên khí”, Pô tưởng mình được ví như hiền tài. Hóa ra chỉ là “khỏe không?”. Hôm nay bạn còn bao nhiêu phần nguyên khí?",
+    "hashtags": ["tiengnhat", "hoctiengnhat", "nhatkypo", "kanji", "hanviet", "langoo"],
+    "pinnedComment": "Cho đủ ý: 元気 (げんき) là khỏe, có sức sống, hăng hái: 元気？ = khỏe không?, 元気な子 = đứa trẻ hiếu động. Tiếng Việt “nguyên khí” viết bằng đúng hai chữ này (dạng chữ cũ 元氣) nhưng là khí gốc, sức sống gốc, như câu “Hiền tài là nguyên khí của quốc gia”. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+  }
+}

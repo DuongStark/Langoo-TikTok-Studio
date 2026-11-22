@@ -15,13 +15,13 @@
       "stage": "statement",
       "tint": "midnight",
       "props": {
-        "kicker": "TỚ ĐƯỢC LÊN CHỨC",
+        "kicker": "TỚ VỪA ĐƯỢC KHEN",
         "lines": [
           {
-            "t": "Bạn Nhật chúc tớ"
+            "t": "Bạn Nhật khen tớ"
           },
           {
-            "t": "đã"
+            "t": "vừa"
           },
           {
             "t": "“XUẤT THẾ”",
@@ -63,7 +63,7 @@
           "show": [
             "kana"
           ],
-          "say": "Bạn ấy vỗ vai tớ, nói từ này.",
+          "say": "Bạn ấy viết từ này lên thiệp chúc mừng.",
           "ja": {
             "text": "しゅっせ",
             "kanji": "出世",
@@ -79,7 +79,7 @@
           "show": [
             "gloss"
           ],
-          "say": "Âm Hán Việt là *xuất thế*. Bỏ đời đi tu à?"
+          "say": "Âm Hán Việt là *xuất thế*: bỏ đời đi tu. Tớ chưa muốn!"
         },
         {
           "id": "nghia",
@@ -144,7 +144,7 @@
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Tổ trưởng phải ôn."
+          "say": "Từ này vào thẻ ôn *langoo.org* của tớ rồi. Tổ trưởng phải ôn."
         }
       ]
     }
@@ -160,6 +160,6 @@
       "hanviet",
       "langoo"
     ],
-    "pinnedComment": "Cho đủ ý: 出世 (しゅっせ) là thành đạt, thăng tiến trong sự nghiệp: 出世する = được lên chức, nên người. Tiếng Việt “xuất thế” viết bằng đúng hai chữ 出世 này nhưng lại nghĩa là rời bỏ cuộc đời trần tục, đi tu. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+    "pinnedComment": "Cho đủ ý: 出世 (しゅっせ) là thành đạt, thăng tiến trong sự nghiệp: 出世する = được lên chức, nên người. Tiếng Việt “xuất thế” viết bằng đúng hai chữ 出世 này nhưng lại nghĩa là rời bỏ cuộc đời trần tục, đi tu. Ngày xưa ở Nhật, 出世 cũng là từ nhà Phật; nghĩa “lên chức” mới là nghĩa thông dụng bây giờ. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }
