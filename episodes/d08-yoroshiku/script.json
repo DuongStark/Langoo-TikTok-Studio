@@ -41,8 +41,8 @@
         "top": {
           "tone": "bad",
           "label": "SÁCH DẠY",
-          "jp": "よろしくお願いします",
-          "romaji": "yoroshiku onegai shimasu",
+          "jp": "よろしく",
+          "romaji": "yoroshiku",
           "vi": "= rất vui được làm quen"
         },
         "bottom": {
@@ -62,8 +62,8 @@
           "po": "think",
           "say": "Sách dạy câu này khi mới gặp: *rất vui được làm quen*.",
           "ja": {
-            "text": "よろしくおねがいします。",
-            "kanji": "よろしくお願いします",
+            "text": "よろしく。",
+            "kanji": "よろしく",
             "speakers": [
               2
             ]

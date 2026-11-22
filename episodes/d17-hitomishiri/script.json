@@ -41,7 +41,7 @@
     {
       "stage": "langoo", "tint": "blue",
       "props": { "teaser": "TẬP SAU ▸ Người cũng có “lưng mèo”" },
-      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ cất nó vào thẻ ôn *langoo.org*. Thẻ thì không lạ." } ]
+      "beats": [ { "id": "cta", "po": "proud", "say": "Tớ cất nó vào *langoo.org* để ôn. Thẻ thì không lạ." } ]
     }
   ],
   "post": {

@@ -18,14 +18,14 @@
         "kicker": "TỚ ĐANG ĂN VẶT",
         "lines": [
           {
-            "t": "Bạn Nhật hỏi tớ"
+            "t": "Bạn Nhật hỏi tớ có"
           },
           {
-            "t": "có"
-          },
-          {
-            "t": "“TÌNH BÁO” không",
+            "t": "“TÌNH BÁO”",
             "accent": true
+          },
+          {
+            "t": "không?"
           }
         ]
       },
