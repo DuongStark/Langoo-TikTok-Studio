@@ -1,0 +1,231 @@
+{
+  "id": "hd01-otona",
+  "day": 1,
+  "title": "Hỏi Đáp Cùng Pô #01 — Pô sai cả 3 câu này lúc mới sang Nhật",
+  "format": "hoi-dap-cung-po",
+  "bgm": "lobby_time",
+  "word": {
+    "jp": "大人",
+    "kana": "おとな",
+    "romaji": "otona",
+    "meaning": "người lớn"
+  },
+  "scenes": [
+    {
+      "stage": "statement",
+      "tint": "midnight",
+      "props": {
+        "kicker": "ĐỐ BẠN 3 CÂU",
+        "lines": [
+          {
+            "t": "Pô sai cả"
+          },
+          {
+            "t": "3 câu này."
+          },
+          {
+            "t": "CÒN BẠN?",
+            "accent": true
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Ba câu này tớ *sai sạch* hồi mới sang Nhật. Bạn đúng được mấy câu?"
+        }
+      ]
+    },
+    {
+      "stage": "quiz",
+      "tint": "cream",
+      "props": {
+        "label": "CÂU 1/3",
+        "kind": "Ở QUẦY VÉ",
+        "q": {
+          "jp": "大人 ¥500",
+          "kana": "おとな",
+          "hint": "Hán Việt: ĐẠI NHÂN"
+        },
+        "options": [
+          "Quan lớn",
+          "Người lớn",
+          "Người to béo"
+        ],
+        "answer": 1
+      },
+      "beats": [
+        {
+          "id": "q1",
+          "po": "think",
+          "show": [
+            "options"
+          ],
+          "countdown": 3,
+          "say": "Câu một: quầy vé ở Nhật ghi chữ {ja}, Hán Việt là *đại nhân*. Là quan lớn, người lớn, hay người to béo?",
+          "ja": {
+            "text": "おとな",
+            "kanji": "大人",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "a1",
+          "po": "point",
+          "show": [
+            "answer"
+          ],
+          "say": "Đáp án B, *người lớn*. Tớ cứ tưởng mình to thế này là đại nhân.",
+          "tts": "Đáp án bê, người lớn. Tớ cứ tưởng mình to thế này là đại nhân."
+        }
+      ]
+    },
+    {
+      "stage": "quiz",
+      "tint": "peach",
+      "props": {
+        "label": "CÂU 2/3",
+        "kind": "VÀO QUÁN NHẬT",
+        "q": {
+          "jp": "いらっしゃいませ！",
+          "hint": "Nhân viên hô. Bạn đáp gì?"
+        },
+        "options": [
+          "Hô lại いらっしゃいませ",
+          "Nói ありがとう",
+          "Chỉ cần gật đầu"
+        ],
+        "answer": 2
+      },
+      "beats": [
+        {
+          "id": "q2",
+          "po": "stare",
+          "show": [
+            "options"
+          ],
+          "countdown": 3,
+          "say": "Câu hai: vào quán Nhật, nhân viên hô {ja} Bạn hô lại, nói cảm ơn, hay chỉ cần gật đầu?",
+          "ja": {
+            "text": "いらっしゃいませ！",
+            "kanji": "いらっしゃいませ！",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "a2",
+          "po": "cheer",
+          "show": [
+            "answer"
+          ],
+          "say": "Đáp án C, *chỉ cần gật đầu*, vì đó là câu mời khách vào. Còn tớ thì hô lại to hơn cả nhân viên.",
+          "tts": "Đáp án xê, chỉ cần gật đầu, vì đó là câu mời khách vào. Còn tớ thì hô lại to hơn cả nhân viên."
+        }
+      ]
+    },
+    {
+      "stage": "quiz",
+      "tint": "sage",
+      "props": {
+        "label": "CÂU 3/3",
+        "kind": "TỪ TƯỢNG THANH",
+        "q": {
+          "jp": "ゴロゴロ",
+          "hint": "Pô cả ngày chỉ biết ゴロゴロ"
+        },
+        "options": [
+          "Nằm ườn lăn qua lăn lại",
+          "Ngáy",
+          "Ăn vặt"
+        ],
+        "answer": 0
+      },
+      "beats": [
+        {
+          "id": "q3",
+          "po": "sleepy",
+          "show": [
+            "options"
+          ],
+          "countdown": 3,
+          "say": "Câu cuối: bạn cùng phòng chê Pô cả ngày chỉ biết {ja} Là nằm ườn, ngáy, hay ăn vặt?",
+          "ja": {
+            "text": "ゴロゴロしてる。",
+            "kanji": "ゴロゴロしてる。",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "a3",
+          "po": "eureka",
+          "show": [
+            "answer"
+          ],
+          "stamp": {
+            "text": "ĐÚNG LÀ PÔ",
+            "tone": "green"
+          },
+          "say": "Đáp án A, *nằm ườn lăn qua lăn lại*. Mà mèo kêu gừ gừ cũng gọi là {ja}, đúng là từ sinh ra cho mèo như tớ.",
+          "ja": {
+            "text": "ゴロゴロ",
+            "kanji": "ゴロゴロ",
+            "speakers": [
+              13
+            ]
+          },
+          "tts": "Đáp án a, nằm ườn, lăn qua lăn lại. Mà mèo kêu gừ gừ cũng gọi là {ja}, đúng là từ sinh ra cho mèo như tớ."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ 3 câu nữa, khó hơn",
+        "words": [
+          {
+            "jp": "大人",
+            "kana": "おとな",
+            "meaning": "người lớn"
+          },
+          {
+            "jp": "いらっしゃいませ",
+            "kana": "いらっしゃいませ",
+            "meaning": "mời quý khách"
+          },
+          {
+            "jp": "ゴロゴロ",
+            "kana": "ごろごろ",
+            "meaning": "nằm ườn · mèo gừ gừ"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Ba từ này tớ lưu vào thẻ ôn trên *langoo.org*, bạn đúng mấy câu thì kể tớ nghe nhé."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "PÔ SAI CẢ 3 CÂU. CÒN BẠN?",
+    "caption": "Mới sang Nhật, Pô trả lời sai cả ba câu này, câu thứ hai còn sai to giữa quán.\nBạn đúng mấy câu? Ghi số vào bình luận nha.",
+    "hashtags": [
+      "hoctiengnhat",
+      "tiengnhat",
+      "nhatban",
+      "duhocnhat",
+      "nhatkypo"
+    ],
+    "pinnedComment": "Nói thêm cho đủ: vào quán thì gật đầu nhẹ hoặc không nói gì đều bình thường, muốn đáp thì một câu こんにちは cũng được. ゴロゴロ còn dùng cho tiếng sấm ầm ì và đồ vật lăn lông lốc nữa đó."
+  }
+}

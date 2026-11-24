@@ -26,28 +26,30 @@ Ba tập v3 (ep01–03) đúng kỹ thuật nhưng là *bài giảng có dán st
 
 > **Pô là con mèo mập, tham ăn, lười, đang học tiếng Nhật từ con số 0 — và ghi nhật ký từng ngày.**
 
-Kênh không phải “kênh dạy tiếng Nhật có linh vật”. Kênh là **nhật ký của một đứa học dở**. Người xem không ngồi nghe giảng; họ xem Pô vấp, thấy mình trong đó, và học được đúng cái Pô vừa vấp.
+Pô kể chuyện mình vấp khi học tiếng Nhật, rồi **chỉ lại cho người xem như một người bạn chỉ bài**: nói rõ, nói đủ, nhắm mắt nghe vẫn hiểu.
 
 * **Động cơ:** sang Nhật ăn cho đã. Mọi thứ Pô học đều bị kéo về đồ ăn hoặc sự lười.
 * **Tính cách:** tự tin sai, quê nhanh, không giấu dốt. Hay tin sách “sái cổ” rồi bị đời vả.
-* **Xưng hô:** Pô xưng **“tớ”**, gọi người xem là **“bạn” / “mọi người”**. Không bao giờ “ông”, “các bạn thân mến”.
-* **Pô không bao giờ:** giảng bài, liệt kê tính năng, nói “hãy”, khen sản phẩm. Pô chỉ kể chuyện của Pô.
+* **Xưng hô:** Pô xưng **“Pô”** là chính, xen **“tớ”**; gọi người xem là **“bạn”**. Không bao giờ “ông”, “các bạn thân mến”.
+* **Pô dạy thật, kiểu bạn bè:** “Pô dạy bạn câu này”, “Lần sau… bạn chỉ cần nói…”. Pô **không** liệt kê tính năng, không khen sản phẩm, không ra lệnh kiểu “hãy…”.
 * **Quan hệ với Langoo:** langoo.org là *cuốn sổ thẻ ôn của Pô*. Pô nhắc tới nó như người ta nhắc tới cái bút của mình.
 * **Mạch dài kỳ (lý do để follow):** mỗi tập kết bằng lời nhá hàng “TẬP SAU ▸ …” cho tập kế tiếp của **cùng series**. Câu hỏi treo suốt kênh: *Pô có bỏ cuộc không?* (Không dùng bộ đếm “Ngày N” trên video.)
-* **Trò đùa lặp lại (fan sẽ nhắc trong comment):** Pô ngủ gật chảy dãi khi gặp ngữ pháp · con dấu đỏ đập xuống mỗi lần Pô nhận ra sự thật phũ · mọi ví dụ đều dính tới ăn.
+* **Trò đùa có thể dùng lại.** Pô ngủ gật khi gặp ngữ pháp, con dấu đỏ khi Pô nhận ra sự thật phũ, hoặc ví dụ gắn với đồ ăn. Chọn trò hợp cảnh.
 
 ---
 
-## 3. Cấu trúc một tập
+## 3. Khung gợi ý cho một tập
 
-1. **Frame 0 — một câu khẳng định gây khựng**, chữ to, đọc được khi tắt tiếng. Không câu hỏi tu từ, không chào.
-2. **Pô phản ứng** (1 nhịp) — “tớ vừa bị gì”. Không nói “ngày mấy”: mỗi tập phải xem riêng lẻ vẫn hiểu.
+Chọn cách kể và thứ tự các nhịp theo câu chuyện của tập. Dùng các ý dưới đây để kiểm xem người xem có theo kịp tình huống, hiểu tiếng Nhật và muốn xem tiếp.
+
+1. **Frame 0 — hook** theo §3d: câu đầu nói xong chuyện xui hoặc xung đột, chữ trên hình chính là câu đó (≤ 11 chữ), hình chuyển động ngay. Không chào hỏi, không “Bạn có biết…”.
+2. **Kể tình huống cụ thể** — ở đâu, với ai, chuyện gì. Không nói “ngày mấy”: mỗi tập xem riêng lẻ vẫn hiểu.
 3. **Tiếng Nhật lên hình + giọng bản xứ.**
-4. **Một ý**, mở ra qua 2–3 nhịp. Nhịp mạnh nhất có cận mặt + con dấu.
+4. **Một ý chính**, mở ra qua các nhịp cần thiết. Chọn cách nhấn cú lật phù hợp với cảnh, chẳng hạn phản ứng của Pô, đổi hình hoặc một nhịp ngắt nhạc.
 5. **Lượt hai — cho tập đủ dày:** một cú lật, một ví dụ dùng được ngay, hoặc một màn tự thú của Pô (danh sách `list`). Lượt hai phải *đẩy cùng ý đó đi xa hơn*, không mở ý mới.
-6. **Kết trong vai:** Pô đã lưu từ đó vào thẻ ôn trên langoo.org + nhá hàng ngày mai.
+6. **Kết trong vai.** Pô nhắc thẻ ôn trên langoo.org rồi gợi bằng lời một tình huống cụ thể của tập kế tiếp cùng series, giữ lại phần bật mí.
 
-Mỗi nhịp phải làm ít nhất một việc: lộ thông tin mới, đổi tâm trạng Pô, hoặc chốt một câu đùa. Nhịp nào chỉ để “nối” thì xóa.
+Mỗi nhịp là **một câu nói trọn vẹn** đưa câu chuyện đi tiếp: kể tiếp tình huống, giải thích nghĩa, chỉ cách dùng, hoặc chốt một câu đùa.
 
 ---
 
@@ -56,9 +58,41 @@ Mỗi nhịp phải làm ít nhất một việc: lộ thông tin mới, đổi 
 Bản đầu (25 giây) bị chủ kênh nhận xét “khó hiểu, nhịp quá nhanh”. Đo lại thì đúng: sau mỗi câu chỉ nghỉ 0,24 giây, sau tiếng Nhật 0,30 giây, thẻ hook 8–13 chữ chỉ hiện ~2,3 giây trong lúc Pô nói một câu khác. Giọng đọc không nhanh (3,9 tiếng/giây) — thiếu là **khoảng thở**.
 
 * Mỗi câu có khoảng nghỉ; sau tiếng Nhật nghỉ lâu hơn; cuối cảnh dừng thêm một nhịp; thẻ hook ở lại đủ lâu để đọc hết (các số ở `studio.config.json → pacing`).
-* **Thời lượng là hệ quả, không phải mục tiêu.** Tập dài 30–40 giây mà dễ theo vẫn tốt hơn 25 giây mà phải tua lại. Đừng cắt ý hay nói dồn để ngắn hơn.
-* Mỗi nhịp chỉ đưa **một** thứ mới. Người xem vừa nghe vừa đọc: thẻ hook ≤ 11 chữ, mỗi câu thoại một ý.
+* **Thời lượng là hệ quả, không phải mục tiêu.** Tập theo giọng văn ở §5 thường dài 45–60 giây. Dễ theo quan trọng hơn ngắn; đừng cắt ý hay nói dồn để ngắn hơn.
+* Mỗi nhịp đưa **một** ý mới bằng một câu nói trọn vẹn. Thẻ hook ≤ 11 chữ.
 * Ảnh thật giúp hiểu nhanh hơn chữ: xem stage `photo` (AGENTS §4b).
+
+## 3c. Mỗi video có một lựa chọn sáng tạo riêng
+
+**Từ 24/11 làm theo `SANG-TAO.md`** (động, nhiều hiệu ứng, mỗi tập một ý tưởng riêng, rải khắp tập). Mục này liệt kê vài chất liệu.
+
+Khi lên kịch bản, chọn các chi tiết hình ảnh và âm thanh có chủ đích cho tập đó. Chọn ngay cảnh hoặc nhịp sẽ dùng và xác định chi tiết ấy giúp người xem hiểu tình huống nhanh hơn, cảm được phản ứng của Pô hay thấy cú lật buồn cười hơn.
+
+* **Nền và bố cục.** Dùng không gian của câu chuyện, chẳng hạn bối cảnh quán cơm khi Pô lỡ từ chối ăn thêm.
+* **Hiệu ứng và chuyển cảnh.** Chuyển từ chữ Hán sang ảnh đồ vật thật ngay lúc lật nghĩa, hoặc dùng một cú cắt theo hành động của Pô để nối hai cảnh.
+* **Nhạc nền và âm thanh.** Chọn bản nhạc hợp không khí, đổi nhạc hoặc ngắt nhạc ở một nhịp có dụng ý. Giữ lời thoại và giọng Nhật dễ nghe.
+* **Meme, ảnh và clip minh họa.** Chèn phản ứng bằng meme Pô, ảnh chụp biển chỉ đường hoặc một clip ngắn để làm rõ chuyện đang xảy ra. Dùng tư liệu tự làm hoặc có quyền sử dụng phù hợp, theo AGENTS §4b.
+
+Các cách trên có thể dùng riêng hoặc phối hợp. Khi xem bản dựng, kiểm tra chi tiết đã chọn có phát huy tác dụng ở đúng nhịp và chữ, hình, lời thoại vẫn dễ theo dõi. Xem AGENTS §1 để áp dụng trong studio.
+
+## 3d. Hai giây đầu
+
+Số liệu ngày 24/11 (chủ kênh cung cấp, mới có 2 video nên là hướng để thử): `d01` giữ lại 20,6% người xem YouTube, TikTok báo phần lớn dừng ở 0:02. `hd01` giữ lại 36,6%. Người đã ở lại với `d01` xem tới 83% video, vậy phần rơi nằm ở mở đầu. Hai video có hình gần giống nhau, khác ở lời: `hd01` nói xong xung đột trong 2 giây, `d01` mới dẫn chuyện và thẻ lại ghi một câu khác.
+
+Khi viết hook cho tập mới:
+
+* **Câu đầu là hậu quả, bối cảnh kể sau.** “Tớ *lỡ tàu* chỉ vì hai chữ này.” rồi mới tới “Thang máy ở ga bị hỏng…”. Tô cam cụm xung đột, cụm đó phải nghe xong trước `hook.conflictBySec`.
+* **Chữ trên hình là chính câu Pô đang nói.** Người xem chỉ phải theo một câu. Lint so chữ trên thẻ với lời và cảnh báo khi lệch (`hook.cardVoiceMatchMin`).
+* **Vật gây chuyện có mặt ở frame 0.** Tấm biển 階段, câu hỏi của nhân viên. Lời nói “hai chữ này”, “câu này” thì người xem nhìn thấy ngay nó là gì.
+* **Hình có chuyện xảy ra.** Đoàn tàu chạy mất, Pô đóng băng. Cứ khoảng một giây có một thay đổi gắn với lời. QA đo chuyển động trong `hook.motionWindowSec` giây đầu.
+* **Mỗi tập một bối cảnh.** Hai tập liền nhau không dùng chung màu nền, dáng Pô và bố cục mở đầu.
+* **Sau xung đột là câu hỏi cho người xem.** “Bạn đoán xem biển này chỉ đi đâu?” Phần trả lời để lại cho thân bài, và chữ đáp án chỉ bật đúng lúc Pô đọc tới (`cues`, AGENTS §2).
+* **Cất thương hiệu trong hook.** Tag series và langoo.org hiện từ cảnh thứ hai để khung đầu không giống quảng cáo.
+* Câu hook vẫn theo giọng ở §5: câu đủ chủ ngữ, nhắm mắt nghe vẫn hiểu.
+
+Tham khảo thêm: [12.842 video Douyin, 2025](https://www.mdpi.com/0718-1876/20/2/69) thấy hình thay đổi nhiều và khớp với âm thanh đi cùng mức tương tác cao hơn; [TikTok for Business](https://sharkzmarketing.com/wp-content/uploads/2020/10/Auction_Ads_Creative_Playbook_One-pager.pdf) ghi 63% quảng cáo có CTR cao nhất đưa ý chính trong 3 giây đầu. Cả hai là tương quan, nguồn thứ hai là số liệu quảng cáo.
+
+Tập đã làm theo cách này: `d03-kaidan`, `hd02-pekopeko`. Xem để biết mức độ, đừng chép cảnh.
 
 ## 4. Ba series và lịch đăng
 
@@ -74,17 +108,50 @@ Mỗi ngày đăng **2 video**. Một series ngày nào cũng có; hai series c�
 * **Nhận diện:** tag góc trái mỗi video ghi tên series; mỗi series là một playlist TikTok cùng tên. Video **không** ghi “ngày mấy” (chủ kênh bỏ ngày 22/11) — số ngày chỉ còn là suất trong lịch đăng.
 * **Giờ đăng** (`schedule.slots`): series xen kẽ **11:30**, series hằng ngày **19:30** (giờ Việt Nam). Cơ sở và cách kiểm lại ở §8.
 * **Kiểm lịch:** `./scripts/studio plan` in ra từng ngày cần 2 tập nào, đã có tập nào, còn thiếu gì. Lint chặn tập đặt sai ngày (ví dụ “Nói Như Người Nhật” vào ngày lẻ).
+* **Hỏi Đáp Cùng Pô** `hoi-dap-cung-po` (thêm 23/11, series đăng thêm, chưa có suất cố định — `schedule.extra`): Pô đố trắc nghiệm 2–3 câu, đếm ngược rồi lật đáp án kèm một câu giải thích/đùa, tối đa `series.hoi-dap-cung-po.maxDurationSec` giây. Trộn nhiều kiểu câu hỏi (bảng 9 kiểu trong `briefs/hoi-dap-cung-po-01.md`) để không tiêu kho từ bẫy của Giải Mã Hán Tự; câu bẫy Hán Việt chỉ dùng lại từ của tập đã đăng. Id: `hdNN-<từ khóa>`. Tập mẫu: `hd01-otona`.
 * **Pô meme** (không dạy gì, chỉ một khoảnh khắc lười học) không còn là series cố định: để dành làm video thứ ba khi có trend.
 
-## 5. Luật viết thoại
+## 5. Giọng văn của Pô (chuẩn do chủ kênh viết mẫu)
 
-* Viết như **tin nhắn của một đứa bạn**, không như phụ đề bài giảng. Câu ngắn. Có nhịp nghỉ (`…`, dấu chấm).
-* Mỗi câu thoại vừa một hộp thoại (lint chặn nếu dài). Dài thì tách nhịp.
-* Viết cho **tai**: đọc to lên, câu nào vấp thì viết lại. Chữ Nhật, số, từ mượn cần `tts` phiên âm (AGENTS §4).
+Mẫu gốc: `giong-van/giong-van-cua-chu-kenh.md`. Đó là 30 câu chủ kênh tự viết lại ngày 22/11/2026 sau khi chê bản cũ “cụt ngủn, khó hiểu”. **Đọc file đó trước khi viết tập mới.** Tập chuẩn theo giọng này: `d19-muri`.
+
+### Tám điều làm nên giọng Pô
+
+1. **Câu đầy đủ, có chủ ngữ và từ nối.** Dùng “mà”, “thì”, “nhưng nếu”, “ai dè”, “nên”, “để” để dắt người nghe từ ý này sang ý kia. Một câu thoại thường 15–30 tiếng. Ngắn hơn cũng được nếu vẫn đủ nghĩa, nhưng không bao giờ gọt câu cho ngắn.
+2. **Mỗi câu tự đứng được.** Nhắm mắt chỉ nghe vẫn hiểu: ai, ở đâu, chuyện gì. Không viết câu chỉ có nghĩa khi nhìn màn hình (“Bạn đáp vầy.”, “Tớ được bồi bổ à?”).
+3. **Tiếng Nhật nằm ngay trong câu, nghĩa đi liền sau.** Dùng `{ja}` (AGENTS §2): “…thì bạn ý nói {ja}”, “…câu này: {ja}, nghĩa là ‘Không muốn học đâu’”.
+4. **Pô nói chuyện thẳng với người xem và dạy thật.** “Pô dạy bạn câu này”, “Bạn có hay… không?”, “Nghe có quen không?”, “Lần sau vào quán, bạn chỉ cần nói câu này”.
+5. **Giải thích cho ra nhẽ, có thứ mang về.** Nghĩa sát (“Dịch sát thì là…”), cấu tạo từ (“Từ này ghép từ hai ý…”), và một mẹo dùng được ngay (“bạn cứ thay にんじん bằng tên món đó”).
+6. **Tình huống cụ thể, hợp lý.** Thực đơn quán Nhật, bạn cùng phòng, buổi học đầu tiên. Pô chỉ “đọc ra âm Hán Việt” khi Pô **nhìn thấy chữ** (thực đơn, biển, giấy, tin nhắn), không phải khi chỉ nghe.
+7. **Hài nhẹ, nằm trọn trong một câu ở cuối ý.** “Còn Pô thì đã lỡ gọi rồi, nên đành ngồi ăn hết đĩa ‘nhân sâm’ này vậy.” Không có câu chốt cụt kiểu “Né cho chuẩn.”, “Lười mà vẫn lịch sự.”
+8. **Câu kết là lý do thật kèm lời mời.** “Pô đã lưu chữ 人参 vào thẻ ôn trên langoo.org, để lần sau vào quán không gọi nhầm nữa.” / “Ghé vào để học cùng Pô nhé.”
+
+### Cũ → mới (trích từ bản chủ kênh viết lại)
+
+| Bản cũ (bị chê) | Chủ kênh viết lại |
+|---|---|
+| Tớ rủ mai đi ăn ramen. Bạn đáp vầy. | Một hôm Pô rủ bạn cùng phòng ở Nhật đi ăn thì bạn ý nói あしたは、ちょっと。 |
+| Nghĩa đen là chất đống… đọc. | Từ này ghép từ hai ý: “chất đống để đó” và “đọc sách”. |
+| Hôm nay thì hơi kẹt. Khỏi cần lý do. | Dịch sát thì là “hôm nay thì… hơi…”, nói lửng lơ vậy thôi, nhưng người Nhật nghe là hiểu ngay: hôm nay thì hơi kẹt rồi. |
+| Tớ được bồi bổ à? | Thấy chữ 人参 trên thực đơn Nhật, bạn có nghĩ là nhân sâm không? Pô thì nghĩ vậy thật, và đã gọi ngay một đĩa. |
+| Tớ gạt ra mép đĩa. Nhân sâm để dành. | Còn Pô thì đã lỡ gọi rồi, nên đành ngồi ăn hết đĩa “nhân sâm” này vậy. |
+
+### Những thứ đã làm hỏng bản cũ — không làm lại
+
+* Viết “như tin nhắn”, câu 5–10 tiếng, bỏ chủ ngữ và từ nối.
+* Để chữ trên màn hình gánh dữ kiện, còn lời Pô chỉ là câu bình. Ngược lại mới đúng: **lời Pô tự kể đủ chuyện**, màn hình chỉ minh hoạ.
+* Câu dẫn cụt chỉ để chờ giọng Nhật (“Bạn đáp vầy.”, “Chữ này nè.”).
+* Câu chốt nén chữ, dấu ba chấm lửng lơ, chơi chữ không giải thích.
+* Gò câu cho vừa thời lượng. Tập theo giọng này thường dài **45–60 giây**, vậy là bình thường.
+
+### Quy tắc kỹ thuật vẫn giữ
+
+* Nghĩa tiếng Việt hiện trên màn hình thì Pô **đọc lên nguyên văn**. Lint chặn nếu thiếu.
 * Tô cam (`*…*`) đúng **một** cụm đắt nhất trong câu.
-* Chữ trên stage và câu Pô nói **không lặp nhau**: stage đưa dữ kiện, Pô đưa thái độ. **Ngoại lệ bắt buộc:** nghĩa tiếng Việt của từ/câu tiếng Nhật thì Pô phải *đọc lên nguyên văn* ngay sau giọng Nhật — nhiều người nghe mà không nhìn màn hình. Lint chặn nếu nghĩa chỉ hiện chữ.
-* Câu kết luôn có `langoo.org` và một việc cụ thể Pô đã làm ở đó (“lưu vào thẻ ôn”, “nó tự xếp lịch ôn”). Chỉ nói tính năng **có thật** trên web.
-* Cụm từ cấm nằm ở `studio.config.json → banned`. Thấy mình sắp viết “Bạn có biết…” thì viết lại từ đầu.
+* Số, từ mượn, chữ Nhật mà giọng Việt phải đọc thì phiên âm trong `tts` (AGENTS §4).
+* Câu kết có `langoo.org`. Chỉ nói tính năng **có thật** trên web.
+* Cụm từ cấm nằm ở `studio.config.json → banned`.
+* **Không làm hàng loạt trước khi chủ kênh đọc duyệt 2–3 kịch bản đầu bằng chữ.** Điểm do AI chấm không thay được người đọc.
 
 ---
 
@@ -158,7 +225,7 @@ Nguồn: [Layers 2026](https://layers.com/research/posting/paper/) · [Klug et a
 
 | Tín hiệu thấp hơn trung vị | Nghĩa là | Sửa ở đâu |
 |---|---|---|
-| Giữ 3 giây đầu | Frame 0 không đủ khựng | câu `statement`, dáng Pô ở frame 0 |
+| Giữ 3 giây đầu | Hook chưa nói xong xung đột, lời lệch chữ, hoặc hình tĩnh | cảnh `hook` theo §3d |
 | % xem trung bình | Giữa video có nhịp chết | xem `sheet.jpg`, cắt nhịp không lộ gì mới |
 | Xem hết | Kết dài hoặc lộ mùi quảng cáo | câu CTA |
 | Share / save | Ý không đủ “phải gửi cho ai đó” | chọn chủ đề, không phải kỹ thuật |

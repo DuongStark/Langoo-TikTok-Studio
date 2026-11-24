@@ -22,10 +22,10 @@
             "accent": true
           },
           {
-            "t": "tới tìm tớ."
+            "t": "gõ cửa"
           },
           {
-            "t": "Để đòi tiền nhà."
+            "t": "phòng trọ của tớ"
           }
         ]
       },
@@ -63,7 +63,7 @@
           "show": [
             "kana"
           ],
-          "say": "Mở cửa ra, chú ấy xưng thế này.",
+          "say": "Chú ấy chìa danh thiếp, xưng thế này.",
           "ja": {
             "text": "おおやです。",
             "kanji": "大家です",

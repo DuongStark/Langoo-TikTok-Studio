@@ -1,34 +1,30 @@
 {
   "id": "d02-daijoubu",
   "day": 2,
-  "title": "大丈夫 — chữ “đại trượng phu” người Nhật dùng để nói “không sao”",
+  "title": "大丈夫 — “Đại trượng phu” làm tớ mất cơm",
   "format": "giai-ma-han-tu",
   "bgm": "lobby_time",
   "word": {
     "jp": "大丈夫",
     "kana": "だいじょうぶ",
     "romaji": "daijōbu",
-    "meaning": "không sao · (từ chối) thôi ạ"
+    "meaning": "ổn, không sao"
   },
   "scenes": [
     {
       "stage": "statement",
-      "tint": "midnight",
+      "tint": "peach",
       "props": {
-        "kicker": "TỚ TÉ GIỮA ĐƯỜNG",
         "lines": [
           {
-            "t": "Chữ"
+            "t": "大丈夫"
           },
           {
-            "t": "ĐẠI TRƯỢNG PHU",
+            "t": "“ĐẠI TRƯỢNG PHU”"
+          },
+          {
+            "t": "làm tớ mất cơm?!",
             "accent": true
-          },
-          {
-            "t": "người Nhật dùng để"
-          },
-          {
-            "t": "nói “không sao”"
           }
         ]
       },
@@ -36,7 +32,17 @@
         {
           "id": "hook",
           "po": "shock",
-          "say": "Tớ té, được gọi là *đại trượng phu*?"
+          "stamp": {
+            "text": "MẤT CƠM",
+            "tone": "red"
+          },
+          "say": "*Đại trượng phu* làm tớ mất cơm!"
+        },
+        {
+          "id": "mo",
+          "po": "stare",
+          "zoom": true,
+          "say": "Chuyện bắt đầu từ hôm tớ *té giữa đường* ở Nhật."
         }
       ]
     },
@@ -61,31 +67,31 @@
         ],
         "kana": "だいじょうぶ",
         "romaji": "daijōbu",
-        "meaning": "KHÔNG SAO"
+        "meaning": "KHÔNG SAO CHỨ?"
       },
       "beats": [
-        {
-          "id": "hanviet",
-          "po": "point",
-          "show": [
-            "gloss"
-          ],
-          "say": "Ba chữ này, âm Hán Việt là *đại trượng phu*."
-        },
         {
           "id": "nghe",
           "po": "cheer",
           "show": [
             "kana"
           ],
-          "say": "Người ta đỡ tớ dậy, hỏi đúng câu này.",
+          "say": "Tớ còn đang ôm hộp bánh dưới đất thì bạn chạy lại đỡ tớ dậy rồi hỏi {ja}",
           "ja": {
             "text": "だいじょうぶ？",
-            "kanji": "大丈夫",
+            "kanji": "大丈夫？",
             "speakers": [
               2
             ]
           }
+        },
+        {
+          "id": "hanviet",
+          "po": "think",
+          "show": [
+            "gloss"
+          ],
+          "say": "Tra chữ trên điện thoại, tớ thấy âm Hán Việt là *đại trượng phu*, nên tưởng bạn khen tớ gan dạ."
         },
         {
           "id": "nghia",
@@ -93,7 +99,7 @@
           "show": [
             "meaning"
           ],
-          "say": "Mà nghĩa là… *không sao chứ?* Hỏi thăm thôi."
+          "say": "Ai dè bạn chỉ hỏi *không sao chứ?* Thế là tớ nhớ từ này có nghĩa là *ổn, không sao*."
         }
       ]
     },
@@ -111,10 +117,10 @@
         {
           "id": "com",
           "po": "think",
-          "say": "Tối đó được mời thêm cơm, tớ đáp ngay.",
+          "say": "Tối đó bạn hỏi tớ có muốn ăn thêm cơm không, tớ nghĩ “thêm một chén cũng ổn” nên lấy ngay từ vừa học ra đáp {ja}",
           "ja": {
             "text": "だいじょうぶです。",
-            "kanji": "大丈夫です",
+            "kanji": "大丈夫です。",
             "speakers": [
               13
             ]
@@ -131,12 +137,49 @@
             "text": "MẤT CƠM",
             "tone": "red"
           },
-          "say": "Ai dè nó hiểu là *thôi, đủ rồi ạ*."
-        },
+          "say": "Tớ chưa kịp đưa chén ra thì bạn đã cất nồi cơm. Hóa ra bạn hiểu câu đó là *“Thôi, đủ rồi ạ.”*"
+        }
+      ]
+    },
+    {
+      "stage": "example",
+      "tint": "sage",
+      "props": {
+        "label": "KHI MUỐN ĂN THÊM",
+        "jp": "はい、お願いします。",
+        "kana": "はい、おねがいします",
+        "romaji": "Hai, onegai shimasu.",
+        "vi": "Vâng, cho mình thêm với ạ."
+      },
+      "beats": [
+        {
+          "id": "xinthem",
+          "po": "point",
+          "say": "Nếu được mời mà bạn muốn ăn thêm, cứ đáp {ja}, nghĩa là *Vâng, cho mình thêm với ạ*.",
+          "ja": {
+            "text": "はい、おねがいします。",
+            "kanji": "はい、お願いします。",
+            "speakers": [
+              13
+            ]
+          },
+          "show": [
+            "vi"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "photo",
+      "tint": "peach",
+      "props": {
+        "src": "episodes/d02-daijoubu/com-va-banh.jpg"
+      },
+      "beats": [
         {
           "id": "doi",
           "po": "sleepy",
-          "say": "Đại trượng phu… *đói tới sáng*."
+          "say": "Còn tớ ngại xin lại, nên tối đó cái hộp bánh tớ cứu lúc ngã lại *cứu tớ một bữa*."
         }
       ]
     },
@@ -144,20 +187,20 @@
       "stage": "langoo",
       "tint": "blue",
       "props": {
-        "teaser": "TẬP SAU ▸ “Giai đoạn” khó nhất của tớ"
+        "teaser": "TẬP SAU ▸ Biển “giai đoạn” chỉ đi đâu?"
       },
       "beats": [
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Lần sau xin thêm!"
+          "say": "Tớ lưu từ này trên *langoo.org* rồi. Tập sau, tớ kể vì sao trên biển chỉ đường ở Nhật lại có hai chữ Hán đọc là *“giai đoạn”*."
         }
       ]
     }
   ],
   "post": {
-    "coverText": "ĐẠI TRƯỢNG PHU = KHÔNG SAO?!",
-    "caption": "大丈夫 (daijōbu) viết y chang “đại trượng phu”, mà người Nhật dùng để hỏi “không sao chứ?”. Tối đó Pô đáp 大丈夫です khi được mời thêm cơm… và nhịn đói. Bạn từng mất đồ ăn vì nói nhầm chưa?",
+    "coverText": "“ĐẠI TRƯỢNG PHU” LÀM TỚ MẤT CƠM?!",
+    "caption": "Té giữa đường, Pô học được 大丈夫 (daijōbu) nghĩa là “ổn, không sao”. Tối đó, Pô nghĩ “thêm một chén cơm cũng ổn” nên đem từ vừa học ra dùng. Ai dè bạn cất luôn nồi cơm. Bạn gặp 大丈夫 trong tình huống nào rồi?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",
@@ -166,6 +209,6 @@
       "hanviet",
       "langoo"
     ],
-    "pinnedComment": "Cho đủ ý: 大丈夫 nghĩa gốc đúng là “đại trượng phu” (nghĩa này giờ là văn cổ). Ngày nay だいじょうぶ là “ổn, không sao”. Khi được mời thêm mà đáp 大丈夫です thường được hiểu là từ chối nhẹ — muốn thêm thì nói お願いします. Tùy ngữ điệu và ngữ cảnh nên lúc mơ hồ cứ nói rõ ra. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+    "pinnedComment": "大丈夫 (だいじょうぶ) thường có nghĩa là “ổn, không sao”. Nếu được hỏi có muốn thêm cơm không, 大丈夫です có thể được hiểu là “thôi, đủ rồi ạ”. Nếu ai đó hỏi bạn có ổn không, cùng câu đáp ấy có thể hiểu là “mình ổn”. Muốn nhận lời mời thêm cơm cho rõ, bạn có thể nói はい、お願いします。 Tớ lưu từ này trong bộ thẻ “Nhật ký Pô” trên langoo.org."
   }
 }

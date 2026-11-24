@@ -1,0 +1,289 @@
+{
+  "id": "hd02-pekopeko",
+  "day": 2,
+  "title": "Hỏi Đáp Cùng Pô #02 — Nghe câu này ở quán Nhật là Pô đứng hình",
+  "format": "hoi-dap-cung-po",
+  "bgm": "lobby_time",
+  "creative": {
+    "idea": "Nhân viên hỏi một câu tiếng Nhật, Pô và cả quán đóng băng thật",
+    "moments": [
+      "hook: đóng băng ở “đứng hình”, băng vỡ ở câu sau",
+      "giữa: ba thẻ câu hỏi bay vào",
+      "cuối: hai hóa đơn rơi xuống thay đáp án sai"
+    ],
+    "different": "Thế giới đứng hình, chỉ bong bóng câu Nhật còn màu"
+  },
+  "word": {
+    "jp": "お決まりですか",
+    "kana": "おきまりですか",
+    "meaning": "đã chọn xong chưa?"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "izakaya",
+        "lines": [
+          {
+            "t": "NGHE CÂU NÀY"
+          },
+          {
+            "t": "TỚ ĐỨNG HÌNH",
+            "accent": true
+          }
+        ],
+        "bubble": [
+          "ご注文は",
+          "お決まりですか？"
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "stare",
+          "say": "Nghe câu này ở quán Nhật là tớ *đứng hình*: {ja}",
+          "ja": {
+            "text": "ごちゅうもんはおきまりですか。",
+            "kanji": "ご注文はお決まりですか。",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "ask",
+              "sfx": "pop",
+              "vol": 0.7
+            },
+            {
+              "do": "freeze",
+              "on": "đứng hình",
+              "sfx": "freeze",
+              "vol": 0.8,
+              "musicBreak": true
+            }
+          ]
+        },
+        {
+          "id": "hieu",
+          "po": "shock",
+          "say": "Bạn có *hiểu* không?",
+          "cues": [
+            {
+              "do": "thaw",
+              "sfx": "impact",
+              "vol": 0.8
+            }
+          ]
+        },
+        {
+          "id": "bamcau",
+          "po": "think",
+          "say": "Có *ba câu* như vậy, xem bạn đúng được mấy câu nhé.",
+          "cues": [
+            {
+              "do": "cards",
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "score",
+              "on": "mấy câu",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "quiz",
+      "tint": "peach",
+      "props": {
+        "label": "CÂU 1/3 · N4–N3",
+        "kind": "GỌI MÓN",
+        "q": {
+          "jp": "ご注文はお決まりですか。",
+          "kana": "ごちゅうもんは おきまりですか"
+        },
+        "options": [
+          "Bạn muốn gọi món nào?",
+          "Bạn đã chọn món chưa?",
+          "Bạn có muốn tôi gợi ý món không?"
+        ],
+        "answer": 1,
+        "roomy": true,
+        "kanaOnReveal": true
+      },
+      "beats": [
+        {
+          "id": "q1",
+          "po": "think",
+          "show": [
+            "options"
+          ],
+          "countdown": 3,
+          "say": "Câu một, theo bạn thì nhân viên đang hỏi gì?"
+        },
+        {
+          "id": "a1",
+          "po": "eureka",
+          "show": [
+            "answer"
+          ],
+          "say": "*Bạn đã chọn món chưa?* Nhân viên muốn biết mình đã chọn xong để họ ghi món."
+        }
+      ]
+    },
+    {
+      "stage": "quiz",
+      "tint": "midnight",
+      "props": {
+        "label": "CÂU 2/3 · N3",
+        "kind": "TRÊN THỰC ĐƠN",
+        "q": {
+          "jp": "売り切れ",
+          "hint": "Nhãn dán cạnh món Pô định gọi",
+          "kana": "うりきれ"
+        },
+        "options": [
+          "Món mới",
+          "Giảm giá",
+          "Đã bán hết"
+        ],
+        "answer": 2,
+        "roomy": true,
+        "kanaOnReveal": true
+      },
+      "beats": [
+        {
+          "id": "q2",
+          "po": "think",
+          "show": [
+            "options"
+          ],
+          "countdown": 3,
+          "say": "Lúc xem thực đơn, tớ thấy cạnh món định gọi có chữ {ja}. Là món mới, giảm giá hay đã bán hết?",
+          "ja": {
+            "text": "うりきれ",
+            "kanji": "売り切れ",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "a2",
+          "po": "shock",
+          "show": [
+            "answer"
+          ],
+          "say": "Món đó *đã bán hết*, nên tớ đành gọi cơm."
+        }
+      ]
+    },
+    {
+      "stage": "quiz",
+      "tint": "sage",
+      "props": {
+        "label": "CÂU 3/3 · N4",
+        "kind": "Ở QUẦY TÍNH TIỀN",
+        "q": {
+          "jp": "別々でお願いします。",
+          "kana": "べつべつで おねがいします"
+        },
+        "options": [
+          "Ai ăn gì trả phần nấy",
+          "Chia đều tổng hóa đơn",
+          "Gộp chung để một người trả"
+        ],
+        "answer": 0,
+        "receipts": [
+          {
+            "name": "PÔ",
+            "items": "Cơm",
+            "total": "¥700"
+          },
+          {
+            "name": "BẠN",
+            "items": "Cơm + tráng miệng",
+            "total": "¥1,000"
+          }
+        ],
+        "roomy": true,
+        "kanaOnReveal": true
+      },
+      "beats": [
+        {
+          "id": "q3",
+          "po": "think",
+          "show": [
+            "options"
+          ],
+          "countdown": 3,
+          "say": "Đến lúc tính tiền, bạn đi cùng tớ nói với nhân viên {ja} Bạn ấy muốn trả kiểu gì?",
+          "ja": {
+            "text": "べつべつでおねがいします。",
+            "kanji": "別々でお願いします。",
+            "speakers": [
+              2
+            ]
+          }
+        },
+        {
+          "id": "a3",
+          "po": "cheer",
+          "show": [
+            "answer"
+          ],
+          "say": "*Ai ăn gì trả phần nấy.* Tớ gọi một phần cơm, bạn tớ gọi thêm tráng miệng, nên hai đứa trả hai số tiền khác nhau."
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Thử đi mua đồ ở cửa hàng tiện lợi",
+        "words": [
+          {
+            "jp": "お決まりですか",
+            "kana": "おきまりですか",
+            "meaning": "đã chọn xong chưa?"
+          },
+          {
+            "jp": "売り切れ",
+            "kana": "うりきれ",
+            "romaji": "urikire",
+            "meaning": "đã bán hết"
+          },
+          {
+            "jp": "別々で",
+            "kana": "べつべつで",
+            "meaning": "tính riêng"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Bạn đúng mấy câu thì kể tớ nghe nhé. Tớ đã lưu ba câu này trên *langoo.org*."
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NGHE CÂU NÀY TỚ ĐỨNG HÌNH",
+    "caption": "Vào quán Nhật, nhân viên hỏi một câu mà Pô đứng hình. Thử ba câu từ lúc gọi món đến lúc tính tiền, bạn đúng được mấy câu? Các mức JLPT trên màn hình là ước lượng.",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "hoidapcungpo",
+      "langoo"
+    ],
+    "pinnedComment": "別々でお願いします。 (べつべつでおねがいします) là xin tính riêng từng người. Hai hóa đơn trong video là ví dụ minh họa. Bạn đúng mấy câu?"
+  }
+}

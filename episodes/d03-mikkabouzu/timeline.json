@@ -2,7 +2,7 @@
  "id": "d03-mikkabouzu",
  "day": 3,
  "fps": 30,
- "durationInFrames": 971,
+ "durationInFrames": 1317,
  "audioSrc": "episodes/d03-mikkabouzu/audio.m4a",
  "tag": "GÓI GỌN MỘT TỪ",
  "url": "langoo.org",
@@ -65,16 +65,13 @@
    "stage": "statement",
    "tint": "midnight",
    "props": {
-    "kicker": "TỚ ĐỊNH NGHỈ",
+    "kicker": "CUỐN SỔ MỚI CỦA TỚ",
     "lines": [
      {
-      "t": "Có hẳn 1 từ"
+      "t": "Mua sổ mới để học"
      },
      {
-      "t": "cho đứa"
-     },
-     {
-      "t": "học 3 ngày rồi bỏ",
+      "t": "BA HÔM RỒI BỎ",
       "accent": true
      }
     ]
@@ -85,334 +82,18 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 126,
-     "po": "sleepy",
+     "to": 193,
+     "po": "stare",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Tớ định ",
+        "t": "Tớ mua hẳn một cuốn sổ để học tiếng Nhật mỗi tối. Mới học được ba hôm, tớ đã ",
         "hl": false
        },
        {
-        "t": "nghỉ học",
-        "hl": true
-       },
-       {
-        "t": "…",
-        "hl": false
-       }
-      ],
-      "marks": [
-       [
-        1,
-        2
-       ],
-       [
-        7,
-        7
-       ],
-       [
-        14,
-        12
-       ],
-       [
-        19,
-        17
-       ]
-      ],
-      "doneAt": 26
-     }
-    }
-   ],
-   "to": 126
-  },
-  {
-   "stage": "word",
-   "tint": "peach",
-   "props": {
-    "label": "THÌ GẶP TỪ NÀY",
-    "chars": [
-     {
-      "c": "三",
-      "gloss": "BA"
-     },
-     {
-      "c": "日",
-      "gloss": "NGÀY"
-     },
-     {
-      "c": "坊主",
-      "gloss": "NHÀ SƯ"
-     }
-    ],
-    "kana": "みっかぼうず",
-    "romaji": "mikka bōzu",
-    "meaning": "CẢ THÈM CHÓNG CHÁN"
-   },
-   "start": [],
-   "from": 126,
-   "beats": [
-    {
-     "id": "gap",
-     "from": 126,
-     "to": 243,
-     "po": "stare",
-     "zoom": false,
-     "show": [
-      "kana"
-     ],
-     "say": {
-      "segs": [
-       {
-        "t": "…thì lật sách ra, gặp đúng từ này.",
-        "hl": false
-       }
-      ],
-      "marks": [
-       [
-        2,
-        4
-       ],
-       [
-        7,
-        8
-       ],
-       [
-        12,
-        13
-       ],
-       [
-        19,
-        17
-       ],
-       [
-        28,
-        21
-       ],
-       [
-        43,
-        26
-       ],
-       [
-        51,
-        29
-       ],
-       [
-        57,
-        34
-       ]
-      ],
-      "doneAt": 65
-     },
-     "ja": {
-      "from": 199,
-      "to": 225
-     }
-    },
-    {
-     "id": "nghiaden",
-     "from": 243,
-     "to": 360,
-     "po": "point",
-     "zoom": false,
-     "show": [
-      "gloss"
-     ],
-     "say": {
-      "segs": [
-       {
-        "t": "Nghĩa đen là ",
-        "hl": false
-       },
-       {
-        "t": "nhà sư ba ngày",
-        "hl": true
-       },
-       {
-        "t": ": đi tu ba hôm là trốn về.",
-        "hl": false
-       }
-      ],
-      "marks": [
-       [
-        1,
-        5
-       ],
-       [
-        6,
-        9
-       ],
-       [
-        12,
-        12
-       ],
-       [
-        17,
-        16
-       ],
-       [
-        23,
-        19
-       ],
-       [
-        29,
-        22
-       ],
-       [
-        35,
-        28
-       ],
-       [
-        41,
-        31
-       ],
-       [
-        47,
-        34
-       ],
-       [
-        65,
-        37
-       ],
-       [
-        71,
-        41
-       ],
-       [
-        79,
-        44
-       ],
-       [
-        86,
-        49
-       ],
-       [
-        92,
-        53
-       ]
-      ],
-      "doneAt": 101
-     }
-    },
-    {
-     "id": "lato",
-     "from": 360,
-     "to": 486,
-     "po": "shock",
-     "zoom": true,
-     "show": [
-      "meaning"
-     ],
-     "say": {
-      "segs": [
-       {
-        "t": "Tức là đứa ",
-        "hl": false
-       },
-       {
-        "t": "cả thèm chóng chán",
-        "hl": true
-       },
-       {
-        "t": ". Tức là… tớ.",
-        "hl": false
-       }
-      ],
-      "marks": [
-       [
-        1,
-        3
-       ],
-       [
-        8,
-        6
-       ],
-       [
-        17,
-        10
-       ],
-       [
-        24,
-        13
-       ],
-       [
-        31,
-        18
-       ],
-       [
-        37,
-        24
-       ],
-       [
-        61,
-        30
-       ],
-       [
-        67,
-        34
-       ],
-       [
-        74,
-        38
-       ],
-       [
-        93,
-        42
-       ]
-      ],
-      "doneAt": 101
-     },
-     "stamp": {
-      "text": "LÀ TỚ",
-      "tone": "red",
-      "at": 97
-     }
-    }
-   ],
-   "to": 486
-  },
-  {
-   "stage": "list",
-   "tint": "cream",
-   "props": {
-    "label": "HỒ SƠ CỦA TỚ",
-    "rows": [
-     {
-      "l": "Tập gym",
-      "r": "3 ngày"
-     },
-     {
-      "l": "Ăn kiêng",
-      "r": "3 tiếng"
-     },
-     {
-      "l": "Dậy sớm",
-      "r": "chưa thử"
-     }
-    ]
-   },
-   "start": [],
-   "from": 486,
-   "beats": [
-    {
-     "id": "gym",
-     "from": 486,
-     "to": 543,
-     "po": "think",
-     "zoom": false,
-     "show": [
-      "row0"
-     ],
-     "say": {
-      "segs": [
-       {
-        "t": "Tớ tập gym được ",
-        "hl": false
-       },
-       {
-        "t": "ba ngày",
+        "t": "cất sổ vào ngăn kéo",
         "hl": true
        },
        {
@@ -430,42 +111,573 @@
         6
        ],
        [
-        14,
+        10,
         10
        ],
        [
-        20,
-        15
+        16,
+        14
        ],
        [
-        28,
-        18
+        24,
+        19
        ],
        [
-        33,
-        24
+        29,
+        22
+       ],
+       [
+        34,
+        25
+       ],
+       [
+        38,
+        29
+       ],
+       [
+        46,
+        35
+       ],
+       [
+        53,
+        40
+       ],
+       [
+        60,
+        44
+       ],
+       [
+        65,
+        49
+       ],
+       [
+        86,
+        53
+       ],
+       [
+        93,
+        57
+       ],
+       [
+        101,
+        62
+       ],
+       [
+        106,
+        65
+       ],
+       [
+        110,
+        70
+       ],
+       [
+        115,
+        73
+       ],
+       [
+        131,
+        76
+       ],
+       [
+        139,
+        80
+       ],
+       [
+        144,
+        83
+       ],
+       [
+        150,
+        87
+       ],
+       [
+        155,
+        92
+       ],
+       [
+        162,
+        97
        ]
       ],
-      "doneAt": 42
+      "chunks": [
+       [
+        0,
+        49,
+        0
+       ],
+       [
+        49,
+        97,
+        86
+       ]
+      ],
+      "doneAt": 168
+     },
+     "edits": [
+      {
+       "photo": "episodes/d03-mikkabouzu/notebook.jpg",
+       "meme": "peek",
+       "at": 0
+      },
+      {
+       "photo": "episodes/d03-mikkabouzu/writing.jpg",
+       "at": 38
+      },
+      {
+       "photo": "episodes/d03-mikkabouzu/blank.jpg",
+       "at": 139
+      }
+     ]
+    }
+   ],
+   "to": 193
+  },
+  {
+   "stage": "word",
+   "tint": "peach",
+   "props": {
+    "label": "TIẾNG NHẬT GỌI LÀ",
+    "chars": [
+     {
+      "c": "三日",
+      "gloss": "BA NGÀY"
+     },
+     {
+      "c": "坊主",
+      "gloss": "NHÀ SƯ"
+     }
+    ],
+    "kana": "みっかぼうず",
+    "romaji": "mikka bōzu",
+    "meaning": "CẢ THÈM CHÓNG CHÁN"
+   },
+   "start": [],
+   "from": 193,
+   "beats": [
+    {
+     "id": "gap",
+     "from": 193,
+     "to": 331,
+     "po": "point",
+     "zoom": false,
+     "show": [
+      "kana"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Tiếng Nhật có một từ dành cho kiểu người như tớ, đó là ",
+        "hl": false
+       },
+       {
+        "t": "三日坊主",
+        "hl": false,
+        "jp": true
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        5,
+        10
+       ],
+       [
+        13,
+        13
+       ],
+       [
+        23,
+        17
+       ],
+       [
+        27,
+        20
+       ],
+       [
+        32,
+        25
+       ],
+       [
+        40,
+        29
+       ],
+       [
+        45,
+        34
+       ],
+       [
+        49,
+        40
+       ],
+       [
+        56,
+        44
+       ],
+       [
+        60,
+        48
+       ],
+       [
+        74,
+        51
+       ],
+       [
+        79,
+        54
+       ],
+       [
+        93,
+        56
+       ],
+       [
+        99,
+        57
+       ],
+       [
+        106,
+        58
+       ],
+       [
+        113,
+        59
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        48,
+        0
+       ],
+       [
+        48,
+        59,
+        74
+       ]
+      ],
+      "doneAt": 119
+     },
+     "edits": [
+      {
+       "slash": "reveal",
+       "meme": "peek",
+       "at": 193
+      }
+     ],
+     "ja": {
+      "from": 286,
+      "to": 312
      }
     },
     {
-     "id": "ankieng",
-     "from": 543,
-     "to": 597,
-     "po": "sleepy",
+     "id": "nghiagoc",
+     "from": 331,
+     "to": 467,
+     "po": "point",
      "zoom": false,
      "show": [
+      "gloss"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Dịch từng chữ là ",
+        "hl": false
+       },
+       {
+        "t": "nhà sư ba ngày",
+        "hl": true
+       },
+       {
+        "t": ", ví như người đi tu được vài hôm đã bỏ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        9,
+        9
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        25,
+        20
+       ],
+       [
+        30,
+        23
+       ],
+       [
+        37,
+        26
+       ],
+       [
+        41,
+        32
+       ],
+       [
+        48,
+        35
+       ],
+       [
+        64,
+        39
+       ],
+       [
+        71,
+        45
+       ],
+       [
+        76,
+        48
+       ],
+       [
+        82,
+        51
+       ],
+       [
+        87,
+        56
+       ],
+       [
+        95,
+        60
+       ],
+       [
+        100,
+        64
+       ],
+       [
+        107,
+        67
+       ],
+       [
+        113,
+        71
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        32,
+        0
+       ],
+       [
+        32,
+        71,
+        48
+       ]
+      ],
+      "doneAt": 120
+     }
+    },
+    {
+     "id": "lato",
+     "from": 467,
+     "to": 675,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "meaning"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Nói theo tiếng Việt thì gần với ",
+        "hl": false
+       },
+       {
+        "t": "cả thèm chóng chán",
+        "hl": true
+       },
+       {
+        "t": ". Lúc mới bắt đầu thì hào hứng lắm, nhưng chẳng được bao lâu đã bỏ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        11,
+        14
+       ],
+       [
+        17,
+        19
+       ],
+       [
+        22,
+        23
+       ],
+       [
+        29,
+        27
+       ],
+       [
+        35,
+        31
+       ],
+       [
+        42,
+        34
+       ],
+       [
+        47,
+        39
+       ],
+       [
+        53,
+        45
+       ],
+       [
+        62,
+        51
+       ],
+       [
+        85,
+        55
+       ],
+       [
+        92,
+        59
+       ],
+       [
+        100,
+        63
+       ],
+       [
+        106,
+        67
+       ],
+       [
+        110,
+        71
+       ],
+       [
+        115,
+        75
+       ],
+       [
+        119,
+        80
+       ],
+       [
+        137,
+        85
+       ],
+       [
+        141,
+        91
+       ],
+       [
+        149,
+        97
+       ],
+       [
+        157,
+        102
+       ],
+       [
+        163,
+        106
+       ],
+       [
+        168,
+        110
+       ],
+       [
+        172,
+        113
+       ],
+       [
+        178,
+        117
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        51,
+        0
+       ],
+       [
+        51,
+        85,
+        85
+       ],
+       [
+        85,
+        117,
+        141
+       ]
+      ],
+      "doneAt": 184
+     }
+    }
+   ],
+   "to": 675
+  },
+  {
+   "stage": "list",
+   "tint": "cream",
+   "props": {
+    "label": "KẾ HOẠCH HỌC CỦA TỚ",
+    "rows": [
+     {
+      "l": "Chọn sổ",
+      "r": "XONG"
+     },
+     {
+      "l": "Chọn bút",
+      "r": "XONG"
+     },
+     {
+      "l": "Mở sổ học tiếp",
+      "r": "HẸN MAI"
+     }
+    ]
+   },
+   "start": [],
+   "from": 675,
+   "beats": [
+    {
+     "id": "muaso",
+     "from": 675,
+     "to": 780,
+     "po": "proud",
+     "zoom": false,
+     "show": [
+      "row0",
       "row1"
      ],
      "say": {
       "segs": [
        {
-        "t": "Ăn kiêng được ",
+        "t": "Tớ chọn sổ kỹ tới mức còn mua thêm ",
         "hl": false
        },
        {
-        "t": "ba tiếng",
+        "t": "cây bút hợp màu bìa",
         "hl": true
        },
        {
@@ -475,34 +687,90 @@
       ],
       "marks": [
        [
-        2,
+        1,
         2
        ],
        [
-        9,
-        8
+        6,
+        7
        ],
        [
-        15,
+        11,
+        10
+       ],
+       [
+        19,
         13
        ],
        [
         23,
-        16
+        17
        ],
        [
-        31,
-        23
+        29,
+        21
+       ],
+       [
+        40,
+        25
+       ],
+       [
+        46,
+        29
+       ],
+       [
+        50,
+        34
+       ],
+       [
+        55,
+        38
+       ],
+       [
+        61,
+        42
+       ],
+       [
+        70,
+        46
+       ],
+       [
+        77,
+        50
+       ],
+       [
+        83,
+        55
        ]
       ],
-      "doneAt": 39
-     }
+      "chunks": [
+       [
+        0,
+        55,
+        0
+       ]
+      ],
+      "doneAt": 90
+     },
+     "edits": [
+      {
+       "photo": "episodes/d03-mikkabouzu/notebook.jpg",
+       "tick": true,
+       "meme": "peek",
+       "at": 675
+      },
+      {
+       "photo": "episodes/d03-mikkabouzu/writing.jpg",
+       "tick": true,
+       "at": 730
+      }
+     ]
     },
     {
-     "id": "daysom",
-     "from": 597,
-     "to": 676,
-     "po": "proud",
+     "id": "henmai",
+     "from": 780,
+     "to": 907,
+     "po": "sleepy",
      "zoom": false,
      "show": [
       "row2"
@@ -510,11 +778,11 @@
      "say": {
       "segs": [
        {
-        "t": "Dậy sớm thì… ",
+        "t": "Còn đến lúc mở sổ học tiếp, tớ lại tự nhủ ",
         "hl": false
        },
        {
-        "t": "chưa thử",
+        "t": "mai học bù cũng được",
         "hl": true
        },
        {
@@ -528,45 +796,109 @@
         3
        ],
        [
-        10,
+        5,
         7
        ],
        [
-        16,
-        12
+        10,
+        11
        ],
        [
-        22,
+        16,
+        14
+       ],
+       [
+        20,
         17
        ],
        [
-        46,
-        22
+        24,
+        21
+       ],
+       [
+        29,
+        27
+       ],
+       [
+        52,
+        30
+       ],
+       [
+        57,
+        34
+       ],
+       [
+        64,
+        37
+       ],
+       [
+        68,
+        41
+       ],
+       [
+        73,
+        45
+       ],
+       [
+        79,
+        49
+       ],
+       [
+        85,
+        52
+       ],
+       [
+        89,
+        57
+       ],
+       [
+        97,
+        63
        ]
       ],
-      "doneAt": 54
-     }
+      "chunks": [
+       [
+        0,
+        27,
+        0
+       ],
+       [
+        27,
+        63,
+        52
+       ]
+      ],
+      "doneAt": 103
+     },
+     "edits": [
+      {
+       "meme": "close",
+       "slash": "hit",
+       "musicBreak": true,
+       "at": 853
+      }
+     ]
     }
    ],
-   "to": 676
+   "to": 907
   },
   {
    "stage": "example",
    "tint": "sage",
    "props": {
-    "label": "MẸ TỚ MÀ BIẾT TIẾNG NHẬT",
-    "jp": "どうせ三日坊主でしょ。",
-    "kana": "どうせみっかぼうずでしょ",
-    "romaji": "Dōse mikka bōzu desho.",
-    "vi": "Kiểu gì chả được ba bữa."
+    "label": "TỚ TỰ TRÊU MÌNH",
+    "jp": "また三日坊主だった。",
+    "kana": "またみっかぼうずだった",
+    "romaji": "Mata mikka bōzu datta.",
+    "vi": "Lại làm được vài hôm rồi bỏ."
    },
    "start": [],
-   "from": 676,
+   "from": 907,
    "beats": [
     {
-     "id": "me",
-     "from": 676,
-     "to": 827,
+     "id": "tutreu",
+     "from": 907,
+     "to": 1128,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -575,99 +907,21 @@
      "say": {
       "segs": [
        {
-        "t": "Mẹ tớ mà biết tiếng Nhật sẽ nói ",
+        "t": "Lúc nhìn cuốn sổ còn trắng gần hết, tớ tự trêu mình ",
         "hl": false
        },
        {
-        "t": "câu này",
+        "t": "また三日坊主だった。",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "Lại làm được vài hôm rồi bỏ.",
         "hl": true
-       },
-       {
-        "t": ":",
-        "hl": false
-       }
-      ],
-      "marks": [
-       [
-        2,
-        2
-       ],
-       [
-        10,
-        5
-       ],
-       [
-        15,
-        8
-       ],
-       [
-        20,
-        13
-       ],
-       [
-        29,
-        19
-       ],
-       [
-        34,
-        24
-       ],
-       [
-        41,
-        27
-       ],
-       [
-        47,
-        31
-       ],
-       [
-        52,
-        35
-       ],
-       [
-        59,
-        40
-       ]
-      ],
-      "doneAt": 68
-     },
-     "ja": {
-      "from": 752,
-      "to": 799
-     }
-    }
-   ],
-   "to": 827
-  },
-  {
-   "stage": "langoo",
-   "tint": "blue",
-   "props": {
-    "teaser": "TẬP SAU ▸ Bụng tớ có ngăn riêng"
-   },
-   "start": [],
-   "from": 827,
-   "beats": [
-    {
-     "id": "cta",
-     "from": 827,
-     "to": 971,
-     "po": "proud",
-     "zoom": false,
-     "show": [],
-     "say": {
-      "segs": [
-       {
-        "t": "May mà ",
-        "hl": false
-       },
-       {
-        "t": "langoo.org",
-        "hl": true
-       },
-       {
-        "t": " tự xếp lịch ôn, tớ hết đường trốn.",
-        "hl": false
        }
       ],
       "marks": [
@@ -676,53 +930,310 @@
         3
        ],
        [
-        6,
-        6
+        8,
+        8
        ],
        [
-        11,
-        17
+        14,
+        13
        ],
        [
-        48,
+        19,
+        16
+       ],
+       [
+        25,
         20
        ],
        [
-        55,
-        24
+        31,
+        26
        ],
        [
-        70,
-        29
+        39,
+        30
        ],
        [
-        77,
-        33
+        44,
+        35
        ],
        [
-        88,
-        36
+        59,
+        38
        ],
        [
-        104,
-        40
+        65,
+        41
        ],
        [
-        115,
+        71,
         46
        ],
        [
-        121,
-        52
+        77,
+        51
+       ],
+       [
+        91,
+        53
+       ],
+       [
+        96,
+        54
+       ],
+       [
+        101,
+        55
+       ],
+       [
+        105,
+        56
+       ],
+       [
+        110,
+        57
+       ],
+       [
+        115,
+        58
+       ],
+       [
+        119,
+        59
+       ],
+       [
+        124,
+        60
+       ],
+       [
+        129,
+        62
+       ],
+       [
+        144,
+        69
+       ],
+       [
+        149,
+        72
+       ],
+       [
+        154,
+        76
+       ],
+       [
+        159,
+        80
+       ],
+       [
+        164,
+        85
+       ],
+       [
+        172,
+        89
+       ],
+       [
+        177,
+        93
+       ],
+       [
+        183,
+        97
+       ],
+       [
+        189,
+        101
        ]
       ],
-      "doneAt": 128
+      "chunks": [
+       [
+        0,
+        35,
+        0
+       ],
+       [
+        35,
+        63,
+        59
+       ],
+       [
+        63,
+        101,
+        144
+       ]
+      ],
+      "doneAt": 196
+     },
+     "edits": [
+      {
+       "photo": "episodes/d03-mikkabouzu/blank.jpg",
+       "motion": "flip",
+       "meme": "peek",
+       "at": 907
+      }
+     ],
+     "ja": {
+      "from": 998,
+      "to": 1040
      }
     }
    ],
-   "to": 971
+   "to": 1128
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Ăn no rồi vẫn gọi thêm bánh"
+   },
+   "start": [],
+   "from": 1128,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 1128,
+     "to": 1317,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ để từ này trong thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ". Tập sau tớ kể vì sao ăn no rồi vẫn gọi thêm bánh.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        4,
+        5
+       ],
+       [
+        11,
+        8
+       ],
+       [
+        15,
+        12
+       ],
+       [
+        20,
+        18
+       ],
+       [
+        26,
+        22
+       ],
+       [
+        31,
+        25
+       ],
+       [
+        35,
+        30
+       ],
+       [
+        40,
+        42
+       ],
+       [
+        72,
+        46
+       ],
+       [
+        78,
+        50
+       ],
+       [
+        109,
+        53
+       ],
+       [
+        115,
+        56
+       ],
+       [
+        121,
+        59
+       ],
+       [
+        127,
+        63
+       ],
+       [
+        131,
+        66
+       ],
+       [
+        136,
+        69
+       ],
+       [
+        143,
+        73
+       ],
+       [
+        148,
+        77
+       ],
+       [
+        154,
+        81
+       ],
+       [
+        160,
+        86
+       ],
+       [
+        165,
+        92
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        42,
+        0
+       ],
+       [
+        42,
+        92,
+        72
+       ]
+      ],
+      "doneAt": 173
+     },
+     "edits": [
+      {
+       "meme": "peek",
+       "at": 1128
+      }
+     ]
+    }
+   ],
+   "to": 1317
   }
  ],
+ "photoMeme": {
+  "revealFrames": 18,
+  "hitFrames": 13,
+  "musicBreakLeadSec": 0.18,
+  "musicBreakTailSec": 0.92,
+  "musicBreakFadeSec": 0.09
+ },
  "audio": {
   "lufs": -14.1,
   "truePeakDb": -2.5,

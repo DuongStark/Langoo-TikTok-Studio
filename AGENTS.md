@@ -1,11 +1,11 @@
 # Langoo × Mèo Pô — Studio v4 “Nhật ký Pô” (`AGENTS.md`)
 
 Quy trình kỹ thuật cho mọi AI agent làm video TikTok/Reels cho **langoo.org**.
-Phần sáng tạo (Pô là ai, viết thoại thế nào, đăng và đọc số liệu ra sao) nằm ở **`PLAYBOOK.md`** — đọc cả hai trước khi viết tập mới.
+Phần sáng tạo (Pô là ai, viết thoại thế nào, đăng và đọc số liệu ra sao) nằm ở **`PLAYBOOK.md`** — đọc cả hai trước khi viết tập mới. Cách tìm ý tưởng, prompt giao việc và Sổ sáng tạo chống lặp nằm ở **`SANG-TAO.md`**, bắt buộc đọc trước khi lên ý tưởng.
 
 **Ba nguyên tắc của v4**
 
-1. **Một kịch bản → một video.** Agent chỉ viết `episodes/<id>/script.json`. Mọi mốc thời gian, audio, phụ đề do máy sinh ra. Không bao giờ gõ tay một con số giây nào.
+1. **Một kịch bản → một video.** `episodes/<id>/script.json` là nguồn cho kịch bản và chỉ dẫn dựng của tập. Có thể thêm tư liệu hoặc mở rộng renderer khi tập cần cách thể hiện mới. Mọi mốc thời gian, audio, phụ đề do máy sinh ra. Không bao giờ gõ tay một con số giây nào.
 2. **Một nguồn số duy nhất.** Mọi giới hạn (thời lượng, độ dài CTA, loudness, nhịp đổi hình…) nằm trong `studio.config.json`. Tài liệu không lặp lại con số; lint và QA đọc thẳng file đó và **chặn** khi vi phạm.
 3. **Máy kiểm cái máy kiểm được, người kiểm phần còn lại.** Sau khi dựng, Whisper nghe lại từng clip giọng; QA đo video đã render; phần chỉ tai/mắt người đánh giá được thì ghi thành checklist trong `out/<id>/post.md`.
 
@@ -15,12 +15,16 @@ Phần sáng tạo (Pô là ai, viết thoại thế nào, đăng và đọc s�
 
 ```bash
 ./scripts/setup.sh                       # chỉ 1 lần trên máy mới
-# 1. viết episodes/<id>/script.json (copy từ d01/d02/d03 cho đúng format)
+# 1. tìm ý tưởng riêng theo SANG-TAO.md, viết episodes/<id>/script.json (có khối "creative")
 ./scripts/studio all <id>                # lint → voice → build → verify → render → qa → post
 # 2. MỞ out/<id>/sheet.jpg và out/<id>/frame0.jpg ra xem bằng mắt trước khi báo xong
 ```
 
-`<id>` đặt theo mẫu `dNN-<từ khóa>` (NN = số ngày trong nhật ký của Pô). **Mỗi ngày có 2 tập thuộc 2 series khác nhau** — chạy `./scripts/studio plan` trước để biết ngày nào còn thiếu series nào.
+`<id>` đặt theo mẫu `dNN-<từ khóa>` (NN = số ngày trong nhật ký của Pô). **Mỗi ngày có 2 tập thuộc 2 series khác nhau** — chạy `./scripts/studio plan` trước để biết ngày nào còn thiếu series nào. Tập Hỏi Đáp Cùng Pô (series đăng thêm) đặt `hdNN-<từ khóa>`.
+
+**Chọn cách thể hiện cho từng tập.** Dùng các tập đã có để tra schema. Khi lên kịch bản, tìm ý tưởng riêng của tập theo `SANG-TAO.md`: một trò lớn ở hook, ít nhất một cú nữa trong thân bài, chi tiết nối ở kết. Có thể đổi nền hoặc bố cục, dùng hiệu ứng hay chuyển cảnh khác, chọn nhạc nền, hoặc chèn meme, ảnh, clip minh họa. Tận dụng `tint`, `bgm`, các stage và tư liệu có sẵn khi chúng phù hợp. Khi cần khả năng studio chưa có, triển khai theo tùy chọn của tập để các tập cũ vẫn render theo thiết lập của chúng. Nhạc thêm vào studio dùng mục `bgm` trong `studio.config.json` và ghi credit theo giấy phép.
+
+Khi xem bản render, kiểm tra chi tiết đã chọn ở cảnh thực tế. Với nhạc hoặc âm thanh, nghe đoạn đó trên video. Thực hiện các bước lint và QA tiêu chuẩn.
 
 | Lệnh | Làm gì | Dừng khi |
 |---|---|---|
@@ -36,6 +40,8 @@ Phần sáng tạo (Pô là ai, viết thoại thế nào, đăng và đọc s�
 Cảnh báo `⚠` không chặn pipeline nhưng **phải** được nhắc lại cho người dùng (ví dụ: clip tiếng Nhật máy nghe không khớp → cần người nghe lại).
 
 **Không tự đăng, không tự upload.** Video và `post.md` nằm trong `out/` (không commit). Chỉ đưa lên Drive/TikTok khi người dùng yêu cầu.
+
+**Ghi nhật ký.** Làm xong một video hoặc thay đổi bất cứ thứ gì trong studio (code, config, giọng, kịch bản, tài liệu, quy trình) thì cập nhật **`NHAT-KY.md`** trước khi báo xong: sửa mục *Trạng thái hiện tại* và thêm một mục có ngày vào đầu *Lịch sử*. Đầu mỗi phiên, đọc `NHAT-KY.md` để biết việc đang dở.
 
 ---
 
@@ -61,31 +67,37 @@ Cảnh báo `⚠` không chặn pipeline nhưng **phải** được nhắc lại
 | Trường | Ý nghĩa |
 |---|---|
 | `po` | tâm trạng của Pô: `sleepy` `wave` `shock` `stare` `point` `think` `eureka` `cheer` `proud` (định nghĩa ở `studio.config.json → po.moods`) |
-| `say` | câu Pô nói: hiện trong hộp thoại, chữ chạy theo đúng giọng đọc. `*chữ*` = tô cam. **Bắt buộc ở mọi nhịp.** |
+| `say` | câu Pô nói: hộp thoại chỉ hiện **cụm đang đọc** (câu dài tự chia thành cụm ~2 dòng, ngắt ở dấu câu/từ nối — `studio.config.json → dialog`), chữ đã đọc đậm, chữ sắp đọc mờ. `*chữ*` = tô cam. **Bắt buộc ở mọi nhịp.** |
+| `{ja}` trong `say` | chỗ giọng Nhật chen vào **giữa câu**: “…câu này: {ja}, nghĩa là …”. Hộp thoại hiện chữ Nhật (`ja.kanji`, hoặc `ja.show`) ngay tại chỗ đó; giọng Việt đọc phần trước, giọng Nhật đọc, rồi giọng Việt đọc tiếp phần sau (hai clip `vi_<nhịp>_…` và `vi_<nhịp>-2_…`). Không có `{ja}` thì giọng Nhật phát sau cả câu như cũ. Nếu dùng `tts` thì giữ nguyên dấu `{ja}` trong đó. |
 | `tts` | chữ gửi cho giọng đọc khi khác với `say`. **Bắt buộc khi `say` có chữ Nhật** (phiên âm kiểu Việt: `a na ta`, `xan`, `su mi ma xen`), nên dùng cho số (`Ngày một`) và từ mượn (`gim`, `ra men`). `langoo.org` tự được đổi thành cách đọc trong `studio.config.json → brand.urlSpoken`. |
 | `show` | tên các phần tử của stage bật lên ở nhịp này (xem bảng dưới) |
 | `ja` | `{ "text": "<CHỈ KANA>", "kanji": "<dạng viết, để verify>", "speakers": [2] }` — giọng bản xứ phát ngay sau khi Pô nói xong câu. `2` = 四国めたん (nữ), `13` = 青山龍星 (nam). Câu dài chỉ dùng 1 giọng. |
 | `stamp` | `{ "text": "LÀ TỚ", "tone": "red" }` — con dấu đập xuống khi Pô nói gần xong câu, chỉ tồn tại trong nhịp đó |
-| `zoom` | `true` = cận mặt Pô (dùng cho đúng 1 nhịp phản ứng mạnh nhất) |
+| `zoom` | `true` = cận mặt Pô (tùy chọn, dùng khi giúp đọc rõ phản ứng) |
 | `hold` | cộng thêm giây cho nhịp (hiếm khi cần) |
+| `cues` | `[{ "do": "tên", "on": "cụm trong câu", "sfx": "impact", "vol": 0.8, "musicBreak": true }]` — mốc dựng bám lời: xảy ra khi Pô bắt đầu đọc cụm `on` (bỏ `on` = đầu nhịp). Cảnh `hook` và `photo.marks` đọc theo tên. Đặt `do` trùng tên phần tử trong `show` (`meaning`, `kana`, `vi`) thì phần tử đó chờ tới lúc Pô đọc mới bật |
+| `countdown` | (stage `quiz`) số giây đồng hồ đếm ngược sau khi Pô đọc xong câu hỏi; mỗi giây có tiếng tick, nhịp kế tiếp `show: ["answer"]` lật đáp án kèm tiếng `correct` |
 
 ### Stage — khu vực nội dung phía trên Pô
 
 | `stage` | `props` | phần tử cho `show` |
 |---|---|---|
-| `statement` | `kicker`, `lines: [{t, accent?}]`, `sub?` | `sub` |
+| `hook` | `set` (mỗi set một file ở `src/v4/sets/`, đăng ký trong `src/v4/hooks.tsx`; dùng được ở mở đầu và giữa tập), `lines: [{t, accent?}]` (chữ bìa, chính là câu đầu), và props riêng của set (`sign`, `gloss`; `bubble`). Vẽ kín khung hình, không có tag và hộp thoại; từ nhịp hai trở đi lời hiện thành phụ đề lớn. Tập mới vẽ set mới cho câu chuyện của nó (SANG-TAO.md, PLAYBOOK §3d) | — |
+| `statement` | `kicker`, `lines: [{t, accent?}]`, `sub?` — mở đầu kiểu cũ, giữ cho các tập đã dựng | `sub` |
 | `word` | `label`, `chars: [{c, gloss}]`, `kana`, `romaji`, `meaning`, `note?` | `gloss` `kana` `meaning` `note` `strike` |
 | `versus` | `top: {label, jp, romaji, vi}`, `bottom: {label, rows: [{jp, vi}]}` | `strike` `bottom` `row1` |
 | `example` | `label`, `jp`, `kana`, `romaji`, `vi` | `vi` |
 | `list` | `label`, `rows: [{l, r}]` — mỗi dòng bật lên ở một nhịp | `row0` `row1` `row2` `row3` |
-| `photo` | `label`, `src` (ảnh hoặc clip ngắn trong `public/`), `caption` — khung polaroid dán vào sổ; cần `media.json` ghi nguồn (xem §4b) | — |
-| `langoo` | `teaser: "TẬP SAU ▸ …"` — tập kế tiếp **cùng series** (dùng `word` của tập) | — |
+| `quiz` | `label` (“CÂU 1/3”), `kind?`, `q: {jp, kana?, hint?}`, `options: [2–4 chữ]`, `answer` (chỉ số, 0 = A) — series Hỏi Đáp Cùng Pô; `roomy` (chữ đáp án to hơn), `kanaOnReveal` (cách đọc hiện khi lật), `receipts` (hai hóa đơn thay chỗ đáp án sai); mỗi câu 2 nhịp: hỏi (`show: ["options"]`, `countdown`) rồi lật (`show: ["answer"]`, câu thoại phải đọc nguyên văn đáp án). Mẫu: `hd01-otona` | `options` `answer` |
+| `photo` | `label`, `src` (ảnh hoặc clip ngắn trong `public/`), `caption` — khung polaroid dán vào sổ; `marks?: [{do, kind: floors/steps/climb, t?}]` vẽ nhãn lên ảnh theo `cues`; cần `media.json` ghi nguồn (xem §4b) | — |
+| `langoo` | `teaser: "TẬP SAU ▸ …"` — tập kế tiếp **cùng series** (dùng `word` của tập); `words?: [{jp, kana, meaning}]` để hiện nhiều từ (tập quiz) | — |
 
 Phần tử nào muốn có sẵn từ đầu cảnh thì liệt kê trong `scene.start`. `tint`: `cream` `peach` `sage` `midnight` `blue`.
 
 ### Luật cấu trúc (lint chặn)
 
-* Cảnh đầu là `statement` — chữ hook và Pô hiện đủ ngay frame 0 (đó cũng là ảnh bìa).
+* Cảnh đầu là `hook` (tập cũ: `statement`) — chữ hook và Pô hiện đủ ngay frame 0 (đó cũng là ảnh bìa). Lint và QA cảnh báo theo `studio.config.json → hook`.
+* **Giọng văn:** PLAYBOOK §5 — câu đầy đủ, nhắm mắt nghe vẫn hiểu, tiếng Nhật đặt trong câu bằng `{ja}`. Mẫu chuẩn: `giong-van/giong-van-cua-chu-kenh.md`, tập `d19-muri`.
 * Tiếng Nhật phải lên hình sớm; cảnh cuối là `langoo`, ngắn, và câu thoại có `langoo.org`.
 * `format` phải là một series trong `studio.config.json → series` và đúng suất của ngày đó (`schedule`).
 * **Không nhắc “Ngày N”** ở bất cứ thứ gì người xem thấy/nghe (kicker, thoại, teaser, caption). Thẻ hook tối đa `limits.hookCardMaxWords` chữ.
@@ -103,10 +115,15 @@ scripts/studio                # wrapper chọn đúng Python (venv ~/.venvs/lang
 scripts/studio.py             # lint · build · verify · render · qa · post · all
 scripts/tts_vieneu.py         # tạo giọng Pô bằng VieNeu-TTS (chạy trong venv langoo-vieneu)
 scripts/setup.sh              # cài 1 lần
-episodes/<id>/script.json     # THỨ DUY NHẤT người/agent viết
+episodes/<id>/script.json     # kịch bản và chỉ dẫn dựng của tập
 episodes/<id>/voice/          # vi_<nhịp>_<hash>.wav (giọng Pô) + ja_s<spk>_<hash>.wav (VOICEVOX) — COMMIT vào git
 episodes/<id>/timeline.json   # máy sinh — props cho Remotion
 public/episodes/<id>/audio.m4a# máy sinh — master audio
+SANG-TAO.md                   # prompt giao việc, cách tìm ý tưởng, Sổ sáng tạo
+src/v4/hooks.tsx              # danh mục set kín khung (stage hook)
+src/v4/sets/<tên>.tsx         # mỗi set vẽ riêng cho một câu chuyện
+src/v4/kit.tsx                # mảnh ghép dùng chung cho các set
+scripts/make_hook_sfx.py      # tự tổng hợp tiếng impact, train, freeze
 src/v4/PoDiary.tsx            # composition: nền → Pô → stage → tag → con dấu → hộp thoại
 src/v4/stages.tsx             # 5 stage
 src/v4/ui.tsx                 # màu, lưới bố cục (L), font, Card/Pill
@@ -131,7 +148,8 @@ Giọng đang dùng khai báo ở `studio.config.json → voice`. Tên file clip
 
 ### Mặc định: VieNeu-TTS chạy ngay trên máy (`provider: "vieneu"`)
 
-* Giọng **Đoan Trang** (nữ, miền Bắc, phong cách tự nhiên) — do chủ dự án chọn sau khi nghe thử 10 giọng. Model `VieNeu-TTS v3 Turbo`, giấy phép Apache-2.0, chạy trên CPU, không cần mạng, không tốn credit.
+* Giọng **Clone mẫu B** (clone từ `voice-refs/po-duong-B.wav`, temperature 0.5) — chủ kênh chọn ngày 23/11 từ tập `d01-benkyou`. Model `VieNeu-TTS v3 Turbo`, giấy phép Apache-2.0, chạy trên CPU, không cần mạng, không tốn credit. Giọng cũ Đoan Trang: `LANGOO_VOICE=doan-trang`.
+* Giọng clone này hay đọc chữ **“Pô” ở đầu câu / sau “bắt”, “cùng”** nghe như “cô” (Whisper nghe ra “cô” 3/3 lần tạo lại). Ở câu có “cô giáo” hoặc câu CTA, dùng “tớ” thay cho “Pô” để người nghe không nhầm.
 * `./scripts/studio voice <id>` **tự tạo** mọi clip còn thiếu (qua `scripts/tts_vieneu.py`, venv `~/.venvs/langoo-vieneu`). `studio all` đã gồm bước này — agent không phải làm gì thêm.
 * Mỗi lần tạo cho ra một cách đọc hơi khác nhau. Không ưng một câu thì xóa file `vi_<nhịp>_<hash>.wav` của câu đó rồi chạy lại `studio voice`.
 * Nghe thử giọng khác: 25 giọng dựng sẵn (`Vieneu().list_preset_voices()`), mẫu đã tạo ở `out/voice-audition/vieneu/`.
@@ -169,14 +187,14 @@ Một ảnh thật giúp người xem hiểu ngay tình huống (bát phở bố
 
 * Nguồn: Openverse, chỉ giấy phép **CC0 / public domain / CC BY / CC BY-SA**. Ảnh CC BY / BY-SA bắt buộc ghi nguồn — `studio post` tự thêm dòng “Ảnh: …” vào caption.
 * Ảnh/clip tự có (tự chụp, quay màn hình langoo.org, meme tự làm bằng Pô): bỏ file vào `public/episodes/<id>/` và thêm một mục vào `episodes/<id>/media.json` với `"license": "own"`.
-* **Không lấy meme, ảnh phim, ảnh người nổi tiếng trên mạng:** hầu hết có bản quyền, kênh quảng bá sản phẩm dùng là rủi ro bị gỡ. Muốn “meme” thì dùng Pô + chữ — đó mới là meme của kênh.
+* **Meme và tư liệu minh họa:** ưu tiên meme tự làm bằng Pô, ảnh tự chụp hoặc ảnh có giấy phép phù hợp. Với meme, ảnh hay clip lấy từ bên ngoài, dùng khi có quyền sử dụng cho video và quyền chỉnh sửa nếu cần. Ghi nguồn và giấy phép vào `media.json`.
 * Clip ngắn (`.mp4`, `.webm`) dùng được như ảnh: thêm `"durationSec"` vào `props` để lặp đúng độ dài; clip luôn tắt tiếng.
 
 ## 5. Luật render (giữ từ v3)
 
 * `remotion.config.ts` khóa Playwright Chromium + `concurrency 4`. Không render bằng Chrome hệ thống (rớt tile → chớp đen).
 * Pô luôn vẽ bằng chuỗi `<Img>` WebP, không dùng `<Video>` `.webm` trong Remotion.
-* Chuyển cảnh là trang mới trượt đè lên trang cũ — không có khung hình nào để lộ nền đen; `studio qa` kiểm lại điều này trên file mp4.
+* Chuyển cảnh mặc định là trang mới trượt đè lên trang cũ. Có thể dùng chuyển cảnh khác theo nhịp kể của tập. Mọi kiểu chuyển cảnh phải phủ kín khung hình và qua kiểm tra khung đen của `studio qa`.
 
 ## 6. Legacy v3
 

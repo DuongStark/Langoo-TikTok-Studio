@@ -1,0 +1,23 @@
+{
+  "notebook.jpg": {
+    "title": "Pen on a notebook (Unsplash)",
+    "creator": "Thomas Martinsen",
+    "license": "cc0",
+    "licenseVersion": "1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pen_on_a_notebook_%28Unsplash%29.jpg"
+  },
+  "writing.jpg": {
+    "title": "Woman writing on a notebook with a pen",
+    "creator": "Kristin Hardwick",
+    "license": "cc0",
+    "licenseVersion": "1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Woman_writing_on_a_notebook_with_a_pen.jpg"
+  },
+  "blank.jpg": {
+    "title": "Empty Notebook Page",
+    "creator": "Cato kvuh",
+    "license": "cc0",
+    "licenseVersion": "1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Empty_Notebook_Page.jpg"
+  }
+}

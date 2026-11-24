@@ -2,7 +2,7 @@
  "id": "d03-kaidan",
  "day": 3,
  "fps": 30,
- "durationInFrames": 901,
+ "durationInFrames": 1404,
  "audioSrc": "episodes/d03-kaidan/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -62,21 +62,26 @@
  },
  "scenes": [
   {
-   "stage": "statement",
+   "stage": "hook",
    "tint": "midnight",
    "props": {
-    "kicker": "THANG MÁY HỎNG",
+    "set": "station",
     "lines": [
      {
-      "t": "Tiếng Nhật gọi"
-     },
-     {
-      "t": "CẦU THANG là"
-     },
-     {
-      "t": "“GIAI ĐOẠN”",
+      "t": "TỚ LỠ TÀU",
       "accent": true
+     },
+     {
+      "t": "VÌ HAI CHỮ NÀY"
      }
+    ],
+    "sign": [
+     "階",
+     "段"
+    ],
+    "gloss": [
+     "GIAI",
+     "ĐOẠN"
     ]
    },
    "start": [],
@@ -85,14 +90,94 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 101,
+     "to": 83,
      "po": "shock",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Tớ phải leo… ",
+        "t": "Tớ ",
+        "hl": false
+       },
+       {
+        "t": "lỡ tàu",
+        "hl": true
+       },
+       {
+        "t": " chỉ vì hai chữ này.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        11,
+        9
+       ],
+       [
+        18,
+        13
+       ],
+       [
+        32,
+        16
+       ],
+       [
+        37,
+        20
+       ],
+       [
+        45,
+        24
+       ],
+       [
+        52,
+        29
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        29,
+        0
+       ]
+      ],
+      "doneAt": 59
+     },
+     "cues": [
+      {
+       "do": "train",
+       "at": 0
+      },
+      {
+       "do": "miss",
+       "at": 5
+      },
+      {
+       "do": "circle",
+       "at": 37
+      }
+     ]
+    },
+    {
+     "id": "bien",
+     "from": 83,
+     "to": 190,
+     "po": "stare",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Thang máy ở ga bị hỏng, mà biển chỉ đường lại ghi ",
         "hl": false
        },
        {
@@ -107,36 +192,178 @@
       "marks": [
        [
         1,
-        2
+        5
        ],
        [
-        6,
-        7
+        7,
+        9
        ],
        [
-        14,
-        12
+        12,
+        11
        ],
        [
-        19,
+        18,
+        14
+       ],
+       [
+        25,
         17
        ],
        [
-        39,
+        29,
         23
+       ],
+       [
+        51,
+        26
+       ],
+       [
+        57,
+        31
+       ],
+       [
+        64,
+        35
+       ],
+       [
+        70,
+        41
+       ],
+       [
+        74,
+        45
+       ],
+       [
+        79,
+        49
+       ],
+       [
+        85,
+        54
+       ],
+       [
+        91,
+        60
        ]
       ],
-      "doneAt": 48
-     }
+      "chunks": [
+       [
+        0,
+        23,
+        0
+       ],
+       [
+        23,
+        60,
+        51
+       ]
+      ],
+      "doneAt": 97
+     },
+     "cues": [
+      {
+       "do": "lift",
+       "at": 83
+      },
+      {
+       "do": "broken",
+       "at": 112
+      },
+      {
+       "do": "sign",
+       "at": 134
+      },
+      {
+       "do": "gloss0",
+       "at": 168
+      },
+      {
+       "do": "gloss1",
+       "at": 174
+      }
+     ]
+    },
+    {
+     "id": "doan",
+     "from": 190,
+     "to": 253,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn đoán xem biển này chỉ đi ",
+        "hl": false
+       },
+       {
+        "t": "đâu",
+        "hl": true
+       },
+       {
+        "t": "?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        9,
+        12
+       ],
+       [
+        16,
+        17
+       ],
+       [
+        21,
+        21
+       ],
+       [
+        27,
+        25
+       ],
+       [
+        34,
+        28
+       ],
+       [
+        39,
+        33
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        33,
+        0
+       ]
+      ],
+      "doneAt": 45
+     },
+     "cues": [
+      {
+       "do": "where",
+       "at": 190
+      }
+     ]
     }
    ],
-   "to": 101
+   "to": 253
   },
   {
    "stage": "word",
    "tint": "sage",
    "props": {
-    "label": "BIỂN Ở CHÂN TÒA NHÀ",
+    "label": "BIỂN CHỈ ĐƯỜNG ↗",
     "chars": [
      {
       "c": "階",
@@ -151,27 +378,30 @@
     "romaji": "kaidan",
     "meaning": "CẦU THANG"
    },
-   "start": [],
-   "from": 101,
+   "start": [
+    "gloss"
+   ],
+   "from": 253,
    "beats": [
     {
-     "id": "hanviet",
-     "from": 101,
-     "to": 186,
+     "id": "doc",
+     "from": 253,
+     "to": 350,
      "po": "point",
      "zoom": false,
      "show": [
-      "gloss"
+      "kana"
      ],
      "say": {
       "segs": [
        {
-        "t": "Hai chữ này, âm Hán Việt là ",
+        "t": "Bạn Nhật chỉ vào tấm biển rồi đọc ",
         "hl": false
        },
        {
-        "t": "giai đoạn",
-        "hl": true
+        "t": "階段",
+        "hl": false,
+        "jp": true
        },
        {
         "t": ".",
@@ -180,58 +410,87 @@
       ],
       "marks": [
        [
-        3,
+        1,
         3
        ],
        [
-        9,
-        7
+        5,
+        8
        ],
        [
-        14,
+        11,
         12
        ],
        [
-        19,
-        15
+        18,
+        16
        ],
        [
-        35,
-        19
+        24,
+        20
        ],
        [
-        40,
-        24
+        31,
+        25
        ],
        [
-        46,
-        27
+        37,
+        29
        ],
        [
-        53,
-        32
+        41,
+        33
        ],
        [
-        60,
-        38
+        55,
+        35
+       ],
+       [
+        63,
+        36
        ]
       ],
-      "doneAt": 69
+      "chunks": [
+       [
+        0,
+        37,
+        0
+       ]
+      ],
+      "doneAt": 81
+     },
+     "cues": [
+      {
+       "do": "kana",
+       "at": 308
+      }
+     ],
+     "ja": {
+      "from": 308,
+      "to": 324
      }
     },
     {
-     "id": "doc",
-     "from": 186,
-     "to": 292,
-     "po": "think",
+     "id": "nghia",
+     "from": 350,
+     "to": 456,
+     "po": "eureka",
      "zoom": false,
      "show": [
-      "kana"
+      "meaning"
      ],
      "say": {
       "segs": [
        {
-        "t": "Mà người Nhật đọc là…",
+        "t": "Tớ nhìn theo mũi tên thì thấy ngay một cái ",
+        "hl": false
+       },
+       {
+        "t": "cầu thang",
+        "hl": true
+       },
+       {
+        "t": ".",
         "hl": false
        }
       ],
@@ -242,109 +501,106 @@
        ],
        [
         5,
-        8
+        7
        ],
        [
         11,
-        13
-       ],
-       [
-        19,
-        17
-       ],
-       [
-        28,
-        21
-       ]
-      ],
-      "doneAt": 36
-     },
-     "ja": {
-      "from": 229,
-      "to": 274
-     }
-    },
-    {
-     "id": "nghia",
-     "from": 292,
-     "to": 377,
-     "po": "shock",
-     "zoom": true,
-     "show": [
-      "meaning"
-     ],
-     "say": {
-      "segs": [
-       {
-        "t": "Nghĩa là ",
-        "hl": false
-       },
-       {
-        "t": "cầu thang",
-        "hl": true
-       },
-       {
-        "t": ". Không có thang máy đâu.",
-        "hl": false
-       }
-      ],
-      "marks": [
-       [
-        4,
-        5
-       ],
-       [
-        8,
-        8
-       ],
-       [
-        14,
         12
        ],
        [
+        16,
+        16
+       ],
+       [
         21,
-        19
+        20
        ],
        [
-        27,
-        25
+        28,
+        24
        ],
        [
-        44,
-        28
+        43,
+        29
        ],
        [
         50,
         34
        ],
        [
-        56,
+        55,
         38
        ],
        [
-        62,
-        43
+        61,
+        42
+       ],
+       [
+        68,
+        46
+       ],
+       [
+        74,
+        53
        ]
       ],
-      "doneAt": 70
+      "chunks": [
+       [
+        0,
+        53,
+        0
+       ]
+      ],
+      "doneAt": 81
      },
-     "stamp": {
-      "text": "PHẢI LEO",
-      "tone": "red",
-      "at": 58
+     "cues": [
+      {
+       "do": "meaning",
+       "at": 418
+      }
+     ]
+    }
+   ],
+   "to": 456
+  },
+  {
+   "stage": "photo",
+   "tint": "peach",
+   "props": {
+    "label": "NHỚ BẰNG HÌNH",
+    "src": "episodes/d03-kaidan/stairs.jpg",
+    "caption": "階段 = cầu thang",
+    "marks": [
+     {
+      "do": "tang",
+      "kind": "floors",
+      "t": "階 = tầng"
+     },
+     {
+      "do": "bac",
+      "kind": "steps",
+      "t": "段 = bậc"
+     },
+     {
+      "do": "leo",
+      "kind": "climb"
      }
-    },
+    ]
+   },
+   "start": [],
+   "from": 456,
+   "beats": [
     {
-     "id": "hopli",
-     "from": 377,
-     "to": 473,
-     "po": "eureka",
+     "id": "anh",
+     "from": 456,
+     "to": 688,
+     "po": "point",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Nghĩ kỹ thì đúng: giai đoạn là ",
+        "t": "Tớ nhớ chữ đầu là tầng, chữ sau là bậc. Cứ tưởng tượng ",
         "hl": false
        },
        {
@@ -352,8 +608,188 @@
         "hl": true
        },
        {
-        "t": " mà.",
+        "t": " nối tầng này với tầng kia là ra cái cầu thang.",
         "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        24,
+        17
+       ],
+       [
+        31,
+        23
+       ],
+       [
+        35,
+        27
+       ],
+       [
+        54,
+        31
+       ],
+       [
+        59,
+        34
+       ],
+       [
+        64,
+        39
+       ],
+       [
+        92,
+        42
+       ],
+       [
+        98,
+        48
+       ],
+       [
+        106,
+        54
+       ],
+       [
+        112,
+        59
+       ],
+       [
+        117,
+        63
+       ],
+       [
+        125,
+        67
+       ],
+       [
+        131,
+        72
+       ],
+       [
+        137,
+        76
+       ],
+       [
+        146,
+        80
+       ],
+       [
+        154,
+        85
+       ],
+       [
+        158,
+        89
+       ],
+       [
+        163,
+        92
+       ],
+       [
+        180,
+        95
+       ],
+       [
+        185,
+        99
+       ],
+       [
+        193,
+        103
+       ],
+       [
+        199,
+        110
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        54,
+        0
+       ],
+       [
+        54,
+        110,
+        112
+       ]
+      ],
+      "doneAt": 207
+     },
+     "cues": [
+      {
+       "do": "tang",
+       "at": 487
+      },
+      {
+       "do": "bac",
+       "at": 520
+      },
+      {
+       "do": "leo",
+       "at": 568
+      }
+     ]
+    }
+   ],
+   "to": 688
+  },
+  {
+   "stage": "example",
+   "tint": "peach",
+   "props": {
+    "label": "RỦ BẠN ĐI CẦU THANG",
+    "jp": "階段で行こう。",
+    "kana": "かいだんでいこう",
+    "romaji": "Kaidan de ikō.",
+    "vi": "Đi cầu thang bộ đi."
+   },
+   "start": [],
+   "from": 688,
+   "beats": [
+    {
+     "id": "ban",
+     "from": 688,
+     "to": 848,
+     "po": "cheer",
+     "zoom": false,
+     "show": [
+      "vi"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Muốn rủ bạn đi lối đó thì nói ",
+        "hl": false
+       },
+       {
+        "t": "階段で行こう。",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "Đi cầu thang bộ đi.",
+        "hl": true
        }
       ],
       "marks": [
@@ -366,71 +802,154 @@
         7
        ],
        [
-        13,
+        11,
         11
        ],
        [
-        18,
-        17
+        17,
+        14
        ],
        [
         23,
-        22
+        18
        ],
        [
-        38,
-        27
+        28,
+        21
        ],
        [
-        43,
-        30
+        35,
+        25
        ],
        [
-        49,
+        40,
+        29
+       ],
+       [
+        55,
+        31
+       ],
+       [
+        60,
+        32
+       ],
+       [
+        65,
+        33
+       ],
+       [
+        70,
+        34
+       ],
+       [
+        75,
         35
        ],
        [
-        56,
-        39
+        80,
+        37
        ],
        [
-        64,
-        43
+        96,
+        44
+       ],
+       [
+        100,
+        47
+       ],
+       [
+        106,
+        50
+       ],
+       [
+        112,
+        54
+       ],
+       [
+        118,
+        60
+       ],
+       [
+        124,
+        63
+       ],
+       [
+        128,
+        67
        ]
       ],
-      "doneAt": 72
+      "chunks": [
+       [
+        0,
+        38,
+        0
+       ],
+       [
+        38,
+        67,
+        96
+       ]
+      ],
+      "doneAt": 136
+     },
+     "cues": [
+      {
+       "do": "vi",
+       "at": 794
+      }
+     ],
+     "ja": {
+      "from": 743,
+      "to": 773
      }
     }
    ],
-   "to": 473
+   "to": 848
   },
   {
-   "stage": "photo",
+   "stage": "word",
    "tint": "sage",
    "props": {
-    "label": "LÀ CÁI NÀY NÈ",
-    "src": "episodes/d03-kaidan/stairs.jpg",
-    "caption": "階段 = cầu thang"
+    "label": "ĐẢO HAI CHỮ",
+    "chars": [
+     {
+      "c": "階",
+      "gloss": "GIAI"
+     },
+     {
+      "c": "段",
+      "gloss": "ĐOẠN"
+     }
+    ],
+    "kana": "だんかい",
+    "romaji": "dankai",
+    "meaning": "GIAI ĐOẠN",
+    "swapOnJapanese": true
    },
-   "start": [],
-   "from": 473,
+   "start": [
+    "gloss"
+   ],
+   "from": 848,
    "beats": [
     {
-     "id": "anh",
-     "from": 473,
-     "to": 572,
-     "po": "stare",
+     "id": "daochu",
+     "from": 848,
+     "to": 996,
+     "po": "point",
      "zoom": false,
-     "show": [],
+     "show": [
+      "kana"
+     ],
      "say": {
       "segs": [
        {
-        "t": "Là cái này nè. Nhìn thôi đã ",
+        "t": "Mà hai chữ trên biển đổi chỗ cho nhau thì đọc là ",
         "hl": false
        },
        {
-        "t": "mỏi chân",
-        "hl": true
+        "t": "段階",
+        "hl": false,
+        "jp": true
        },
        {
         "t": ".",
@@ -443,7 +962,7 @@
         2
        ],
        [
-        8,
+        7,
         6
        ],
        [
@@ -452,179 +971,213 @@
        ],
        [
         19,
-        14
-       ],
-       [
-        41,
-        19
-       ],
-       [
-        47,
-        24
-       ],
-       [
-        53,
-        27
-       ],
-       [
-        59,
-        31
-       ],
-       [
-        66,
-        37
-       ]
-      ],
-      "doneAt": 74
-     }
-    }
-   ],
-   "to": 572
-  },
-  {
-   "stage": "example",
-   "tint": "peach",
-   "props": {
-    "label": "BẠN TỚ Ở TẦNG BA",
-    "jp": "階段で行こう。",
-    "kana": "かいだんでいこう",
-    "romaji": "Kaidan de ikō.",
-    "vi": "Đi cầu thang bộ đi."
-   },
-   "start": [],
-   "from": 572,
-   "beats": [
-    {
-     "id": "ban",
-     "from": 572,
-     "to": 676,
-     "po": "stare",
-     "zoom": false,
-     "show": [],
-     "say": {
-      "segs": [
-       {
-        "t": "Thang máy hỏng, bạn tớ bảo:",
-        "hl": false
-       }
-      ],
-      "marks": [
-       [
-        2,
-        5
-       ],
-       [
-        7,
-        9
-       ],
-       [
-        13,
         15
        ],
        [
-        19,
-        19
+        27,
+        20
        ],
        [
-        32,
-        22
+        37,
+        24
        ],
        [
-        38,
-        27
+        44,
+        28
+       ],
+       [
+        51,
+        32
+       ],
+       [
+        59,
+        37
+       ],
+       [
+        74,
+        41
+       ],
+       [
+        81,
+        45
+       ],
+       [
+        89,
+        48
+       ],
+       [
+        105,
+        50
+       ],
+       [
+        114,
+        51
        ]
       ],
-      "doneAt": 48
+      "chunks": [
+       [
+        0,
+        52,
+        0
+       ]
+      ],
+      "doneAt": 133
      },
      "ja": {
-      "from": 627,
-      "to": 658
+      "from": 953,
+      "to": 970
      }
     },
     {
-     "id": "nghiacau",
-     "from": 676,
-     "to": 764,
-     "po": "sleepy",
+     "id": "duan",
+     "from": 996,
+     "to": 1151,
+     "po": "eureka",
      "zoom": false,
      "show": [
-      "vi"
+      "meaning"
      ],
      "say": {
       "segs": [
        {
-        "t": "Đi cầu thang bộ đi.",
+        "t": "Đảo lại như vậy thì mới đúng là ",
+        "hl": false
+       },
+       {
+        "t": "giai đoạn",
         "hl": true
        },
        {
-        "t": " Tớ xin nằm lại.",
+        "t": ", ví dụ như từng giai đoạn của một dự án.",
         "hl": false
        }
       ],
       "marks": [
        [
         1,
-        2
+        3
        ],
        [
-        7,
-        6
+        6,
+        7
        ],
        [
-        12,
-        12
+        11,
+        11
        ],
        [
-        17,
+        16,
         15
        ],
        [
-        22,
+        20,
         19
        ],
        [
-        26,
-        22
+        27,
+        23
        ],
        [
-        43,
-        26
+        32,
+        28
        ],
        [
-        49,
-        30
+        38,
+        31
        ],
        [
-        53,
-        35
+        44,
+        36
+       ],
+       [
+        50,
+        42
+       ],
+       [
+        55,
+        45
+       ],
+       [
+        76,
+        48
+       ],
+       [
+        81,
+        52
+       ],
+       [
+        88,
+        57
+       ],
+       [
+        94,
+        62
+       ],
+       [
+        98,
+        67
+       ],
+       [
+        103,
+        71
+       ],
+       [
+        110,
+        75
+       ],
+       [
+        118,
+        78
+       ],
+       [
+        123,
+        82
        ]
       ],
-      "doneAt": 63
-     }
+      "chunks": [
+       [
+        0,
+        42,
+        0
+       ],
+       [
+        42,
+        82,
+        55
+       ]
+      ],
+      "doneAt": 131
+     },
+     "cues": [
+      {
+       "do": "meaning",
+       "at": 1040
+      }
+     ]
     }
    ],
-   "to": 764
+   "to": 1151
   },
   {
    "stage": "langoo",
    "tint": "blue",
    "props": {
-    "teaser": "TẬP SAU ▸ Tớ bị chê “mê hoặc”"
+    "teaser": "TẬP SAU ▸ Hát khuya, hàng xóm để lại giấy gì?"
    },
    "start": [],
-   "from": 764,
+   "from": 1151,
    "beats": [
     {
      "id": "cta",
-     "from": 764,
-     "to": 901,
+     "from": 1151,
+     "to": 1404,
      "po": "proud",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Tớ lưu vào thẻ ôn trên ",
+        "t": "Tớ lưu từ này trên ",
         "hl": false
        },
        {
@@ -632,7 +1185,7 @@
         "hl": true
        },
        {
-        "t": " rồi. Leo từ từ thôi.",
+        "t": " để lần sau khỏi lỡ tàu. Tập sau tớ kể vụ hát khuya, sáng ra thấy hàng xóm để lại một mảnh giấy.",
         "hl": false
        }
       ],
@@ -642,60 +1195,145 @@
         2
        ],
        [
-        6,
+        5,
         6
        ],
        [
-        11,
-        10
+        10,
+        9
        ],
        [
-        17,
-        14
+        16,
+        13
        ],
        [
-        24,
-        17
+        21,
+        18
        ],
        [
-        29,
-        22
+        28,
+        29
        ],
        [
-        34,
-        33
+        66,
+        32
        ],
        [
-        68,
-        38
+        71,
+        36
        ],
        [
-        73,
-        42
+        77,
+        40
        ],
        [
-        99,
+        81,
         45
        ],
        [
-        105,
+        89,
         48
        ],
        [
-        113,
-        54
+        94,
+        53
+       ],
+       [
+        100,
+        57
+       ],
+       [
+        128,
+        61
+       ],
+       [
+        133,
+        64
+       ],
+       [
+        142,
+        67
+       ],
+       [
+        147,
+        70
+       ],
+       [
+        152,
+        74
+       ],
+       [
+        160,
+        81
+       ],
+       [
+        165,
+        86
+       ],
+       [
+        182,
+        89
+       ],
+       [
+        189,
+        94
+       ],
+       [
+        195,
+        99
+       ],
+       [
+        199,
+        103
+       ],
+       [
+        205,
+        106
+       ],
+       [
+        212,
+        110
+       ],
+       [
+        217,
+        114
+       ],
+       [
+        225,
+        119
+       ],
+       [
+        230,
+        125
        ]
       ],
-      "doneAt": 121
+      "chunks": [
+       [
+        0,
+        53,
+        0
+       ],
+       [
+        53,
+        81,
+        100
+       ],
+       [
+        81,
+        125,
+        165
+       ]
+      ],
+      "doneAt": 237
      }
     }
    ],
-   "to": 901
+   "to": 1404
   }
  ],
  "audio": {
-  "lufs": -14.1,
-  "truePeakDb": -2.5,
+  "lufs": -14.0,
+  "truePeakDb": -2.4,
   "bgm": "local_forecast"
  }
 }

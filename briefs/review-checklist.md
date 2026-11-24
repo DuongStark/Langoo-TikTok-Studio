@@ -16,13 +16,16 @@ For each episode, open `script.json`, `out/<id>/sheet.jpg`, `out/<id>/post.md` a
 - Every Vietnamese meaning shown is spoken verbatim. No Japanese appears before the viewer is told what it is about.
 - Nothing mentions a day number.
 
-## C. Is it Pô, and is it funny? (rewrite if weak)
-- First person "tớ"; lazy, greedy, self-mocking; never lecturing, never selling.
-- The last beat of each scene lands a joke or a twist tied to food / laziness / getting embarrassed.
-- **Variety across the whole set:** compare with the other episodes. Do not reuse the same punchline skeleton again and again (the first batch overused "Ai dè…" and "Tớ tưởng… hoá ra…"). Vary how the reveal happens: a list, a dialogue, a photo, a wrong guess, a consequence.
-- Topic is not a near-duplicate of an earlier episode.
+## C. The owner's voice (rewrite if any fails) — PLAYBOOK §5, samples in `giong-van/giong-van-cua-chu-kenh.md`
+- Read every Pô line aloud with eyes closed: each one must be a complete, natural spoken Vietnamese sentence that makes sense without the screen (subject, connectors). No clipped quips, no lead-ins that only wait for the Japanese ("Bạn đáp vầy.").
+- Japanese sits inside the sentence via `{ja}`, followed by its meaning ("…, nghĩa là ‘…’").
+- Pô explains like a friend teaching: literal meaning / word parts, plus one tip the viewer can reuse.
+- The situation is concrete and plausible; Pô only "reads the Hán Việt" of a word he can SEE.
+- Humour is a full sentence at the end of an idea, tied to food / laziness / embarrassment.
+- Variety across the set: do not reuse the same story skeleton or punchline again and again.
 
 ## D. Picture and sound
+- `SANG-TAO.md`: the episode has its own visual idea, tied to its words, across hook and body; it cannot be confused with the last three rows of the ledger.
 - `sheet.jpg`: no clipped, overlapping or tiny text; photo (if any) is relevant, clear, no identifiable faces, credit recorded in `media.json`.
 - `verify` flags handled per the brief; Japanese clips flagged twice in a row are listed for the owner.
 - `./scripts/studio plan`: the teaser really describes the next episode of the same series.

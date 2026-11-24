@@ -8,27 +8,64 @@
   },
   "limits": {
     "durationSec": [
-      20,
-      45
+      30,
+      80
     ],
-    "hookBeatMaxSec": 5.2,
-    "firstJapaneseBySec": 5.5,
-    "beatMaxSec": 6.8,
-    "ctaMaxSec": 5.6,
-    "sayMaxChars": 78,
-    "minBeats": 6,
-    "maxStaticSec": 4.5,
+    "hookBeatMaxSec": 10,
+    "firstJapaneseBySec": 10,
+    "beatMaxSec": 15,
+    "ctaMaxSec": 10,
+    "sayMaxChars": 240,
+    "minBeats": 5,
+    "maxStaticSec": 8,
     "blankRowsWarnPct": 38,
     "hashtags": [
       3,
       6
     ],
     "hookCardMaxWords": 11,
-    "_maxStaticNote": "3.0s là ngưỡng của nhịp cũ (quá nhanh). Với nhịp có khoảng thở, thẻ hook và câu tiếng Nhật được phép đứng yên tới 4,5s (Pô vẫn cử động)."
+    "_maxStaticNote": "3.0s là ngưỡng của nhịp cũ (quá nhanh). Với nhịp có khoảng thở, thẻ hook và câu tiếng Nhật được phép đứng yên tới 4,5s (Pô vẫn cử động).",
+    "_note": "22/11 (chiều): chủ kênh muốn câu thoại đầy đủ, giải thích rõ (trung bình ~19 tiếng/câu) — các giới hạn độ dài được nới cho giọng văn đó. Xem PLAYBOOK §5."
+  },
+  "hook": {
+    "conflictBySec": 2.2,
+    "cardVoiceMatchMin": 0.75,
+    "motionWindowSec": 2,
+    "motionMinPct": 12,
+    "_note": "24/11: số liệu d01 (20,6% ở lại, TikTok báo dừng ở 0:02) và hd01 (36,6%) → 2 giây đầu phải có xung đột bằng lời, chữ trên thẻ trùng lời nói, và hình chuyển động. Đo trên mp4 cũ (mỗi 0,1s): d01 5,4%, hd01 5,3%, d03 bản cũ 5,7%, hd02 bản cũ 3,0%. Mới có 2 video nên đây là ngưỡng để thử."
+  },
+  "dialog": {
+    "chunkMaxChars": 56,
+    "chunkMinChars": 12,
+    "linkWords": [
+      "mà",
+      "thì",
+      "nên",
+      "nhưng",
+      "hay",
+      "và",
+      "còn",
+      "để",
+      "vì",
+      "rồi",
+      "nghĩa",
+      "hoặc",
+      "nếu",
+      "khi",
+      "lúc"
+    ],
+    "cutCost": {
+      "short": 1.5,
+      "midClause": 1.5,
+      "beforeLinkWord": 0.6,
+      "uneven": 0.2
+    },
+    "_note": "23/11: câu thoại dài không còn chạy chữ cả đoạn — hộp thoại chỉ hiện cụm đang đọc (tối đa chunkMaxChars ký tự ≈ 2 dòng, chữ Nhật tính đôi), ngắt ưu tiên ở dấu câu, rồi trước từ nối (linkWords), tránh cụm ngắn dưới chunkMinChars bị lướt qua. cutCost: mỗi cụm tốn 1, cộng thêm theo loại chỗ ngắt."
   },
   "pacing": {
     "viSylPerSec": 4.0,
     "afterVoiceSec": 0.5,
+    "hookAfterVoiceSec": 0.3,
     "beatMinSec": 1.3,
     "jaLeadSec": 0.25,
     "jaTailSec": 0.6,
@@ -46,7 +83,10 @@
     "sceneEndHoldSec": 0.3,
     "hookReadBaseSec": 0.8,
     "hookReadSecPerWord": 0.28,
-    "_note2": "Nhịp thở (22/11): bản đầu chỉ nghỉ 0,24s sau mỗi câu và 0,30s sau tiếng Nhật, thẻ hook 8–13 chữ chỉ hiện ~2,3s → người xem thấy khó theo. Thẻ hook giờ ở lại đủ lâu để đọc hết (hookRead*), mỗi câu có khoảng nghỉ, cuối cảnh dừng thêm một nhịp."
+    "_note2": "Nhịp thở (22/11): bản đầu chỉ nghỉ 0,24s sau mỗi câu và 0,30s sau tiếng Nhật, thẻ hook 8–13 chữ chỉ hiện ~2,3s → người xem thấy khó theo. Thẻ hook giờ ở lại đủ lâu để đọc hết (hookRead*), mỗi câu có khoảng nghỉ, cuối cảnh dừng thêm một nhịp.",
+    "jaInlineGapSec": 0.35,
+    "countdownLeadSec": 0.25,
+    "countdownTailSec": 0.15
   },
   "audio": {
     "targetLufs": -14,
@@ -58,6 +98,13 @@
     "sfxPeakDb": -9,
     "viRmsDb": -17,
     "bgmDuckVoiceDb": -6
+  },
+  "photoMeme": {
+    "revealFrames": 18,
+    "hitFrames": 13,
+    "musicBreakLeadSec": 0.18,
+    "musicBreakTailSec": 0.92,
+    "musicBreakFadeSec": 0.09
   },
   "sfx": {
     "sceneChange": {
@@ -75,6 +122,14 @@
     "cta": {
       "kind": "page_turn",
       "vol": 0.7
+    },
+    "tick": {
+      "kind": "tick_wood",
+      "vol": 0.75
+    },
+    "correct": {
+      "kind": "correct",
+      "vol": 0.85
     }
   },
   "bgm": {
@@ -187,11 +242,13 @@
   },
   "voice": {
     "provider": "vieneu",
-    "name": "Đoan Trang (VieNeu-TTS v3 Turbo, chạy trên máy)",
-    "voiceId": "Đoan Trang",
+    "name": "Clone mẫu B (ElevenLabs Duong, VieNeu v3 Turbo)",
+    "voiceId": "clone:po-duong-B",
+    "refAudio": "voice-refs/po-duong-B.wav",
     "model": "vieneu-v3-turbo",
     "speed": 1.0,
-    "temperature": 0.8,
+    "temperature": 0.5,
+    "_note": "23/11: chủ kênh chọn Clone mẫu B làm giọng mặc định (từ d01-benkyou). Giọng Đoan Trang cũ: LANGOO_VOICE=doan-trang.",
     "_alt_saydivoice": {
       "provider": "saydivoice",
       "name": "Giọng của tôi 1",
@@ -225,6 +282,13 @@
       "playlist": "Gói Gọn Một Từ",
       "idea": "Cả một tình huống, cảm giác hay thói quen đời thường mà tiếng Nhật gói gọn trong một từ",
       "goal": "tag bạn"
+    },
+    "hoi-dap-cung-po": {
+      "tag": "HỎI ĐÁP CÙNG PÔ",
+      "playlist": "Hỏi Đáp Cùng Pô",
+      "idea": "Pô đố trắc nghiệm 2–3 câu, trộn nhiều kiểu câu hỏi (briefs/hoi-dap-cung-po-01.md), lật đáp án kèm giải thích",
+      "goal": "comment số câu đúng, xem lại",
+      "maxDurationSec": 60
     }
   },
   "schedule": {
@@ -236,10 +300,34 @@
       "daily": "19:30",
       "alternate": "11:30",
       "_note": "Giờ Việt Nam. Cơ sở và cách kiểm lại: PLAYBOOK §8. Khi kênh có ≥100 follower, đổi theo biểu đồ Follower activity (đăng ở đỉnh hoặc trước đỉnh tối đa 2 giờ)."
+    },
+    "extra": {
+      "hoi-dap-cung-po": "tự chọn giờ (series đăng thêm, chưa có suất cố định)"
     }
   },
   "media": {
     "licenses": "cc0,pdm,by,by-sa",
     "_note": "studio media chỉ tìm ảnh có giấy phép tự do qua Openverse. CC BY / BY-SA bắt buộc ghi nguồn — studio post tự thêm vào caption."
+  },
+  "voices": {
+    "_note": "Giọng phụ để thử: LANGOO_VOICE=<tên> ./scripts/studio voice <id>. Ghi đè các trường của 'voice' cho riêng lần chạy đó.",
+    "clone-duong-B": {
+      "provider": "vieneu",
+      "name": "Clone mẫu B (ElevenLabs Duong, VieNeu v3 Turbo)",
+      "voiceId": "clone:po-duong-B",
+      "refAudio": "voice-refs/po-duong-B.wav",
+      "model": "vieneu-v3-turbo",
+      "speed": 1.0,
+      "temperature": 0.5
+    },
+    "doan-trang": {
+      "provider": "vieneu",
+      "name": "Đoan Trang (VieNeu-TTS v3 Turbo, chạy trên máy)",
+      "voiceId": "Đoan Trang",
+      "refAudio": null,
+      "model": "vieneu-v3-turbo",
+      "speed": 1.0,
+      "temperature": 0.8
+    }
   }
 }

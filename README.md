@@ -15,6 +15,7 @@ Kết quả ở `out/<id>/`: `<id>.mp4`, `sheet.jpg` (1 khung mỗi nhịp), `fr
 | Tài liệu | Nội dung |
 |---|---|
 | [AGENTS.md](./AGENTS.md) | Quy trình kỹ thuật, format `script.json`, từng lệnh kiểm gì |
+| [SANG-TAO.md](./SANG-TAO.md) | Prompt giao việc, cách tìm ý tưởng riêng cho từng tập, Sổ sáng tạo |
 | [PLAYBOOK.md](./PLAYBOOK.md) | Pô là ai, cấu trúc tập, 4 format, luật viết, kéo người xem về web, đọc số liệu |
 | [studio.config.json](./studio.config.json) | Mọi con số của studio — nguồn duy nhất |
 | [metrics.csv](./metrics.csv) | Số liệu sau khi đăng |

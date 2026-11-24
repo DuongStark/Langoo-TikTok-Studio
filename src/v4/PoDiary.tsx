@@ -1,8 +1,10 @@
 import React from 'react';
 import { AbsoluteFill, Audio, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { STAGES } from './stages';
+import { Hook } from './hooks';
+import { PhotoMemeDiary } from './PhotoMemeDiary';
 import { Beat, Els, Scene, Timeline } from './types';
-import { BLUE, Card, FONT, HAND, INK, L, ORANGE, PAPER, Pill, RED, GREEN, TINTS, YELLOW, loadFonts, pop } from './ui';
+import { BLUE, Card, FONT, HAND, INK, L, ORANGE, PAPER, Pill, RED, GREEN, TINTS, YELLOW, loadFonts, pop, JP_SANS } from './ui';
 
 const SLIDE = 9; // frames: new page slides over the old one — never a black frame
 const SRC_FPS = 24;
@@ -10,7 +12,11 @@ const SRC_FPS = 24;
 const elsAt = (scene: Scene, f: number, isFirst: boolean): Els => {
   const els: Els = {};
   for (const name of scene.start) els[name] = isFirst ? -1000 : scene.from;
-  for (const b of scene.beats) if (b.from <= f) for (const name of b.show) els[name] = b.from;
+  for (const b of scene.beats) if (b.from <= f) for (const name of b.show) {
+    // a cue with the element's name holds the reveal until Pô actually says it
+    const at = b.cues?.find((c) => c.do === name)?.at ?? b.from;
+    if (at <= f) els[name] = at;
+  }
   return els;
 };
 
@@ -70,15 +76,34 @@ const Po: React.FC<{ tl: Timeline; beats: Beat[]; i: number; f: number }> = ({ t
   );
 };
 
-/** Dialog box = the caption. Text types on in sync with Pô's voice; layout never reflows. */
+/** Dialog box = the caption. A long line is shown one short phrase at a time (say.chunks): each phrase
+ *  appears whole when Pô starts saying it, words already spoken are solid, the rest of the phrase is faint. */
 const Dialog: React.FC<{ beat: Beat; f: number }> = ({ beat, f }) => {
   const { fps } = useVideoConfig();
   const local = f - beat.from;
   let shown = 0;
   for (const [mf, chars] of beat.say.marks) if (mf <= local) shown = chars;
   const total = beat.say.segs.reduce((n, s) => n + s.t.length, 0);
-  const size = total > 58 ? 46 : total > 40 ? 50 : 56;
+  const chunks = beat.say.chunks ?? [[0, total, 0]];
+  let ci = 0;
+  chunks.forEach(([, , at], i) => (at <= local ? (ci = i) : null));
+  const [c0, c1, cAt] = chunks[ci];
+  // Japanese glyphs count double for width; the box is sized for the longest phrase so it never jumps.
+  const widthOf = (a: number, b: number) => {
+    let n = 0, cur = 0;
+    for (const s of beat.say.segs) {
+      n += Math.max(0, Math.min(b, cur + s.t.length) - Math.max(a, cur)) * (s.jp ? 2 : 1);
+      cur += s.t.length;
+    }
+    return n;
+  };
+  const weight = Math.max(...chunks.map(([a, b]) => widthOf(a, b)));
+  const size = weight > 150 ? 42 : weight > 105 ? 46 : weight > 44 ? 52 : 56;
+  const perLine = Math.floor(800 / (size * 0.5));
+  const lines = Math.max(2, Math.ceil(weight / perLine));
+  const boxH = Math.max(L.dialogBottom - L.dialogTop, 70 + lines * size * 1.3);
   const bump = pop(f, beat.from, fps, 300, 14);
+  const phrase = ci === 0 ? 1 : pop(f, beat.from + cAt, fps, 380, 16);
   const done = local > beat.say.doneAt + 4;
   let cursor = 0;
   return (
@@ -87,21 +112,42 @@ const Dialog: React.FC<{ beat: Beat; f: number }> = ({ beat, f }) => {
         position: 'absolute',
         left: L.dialogLeft,
         right: L.dialogRight,
-        top: L.dialogTop,
-        height: L.dialogBottom - L.dialogTop,
+        top: L.dialogBottom - boxH,
+        height: boxH,
         transform: `translateY(${interpolate(bump, [0, 1], [12, 0])}px)`,
       }}
     >
       <Card style={{ height: '100%', padding: '44px 40px 0', boxSizing: 'border-box' }} shadow={10} radius={34}>
-        <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: size, lineHeight: 1.24, color: INK, wordBreak: 'keep-all' }}>
+        <div
+          style={{
+            fontFamily: FONT,
+            fontWeight: 700,
+            fontSize: size,
+            lineHeight: 1.3,
+            color: INK,
+            wordBreak: 'keep-all',
+            opacity: interpolate(phrase, [0, 0.4], [0, 1], { extrapolateRight: 'clamp' }),
+            transform: `translateY(${interpolate(phrase, [0, 1], [10, 0])}px)`,
+          }}
+        >
           {beat.say.segs.map((s, i) => {
-            const vis = Math.max(0, Math.min(s.t.length, shown - cursor));
+            const from = cursor;
             cursor += s.t.length;
-            const style: React.CSSProperties = s.hl ? { color: ORANGE, fontWeight: 800 } : {};
+            let a = Math.max(c0, from) - from;
+            let b = Math.min(c1, cursor) - from;
+            if (b <= a) return null;
+            if (from + a === c0) while (a < b && s.t[a] === ' ') a++;
+            if (from + b === c1) while (b > a && s.t[b - 1] === ' ') b--;
+            const said = Math.max(a, Math.min(b, shown - from));
+            const style: React.CSSProperties = s.jp
+              ? { fontFamily: JP_SANS, color: BLUE, fontWeight: 700, padding: '0 4px' }
+              : s.hl
+                ? { color: ORANGE, fontWeight: 800 }
+                : {};
             return (
               <span key={i} style={style}>
-                {s.t.slice(0, vis)}
-                <span style={{ opacity: 0 }}>{s.t.slice(vis)}</span>
+                {s.t.slice(a, said)}
+                <span style={{ opacity: 0.3 }}>{s.t.slice(said, b)}</span>
               </span>
             );
           })}
@@ -119,7 +165,7 @@ const Dialog: React.FC<{ beat: Beat; f: number }> = ({ beat, f }) => {
   );
 };
 
-const Stamp: React.FC<{ beat: Beat; f: number }> = ({ beat, f }) => {
+const Stamp: React.FC<{ beat: Beat; f: number; low?: boolean }> = ({ beat, f, low }) => {
   const { fps } = useVideoConfig();
   if (!beat.stamp || f < beat.from + beat.stamp.at) return null;
   const p = pop(f, beat.from + beat.stamp.at, fps, 320, 12);
@@ -130,7 +176,7 @@ const Stamp: React.FC<{ beat: Beat; f: number }> = ({ beat, f }) => {
       style={{
         position: 'absolute',
         left: 44,
-        top: 912,
+        top: low ? 1040 : 912,
         transformOrigin: 'left center',
         transform: `rotate(-9deg) scale(${interpolate(p, [0, 1], [2.6, 1])})`,
         opacity: Math.min(out, interpolate(p, [0, 0.25], [0, 1], { extrapolateRight: 'clamp' })),
@@ -151,19 +197,31 @@ const Stamp: React.FC<{ beat: Beat; f: number }> = ({ beat, f }) => {
   );
 };
 
-export const PoDiary: React.FC<Timeline> = (tl) => {
+const ClassicDiary: React.FC<Timeline> = (tl) => {
   loadFonts();
   const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
   const si = Math.max(0, tl.scenes.findIndex((s) => f >= s.from && f < s.to));
   const scene = tl.scenes[si];
   const beats = tl.scenes.flatMap((s) => s.beats);
   const bi = Math.max(0, beats.findIndex((b) => f >= b.from && f < b.to));
-  const sliding = si > 0 && f - scene.from < SLIDE;
+  if (scene.stage === 'hook') {
+    return (
+      <AbsoluteFill>
+        <Audio src={staticFile(tl.audioSrc)} />
+        <Hook tl={tl} scene={scene} f={f} fps={fps} />
+      </AbsoluteFill>
+    );
+  }
+  // the hook ends on a camera push, so the next page lands with a zoom instead of sliding in
+  const afterHook = si > 0 && tl.scenes[si - 1].stage === 'hook';
+  const land = afterHook ? interpolate(f - scene.from, [0, 8], [1.14, 1], { easing: Easing.out(Easing.cubic), extrapolateRight: 'clamp' }) : 1;
+  const sliding = si > 0 && !afterHook && f - scene.from < SLIDE;
   const slide = sliding
     ? interpolate(f - scene.from, [0, SLIDE], [1080, 0], { easing: Easing.out(Easing.cubic), extrapolateRight: 'clamp' })
     : 0;
   return (
-    <AbsoluteFill style={{ backgroundColor: TINTS[scene.tint].bg }}>
+    <AbsoluteFill style={{ backgroundColor: TINTS[scene.tint].bg, transform: land > 1 ? `scale(${land})` : undefined }}>
       <Audio src={staticFile(tl.audioSrc)} />
       {sliding && <SceneBg scene={tl.scenes[si - 1]} />}
       <AbsoluteFill style={{ transform: `translateX(${slide}px)`, boxShadow: sliding ? '-30px 0 50px rgba(0,0,0,0.35)' : 'none' }}>
@@ -194,8 +252,11 @@ export const PoDiary: React.FC<Timeline> = (tl) => {
         )}
       </div>
 
-      <Stamp beat={beats[bi]} f={f} />
+      <Stamp beat={beats[bi]} f={f} low={scene.stage === 'versus'} />
       <Dialog beat={beats[bi]} f={f} />
     </AbsoluteFill>
   );
 };
+
+export const PoDiary: React.FC<Timeline> = (tl) =>
+  tl.photoMeme ? <PhotoMemeDiary {...tl} /> : <ClassicDiary {...tl} />;

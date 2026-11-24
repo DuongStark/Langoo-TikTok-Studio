@@ -1,9 +1,19 @@
 {
   "id": "d03-kaidan",
   "day": 3,
-  "title": "階段 — tiếng Nhật gọi cầu thang là “giai đoạn”",
+  "title": "階段 — Pô lỡ tàu vì hai chữ này",
   "format": "giai-ma-han-tu",
   "bgm": "local_forecast",
+  "creative": {
+    "idea": "Tàu chạy mất sau lưng Pô vì Pô không hiểu tấm biển 階段",
+    "moments": [
+      "hook: tàu rời ga, vòng đỏ khoanh hai chữ, thang máy dán HỎNG",
+      "giữa: bậc thang sáng dần theo lời trên ảnh",
+      "giữa: hai chữ đổi chỗ theo giọng Nhật",
+      "kết: khỏi lỡ tàu lần nữa"
+    ],
+    "different": "Cảnh sân ga, tấm biển là vật gây chuyện"
+  },
   "word": {
     "jp": "階段",
     "kana": "かいだん",
@@ -12,28 +22,100 @@
   },
   "scenes": [
     {
-      "stage": "statement",
+      "stage": "hook",
       "tint": "midnight",
       "props": {
-        "kicker": "THANG MÁY HỎNG",
+        "set": "station",
         "lines": [
           {
-            "t": "Tiếng Nhật gọi"
-          },
-          {
-            "t": "CẦU THANG là"
-          },
-          {
-            "t": "“GIAI ĐOẠN”",
+            "t": "TỚ LỠ TÀU",
             "accent": true
+          },
+          {
+            "t": "VÌ HAI CHỮ NÀY"
           }
+        ],
+        "sign": [
+          "階",
+          "段"
+        ],
+        "gloss": [
+          "GIAI",
+          "ĐOẠN"
         ]
       },
       "beats": [
         {
           "id": "hook",
           "po": "shock",
-          "say": "Tớ phải leo… *giai đoạn*."
+          "say": "Tớ *lỡ tàu* chỉ vì hai chữ này.",
+          "cues": [
+            {
+              "do": "train",
+              "sfx": "train",
+              "vol": 0.75
+            },
+            {
+              "do": "miss",
+              "on": "lỡ tàu",
+              "sfx": "impact",
+              "vol": 0.8
+            },
+            {
+              "do": "circle",
+              "on": "hai chữ",
+              "sfx": "flip",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "bien",
+          "po": "stare",
+          "say": "Thang máy ở ga bị hỏng, mà biển chỉ đường lại ghi *giai đoạn*.",
+          "cues": [
+            {
+              "do": "lift",
+              "sfx": "whoosh",
+              "vol": 0.5
+            },
+            {
+              "do": "broken",
+              "on": "hỏng",
+              "sfx": "impact",
+              "vol": 0.7
+            },
+            {
+              "do": "sign",
+              "on": "mà biển",
+              "sfx": "whoosh",
+              "vol": 0.4
+            },
+            {
+              "do": "gloss0",
+              "on": "giai",
+              "sfx": "flip",
+              "vol": 0.8
+            },
+            {
+              "do": "gloss1",
+              "on": "đoạn",
+              "sfx": "flip",
+              "vol": 0.8
+            }
+          ]
+        },
+        {
+          "id": "doan",
+          "po": "think",
+          "say": "Bạn đoán xem biển này chỉ đi *đâu*?",
+          "cues": [
+            {
+              "do": "where",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ]
         }
       ]
     },
@@ -41,7 +123,7 @@
       "stage": "word",
       "tint": "sage",
       "props": {
-        "label": "BIỂN Ở CHÂN TÒA NHÀ",
+        "label": "BIỂN CHỈ ĐƯỜNG ↗",
         "chars": [
           {
             "c": "階",
@@ -58,62 +140,99 @@
       },
       "beats": [
         {
-          "id": "hanviet",
-          "po": "point",
-          "show": [
-            "gloss"
-          ],
-          "say": "Hai chữ này, âm Hán Việt là *giai đoạn*."
-        },
-        {
           "id": "doc",
-          "po": "think",
+          "po": "point",
           "show": [
             "kana"
           ],
-          "say": "Mà người Nhật đọc là…",
+          "say": "Bạn Nhật chỉ vào tấm biển rồi đọc {ja}.",
+          "tts": "Bạn Nhật chỉ vào tấm biển rồi đọc {ja}",
           "ja": {
             "text": "かいだん",
             "kanji": "階段",
             "speakers": [
-              2,
-              13
+              2
             ]
-          }
+          },
+          "cues": [
+            {
+              "do": "kana",
+              "on": "階段",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ]
         },
         {
           "id": "nghia",
-          "po": "shock",
-          "zoom": true,
+          "po": "eureka",
           "show": [
             "meaning"
           ],
-          "stamp": {
-            "text": "PHẢI LEO",
-            "tone": "red"
-          },
-          "say": "Nghĩa là *cầu thang*. Không có thang máy đâu."
-        },
-        {
-          "id": "hopli",
-          "po": "eureka",
-          "say": "Nghĩ kỹ thì đúng: giai đoạn là *từng bậc* mà."
+          "say": "Tớ nhìn theo mũi tên thì thấy ngay một cái *cầu thang*.",
+          "cues": [
+            {
+              "do": "meaning",
+              "on": "cầu thang",
+              "sfx": "correct",
+              "vol": 0.6
+            }
+          ]
         }
+      ],
+      "start": [
+        "gloss"
       ]
     },
     {
       "stage": "photo",
-      "tint": "sage",
+      "tint": "peach",
       "props": {
-        "label": "LÀ CÁI NÀY NÈ",
+        "label": "NHỚ BẰNG HÌNH",
         "src": "episodes/d03-kaidan/stairs.jpg",
-        "caption": "階段 = cầu thang"
+        "caption": "階段 = cầu thang",
+        "marks": [
+          {
+            "do": "tang",
+            "kind": "floors",
+            "t": "階 = tầng"
+          },
+          {
+            "do": "bac",
+            "kind": "steps",
+            "t": "段 = bậc"
+          },
+          {
+            "do": "leo",
+            "kind": "climb"
+          }
+        ]
       },
       "beats": [
         {
           "id": "anh",
-          "po": "stare",
-          "say": "Là cái này nè. Nhìn thôi đã *mỏi chân*."
+          "po": "point",
+          "say": "Tớ nhớ chữ đầu là tầng, chữ sau là bậc. Cứ tưởng tượng *từng bậc* nối tầng này với tầng kia là ra cái cầu thang.",
+          "cues": [
+            {
+              "do": "tang",
+              "on": "tầng",
+              "sfx": "pop",
+              "vol": 0.6
+            },
+            {
+              "do": "bac",
+              "on": "bậc",
+              "sfx": "pop",
+              "vol": 0.6
+            },
+            {
+              "do": "leo",
+              "on": "từng bậc",
+              "sfx": "whoosh",
+              "vol": 0.35
+            }
+          ]
         }
       ]
     },
@@ -121,7 +240,7 @@
       "stage": "example",
       "tint": "peach",
       "props": {
-        "label": "BẠN TỚ Ở TẦNG BA",
+        "label": "RỦ BẠN ĐI CẦU THANG",
         "jp": "階段で行こう。",
         "kana": "かいだんでいこう",
         "romaji": "Kaidan de ikō.",
@@ -130,23 +249,84 @@
       "beats": [
         {
           "id": "ban",
-          "po": "stare",
-          "say": "Thang máy hỏng, bạn tớ bảo:",
+          "po": "cheer",
+          "show": [
+            "vi"
+          ],
+          "say": "Muốn rủ bạn đi lối đó thì nói {ja}, nghĩa là *Đi cầu thang bộ đi.*",
           "ja": {
             "text": "かいだんでいこう。",
-            "kanji": "階段で行こう",
+            "kanji": "階段で行こう。",
             "speakers": [
               13
+            ]
+          },
+          "cues": [
+            {
+              "do": "vi",
+              "on": "Đi cầu thang",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "word",
+      "tint": "sage",
+      "props": {
+        "label": "ĐẢO HAI CHỮ",
+        "chars": [
+          {
+            "c": "階",
+            "gloss": "GIAI"
+          },
+          {
+            "c": "段",
+            "gloss": "ĐOẠN"
+          }
+        ],
+        "kana": "だんかい",
+        "romaji": "dankai",
+        "meaning": "GIAI ĐOẠN",
+        "swapOnJapanese": true
+      },
+      "start": [
+        "gloss"
+      ],
+      "beats": [
+        {
+          "id": "daochu",
+          "po": "point",
+          "show": [
+            "kana"
+          ],
+          "say": "Mà hai chữ trên biển đổi chỗ cho nhau thì đọc là {ja}.",
+          "tts": "Mà hai chữ trên biển đổi chỗ cho nhau thì đọc là {ja}",
+          "ja": {
+            "text": "だんかい",
+            "kanji": "段階",
+            "speakers": [
+              2
             ]
           }
         },
         {
-          "id": "nghiacau",
-          "po": "sleepy",
+          "id": "duan",
+          "po": "eureka",
           "show": [
-            "vi"
+            "meaning"
           ],
-          "say": "*Đi cầu thang bộ đi.* Tớ xin nằm lại."
+          "say": "Đảo lại như vậy thì mới đúng là *giai đoạn*, ví dụ như từng giai đoạn của một dự án.",
+          "cues": [
+            {
+              "do": "meaning",
+              "on": "giai đoạn",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ]
         }
       ]
     },
@@ -154,20 +334,20 @@
       "stage": "langoo",
       "tint": "blue",
       "props": {
-        "teaser": "TẬP SAU ▸ Tớ bị chê “mê hoặc”"
+        "teaser": "TẬP SAU ▸ Hát khuya, hàng xóm để lại giấy gì?"
       },
       "beats": [
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Leo từ từ thôi."
+          "say": "Tớ lưu từ này trên *langoo.org* để lần sau khỏi lỡ tàu. Tập sau tớ kể vụ hát khuya, sáng ra thấy hàng xóm để lại một mảnh giấy."
         }
       ]
     }
   ],
   "post": {
-    "coverText": "CẦU THANG = GIAI ĐOẠN?!",
-    "caption": "階段 (kaidan) đọc âm Hán Việt là “giai đoạn”, mà tiếng Nhật nghĩa là… cầu thang. Thang máy hỏng, Pô xin nằm lại. Gửi cho đứa bạn đang kẹt ở “giai đoạn” khó nhất.",
+    "coverText": "TỚ LỠ TÀU VÌ HAI CHỮ NÀY",
+    "caption": "Pô lỡ tàu chỉ vì hai chữ 階段. Âm Hán Việt đọc là “giai đoạn”, còn trên biển ở ga Nhật thì lại chỉ cầu thang. Lưu lại để lần sau thang máy hỏng là biết lối đi nhé!",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",
@@ -176,6 +356,6 @@
       "hanviet",
       "langoo"
     ],
-    "pinnedComment": "Nói kỹ hơn: 階 là tầng/bậc, 段 là bậc. Tiếng Nhật dùng 階段 (かいだん) cho cầu thang thật; tiếng Việt mượn hai chữ này theo nghĩa bóng “giai đoạn” — từng bậc của một quá trình. Muốn nói “giai đoạn” bằng tiếng Nhật thì đảo chữ lại: 段階 (だんかい). Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+    "pinnedComment": "Trên biển ở ga, 階段 (かいだん) là cầu thang. Còn khi nói về một giai đoạn của công việc, người Nhật hay dùng 段階 (だんかい). Nhìn kỹ thứ tự hai chữ nhé!"
   }
 }

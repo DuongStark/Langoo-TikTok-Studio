@@ -1,7 +1,7 @@
 {
   "id": "d19-muri",
   "day": 19,
-  "title": "無理 — bạn Nhật bảo tớ “vô lý”",
+  "title": "無理 — bạn Nhật nói Pô “vô lý”, hóa ra là đang lo cho Pô",
   "format": "giai-ma-han-tu",
   "bgm": "lobby_time",
   "word": {
@@ -15,13 +15,13 @@
       "stage": "statement",
       "tint": "midnight",
       "props": {
-        "kicker": "TỚ ÔM CẢ THÙNG BÁNH",
+        "kicker": "Ở KÝ TÚC XÁ",
         "lines": [
           {
-            "t": "Bạn Nhật nói tớ"
+            "t": "Bạn Nhật nói Pô"
           },
           {
-            "t": "là"
+            "t": "đúng một chữ:"
           },
           {
             "t": "“VÔ LÝ”",
@@ -33,7 +33,7 @@
         {
           "id": "hook",
           "po": "shock",
-          "say": "Tớ *vô lý chỗ nào*?"
+          "say": "Hôm qua Pô bị bạn người Nhật nói đúng một chữ, mà đọc theo âm Hán Việt thì nghe như đang *mắng Pô* vậy."
         }
       ]
     },
@@ -63,13 +63,12 @@
           "show": [
             "kana"
           ],
-          "say": "Thấy tớ ôm thùng bánh, bạn ấy nói từ này.",
+          "say": "Chuyện là Pô định một mình bê cả thùng bánh lên tầng ba, thì bạn ấy chạy lại nói: {ja}",
           "ja": {
             "text": "むりだよ！",
-            "kanji": "無理だよ",
+            "kanji": "無理だよ！",
             "speakers": [
-              2,
-              13
+              2
             ]
           }
         },
@@ -79,7 +78,7 @@
           "show": [
             "gloss"
           ],
-          "say": "Âm Hán Việt là *vô lý*. Tớ giận đỏ mặt."
+          "say": "Hai chữ Hán này đọc theo âm Hán Việt là *“vô lý”*, nên lúc đầu Pô tưởng bạn ấy chê Pô làm chuyện vô lý."
         },
         {
           "id": "nghia",
@@ -89,10 +88,17 @@
             "meaning"
           ],
           "stamp": {
-            "text": "LÀ LO CHO TỚ",
+            "text": "LÀ LO CHO PÔ",
             "tone": "green"
           },
-          "say": "Bạn ấy đỡ hộ nửa thùng. Ý là *quá sức*!"
+          "say": "Nhưng trong tiếng Nhật, {ja} lại có nghĩa là *quá sức*, không làm nổi. Hóa ra bạn ấy đang lo Pô bê không nổi đấy.",
+          "ja": {
+            "text": "むり",
+            "kanji": "無理",
+            "speakers": [
+              13
+            ]
+          }
         }
       ]
     },
@@ -100,7 +106,7 @@
       "stage": "example",
       "tint": "peach",
       "props": {
-        "label": "BẠN ẤY DẶN THÊM",
+        "label": "CÂU NGƯỜI NHẬT HAY DẶN",
         "jp": "無理しないでね。",
         "kana": "むりしないでね",
         "romaji": "Muri shinaide ne.",
@@ -110,27 +116,27 @@
         {
           "id": "cau",
           "po": "point",
-          "say": "Bạn ấy dặn thêm câu này.",
+          "show": [
+            "vi"
+          ],
+          "say": "Sau đó bạn ấy còn dặn Pô thêm một câu mà người Nhật rất hay nói với nhau: {ja}, nghĩa là *“Đừng cố quá sức nhé”*.",
           "ja": {
             "text": "むり、しないでね。",
-            "kanji": "無理しないでね",
+            "kanji": "無理しないでね。",
             "speakers": [
               13
             ]
           }
         },
         {
-          "id": "nghiacau",
+          "id": "meo",
           "po": "cheer",
-          "show": [
-            "vi"
-          ],
-          "say": "*Đừng cố quá sức nhé.* Nghe mà ấm lòng."
+          "say": "Câu này bạn có thể nói với bạn bè, đồng nghiệp, hay bất kỳ ai đang làm việc vất vả, nghe vừa lịch sự vừa ấm áp."
         },
         {
           "id": "lo",
           "po": "sleepy",
-          "say": "Từ đó tớ *không cố gì nữa*."
+          "say": "Còn Pô thì nghe lời bạn lắm, từ hôm đó việc gì hơi mệt một chút là Pô cũng *xin phép không cố nữa*."
         }
       ]
     },
@@ -138,20 +144,20 @@
       "stage": "langoo",
       "tint": "blue",
       "props": {
-        "teaser": "TẬP SAU ▸ Bạn Nhật hỏi “thú vị” của tớ"
+        "teaser": "TẬP SAU ▸ Bạn Nhật hỏi “thú vị” của Pô là gì"
       },
       "beats": [
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ vừa lưu nó vào thẻ ôn trên *langoo.org*. Ôn vừa sức thôi."
+          "say": "Pô đã lưu từ này vào thẻ ôn trên *langoo.org* rồi, bạn ghé vào ôn cùng Pô nhé, nhớ là ôn vừa sức thôi."
         }
       ]
     }
   ],
   "post": {
     "coverText": "VÔ LÝ = QUÁ SỨC",
-    "caption": "Pô ôm cả thùng bánh, bạn Nhật nói 無理 — Hán Việt là “vô lý”, Pô giận đỏ mặt. Hóa ra là “quá sức”, rồi còn dặn 無理しないでね: đừng cố quá sức nhé. Dạo này bạn có đang cố quá sức không?",
+    "caption": "Pô định một mình bê cả thùng bánh lên tầng ba thì bị bạn Nhật nói 無理だよ — đọc Hán Việt là “vô lý”, Pô tưởng bị chê. Hóa ra là “quá sức đấy”, bạn ấy đang lo cho Pô. Kèm luôn câu 無理しないでね: đừng cố quá sức nhé. Dạo này bạn có đang cố quá sức không?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",

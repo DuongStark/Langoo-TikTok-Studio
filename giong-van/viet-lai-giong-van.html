@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viết lại giọng văn cho Pô</title>
+<style>
+:root{--ink:#301C12;--paper:#FAF4E6;--card:#FFFDF7;--blue:#1C3A8C;--orange:#D9480F;--green:#178A45;--muted:#7A6A5E}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;padding:12px 20px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header h1{font-size:18px;margin:0 auto 0 0}
+header nav a{color:#FFD666;text-decoration:none;margin-right:14px;font-weight:600}
+button{font:inherit;font-weight:700;border:3px solid var(--ink);background:#FFD666;color:var(--ink);border-radius:999px;padding:6px 16px;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+button.ghost{background:#fff}
+#saved{font-size:13px;color:#cfc}
+main{max-width:980px;margin:0 auto;padding:20px}
+.intro{background:var(--card);border:3px solid var(--ink);border-radius:18px;padding:16px 20px;box-shadow:5px 5px 0 var(--ink)}
+.intro li{margin:4px 0}
+section.ep{margin:36px 0}
+.ephead{display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap}
+.ephead h2{margin:0 0 4px;font-size:26px}
+.ephead .meta{color:var(--muted);font-size:15px}
+.jp{font-family:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",sans-serif}
+video{width:240px;border:3px solid var(--ink);border-radius:14px;background:#000;box-shadow:4px 4px 0 var(--ink)}
+.scene{margin:22px 0 0;background:var(--card);border:3px solid var(--ink);border-radius:18px;box-shadow:5px 5px 0 var(--ink);overflow:hidden}
+.scene h3{margin:0;padding:8px 16px;background:var(--blue);color:#fff;font-size:15px;letter-spacing:.5px}
+.screen{padding:10px 16px;background:#F3EBDA;border-bottom:2px dashed #cdbfa8;font-size:15px}
+.screen b{color:var(--muted);font-weight:700;margin-right:6px}
+.screen div{margin:2px 0}
+.beat{padding:14px 16px;border-top:1px solid #eadfcb}
+.beat:first-of-type{border-top:0}
+.old{display:flex;gap:10px;align-items:baseline}
+.old .lbl{flex:none;font-size:12px;font-weight:800;color:#fff;background:var(--orange);border-radius:6px;padding:1px 7px}
+.old .txt{font-size:18px}
+.old .t{flex:none;margin-left:auto;font-size:12px;color:var(--muted);cursor:pointer;text-decoration:underline}
+.ja{margin:6px 0 0 0;font-size:16px;color:var(--green)}
+.ja::before{content:"🇯🇵 giọng Nhật đọc: ";color:var(--muted);font-size:13px}
+textarea{width:100%;margin-top:10px;min-height:52px;border:2px solid var(--ink);border-radius:12px;padding:10px 12px;font:inherit;font-size:18px;background:#fff;resize:vertical}
+textarea:focus{outline:3px solid #FFD666}
+textarea::placeholder{color:#b3a596}
+.notes textarea{min-height:90px}
+.notes{margin-top:18px}
+.notes label{font-weight:800}
+footer{max-width:980px;margin:0 auto 60px;padding:0 20px;color:var(--muted);font-size:14px}
+</style></head><body>
+<header><h1>✍️ Viết lại giọng văn cho Pô</h1><nav id="nav"></nav>
+<span id="saved"></span><button onclick="exportMd()">Tải về bản đã viết (.md)</button><button class="ghost" onclick="copyMd()">Sao chép</button></header>
+<main>
+<div class="intro">
+<b>Cách dùng</b>
+<ul>
+<li>Mỗi ô cam <b>“Pô nói”</b> là câu thoại hiện tại. Viết câu theo giọng bạn muốn vào ô trắng ngay dưới.</li>
+<li>Viết thoải mái: gộp, tách, thêm, bớt câu đều được. Ô nào để trống nghĩa là giữ nguyên (hoặc bỏ, nếu bạn ghi vậy ở phần ghi chú).</li>
+<li>Muốn đổi chữ trên màn hình, tình huống hay cả câu chuyện thì ghi ở ô <b>Ghi chú</b> cuối mỗi tập.</li>
+<li>Bấm số giây bên phải mỗi câu để tua video tới đúng chỗ đó.</li>
+<li>Chữ bạn gõ <b>tự lưu</b> trong trình duyệt. Viết xong bấm <b>“Tải về bản đã viết”</b> rồi gửi file đó cho tôi (hoặc bấm “Sao chép” rồi dán vào chat).</li>
+<li>Một tập là đủ để tôi bắt giọng văn; 2–3 tập càng tốt.</li>
+</ul></div>
+<div id="eps"></div>
+</main>
+<footer>File tạo từ episodes/&lt;id&gt;/script.json — video lấy từ bản phát hành night-2026-11-22.</footer>
+<script>
+const DATA = [{"id": "d01-benkyou", "series": "Giải Mã Hán Tự", "who": "Claude viết", "word": {"jp": "勉強", "kana": "べんきょう", "romaji": "benkyō", "meaning": "học · (ở chợ) giảm giá"}, "scenes": [{"stage": "Thẻ chữ mở đầu", "screen": [["Nhãn", "TỚ MỞ SÁCH TIẾNG NHẬT"], ["Thẻ", "Người Nhật gọi / việc HỌC là / “MIỄN CƯỠNG”"]], "beats": [{"id": "hook", "say": "Tớ mở sách ra và sốc ngang.", "ja": null, "t": 0.0}]}, {"stage": "Thẻ chữ Hán", "screen": [["Nhãn", "CHỮ NÀY NÈ"], ["Chữ", "勉 (MIỄN)  強 (CƯỠNG)"], ["Đọc", "べんきょう · benkyō"], ["Nghĩa", "HỌC"]], "beats": [{"id": "hanviet", "say": "Hai chữ này, đọc âm Hán Việt là miễn cưỡng.", "ja": null, "t": 3.4}, {"id": "nghia", "say": "Mà trong tiếng Nhật, nó nghĩa là… học.", "ja": "べんきょう", "t": 6.5}, {"id": "punch", "say": "Hóa ra người xưa biết hết rồi: học là bị ép.", "ja": null, "t": 11.3}]}, {"stage": "Câu ví dụ", "screen": [["Nhãn", "CÂU ĐẦU TIÊN TỚ THUỘC"], ["Câu", "勉強したくない。  (Benkyō shitakunai.)"], ["Nghĩa", "Không muốn học đâu."]], "beats": [{"id": "vidu", "say": "Nên câu đầu tiên tớ thuộc là câu này.", "ja": "べんきょうしたくない。", "t": 14.7}]}, {"stage": "Câu ví dụ", "screen": [["Nhãn", "NHƯNG Ở CHỢ NHẬT…"], ["Câu", "勉強しますよ！  (Benkyō shimasu yo!)"], ["Nghĩa", "Giảm giá cho đó!"]], "beats": [{"id": "cho", "say": "Mà ra chợ nghe câu này thì đừng chạy.", "ja": "べんきょうしますよ！", "t": 19.1}, {"id": "giamgia", "say": "Người ta đang giảm giá cho mình đó!", "ja": null, "t": 23.4}]}, {"stage": "Cảnh cuối", "screen": [["Thẻ đã lưu", "勉強 · べんきょう · học · (ở chợ) giảm giá"], ["Nhá hàng", "TẬP SAU ▸ “Đại trượng phu” giữa đường"]], "beats": [{"id": "cta", "say": "Tớ lưu vào thẻ ôn trên langoo.org rồi. Mai kể tiếp!", "ja": null, "t": 26.0}]}]}, {"id": "d04-chotto", "series": "Nói Như Người Nhật", "who": "Devin viết", "word": {"jp": "ちょっと…", "kana": "ちょっと", "romaji": "chotto…", "meaning": "từ chối khéo"}, "scenes": [{"stage": "Thẻ chữ mở đầu", "screen": [["Nhãn", "RỦ ĐI ĂN"], ["Thẻ", "Bạn Nhật bảo / “ちょっと…” / Tớ đợi cả buổi."]], "beats": [{"id": "hook", "say": "Tớ bị từ chối mà không biết.", "ja": null, "t": 0.0}]}, {"stage": "Thẻ so sánh", "screen": [["SÁCH DẠY", "ちょっと = một chút"], ["KHI ĐƯỢC RỦ", "あしたはちょっと… = không đi đâu"]], "beats": [{"id": "sach", "say": "Sách ghi chữ này là một chút.", "ja": "ちょっと", "t": 3.4}, {"id": "ru", "say": "Tớ rủ mai đi ăn ramen. Bạn đáp vầy.", "ja": "あしたは、ちょっと。", "t": 6.3}, {"id": "khongdi", "say": "Tớ tưởng đợi một chút. Ai dè là không đi đâu.", "ja": null, "t": 10.9}]}, {"stage": "Câu ví dụ", "screen": [["Nhãn", "CHIÊU NÉ CỦA TỚ"], ["Câu", "今日はちょっと…  (Kyō wa chotto…)"], ["Nghĩa", "Hôm nay thì hơi kẹt…"]], "beats": [{"id": "ne", "say": "Giờ ai rủ chạy bộ, tớ học luôn câu này.", "ja": "きょうは、ちょっと。", "t": 14.4}, {"id": "nghia", "say": "Hôm nay thì hơi kẹt. Khỏi cần lý do.", "ja": null, "t": 19.4}, {"id": "luoi", "say": "Lười mà vẫn lịch sự.", "ja": null, "t": 22.1}]}, {"stage": "Cảnh cuối", "screen": [["Thẻ đã lưu", "ちょっと… · ちょっと · từ chối khéo"], ["Nhá hàng", "TẬP SAU ▸ 結構です: có hay không?"]], "beats": [{"id": "cta", "say": "Tớ lưu vào thẻ ôn trên langoo.org rồi. Né cho chuẩn.", "ja": null, "t": 24.2}]}]}, {"id": "d09-tsundoku", "series": "Gói Gọn Một Từ", "who": "Devin viết", "word": {"jp": "積ん読", "kana": "つんどく", "romaji": "tsundoku", "meaning": "mua sách về để đó"}, "scenes": [{"stage": "Thẻ chữ mở đầu", "screen": [["Nhãn", "KỆ SÁCH CỦA TỚ"], ["Thẻ", "Mua sách về, / không đọc, / CÓ TÊN HẲN HOI"]], "beats": [{"id": "hook", "say": "Tớ vừa bị gọi đúng tên bệnh.", "ja": null, "t": 0.0}]}, {"stage": "Thẻ chữ Hán", "screen": [["Nhãn", "TỪ NÀY NÈ"], ["Chữ", "積 (CHẤT)  ん (·)  読 (ĐỌC)"], ["Đọc", "つんどく · tsundoku"], ["Nghĩa", "MUA SÁCH VỀ ĐỂ ĐÓ"]], "beats": [{"id": "gap", "say": "Bạn Nhật nhìn kệ sách, cười khẩy.", "ja": "つんどく", "t": 3.6}, {"id": "nghiaden", "say": "Nghĩa đen là chất đống… đọc.", "ja": null, "t": 8.0}, {"id": "nghia", "say": "Là mua sách về để đó. Tớ mua thêm cuốn dạy đọc sách.", "ja": null, "t": 10.2}]}, {"stage": "Ảnh minh hoạ", "screen": [["Nhãn", "KỆ SÁCH CỦA TỚ"], ["Ảnh", "mở đúng một cuốn, rồi thôi"]], "beats": [{"id": "anh", "say": "Sách tiếng Nhật tớ mua, chồng cao hơn tớ.", "ja": null, "t": 14.3}]}, {"stage": "Câu ví dụ", "screen": [["Nhãn", "CÂU THÚ TỘI"], ["Câu", "また積ん読が増えた。  (Mata tsundoku ga fueta.)"], ["Nghĩa", "Đống sách chưa đọc lại cao thêm."]], "beats": [{"id": "cau", "say": "Mỗi lần mua thêm, tớ lại thú câu này.", "ja": "また、つんどくが、ふえた。", "t": 17.5}, {"id": "nghiacau", "say": "Đống sách chưa đọc lại cao thêm. Kê bát mì vừa khéo.", "ja": null, "t": 22.8}]}, {"stage": "Cảnh cuối", "screen": [["Thẻ đã lưu", "積ん読 · つんどく · mua sách về để đó"], ["Nhá hàng", "TẬP SAU ▸ Tớ ngủ gục giữa chừng"]], "beats": [{"id": "cta", "say": "Tớ cất nó vào langoo.org để ôn. Thẻ thì tớ có ôn.", "ja": null, "t": 26.8}]}]}, {"id": "d24-ninjin", "series": "Giải Mã Hán Tự", "who": "Devin viết", "word": {"jp": "人参", "kana": "にんじん", "romaji": "ninjin", "meaning": "cà rốt"}, "scenes": [{"stage": "Thẻ chữ mở đầu", "screen": [["Nhãn", "BẠN NHẬT MỜI CƠM"], ["Thẻ", "Bạn ấy gắp cho tớ / “NHÂN SÂM”"]], "beats": [{"id": "hook", "say": "Tớ được bồi bổ à?", "ja": null, "t": 0.0}]}, {"stage": "Thẻ chữ Hán", "screen": [["Nhãn", "CHỮ NÀY NÈ"], ["Chữ", "人 (NHÂN)  参 (SÂM)"], ["Đọc", "にんじん · ninjin"], ["Nghĩa", "CÀ RỐT"]], "beats": [{"id": "ban", "say": "Bạn ấy gắp miếng cam cam, nói từ này.", "ja": "にんじん", "t": 3.1}, {"id": "hanviet", "say": "Âm Hán Việt là nhân sâm. Tớ sắp khỏe như hổ?", "ja": null, "t": 7.4}, {"id": "nghia", "say": "Là cà rốt. Củ cam cam thôi.", "ja": null, "t": 10.6}]}, {"stage": "Câu ví dụ", "screen": [["Nhãn", "BẠN ẤY HỎI NGUYÊN CÂU"], ["Câu", "人参、好き？  (Ninjin, suki?)"], ["Nghĩa", "Cậu thích cà rốt không?"]], "beats": [{"id": "cau", "say": "Rồi bạn ấy hỏi tớ vầy.", "ja": "にんじん、すき？", "t": 13.3}, {"id": "nghiacau", "say": "Cậu thích cà rốt không? Mèo thì không.", "ja": null, "t": 17.0}, {"id": "lo", "say": "Tớ gạt ra mép đĩa. Nhân sâm để dành.", "ja": null, "t": 19.5}]}, {"stage": "Cảnh cuối", "screen": [["Thẻ đã lưu", "人参 · にんじん · cà rốt"], ["Nhá hàng", "TẬP SAU ▸ Món “đắc ý” của bạn Nhật"]], "beats": [{"id": "cta", "say": "Tớ vừa lưu nó vào thẻ ôn trên langoo.org. Bổ hơn cà rốt.", "ja": null, "t": 22.7}]}]}];
+const KEY = "po-giong-van-v1";
+const store = JSON.parse(localStorage.getItem(KEY) || "{}");
+const esc = s => (s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const eps = document.getElementById("eps"), nav = document.getElementById("nav");
+DATA.forEach(ep => {
+  nav.insertAdjacentHTML("beforeend", `<a href="#${ep.id}">${esc(ep.word.jp)}</a>`);
+  let h = `<section class="ep" id="${ep.id}"><div class="ephead">
+    <video id="v-${ep.id}" src="media/${ep.id}.mp4" controls preload="metadata"></video>
+    <div><h2><span class="jp">${esc(ep.word.jp)}</span> <span class="jp" style="font-size:18px;color:var(--blue)">${esc(ep.word.kana)}</span></h2>
+    <div class="meta">= ${esc(ep.word.meaning)}<br>Series <b>${esc(ep.series)}</b> · ${esc(ep.id)} · bản hiện tại do ${esc(ep.who)}</div></div></div>`;
+  ep.scenes.forEach((sc, i) => {
+    h += `<div class="scene"><h3>CẢNH ${i+1} · ${esc(sc.stage.toUpperCase())}</h3><div class="screen">` +
+      sc.screen.map(([k, v]) => `<div><b>${esc(k)}:</b><span class="jp">${esc(v)}</span></div>`).join("") + `</div>`;
+    sc.beats.forEach(b => {
+      const k = `${ep.id}/${b.id}`;
+      h += `<div class="beat"><div class="old"><span class="lbl">Pô nói</span><span class="txt">${esc(b.say)}</span>` +
+        (b.t != null ? `<span class="t" onclick="seek('${ep.id}',${b.t})">▶ ${b.t}s</span>` : "") + `</div>` +
+        (b.ja ? `<div class="ja jp">${esc(b.ja)}</div>` : "") +
+        `<textarea data-k="${k}" placeholder="Bạn viết câu này theo giọng của bạn…">${esc(store[k] || "")}</textarea></div>`;
+    });
+    h += `</div>`;
+  });
+  const nk = `${ep.id}/__notes`;
+  h += `<div class="notes"><label>Ghi chú cho tập này</label><textarea data-k="${nk}" placeholder="Tình huống, câu chuyện, chữ trên màn hình, chỗ nào thấy gượng…">${esc(store[nk] || "")}</textarea></div></section>`;
+  eps.insertAdjacentHTML("beforeend", h);
+});
+let tmr;
+document.addEventListener("input", e => {
+  if (!e.target.dataset.k) return;
+  store[e.target.dataset.k] = e.target.value;
+  localStorage.setItem(KEY, JSON.stringify(store));
+  const s = document.getElementById("saved"); s.textContent = "✓ đã lưu"; clearTimeout(tmr); tmr = setTimeout(() => s.textContent = "", 1500);
+});
+function seek(id, t) { const v = document.getElementById("v-" + id); v.currentTime = t; v.play(); v.scrollIntoView({behavior:"smooth", block:"center"}); }
+function buildMd() {
+  let out = ["# Giọng văn Pô — bản viết lại", ""];
+  DATA.forEach(ep => {
+    const filled = ep.scenes.some(sc => sc.beats.some(b => (store[`${ep.id}/${b.id}`] || "").trim())) || (store[`${ep.id}/__notes`] || "").trim();
+    if (!filled) return;
+    out.push(`## ${ep.id} — ${ep.word.jp} (${ep.word.kana}) = ${ep.word.meaning}`, "");
+    ep.scenes.forEach((sc, i) => {
+      out.push(`### Cảnh ${i+1} · ${sc.stage}`, "", "Màn hình: " + sc.screen.map(([k,v]) => `${k}: ${v}`).join(" — "), "");
+      sc.beats.forEach(b => {
+        out.push(`- Cũ: ${b.say}` + (b.ja ? `  [🇯🇵 ${b.ja}]` : ""));
+        const n = (store[`${ep.id}/${b.id}`] || "").trim();
+        out.push(`  Mới: ${n || "(giữ nguyên)"}`, "");
+      });
+    });
+    const notes = (store[`${ep.id}/__notes`] || "").trim();
+    if (notes) out.push("### Ghi chú", "", notes, "");
+  });
+  return out.join("\n");
+}
+function exportMd() {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([buildMd()], {type: "text/markdown"}));
+  a.download = "giong-van-cua-toi.md"; a.click();
+}
+function copyMd() { navigator.clipboard.writeText(buildMd()).then(() => { const s = document.getElementById("saved"); s.textContent = "✓ đã sao chép"; }); }
+</script></body></html>

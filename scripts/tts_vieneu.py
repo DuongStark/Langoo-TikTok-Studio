@@ -6,6 +6,7 @@ Chạy bằng Python của venv vieneu — `scripts/studio voice <id>` tự gọ
     tts_vieneu.py <episodes/<id>/voice/todo.json> [todo.json ...]
 
 Mỗi todo.json: {"voice": {"voiceId": "<tên giọng VieNeu>", "temperature": 0.8}, "items": [{"file", "text"}]}
+Có "refAudio" (đường dẫn trong repo) thì clone giọng từ clip mẫu đó thay cho giọng dựng sẵn.
 """
 import json
 import sys
@@ -27,7 +28,8 @@ def main():
     print(f"  VieNeu sẵn sàng sau {time.time() - t0:.0f}s — tạo {len(items)} clip", flush=True)
     for voice, it in items:
         t = time.time()
-        audio = tts.infer(it["text"], voice=voice["voiceId"], temperature=voice.get("temperature", 0.8))
+        who = {"ref_audio": str(ROOT / voice["refAudio"])} if voice.get("refAudio") else {"voice": voice["voiceId"]}
+        audio = tts.infer(it["text"], temperature=voice.get("temperature", 0.8), **who)
         out = ROOT / it["file"]
         out.parent.mkdir(parents=True, exist_ok=True)
         tts.save(audio, str(out))

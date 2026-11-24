@@ -3,7 +3,6 @@
   "day": 1,
   "title": "勉強 — người Nhật gọi việc học là “miễn cưỡng”",
   "format": "giai-ma-han-tu",
-  "allowSilentMeaning": true,
   "bgm": "lobby_time",
   "word": {
     "jp": "勉強",
@@ -16,25 +15,18 @@
       "stage": "statement",
       "tint": "midnight",
       "props": {
-        "kicker": "TỚ MỞ SÁCH TIẾNG NHẬT",
+        "kicker": "PÔ MỞ SÁCH TIẾNG NHẬT",
         "lines": [
-          {
-            "t": "Người Nhật gọi"
-          },
-          {
-            "t": "việc HỌC là"
-          },
-          {
-            "t": "“MIỄN CƯỠNG”",
-            "accent": true
-          }
+          { "t": "Người Nhật gọi" },
+          { "t": "việc HỌC là" },
+          { "t": "“MIỄN CƯỠNG”", "accent": true }
         ]
       },
       "beats": [
         {
           "id": "hook",
           "po": "shock",
-          "say": "Tớ mở sách ra và *sốc ngang*."
+          "say": "Hôm nay Pô mở sách học tiếng Nhật và bị *sốc ngang*."
         }
       ]
     },
@@ -44,14 +36,8 @@
       "props": {
         "label": "CHỮ NÀY NÈ",
         "chars": [
-          {
-            "c": "勉",
-            "gloss": "MIỄN"
-          },
-          {
-            "c": "強",
-            "gloss": "CƯỠNG"
-          }
+          { "c": "勉", "gloss": "MIỄN" },
+          { "c": "強", "gloss": "CƯỠNG" }
         ],
         "kana": "べんきょう",
         "romaji": "benkyō",
@@ -61,37 +47,22 @@
         {
           "id": "hanviet",
           "po": "point",
-          "show": [
-            "gloss"
-          ],
-          "say": "Hai chữ này, đọc âm Hán Việt là *miễn cưỡng*."
+          "show": ["gloss"],
+          "say": "Trong sách có hai chữ Hán này, mà đọc theo âm Hán Việt thì lại là *miễn cưỡng*."
         },
         {
           "id": "nghia",
           "po": "stare",
-          "show": [
-            "kana",
-            "meaning"
-          ],
-          "say": "Mà trong tiếng Nhật, nó nghĩa là… *học*.",
-          "ja": {
-            "text": "べんきょう",
-            "kanji": "勉強",
-            "speakers": [
-              2,
-              13
-            ]
-          }
+          "show": ["kana", "meaning"],
+          "say": "Thế mà trong tiếng Nhật, {ja} lại có nghĩa là… *học*.",
+          "ja": { "text": "べんきょう", "kanji": "勉強", "speakers": [2] }
         },
         {
           "id": "punch",
           "po": "eureka",
           "zoom": true,
-          "stamp": {
-            "text": "CHUẨN LUÔN",
-            "tone": "red"
-          },
-          "say": "Hóa ra người xưa biết hết rồi: *học là bị ép*."
+          "stamp": { "text": "CHUẨN LUÔN", "tone": "red" },
+          "say": "Hóa ra từ xa xưa người ta đã rút ra chân lý: *học là bị ép*."
         }
       ]
     },
@@ -99,7 +70,7 @@
       "stage": "example",
       "tint": "sage",
       "props": {
-        "label": "CÂU ĐẦU TIÊN TỚ THUỘC",
+        "label": "CÂU ĐẦU TIÊN PÔ XIN HỌC",
         "jp": "勉強したくない。",
         "kana": "べんきょうしたくない",
         "romaji": "Benkyō shitakunai.",
@@ -109,17 +80,31 @@
         {
           "id": "vidu",
           "po": "sleepy",
-          "show": [
-            "vi"
-          ],
-          "say": "Nên câu đầu tiên tớ thuộc là câu này.",
-          "ja": {
-            "text": "べんきょうしたくない。",
-            "kanji": "勉強したくない",
-            "speakers": [
-              2
-            ]
-          }
+          "show": ["vi"],
+          "say": "Buổi đầu đi học tiếng Nhật, cô hỏi cả lớp muốn học câu gì trước, tớ giơ tay xin học ngay câu này: {ja}, nghĩa là *“Không muốn học đâu”*.",
+          "ja": { "text": "べんきょう、したくない。", "kanji": "勉強したくない。", "speakers": [2] }
+        },
+        {
+          "id": "co",
+          "po": "think",
+          "say": "Cô nghe xong thì cười, rồi vẫn bắt tớ học tiếp như thường."
+        }
+      ]
+    },
+    {
+      "stage": "photo",
+      "tint": "cream",
+      "props": {
+        "label": "Ở CHỢ NHẬT",
+        "src": "episodes/d01-benkyou/cho.jpg",
+        "caption": "sạp hàng ở chợ"
+      },
+      "beats": [
+        {
+          "id": "cho",
+          "po": "stare",
+          "say": "Nhưng nếu ra chợ mà nghe người bán hàng nói {ja}",
+          "ja": { "text": "べんきょう、しますよ！", "kanji": "勉強しますよ！", "speakers": [13] }
         }
       ]
     },
@@ -127,7 +112,7 @@
       "stage": "example",
       "tint": "peach",
       "props": {
-        "label": "NHƯNG Ở CHỢ NHẬT…",
+        "label": "NGƯỜI BÁN HÀNG NÓI",
         "jp": "勉強しますよ！",
         "kana": "べんきょうしますよ",
         "romaji": "Benkyō shimasu yo!",
@@ -135,29 +120,16 @@
       },
       "beats": [
         {
-          "id": "cho",
-          "po": "think",
-          "say": "Mà ra chợ nghe câu này thì *đừng chạy*.",
-          "ja": {
-            "text": "べんきょうしますよ！",
-            "kanji": "勉強しますよ",
-            "speakers": [
-              13
-            ]
-          }
-        },
-        {
           "id": "giamgia",
           "po": "cheer",
-          "zoom": true,
-          "show": [
-            "vi"
-          ],
-          "stamp": {
-            "text": "GIẢM GIÁ!",
-            "tone": "green"
-          },
-          "say": "Người ta đang *giảm giá* cho mình đó!"
+          "show": ["vi"],
+          "stamp": { "text": "GIẢM GIÁ!", "tone": "green" },
+          "say": "Thì không phải người ta bắt bạn học đâu, mà họ đang muốn nói là *“Giảm giá cho đó”*."
+        },
+        {
+          "id": "chamcho",
+          "po": "proud",
+          "say": "Từ hôm biết chuyện này, Pô chăm ra chợ hẳn, vì ở chợ Nhật cứ *học là được rẻ*."
         }
       ]
     },
@@ -171,22 +143,22 @@
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Mai kể tiếp!"
+          "say": "Tớ đã lưu từ này vào thẻ ôn trên *langoo.org* rồi, bạn ghé vào học cùng tớ nhé, lần này học tự nguyện thôi."
         }
       ]
     }
   ],
   "post": {
     "coverText": "HỌC = MIỄN CƯỠNG?!",
-    "caption": "勉強 (benkyō – học) viết y chang chữ “miễn cưỡng”. Mà ra chợ nghe 勉強しますよ thì lại là tin vui. Bạn bắt đầu học vì bị ai ép? Khai thật đi.",
+    "caption": "Đọc Hán Việt chữ “học” trong tiếng Nhật thì ra “miễn cưỡng”… Pô thấy chuẩn không cần chỉnh.\nMà xem tới đoạn ở chợ đi, chữ này còn một nghĩa làm Pô mê luôn.\nHồi mới học tiếng Nhật, bạn tự nguyện hay bị ai ép? Khai thật đi.",
     "hashtags": [
-      "tiengnhat",
       "hoctiengnhat",
-      "nhatkypo",
+      "tiengnhat",
       "kanji",
       "hanviet",
-      "langoo"
+      "nhatkypo"
     ],
-    "pinnedComment": "Nói nghiêm túc xíu: 勉強 gốc Hán là “gắng sức làm việc khó”. Sang Nhật thành “học”, tiếng Việt thì giữ nghĩa “miễn cưỡng”. Còn 勉強します nghĩa “giảm giá” là cách nói của người bán hàng (hay gặp ở chợ, nhất là vùng Kansai), kiểu “tôi gắng chịu thiệt cho bạn”. Từ này tớ để trong bộ thẻ ôn “Nhật ký Pô” trên langoo.org nha."
+    "pinnedComment": "Nói nghiêm túc xíu kẻo thầy cô bắt lỗi: 勉強 gốc Hán là “gắng ép mình làm việc khó”. Người bán nói 勉強させていただきます là đang chịu thiệt bớt giá cho bạn đó.",
+    "replyComment": "Muốn xin bớt giá thì bạn thử: もう少し勉強してもらえませんか？ Từ này Pô đã lưu vào thẻ ôn trên langoo.org nha."
   }
 }

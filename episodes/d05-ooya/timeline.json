@@ -2,7 +2,7 @@
  "id": "d05-ooya",
  "day": 5,
  "fps": 30,
- "durationInFrames": 856,
+ "durationInFrames": 840,
  "audioSrc": "episodes/d05-ooya/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -72,10 +72,10 @@
       "accent": true
      },
      {
-      "t": "tới tìm tớ."
+      "t": "gõ cửa"
      },
      {
-      "t": "Để đòi tiền nhà."
+      "t": "phòng trọ của tớ"
      }
     ]
    },
@@ -85,7 +85,7 @@
     {
      "id": "hook",
      "from": 0,
-     "to": 109,
+     "to": 101,
      "po": "shock",
      "zoom": false,
      "show": [],
@@ -130,7 +130,7 @@
      }
     }
    ],
-   "to": 109
+   "to": 101
   },
   {
    "stage": "word",
@@ -152,12 +152,12 @@
     "meaning": "CHỦ NHÀ TRỌ"
    },
    "start": [],
-   "from": 109,
+   "from": 101,
    "beats": [
     {
      "id": "xung",
-     "from": 109,
-     "to": 229,
+     "from": 101,
+     "to": 213,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -166,55 +166,55 @@
      "say": {
       "segs": [
        {
-        "t": "Mở cửa ra, chú ấy xưng thế này.",
+        "t": "Chú ấy chìa danh thiếp, xưng thế này.",
         "hl": false
        }
       ],
       "marks": [
        [
-        1,
-        2
+        2,
+        3
        ],
        [
-        7,
+        8,
         6
        ],
        [
-        15,
-        10
+        13,
+        11
        ],
        [
-        21,
-        14
+        20,
+        16
        ],
        [
-        44,
-        17
+        26,
+        23
+       ],
+       [
+        33,
+        28
        ],
        [
         49,
-        22
+        32
        ],
        [
         55,
-        26
-       ],
-       [
-        62,
-        31
+        37
        ]
       ],
-      "doneAt": 71
+      "doneAt": 64
      },
      "ja": {
-      "from": 188,
-      "to": 210
+      "from": 172,
+      "to": 195
      }
     },
     {
      "id": "hanviet",
-     "from": 229,
-     "to": 307,
+     "from": 213,
+     "to": 291,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -274,8 +274,8 @@
     },
     {
      "id": "nghia",
-     "from": 307,
-     "to": 418,
+     "from": 291,
+     "to": 402,
      "po": "shock",
      "zoom": true,
      "show": [
@@ -351,7 +351,7 @@
      }
     }
    ],
-   "to": 418
+   "to": 402
   },
   {
    "stage": "example",
@@ -364,12 +364,12 @@
     "vi": "bậc thầy thư pháp"
    },
    "start": [],
-   "from": 418,
+   "from": 402,
    "beats": [
     {
      "id": "taika",
-     "from": 418,
-     "to": 556,
+     "from": 402,
+     "to": 540,
      "po": "think",
      "zoom": false,
      "show": [],
@@ -421,14 +421,14 @@
       "doneAt": 82
      },
      "ja": {
-      "from": 507,
-      "to": 538
+      "from": 491,
+      "to": 522
      }
     },
     {
      "id": "bacthay",
-     "from": 556,
-     "to": 630,
+     "from": 540,
+     "to": 614,
      "po": "eureka",
      "zoom": false,
      "show": [
@@ -480,8 +480,8 @@
     },
     {
      "id": "no",
-     "from": 630,
-     "to": 718,
+     "from": 614,
+     "to": 702,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -538,7 +538,7 @@
      }
     }
    ],
-   "to": 718
+   "to": 702
   },
   {
    "stage": "langoo",
@@ -547,12 +547,12 @@
     "teaser": "TẬP SAU ▸ Tớ được khen “đinh ninh”"
    },
    "start": [],
-   "from": 718,
+   "from": 702,
    "beats": [
     {
      "id": "cta",
-     "from": 718,
-     "to": 856,
+     "from": 702,
+     "to": 840,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -625,7 +625,7 @@
      }
     }
    ],
-   "to": 856
+   "to": 840
   }
  ],
  "audio": {

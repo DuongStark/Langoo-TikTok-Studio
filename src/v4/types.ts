@@ -1,11 +1,21 @@
 // Timeline = output of `scripts/studio build` (episodes/<id>/timeline.json). All times are absolute frames.
 
-export type StageKind = 'statement' | 'word' | 'versus' | 'example' | 'list' | 'photo' | 'langoo';
+export type StageKind = 'hook' | 'statement' | 'word' | 'versus' | 'example' | 'list' | 'photo' | 'quiz' | 'langoo';
 export type Tint = 'cream' | 'peach' | 'sage' | 'midnight' | 'blue';
 
 export interface SaySeg {
   t: string;
   hl: boolean;
+  jp?: boolean; // Japanese written inside the line (plays as native audio)
+}
+
+export interface PhotoEdit {
+  at: number;
+  photo?: string;
+  motion?: 'slide' | 'flip';
+  slash?: 'reveal' | 'hit';
+  meme?: 'peek' | 'close';
+  tick?: boolean;
 }
 
 export interface Beat {
@@ -15,9 +25,12 @@ export interface Beat {
   po: string; // mood key in timeline.moods
   zoom: boolean;
   show: string[];
-  say: { segs: SaySeg[]; marks: [number, number][]; doneAt: number };
+  say: { segs: SaySeg[]; marks: [number, number][]; chunks?: [number, number, number][]; doneAt: number }; // chunks: [charStart, charEnd, frame] — phrase shown alone in the dialog box
   stamp?: { text: string; tone?: 'red' | 'green'; at: number };
   ja?: { from: number; to: number };
+  countdown?: { from: number; sec: number }; // quiz: clock ticks down after the question
+  edits?: PhotoEdit[];
+  cues?: { do: string; at: number }[]; // named moments tied to a spoken phrase (absolute frames)
 }
 
 export interface Scene {
@@ -48,6 +61,7 @@ export interface Timeline {
   word: { jp: string; kana: string; romaji?: string; meaning: string };
   moods: Record<string, Mood>;
   scenes: Scene[];
+  photoMeme?: { revealFrames: number; hitFrames: number };
 }
 
 /** element name -> absolute frame it appeared (undefined = still hidden) */

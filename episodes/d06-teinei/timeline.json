@@ -2,7 +2,7 @@
  "id": "d06-teinei",
  "day": 6,
  "fps": 30,
- "durationInFrames": 863,
+ "durationInFrames": 882,
  "audioSrc": "episodes/d06-teinei/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -157,7 +157,7 @@
     {
      "id": "khen",
      "from": 109,
-     "to": 224,
+     "to": 243,
      "po": "stare",
      "zoom": false,
      "show": [
@@ -166,7 +166,7 @@
      "say": {
       "segs": [
        {
-        "t": "Tớ nắn nót viết bài, cô khen thế này.",
+        "t": "Tớ nắn nót viết bài, cô phê vào vở thế này.",
         "hl": false
        }
       ],
@@ -188,37 +188,45 @@
         15
        ],
        [
-        23,
+        22,
         20
        ],
        [
-        27,
+        29,
         23
        ],
        [
-        43,
-        28
+        33,
+        27
        ],
        [
-        50,
-        32
+        52,
+        31
        ],
        [
-        55,
-        37
+        61,
+        34
+       ],
+       [
+        66,
+        38
+       ],
+       [
+        73,
+        43
        ]
       ],
-      "doneAt": 62
+      "doneAt": 81
      },
      "ja": {
-      "from": 178,
-      "to": 206
+      "from": 197,
+      "to": 225
      }
     },
     {
      "id": "hanviet",
-     "from": 224,
-     "to": 326,
+     "from": 243,
+     "to": 345,
      "po": "think",
      "zoom": false,
      "show": [
@@ -294,8 +302,8 @@
     },
     {
      "id": "nghia",
-     "from": 326,
-     "to": 432,
+     "from": 345,
+     "to": 451,
      "po": "eureka",
      "zoom": true,
      "show": [
@@ -367,7 +375,7 @@
      }
     }
    ],
-   "to": 432
+   "to": 451
   },
   {
    "stage": "example",
@@ -380,12 +388,12 @@
     "vi": "kiểu nói lịch sự"
    },
    "start": [],
-   "from": 432,
+   "from": 451,
    "beats": [
     {
      "id": "go",
-     "from": 432,
-     "to": 529,
+     "from": 451,
+     "to": 548,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -429,14 +437,14 @@
       "doneAt": 51
      },
      "ja": {
-      "from": 491,
-      "to": 511
+      "from": 510,
+      "to": 530
      }
     },
     {
      "id": "lichsu",
-     "from": 529,
-     "to": 623,
+     "from": 548,
+     "to": 642,
      "po": "cheer",
      "zoom": false,
      "show": [
@@ -504,8 +512,8 @@
     },
     {
      "id": "conlau",
-     "from": 623,
-     "to": 729,
+     "from": 642,
+     "to": 748,
      "po": "sleepy",
      "zoom": false,
      "show": [],
@@ -562,7 +570,7 @@
      }
     }
    ],
-   "to": 729
+   "to": 748
   },
   {
    "stage": "langoo",
@@ -571,12 +579,12 @@
     "teaser": "TẬP SAU ▸ “Công phu” kiểu Nhật"
    },
    "start": [],
-   "from": 729,
+   "from": 748,
    "beats": [
     {
      "id": "cta",
-     "from": 729,
-     "to": 863,
+     "from": 748,
+     "to": 882,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -649,12 +657,12 @@
      }
     }
    ],
-   "to": 863
+   "to": 882
   }
  ],
  "audio": {
   "lufs": -14.1,
-  "truePeakDb": -2.4,
+  "truePeakDb": -2.5,
   "bgm": "lobby_time"
  }
 }

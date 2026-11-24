@@ -3,3 +3,4 @@ out/
 episodes/*/audio_work*/
 __pycache__/
 .DS_Store
+giong-van/media/
