@@ -20,7 +20,7 @@ Cách ghi:
 * Đã dọn `out/` theo yêu cầu của chủ kênh. Hai video mới nằm ở `out/hd02-pekopeko/` và `out/d03-kaidan/`. Các bản render tập chính và tư liệu đăng bài còn ở đường dẫn cũ.
 * Đã dựng hai video cho ngày 25/11. Giải Mã Hán Tự #3 `d03-kaidan` và Hỏi Đáp Cùng Pô #2 `hd02-pekopeko` đều đạt Verify và QA, có MP4, ảnh bìa và nội dung đăng bài trong `out/`. Dự kiến quiz lúc 11:30 và Hán tự lúc 19:30, giờ Việt Nam.
 * Chủ kênh yêu cầu mỗi video có lựa chọn sáng tạo phù hợp với tập. PLAYBOOK §3c và AGENTS §1 hướng dẫn cách chọn, triển khai và xem lại chi tiết đó khi dựng.
-* Nhánh: `night-work`, đã commit và đẩy lên `origin/night-work` ngày 24/11 (chưa gộp vào `main`; PR #2 `night/2026-11-22` vẫn mở). File `ElevenLabs_…mp3` ở gốc repo cố ý chưa đưa lên git.
+* Nhánh: `night-work`, đã commit và đẩy lên `origin/night-work` ngày 24/11 và gộp vào `main` (fast-forward) theo yêu cầu của chủ kênh. File `ElevenLabs_…mp3` ở gốc repo cố ý chưa đưa lên git.
 * Đã có kịch bản + build cho `d01`–`d28` (2 tập/ngày), cùng ba tập v3 cũ `ep01`–`ep03`.
 * Giọng Pô mặc định: VieNeu-TTS **Clone mẫu B** (`voice-refs/po-duong-B.wav`), chủ kênh chọn 23/11.
 * Giọng văn mới (PLAYBOOK §5, mẫu `giong-van/giong-van-cua-chu-kenh.md`, tập chuẩn `d19-muri`). Hầu hết các tập `d02`–`d28` được viết theo giọng văn cũ, **chưa viết lại** theo giọng mới và chưa tạo lại bằng giọng Clone mẫu B.
@@ -36,7 +36,7 @@ Cách ghi:
 
 ### 2026-11-24 — tải `d03-kaidan`, `hd02-pekopeko` lên Drive và đẩy repo lên git
 
-* Theo yêu cầu của chủ kênh: tải mp4, ảnh bìa, nội dung đăng của hai tập lên Drive, `rclone check` khớp 3/3 file mỗi tập. Commit toàn bộ việc từ phiên 22–24/11 lên nhánh `night-work` rồi đẩy lên `origin/night-work`.
+* Theo yêu cầu của chủ kênh: tải mp4, ảnh bìa, nội dung đăng của hai tập lên Drive, `rclone check` khớp 3/3 file mỗi tập. Commit toàn bộ việc từ phiên 22–24/11 lên nhánh `night-work` rồi đẩy lên `origin/night-work`. Sau đó gộp vào `main` (fast-forward) theo yêu cầu của chủ kênh.
 
 ### 2026-11-24 — lưu hướng sáng tạo thành `SANG-TAO.md`
 
