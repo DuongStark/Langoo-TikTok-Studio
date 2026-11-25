@@ -14,6 +14,7 @@ Cách ghi:
 
 ## Trạng thái hiện tại
 
+* **Đã tải lên Google Drive (`duongawshaha@gmail.com` → `Langoo-TikTok-Videos/`, ID `1vrbUk4DIXQoi2hLEXrLrUygwKsZ9y3g4`) đủ 12/12 file cho 4 tập Ngày 4 & Ngày 5 (25/11, theo yêu cầu chủ kênh):** mỗi tập gồm đủ `.mp4`, `frame0.jpg`, `post.md` trong thư mục riêng (`d04-chotto`, `d04-meiwaku`, `d05-betsubara`, `d05-ooya`).
 * **Hai tập Ngày 5 (`d05-betsubara`, `d05-ooya` — lịch đăng 27/11) đã hoàn thiện bản điện ảnh WOW (25/11 — phóng to chuẩn hóa Pô/Lu, hiệu ứng anime ImpactFrame/InkSplash/TransitionWipe, bỏ bố cục hộp slide):**
   * `d05-betsubara` (Gói Gọn Một Từ, 11:30 — **cameo đầu tiên của Cún Lu**): **40,5s**, **−14,0 LUFS**, hook motion **17,2%**, màn hình trống **15%**, đứng hình max **0,8s**, Verify & QA **✓ ĐẠT** (đã tự kiểm tai trực tiếp audio tổng sạch không chói/vấp; Diagonal Manga Split-Screen đối mặt Cún Lu, ống kính X-quang chiếu trực tiếp lên bụng Pô + đồ ngọt rơi vật lý, chuyển cảnh `iris` & `dots`). Bộ set: `src/v4/sets/betsubara.tsx`. File ở `out/d05-betsubara/`.
   * `d05-ooya` (Giải Mã Hán Tự, 19:30 — chỉ Mèo Pô): **42,5s**, **−14,1 LUFS**, hook motion **27,1%**, màn hình trống **20%**, đứng hình max **1,2s**, Verify & QA **✓ ĐẠT** (đã tự kiểm tai trực tiếp audio tổng sạch không chói/thé; ống kính mắt thần Peephole + mưa xu vàng 3D 2 lớp + `ImpactFrame` nổ vỡ danh thiếp thành 8 mảnh + mưa 14 hóa đơn đỏ & Pô chạy vụt ngang màn hình + vệt mực tàu `InkSplash` + Spotlight zoom cận mặt Pô khóc ròng, chuyển cảnh `slash` & `blinds`). Bộ set: `src/v4/sets/ooya.tsx`. File ở `out/d05-ooya/`.
@@ -56,6 +57,13 @@ Cách ghi:
 * PLAYBOOK §5: không làm hàng loạt trước khi chủ kênh đọc duyệt 2–3 kịch bản đầu.
 
 ## Lịch sử
+
+### 2026-11-25 — tải lên Google Drive trọn bộ 4 tập Ngày 4 & Ngày 5 (12/12 file)
+
+* Theo yêu cầu chủ kênh, đã tải đủ 12/12 file (`.mp4`, `frame0.jpg`, `post.md` cho mỗi tập) lên Google Drive (`duongawshaha@gmail.com`, thư mục `Langoo-TikTok-Videos/`, ID `1vrbUk4DIXQoi2hLEXrLrUygwKsZ9y3g4`) qua plugin `gdrive`:
+  * Ngày 4 (lịch đăng 26/11): `d04-chotto/` (`1tzWUSk557JS6jhgqjo6sGKA8UQAX_TEq`), `d04-meiwaku/` (`11nokpyB10gEsUOZ4vo6spl1DxqPlPVs5`).
+  * Ngày 5 (lịch đăng 27/11): `d05-betsubara/` (`1uCC6kpUOgQuCY9q0oX2bZYfcv-8tkNxW`), `d05-ooya/` (`1Ck9FEdQKx3Td9cwUY9LhG1rmrOhfo6CA`).
+* Việc kế tiếp: lên ý tưởng & dựng cặp Ngày 6 (28/11) gồm Quiz `hd03-konbini` (11:30) + `d06-teinei` (19:30) theo chuẩn điện ảnh WOW + tự kiểm tai trực tiếp audio.
 
 ### 2026-11-25 — hoàn thiện 2 tập Ngày 5 (`d05-betsubara` có cameo Cún Lu + `d05-ooya`) & render lại 2 tập Ngày 4 theo audio v4.2
 
