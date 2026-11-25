@@ -474,7 +474,16 @@
     },
     "lu": {
       "provider": "vieneu",
-      "name": "Cún Lu — 70% Lu + 30% Adam bựa (style Adam bựa, VieNeu v3 Turbo)",
+      "name": "Cún Lu — Clone ElevenLabs (VieNeu v3 Turbo)",
+      "voiceId": "clone:lu-eleven-B",
+      "refAudio": "voice-refs/lu-eleven-B.wav",
+      "model": "vieneu-v3-turbo",
+      "speed": 1.0,
+      "temperature": 0.7
+    },
+    "lu-blend-minimax": {
+      "provider": "vieneu",
+      "name": "Cún Lu (cũ) — 70% MiniMax + 30% Adam bựa",
       "voiceId": "blend:lu-minimax-A:0.70+Adam bựa:0.30@Adam bựa",
       "refAudio": "voice-refs/lu-minimax-A.wav",
       "blendPreset": "Adam bựa",
