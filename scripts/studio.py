@@ -24,8 +24,13 @@ import json
 import math
 import os
 import re
+import shutil
 import subprocess
 import sys
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+if hasattr(sys.stderr, "reconfigure"):
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 import time
 import unicodedata
 import urllib.parse
@@ -274,17 +279,82 @@ def tts_text(b):
     return " ".join(x for x in tts_parts(b) if x)
 
 
-def vi_voice_path(d, b, bid, part=0):
+def resolve_voice(script=None, b=None):
+    """Giọng của nhịp: beat.voice -> script.voice -> CFG['voice'] (tên khóa trong CFG['voices'])."""
+    key = (b.get("voice") if b else None) or (script.get("voice") if script else None)
+    if key:
+        if isinstance(key, dict):
+            return key
+        if key not in CFG.get("voices", {}):
+            sys.exit(f"Không thấy giọng “{key}” trong studio.config.json → voices")
+        return CFG["voices"][key]
+    return CFG["voice"]
+
+
+def vi_voice_path(d, b, bid, part=0, script=None):
     """File name carries a hash of (text, voice, model, speed): change any of them and the old clip can never be reused."""
-    v = CFG["voice"]
+    v = resolve_voice(script, b)
     text = tts_parts(b)[part]
     h = hashlib.sha1(f"{text}|{v['voiceId']}|{v['model']}|{v['speed']}".encode()).hexdigest()[:8]
     return d / "voice" / (f"vi_{bid}_{h}.wav" if part == 0 else f"vi_{bid}-{part + 1}_{h}.wav")
 
 
-def beat_voice_files(d, b, bid):
+def beat_voice_files(d, b, bid, script=None):
     """[(part, path, text)] for every Vietnamese clip this beat needs."""
-    return [(i, vi_voice_path(d, b, bid, i), t) for i, t in enumerate(tts_parts(b)) if t]
+    return [(i, vi_voice_path(d, b, bid, i, script), t) for i, t in enumerate(tts_parts(b)) if t]
+
+
+def compress_internal_pauses(a, max_pause):
+    """Nén êm mọi đoạn im lặng nội bộ dài quá ngưỡng (> max_pause + 0.06s) về đúng max_pause (crossfade 15ms)."""
+    if not max_pause or max_pause <= 0 or len(a) < SR // 4:
+        return a
+    hop = int(0.01 * SR)
+    n_hops = len(a) // hop
+    if n_hops < 10:
+        return a
+    frames = a[: n_hops * hop].reshape(n_hops, hop)
+    rms = np.sqrt(np.mean(frames ** 2, axis=1))
+    thr = max(float(np.max(rms)) * 10 ** (-38 / 20), 1e-4)
+    silent = rms <= thr
+    min_cut_hops = int(round((max_pause + 0.06) / 0.01))
+    keep_hops = max(4, int(round(max_pause / 0.01)))
+    xf = int(0.015 * SR)
+
+    out_chunks = []
+    pos = 0  # sample index
+    i = 0
+    while i < n_hops:
+        if not silent[i]:
+            i += 1
+            continue
+        j = i
+        while j < n_hops and silent[j]:
+            j += 1
+        # Chỉ nén khoảng lặng NẰM GIỮA câu (không chạm đầu/cuối đã được trim)
+        if i > 0 and j < n_hops and (j - i) > min_cut_hops:
+            keep_l = keep_hops // 2
+            keep_r = keep_hops - keep_l
+            cut_start = (i + keep_l) * hop
+            cut_end = (j - keep_r) * hop
+            if cut_end > cut_start + xf:
+                seg_before = a[pos:cut_start + xf]
+                out_chunks.append(seg_before)
+                pos = cut_end - xf
+        i = j
+    if not out_chunks:
+        return a
+    out_chunks.append(a[pos:])
+    # Ghép các mảnh với crossfade tuyến tính 15ms để không bao giờ có tiếng tách
+    res = out_chunks[0]
+    for nxt in out_chunks[1:]:
+        ol = min(xf, len(res), len(nxt))
+        if ol > 1:
+            fade = np.linspace(0.0, 1.0, ol, dtype=np.float32)
+            mid = res[-ol:] * (1.0 - fade) + nxt[:ol] * fade
+            res = np.concatenate([res[:-ol], mid, nxt[ol:]])
+        else:
+            res = np.concatenate([res, nxt])
+    return res
 
 
 def vi_clip(path):
@@ -292,7 +362,9 @@ def vi_clip(path):
     thr = max(np.max(np.abs(a)) * 10 ** (-40 / 20), 1e-4)
     idx = np.where(np.abs(a) > thr)[0]
     pad = int(0.03 * SR)
-    a = to_rms(a[max(0, idx[0] - pad): idx[-1] + pad], AUD["viRmsDb"])
+    a = a[max(0, idx[0] - pad): idx[-1] + pad]
+    a = compress_internal_pauses(a, PACE.get("maxInternalPauseSec", 0.24))
+    a = to_rms(a, AUD["viRmsDb"])
     return (np.tanh(a / 0.9) * 0.9).astype(np.float32)
 
 
@@ -410,7 +482,7 @@ def plan(script, d, real_audio):
             units_b, vdur_b = typing_units(plain_b) if inline else ([], 0.0)
             voices = {}
             if real_audio:
-                for part, vp, _txt in beat_voice_files(d, b, bid):
+                for part, vp, _txt in beat_voice_files(d, b, bid, script):
                     if not vp.exists():
                         missing.append(bid if part == 0 else f"{bid}-{part + 1}")
                     else:
@@ -428,6 +500,13 @@ def plan(script, d, real_audio):
                 ja_dur = (sum(len(c) for c in clips) / SR + PACE["jaDuoGapSec"] * (len(spk) - 1)
                           if real_audio else ja_estimate(b["ja"]["text"], spk))
                 ja = {"start": vdur_a + PACE["jaLeadSec"], "dur": ja_dur, "clips": clips, "speakers": spk}
+            # Khoảng nghỉ cuối beat: ưu tiên beat.gap -> beat.pace (tight/normal/dramatic) -> mặc định theo stage
+            if "gap" in b:
+                after_gap = float(b["gap"])
+            elif b.get("pace") in PACE.get("paceGaps", {}):
+                after_gap = float(PACE["paceGaps"][b["pace"]])
+            else:
+                after_gap = PACE["hookAfterVoiceSec" if sc["stage"] == "hook" else "afterVoiceSec"]
             if inline:
                 # "…câu này: [JA], nghĩa là …" — Vietnamese, native clip, Vietnamese again, all in one beat
                 b_start = ja["start"] + ja["dur"] + PACE["jaInlineGapSec"]
@@ -438,20 +517,19 @@ def plan(script, d, real_audio):
                 units = list(units_a) + units_j + [(b_start + t, n_a + len(jtxt) + ce, tok) for t, ce, tok in units_b]
                 if not plain_b:  # sentence ends with the Japanese
                     vdur = ja["start"] + ja["dur"]
-                    dur = vdur + PACE["jaTailSec"]
+                    dur = vdur + (after_gap if ("gap" in b or "pace" in b) else PACE["jaTailSec"])
                 else:
                     vdur = b_start + vdur_b
-                    dur = vdur + PACE["afterVoiceSec"]
+                    dur = vdur + after_gap
                 voice_events = [(0.0, voices.get(0)), (b_start, voices.get(1))]
             else:
                 units, vdur = units_a, vdur_a
-                # trong cảnh hook, các nhịp nối liền hơn: khoảng lặng ở giây 2–3 là lúc người xem lướt đi
-                dur = vdur + PACE["hookAfterVoiceSec" if sc["stage"] == "hook" else "afterVoiceSec"]
+                dur = vdur + after_gap
                 if ja:
                     dur = max(dur, ja["start"] + ja["dur"] + PACE["jaTailSec"])
                 voice_events = [(0.0, voices.get(0))]
-            if si == 0 and bi == 0:
-                # the hook card must stay long enough to be READ while Pô says a different sentence
+            if si == 0 and bi == 0 and sc["stage"] == "statement":
+                # Only legacy statement cards show a different sentence from Pô's voice
                 card_words = sum(len(l["t"].split()) for l in sc.get("props", {}).get("lines", []))
                 dur = max(dur, PACE["hookReadBaseSec"] + PACE["hookReadSecPerWord"] * card_words)
             cd = None
@@ -832,34 +910,90 @@ def cmd_lint(arg):
 
 
 # ───────────────────────────── voice ─────────────────────────────
-def cmd_voice(arg):
+def _max_internal_pause(path):
+    a = decode(path, af="highpass=f=80")
+    thr = max(float(np.max(np.abs(a))) * 10 ** (-38 / 20), 1e-4)
+    hop = int(0.02 * SR)
+    n = len(a) // hop
+    if n < 5:
+        return 0.0
+    rms = np.sqrt(np.mean(a[: n * hop].reshape(n, hop) ** 2, axis=1))
+    act = np.where(rms > thr)[0]
+    if not len(act):
+        return 0.0
+    sub = rms[act[0]: act[-1] + 1] <= thr
+    best_run, cur = 0, 0
+    for s in sub:
+        if s:
+            cur += 1
+            best_run = max(best_run, cur)
+        else:
+            cur = 0
+    return best_run * 0.02
+
+
+def cmd_voice(arg, best=1):
     """Bảo đảm mọi câu thoại có clip giọng đọc.
-    provider "vieneu": tự tạo ngay trên máy. provider "saydivoice": ghi voice/todo.json để agent tạo qua MCP."""
+    provider "vieneu": tự tạo ngay trên máy (hỗ trợ --best N chọn take sạch nhất bằng Whisper).
+    provider "saydivoice": ghi voice/todo.json để agent tạo qua MCP."""
     ep_id, d, out, pub = ep_paths(arg)
     script = load_script(d)
-    v = CFG["voice"]
+    v_default = resolve_voice(script)
     todo_path = d / "voice" / "todo.json"
+    takes = max(1, int(best or 1))
 
     def scan():
         todo, used = [], set()
         for _, b, bid in beat_ids(script):
-            for part, p, txt in beat_voice_files(d, b, bid):
+            bv = resolve_voice(script, b)
+            for part, p, txt in beat_voice_files(d, b, bid, script):
                 used.add(p.name)
                 if not (p.exists() and p.stat().st_size > 2000):
-                    todo.append({"beat": bid if part == 0 else f"{bid}-{part + 1}", "file": str(p.relative_to(ROOT)), "text": txt})
+                    item = {"beat": bid if part == 0 else f"{bid}-{part + 1}",
+                            "file": str(p.relative_to(ROOT)), "text": txt}
+                    if bv != v_default:
+                        item["voice"] = bv
+                    todo.append(item)
         return todo, used
 
-    rep = Report(f"VOICE: {ep_id} — {v['name']} ({v['provider']})")
+    rep = Report(f"VOICE: {ep_id} — {v_default['name']} ({v_default['provider']})" + (f" · best-of-{takes}" if takes > 1 else ""))
     todo, used = scan()
     if todo:
-        todo_path.write_text(json.dumps({"voice": v, "items": todo}, ensure_ascii=False, indent=1), encoding="utf-8")
-        if v["provider"] == "vieneu":
-            py = os.environ.get("LANGOO_VIENEU_PY", str(Path.home() / ".venvs/langoo-vieneu/bin/python"))
+        todo_path.write_text(json.dumps({"voice": v_default, "items": todo}, ensure_ascii=False, indent=1), encoding="utf-8")
+        if v_default["provider"] == "vieneu":
+            default_py = Path.home() / ".venvs" / "langoo-vieneu" / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
+            py = os.environ.get("LANGOO_VIENEU_PY", str(default_py))
             if not Path(py).exists():
                 rep.err("chưa cài VieNeu-TTS — chạy ./scripts/setup.sh")
                 return rep.show()
-            print(f"\n  tạo {len(todo)} clip bằng VieNeu ({v['name']})…", flush=True)
-            subprocess.run([py, str(ROOT / "scripts" / "tts_vieneu.py"), str(todo_path)], stderr=subprocess.DEVNULL)
+            print(f"\n  tạo {len(todo)} clip bằng VieNeu ({v_default['name']})" + (f" × {takes} take…" if takes > 1 else "…"), flush=True)
+            cmd = [py, str(ROOT / "scripts" / "tts_vieneu.py")]
+            if takes > 1:
+                cmd += ["--takes", str(takes)]
+            cmd.append(str(todo_path))
+            subprocess.run(cmd, stderr=subprocess.DEVNULL)
+            if takes > 1:
+                w_norm = lambda s: re.sub(r"[^\w\s]", " ", s.lower()).split()
+                for it in todo:
+                    dst = ROOT / it["file"]
+                    cand_paths = [dst.with_name(f"{dst.stem}.__take{k}{dst.suffix}") for k in range(1, takes + 1)]
+                    cand_paths = [cp for cp in cand_paths if cp.exists() and cp.stat().st_size > 2000]
+                    if not cand_paths:
+                        continue
+                    best_p, best_score, best_meta = cand_paths[0], -1e9, ""
+                    want_w = w_norm(it["text"])
+                    for k, cp in enumerate(cand_paths, 1):
+                        got = hear(cp, "vi")
+                        ratio = difflib.SequenceMatcher(None, want_w, w_norm(got)).ratio()
+                        bad_url = 1.0 if re.search(r"chấm\s*(óc|ốc|oóc)", got.lower()) else 0.0
+                        max_p = _max_internal_pause(cp)
+                        score = ratio - 0.5 * bad_url - max(0.0, max_p - 0.35) * 0.4
+                        if score > best_score:
+                            best_p, best_score, best_meta = cp, score, f"take {k}/{len(cand_paths)} ({ratio:.0%}, pause≤{max_p:.2f}s)"
+                    shutil.copy2(best_p, dst)
+                    for cp in cand_paths:
+                        cp.unlink(missing_ok=True)
+                    print(f"  ★ chọn {dst.name}: {best_meta}", flush=True)
             todo, used = scan()
     stale = sorted(x.name for x in (d / "voice").glob("vi_*.wav") if x.name not in used)
     if stale:
@@ -913,8 +1047,14 @@ def cmd_build(arg):
                  t=n / SR + 1, loop=True)[: n + SR]
     bgm = np.pad(bgm, (0, n + SR - len(bgm)))
     bgm = to_rms(bgm, AUD["bgmRmsDb"])
-    win = np.hanning(int(0.3 * SR))
-    smooth = lambda x: np.convolve(x, win / win.sum(), mode="same")
+    win = (np.hanning(int(0.3 * SR)) / np.hanning(int(0.3 * SR)).sum()).astype(np.float32)
+
+    def smooth(x):
+        m = len(win)
+        n_fft = 1 << (len(x) + m - 1).bit_length()
+        out = np.fft.irfft(np.fft.rfft(x, n_fft) * np.fft.rfft(win, n_fft), n_fft)
+        off = (m - 1) // 2
+        return out[off: off + len(x)].astype(np.float32)
     bgm *= 1 - (1 - 10 ** (AUD["bgmDuckVoiceDb"] / 20)) * smooth(duck_vi)
     bgm *= 1 - (1 - 10 ** ((AUD["bgmDuckDb"] - AUD["bgmDuckVoiceDb"]) / 20)) * smooth(duck_ja)
     for kind, t, _ in events:
@@ -1020,7 +1160,7 @@ def cmd_verify(arg):
     words = lambda x: re.sub(r"[^\w\s]", " ", x.lower()).split()
     url_words = words(CFG["brand"]["urlSpoken"])
     for _, b, bid in beat_ids(script):
-      for part, p, want in beat_voice_files(d, b, bid):
+      for part, p, want in beat_voice_files(d, b, bid, script):
         bid_p = bid if part == 0 else f"{bid}-{part + 1}"
         if not p.exists():
             rep.err(f"[{bid_p}] thiếu clip giọng đọc")
@@ -1066,7 +1206,8 @@ def cmd_render(arg):
         sys.exit("Chưa có timeline.json — chạy build trước")
     mp4 = out / f"{ep_id}.mp4"
     print(f"\n=== RENDER: {ep_id} ===")
-    r = subprocess.run(["npx", "remotion", "render", "src/index.ts", "PoDiary", str(mp4),
+    npx = shutil.which("npx") or ("npx.cmd" if os.name == "nt" else "npx")
+    r = subprocess.run([npx, "remotion", "render", "src/index.ts", "PoDiary", str(mp4),
                         f"--props={d / 'timeline.json'}", "--log=error"], cwd=ROOT)
     if r.returncode != 0 or not mp4.exists():
         print("  ✖ render lỗi")
@@ -1121,9 +1262,10 @@ def cmd_qa(arg):
     shots = [(0.0, "frame 0")] + [((b["from"] + 0.8 * (b["to"] - b["from"])) / FPS, b["id"]) for sc in tl["scenes"] for b in sc["beats"]]
     tmp = out / "_sheet"
     tmp.mkdir(exist_ok=True)
+    font_opt = f":fontfile='{(ROOT / 'public' / 'fonts' / 'Baloo2.ttf').as_posix().replace(':', chr(92) + ':')}'" if os.name == "nt" else ""
     for k, (t, label) in enumerate(shots):
         run(["ffmpeg", "-y", "-v", "error", "-ss", f"{t:.3f}", "-i", str(mp4), "-frames:v", "1", "-vf",
-             f"scale=360:640,drawtext=text='{label} {t:.1f}s':x=8:y=8:fontsize=22:fontcolor=white:box=1:boxcolor=black@0.65",
+             f"scale=360:640,drawtext=text='{label} {t:.1f}s'{font_opt}:x=8:y=8:fontsize=22:fontcolor=white:box=1:boxcolor=black@0.65",
              str(tmp / f"{k:02d}.jpg")])
     cols = min(len(shots), 5)
     rows_n = math.ceil(len(shots) / cols)
@@ -1155,8 +1297,8 @@ def cmd_post(arg):
         c = media_credit(media.get(Path(src).name, {}))
         if c and c not in credits:
             credits.append(c)
-    qa = json.loads((out / "qa.json").read_text()) if (out / "qa.json").exists() else {}
-    ver = json.loads((out / "verify.json").read_text()) if (out / "verify.json").exists() else []
+    qa = json.loads((out / "qa.json").read_text(encoding="utf-8")) if (out / "qa.json").exists() else {}
+    ver = json.loads((out / "verify.json").read_text(encoding="utf-8")) if (out / "verify.json").exists() else []
     ja_lines = [f"- [ ] s{r['speaker']} “{r['text']}” — máy nghe “{r['heard']}” ({r['state']})" for r in ver if "speaker" in r]
     vi_flag = [f"- [ ] [{r['beat']}] “{r['want']}” — máy nghe “{r['heard']}” ({r['match']:.0%})"
                for r in ver if "beat" in r and (r["match"] < CFG["whisper"]["viWarnBelow"] or r.get("url") not in (None, "ok"))]
@@ -1247,10 +1389,11 @@ def cmd_plan(_arg=None):
     return True
 
 
-def cmd_all(arg):
-    for step in (cmd_lint, cmd_voice, cmd_build, cmd_verify, cmd_render, cmd_qa, cmd_post):
+def cmd_all(arg, best=1):
+    for step in (cmd_lint, lambda x: cmd_voice(x, best=best), cmd_build, cmd_verify, cmd_render, cmd_qa, cmd_post):
         if not step(arg):
-            print(f"\nDỪNG ở bước {step.__name__[4:]}.")
+            name = step.__name__[4:] if hasattr(step, "__name__") and step.__name__.startswith("cmd_") else "voice"
+            print(f"\nDỪNG ở bước {name}.")
             return False
     return True
 
@@ -1262,7 +1405,10 @@ if __name__ == "__main__":
     ap.add_argument("slug", nargs="?", help="(media) tên file ảnh, vd ramen-shop")
     ap.add_argument("query", nargs="?", help="(media) từ khoá tìm ảnh")
     ap.add_argument("--pick", type=int, help="(media) cài ứng viên số N")
+    ap.add_argument("--best", type=int, default=1, help="(voice/all) tạo N take mỗi clip rồi dùng Whisper chọn take sạch nhất")
     a = ap.parse_args()
     if a.cmd == "media":
         sys.exit(0 if cmd_media(a.episode, a.slug, a.query, a.pick) else 1)
+    if a.cmd in ("voice", "all"):
+        sys.exit(0 if globals()[f"cmd_{a.cmd}"](a.episode, best=a.best) else 1)
     sys.exit(0 if globals()[f"cmd_{a.cmd}"](a.episode) else 1)

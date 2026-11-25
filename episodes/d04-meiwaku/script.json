@@ -1,9 +1,19 @@
 {
   "id": "d04-meiwaku",
   "day": 4,
-  "title": "迷惑 — chữ “mê hoặc” người Nhật dùng để nói “phiền”",
+  "title": "迷惑 — Pô hát khuya bị chê quê xệ vì hai chữ “mê hoặc”",
   "format": "giai-ma-han-tu",
-  "bgm": "lobby_time",
+  "bgm": "study_and_relax",
+  "creative": {
+    "idea": "Tờ giấy vàng ghi 迷惑 đập thẳng lên cánh cửa chung cư đang rung nhạc karaoke, Pô mở langoo.org quét ảnh mới té ngửa ra nghĩa là phiền, rồi tờ giấy biến thành thư rác bay vào thùng rác trước khi Pô dán giấy xin lỗi lại lên cửa",
+    "moments": [
+      "hook: cánh cửa chung cư rung nhạc, tờ giấy 迷惑 đập bụp lên cửa, ánh đèn karaoke chớp rồi bật tem MÊ HOẶC",
+      "giữa: điện thoại mở langoo.org quét ảnh tờ giấy thật, xé rách tem MÊ HOẶC lộ 110dB + hàng xóm gõ tường CỘC CỘC",
+      "giữa: giao diện hộp thư điện thoại 迷惑メール đổ hàng loạt thư rác vào thùng rác bật nắp",
+      "kết: micro karaoke tắt tiếng nằm lăn, Pô dán tờ giấy xin lỗi ご迷惑をおかけしました lên cửa"
+    ],
+    "different": "Cả hook lẫn toàn bộ thân bài đều là cảnh kín khung nối tiếp bằng chính tờ giấy dán cửa, đồng thời cài trực tiếp tính năng chụp ảnh quét chữ Hán thật trên langoo.org vào giữa mạch truyện"
+  },
   "word": {
     "jp": "迷惑",
     "kana": "めいわく",
@@ -12,124 +22,191 @@
   },
   "scenes": [
     {
-      "stage": "statement",
-      "tint": "midnight",
+      "stage": "hook",
+      "tint": "sage",
       "props": {
-        "kicker": "TỚ HÁT KARAOKE",
+        "set": "door_note",
         "lines": [
           {
-            "t": "Hàng xóm Nhật"
-          },
-          {
-            "t": "bảo tớ"
-          },
-          {
-            "t": "“MÊ HOẶC”",
+            "t": "MÌNH BỊ CHÊ QUÊ XỆ",
             "accent": true
+          },
+          {
+            "t": "VÌ HAI CHỮ NÀY"
           }
+        ],
+        "sign": [
+          "迷",
+          "惑"
+        ],
+        "gloss": [
+          "MÊ",
+          "HOẶC"
         ]
       },
       "beats": [
         {
           "id": "hook",
-          "po": "shock",
-          "say": "Tớ bị chê *mê hoặc*?"
+          "po": "cheer",
+          "say": "Trời ơi, mình bị *chê quê xệ* chỉ vì hai chữ này nè!",
+          "cues": [
+            {
+              "do": "slap",
+              "sfx": "slap",
+              "vol": 0.85
+            },
+            {
+              "do": "hit",
+              "on": "chê quê xệ",
+              "sfx": "impact",
+              "vol": 0.8
+            },
+            {
+              "do": "circle",
+              "on": "hai chữ",
+              "sfx": "flip",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "giay",
+          "po": "proud",
+          "say": "Đêm qua Pô lỡ hát hơi khuya, sáng ra hàng xóm dán tờ giấy ghi *mê hoặc* ngay cửa luôn á.",
+          "cues": [
+            {
+              "do": "gloss0",
+              "on": "mê",
+              "sfx": "sparkle",
+              "vol": 0.75
+            },
+            {
+              "do": "gloss1",
+              "on": "hoặc",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "doan",
+          "po": "think",
+          "say": "Mới đầu mình còn mừng thầm tưởng được khen hát hay. Cậu đoán thử xem hai chữ này nghĩa là *gì* ta?",
+          "cues": [
+            {
+              "do": "ask",
+              "on": "gì",
+              "sfx": "pop",
+              "vol": 0.75
+            }
+          ]
         }
       ]
     },
     {
-      "stage": "word",
+      "stage": "hook",
       "tint": "cream",
       "props": {
-        "label": "CHỮ NÀY NÈ",
-        "chars": [
-          {
-            "c": "迷",
-            "gloss": "MÊ"
-          },
-          {
-            "c": "惑",
-            "gloss": "HOẶC"
-          }
-        ],
-        "kana": "めいわく",
-        "romaji": "meiwaku",
-        "meaning": "PHIỀN"
+        "set": "door_langoo_scan"
       },
       "beats": [
         {
-          "id": "giay",
-          "po": "stare",
-          "show": [
-            "kana"
-          ],
-          "say": "Hát tới nửa đêm, sáng ra cửa dán chữ này.",
+          "id": "tra",
+          "po": "point",
+          "say": "Mình mở *langoo.org* chụp ảnh quét thử tờ giấy, thì máy đọc ra: {ja}",
           "ja": {
             "text": "めいわく",
             "kanji": "迷惑",
             "speakers": [
               13
             ]
-          }
-        },
-        {
-          "id": "hanviet",
-          "po": "proud",
-          "show": [
-            "gloss"
-          ],
-          "say": "Âm Hán Việt là *mê hoặc*. Tớ tưởng được khen."
+          },
+          "cues": [
+            {
+              "do": "scan",
+              "on": "chụp ảnh",
+              "sfx": "scan_beep",
+              "vol": 0.75
+            }
+          ]
         },
         {
           "id": "nghia",
           "po": "shock",
-          "zoom": true,
-          "show": [
-            "meaning"
-          ],
-          "stamp": {
-            "text": "BỊ CHÊ",
-            "tone": "red"
-          },
-          "say": "Ai dè nghĩa là *phiền*. Tớ làm phiền cả xóm."
+          "say": "Té ngửa luôn! Thì ra hai chữ này không phải mê hoặc, mà nghĩa là *phiền* đó nha!",
+          "cues": [
+            {
+              "do": "rip",
+              "on": "không phải",
+              "sfx": "rip",
+              "vol": 0.85,
+              "musicBreak": true
+            },
+            {
+              "do": "mean",
+              "on": "phiền",
+              "sfx": "impact",
+              "vol": 0.85
+            }
+          ]
         }
       ]
     },
     {
-      "stage": "example",
+      "stage": "hook",
       "tint": "peach",
       "props": {
-        "label": "TRONG HỘP THƯ CŨNG CÓ",
-        "jp": "迷惑メール",
-        "kana": "めいわくメール",
-        "romaji": "meiwaku mēru",
-        "vi": "thư rác"
+        "set": "spam_inbox"
       },
       "beats": [
         {
           "id": "mail",
-          "po": "think",
-          "say": "Mở email, thấy hẳn một mục tên này.",
+          "po": "stare",
+          "say": "Không tin cậu mở hộp thư điện thoại lên xem nè: {ja}, nghĩa là *thư rác*, đâu có mê hoặc chỗ nào đâu trời!",
           "ja": {
             "text": "めいわくメール",
             "kanji": "迷惑メール",
             "speakers": [
               2
             ]
-          }
-        },
+          },
+          "cues": [
+            {
+              "do": "trash",
+              "on": "thư rác",
+              "sfx": "trash",
+              "vol": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "apology_door"
+      },
+      "beats": [
         {
-          "id": "thurac",
-          "po": "stare",
-          "show": [
-            "vi"
-          ],
-          "say": "Nghĩa là *thư rác*. Mê hoặc chỗ nào?"
-        },
-        {
-          "id": "hatnho",
-          "po": "sleepy",
-          "say": "Từ nay tớ hát… *nhỏ thôi*."
+          "id": "xinloi",
+          "po": "eureka",
+          "say": "Lỡ làm ồn hay làm phiền ai ở Nhật, cậu chỉ cần nói câu này nè: {ja}, nghĩa là *Xin lỗi đã làm phiền* đó.",
+          "ja": {
+            "text": "ごめいわくをおかけしました。",
+            "kanji": "ご迷惑をおかけしました。",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "meaning",
+              "on": "Xin lỗi đã làm phiền",
+              "sfx": "correct",
+              "vol": 0.75
+            }
+          ]
         }
       ]
     },
@@ -137,20 +214,20 @@
       "stage": "langoo",
       "tint": "blue",
       "props": {
-        "teaser": "TẬP SAU ▸ “Đại gia” gõ cửa nhà tớ"
+        "teaser": "TẬP SAU ▸ “Đại gia” gõ cửa nhà Pô"
       },
       "beats": [
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Hết phiền nhé."
+          "say": "Gặp chữ Hán lạ, cậu cứ mở *langoo.org* chụp ảnh tra miễn phí khỏi đăng ký nha. Tập sau mình kể vụ đại gia gõ cửa nhà Pô luôn á!"
         }
       ]
     }
   ],
   "post": {
-    "coverText": "MÊ HOẶC = PHIỀN?!",
-    "caption": "Hát karaoke tới nửa đêm, sáng ra cửa có chữ 迷惑 (meiwaku). Âm Hán Việt là “mê hoặc”, Pô tưởng được khen… nhưng tiếng Nhật nghĩa là “phiền”. Bạn từng hiểu nhầm chữ Hán nào theo hướng có lợi cho mình chưa?",
+    "coverText": "MÌNH BỊ CHÊ QUÊ XỆ VÌ HAI CHỮ NÀY",
+    "caption": "Hát hơi khuya, sáng ra Pô thấy hàng xóm dán tờ giấy ghi 迷惑 (めいわく) lên cửa. Âm Hán Việt là “mê hoặc”, ai dè mở langoo.org quét thử mới biết nghĩa là “phiền”! Cậu đã từng hiểu nhầm chữ Hán nào theo kiểu tự khen mình chưa?",
     "hashtags": [
       "tiengnhat",
       "hoctiengnhat",
@@ -159,6 +236,6 @@
       "hanviet",
       "langoo"
     ],
-    "pinnedComment": "Cho đủ ý: 迷惑 (めいわく) đọc Hán Việt đúng là “mê hoặc”, nhưng trong tiếng Nhật là phiền hà, làm phiền người khác. Câu xin lỗi hay gặp: ご迷惑をおかけしました (xin lỗi đã làm phiền). 迷惑メール là thư rác, 近所迷惑 là làm phiền hàng xóm. Từ này tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+    "pinnedComment": "Nói thêm cho đủ nha: 迷惑 (めいわく) âm Hán Việt là “mê hoặc”, nhưng trong tiếng Nhật là phiền toái, làm phiền người khác. 迷惑メール là thư rác, 近所迷惑 là làm phiền hàng xóm, còn ご迷惑をおかけしました là câu xin lỗi chuẩn khi lỡ làm phiền. Gặp chữ Hán lạ ngoài đường cậu cứ gõ langoo.org chụp ảnh hoặc vẽ nét tra miễn phí không cần đăng ký nha!"
   }
 }

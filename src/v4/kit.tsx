@@ -2,7 +2,7 @@
 import React from 'react';
 import { Img, interpolate, staticFile } from 'remotion';
 import { Beat, Scene, Timeline } from './types';
-import { FONT, INK, YELLOW, pop } from './ui';
+import { BLUE, FONT, INK, L, PAPER, Pill, YELLOW, pop } from './ui';
 
 export const CLAMP = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 export const EXIT = 8; // frames of the closing camera push
@@ -23,6 +23,47 @@ export const PoSprite: React.FC<{ tl: Timeline; mood: string; k: number; style: 
   const idx = m.a + (n <= span ? n : 2 * span - n);
   return <Img src={staticFile(`po_frames/${m.emotion}/f_${String(idx + 1).padStart(4, '0')}.webp`)} style={{ position: 'absolute', ...style }} />;
 };
+
+/** Co-star sprite (e.g., Shiba mascot in public/shiba_frames/<emotion>/f_0001.webp). */
+export const CastSprite: React.FC<{ folder: string; emotion: string; a: number; b: number; k: number; fps: number; style: React.CSSProperties }> = ({
+  folder,
+  emotion,
+  a,
+  b,
+  k,
+  fps,
+  style,
+}) => {
+  const span = Math.max(1, b - a);
+  const n = Math.floor((k / fps) * SRC_FPS) % (2 * span);
+  const idx = b === a ? a : a + (n <= span ? n : 2 * span - n);
+  return <Img src={staticFile(`${folder}/${emotion}/f_${String(idx + 1).padStart(4, '0')}.webp`)} style={{ position: 'absolute', ...style }} />;
+};
+
+export const SHIBA_MOODS = {
+  idle:     { emotion: '00_idle',           a: 0,  b: 0  },
+  coffee:   { emotion: '01_idle_coffee',    a: 6,  b: 92 },
+  wave:     { emotion: '02_wave_hello',     a: 4,  b: 72 },
+  shock:    { emotion: '03_shock_hook',     a: 10, b: 82 },
+  point:    { emotion: '04_point_explain',  a: 12, b: 90 },
+  think:    { emotion: '05_think_confused', a: 10, b: 88 },
+  eureka:   { emotion: '06_eureka_idea',    a: 12, b: 88 },
+  cheer:    { emotion: '07_happy_cheer',    a: 18, b: 88 },
+  deadline: { emotion: '08_deadline_tired', a: 12, b: 90 },
+  laugh:    { emotion: '09_laugh_tease',    a: 12, b: 88 },
+  laptop:   { emotion: '10_laptop_type',    a: 10, b: 90 },
+} as const;
+
+export type ShibaMood = keyof typeof SHIBA_MOODS;
+
+export const ShibaSprite: React.FC<{ mood: ShibaMood; k: number; fps: number; style: React.CSSProperties }> = ({ mood, k, fps, style }) => {
+  const m = SHIBA_MOODS[mood];
+  return <CastSprite folder="shiba_frames" emotion={m.emotion} a={m.a} b={m.b} k={k} fps={fps} style={style} />;
+};
+
+export const LU_MOODS = SHIBA_MOODS;
+export type LuMood = ShibaMood;
+export const LuSprite = ShibaSprite;
 
 export const outlined = (stroke: number): React.CSSProperties => ({
   fontFamily: FONT,
@@ -103,5 +144,20 @@ export const Caption: React.FC<{ beat: Beat; f: number; fps: number; bottom: num
     </div>
   );
 };
+
+/** Persistent top series pill for full-bleed body sets (hidden in frame-0 hooks per PLAYBOOK §3d). */
+export const TopBar: React.FC<{ tl: Timeline; hideUrl?: boolean }> = ({ tl, hideUrl }) => (
+  <div style={{ position: 'absolute', top: L.tagTop, left: L.stageLeft, right: L.stageRight, display: 'flex', justifyContent: 'space-between', alignItems: 'center', zIndex: 20 }}>
+    <Pill bg={PAPER} color={BLUE} size={tl.tag.length > 24 ? 31 : 36} style={{ padding: '4px 24px 0 12px' }}>
+      <Img src={staticFile('brand/langoo_logo.png')} style={{ width: 44, height: 44, borderRadius: 10, marginBottom: 4 }} />
+      {tl.tag}
+    </Pill>
+    {!hideUrl && (
+      <Pill bg={YELLOW} size={34} style={{ padding: '4px 24px 0' }}>
+        {tl.url}
+      </Pill>
+    )}
+  </div>
+);
 
 export type SetProps = { tl: Timeline; scene: Scene; f: number; fps: number };

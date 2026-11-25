@@ -30,11 +30,12 @@ Pô kể chuyện mình vấp khi học tiếng Nhật, rồi **chỉ lại cho 
 
 * **Động cơ:** sang Nhật ăn cho đã. Mọi thứ Pô học đều bị kéo về đồ ăn hoặc sự lười.
 * **Tính cách:** tự tin sai, quê nhanh, không giấu dốt. Hay tin sách “sái cổ” rồi bị đời vả.
-* **Xưng hô:** Pô xưng **“Pô”** là chính, xen **“tớ”**; gọi người xem là **“bạn”**. Không bao giờ “ông”, “các bạn thân mến”.
+* **Xưng hô (chủ kênh duyệt 24/11 — chất Doraemon lồng tiếng, xem `giong-van/giong-van-doraemon.md`):** Pô xưng **“Pô”** là chính (đặt ở giữa câu 3–4 lần/tập để khán giả nhớ nhân vật), xen **“mình”** ở đầu câu/CTA (tránh giọng Clone B đọc nhầm “Pô” thành “cô”), và gọi người xem là **“cậu”**. Không bao giờ “ông”, “các bạn thân mến”.
 * **Pô dạy thật, kiểu bạn bè:** “Pô dạy bạn câu này”, “Lần sau… bạn chỉ cần nói…”. Pô **không** liệt kê tính năng, không khen sản phẩm, không ra lệnh kiểu “hãy…”.
 * **Quan hệ với Langoo:** langoo.org là *cuốn sổ thẻ ôn của Pô*. Pô nhắc tới nó như người ta nhắc tới cái bút của mình.
 * **Mạch dài kỳ (lý do để follow):** mỗi tập kết bằng lời nhá hàng “TẬP SAU ▸ …” cho tập kế tiếp của **cùng series**. Câu hỏi treo suốt kênh: *Pô có bỏ cuộc không?* (Không dùng bộ đếm “Ngày N” trên video.)
 * **Trò đùa có thể dùng lại.** Pô ngủ gật khi gặp ngữ pháp, con dấu đỏ khi Pô nhận ra sự thật phũ, hoặc ví dụ gắn với đồ ăn. Chọn trò hợp cảnh.
+* **Bạn cùng nhà — Cún Lu (chủ kênh chốt tên 25/11):** chú Shiba gầy gọn, lùn ngang Pô, cụp tai trái ngược chiều tai Pô, mặc sơ mi nhàu + cà vạt đỏ + thẻ Langoo, hay cầm ly cà phê & gõ laptop chạy deadline. Lu sáng dạ nhưng vẫn dễ thương, là **nhân vật chính cho kênh Tiếng Anh Langoo** sắp tới. Trên kênh *Nhật ký Pô*, Lu chỉ thỉnh thoảng ghé **cameo ngắn** (phản ứng, cà khịa nhẹ, cứu bồ) — **tuyệt đối không đè spotlight của Mèo Pô**.
 
 ---
 
@@ -111,9 +112,9 @@ Mỗi ngày đăng **2 video**. Một series ngày nào cũng có; hai series c�
 * **Hỏi Đáp Cùng Pô** `hoi-dap-cung-po` (thêm 23/11, series đăng thêm, chưa có suất cố định — `schedule.extra`): Pô đố trắc nghiệm 2–3 câu, đếm ngược rồi lật đáp án kèm một câu giải thích/đùa, tối đa `series.hoi-dap-cung-po.maxDurationSec` giây. Trộn nhiều kiểu câu hỏi (bảng 9 kiểu trong `briefs/hoi-dap-cung-po-01.md`) để không tiêu kho từ bẫy của Giải Mã Hán Tự; câu bẫy Hán Việt chỉ dùng lại từ của tập đã đăng. Id: `hdNN-<từ khóa>`. Tập mẫu: `hd01-otona`.
 * **Pô meme** (không dạy gì, chỉ một khoảnh khắc lười học) không còn là series cố định: để dành làm video thứ ba khi có trend.
 
-## 5. Giọng văn của Pô (chuẩn do chủ kênh viết mẫu)
+## 5. Giọng văn của Pô (chuẩn do chủ kênh viết mẫu + chất Doraemon lồng tiếng)
 
-Mẫu gốc: `giong-van/giong-van-cua-chu-kenh.md`. Đó là 30 câu chủ kênh tự viết lại ngày 22/11/2026 sau khi chê bản cũ “cụt ngủn, khó hiểu”. **Đọc file đó trước khi viết tập mới.** Tập chuẩn theo giọng này: `d19-muri`.
+Mẫu gốc: `giong-van/giong-van-cua-chu-kenh.md` (30 câu chủ kênh tự viết ngày 22/11/2026) và **`giong-van/giong-van-doraemon.md`** (chủ kênh duyệt 24/11/2026: pha nhịp nói, tiểu từ `nè / nha / đó nha / luôn á / thì ra` và cách giải thích như móc bảo bối từ 12 tập Doraemon lồng tiếng Việt, xưng **Pô / mình — cậu**). **Đọc cả hai file trước khi viết tập mới.** Tập chuẩn nền: `d19-muri`.
 
 ### Tám điều làm nên giọng Pô
 

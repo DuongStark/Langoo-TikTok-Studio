@@ -1,16 +1,17 @@
 {
- "ja_s13_37e7a52fb8.wav|large-v3-turbo|p": "ちょっと。",
- "ja_s13_37e7a52fb8.wav|large-v3-turbo|-": "ちょっと",
  "ja_s2_31a80e39e7.wav|large-v3-turbo|p": "明日は ちょっと。",
  "ja_s2_31a80e39e7.wav|large-v3-turbo|-": "明日はちょっと",
+ "ja_s13_37e7a52fb8.wav|large-v3-turbo|p": "ちょっと。",
+ "ja_s13_37e7a52fb8.wav|large-v3-turbo|-": "ちょっと",
  "ja_s13_1b82e3cf01.wav|large-v3-turbo|p": "今日は ちょっと。",
  "ja_s13_1b82e3cf01.wav|large-v3-turbo|-": "今日はちょっと",
- "vi_hook_f16b24d7.wav|large-v3-turbo|-": "Cớ bị từ chối mà không biết",
- "vi_sach_a3808e6e.wav|large-v3-turbo|-": "Sách ghi chữ này là một chút.",
- "vi_ru_91305d6f.wav|large-v3-turbo|-": "Tớ rủ mai đi ăn ra men. Bạn đáp về.",
- "vi_khongdi_8ac0d1bd.wav|large-v3-turbo|-": "Tớ tưởng đợi một chút, ai rè là không đi đâu.",
- "vi_ne_b82d9b35.wav|large-v3-turbo|-": "Giờ ai rủ chạy bộ Tớ học luôn câu này",
- "vi_nghia_6bc9b6f3.wav|large-v3-turbo|-": "Hôm nay thì hơi kẹt, khỏi cần lý do.",
- "vi_luoi_63c543f2.wav|large-v3-turbo|-": "Lười mà vẫn lịch sự",
- "vi_cta_05e014f7.wav|large-v3-turbo|-": "Tớ lưu vào thẻ on trên langu.org rồi Né cho chuẩn"
+ "vi_hook_ee719eca.wav|large-v3-turbo|-": "Trời ơi, mình bị từ chối mà không hay biết Chỉ vì câu này nè",
+ "vi_cho_1d23c307.wav|large-v3-turbo|-": "Hôm bữa vô rủ bạn Nhật Mai đi ăn ramen Tưởng bạn bảo đợi một chút nên ngồi chờ cả buổi luôn đó",
+ "vi_doan_2b33717d.wav|large-v3-turbo|-": "Sách rõ ràng ghi là một chút mà ta Theo cậu lúc đó bạn ý đang nói gì vậy trời",
+ "vi_lat1_ab9ca4b1.wav|large-v3-turbo|-": "Trong sách dạy chữ này đọc là",
+ "vi_lat2_d3252091.wav|large-v3-turbo|-": "Nhưng khi được rủ mà đáp bỏ lứng như vậy Thì ra nghĩa là không đi đâu đó nha",
+ "vi_day_324cd835.wav|large-v3-turbo|-": "Có điều này hay lắm nè Muốn từ chối khéo khỏi bịa lý do Cậu chỉ cần nhắn câu này",
+ "vi_dich_119410ee.wav|large-v3-turbo|-": "Dịch sát là hôm nay thì hơi Bỏ lửng vậy thôi Nhưng người Nhật hiểu ngay hôm nay thì hơi kẹt rồi đó",
+ "vi_chaybo_6ebd29a4.wav|large-v3-turbo|-": "Thấy chưa, tiện quá trời ha Giờ ai rủ đi chạy bộ là mình nhắn lại liền cho lịch sự Đỡ mệt ghê luôn á",
+ "vi_cta_91a9fd8d.wav|large-v3-turbo|-": "Dập câu nhật khó Cậu vào langu.org Dịch câu miễn phí khỏi đăng ký nha Tập sau mình kể vụ vào quán không biết đồng ý hay từ chối"
 }

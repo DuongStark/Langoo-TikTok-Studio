@@ -10,10 +10,10 @@ export const ORANGE = '#D9480F';
 export const GREEN = '#178A45';
 export const RED = '#D62828';
 
-export const FONT = '"Baloo 2", "Noto Sans CJK JP", "Noto Sans", sans-serif';
-export const HAND = '"Mali", "Baloo 2", "Noto Sans CJK JP", sans-serif';
-export const JP_SERIF = '"Noto Serif CJK JP", serif';
-export const JP_SANS = '"Noto Sans CJK JP", sans-serif';
+export const FONT = '"Baloo 2", "Noto Sans CJK JP", "Yu Gothic UI", "Yu Gothic", "Noto Sans", sans-serif';
+export const HAND = '"Mali", "Baloo 2", "Noto Sans CJK JP", "Yu Gothic UI", "Yu Gothic", sans-serif';
+export const JP_SERIF = '"Noto Serif CJK JP", "Yu Mincho", "Yu Gothic", serif';
+export const JP_SANS = '"Noto Sans CJK JP", "Yu Gothic", "Yu Gothic UI", "Meiryo", sans-serif';
 
 /** Layout grid (1080×1920). TikTok UI covers: top ~150px, bottom ~330px, right rail ~130px from mid-screen down. */
 export const L = {

@@ -9,7 +9,7 @@
   "limits": {
     "durationSec": [
       30,
-      80
+      59.5
     ],
     "hookBeatMaxSec": 10,
     "firstJapaneseBySec": 10,
@@ -64,12 +64,12 @@
   },
   "pacing": {
     "viSylPerSec": 4.0,
-    "afterVoiceSec": 0.5,
-    "hookAfterVoiceSec": 0.3,
-    "beatMinSec": 1.3,
-    "jaLeadSec": 0.25,
-    "jaTailSec": 0.6,
-    "jaDuoGapSec": 0.28,
+    "afterVoiceSec": 0.26,
+    "hookAfterVoiceSec": 0.18,
+    "beatMinSec": 0.9,
+    "jaLeadSec": 0.16,
+    "jaTailSec": 0.38,
+    "jaDuoGapSec": 0.22,
     "jaTempo": 0.93,
     "pauses": {
       ",": 0.08,
@@ -80,13 +80,19 @@
       "…": 0.2
     },
     "_note": "viSylPerSec + pauses chỉ dùng để lint ước lượng; đã cân theo 25 clip thật của giọng clone (≈3.6 tiếng/giây kể cả ngắt nghỉ). Build luôn dùng độ dài clip thật.",
-    "sceneEndHoldSec": 0.3,
+    "sceneEndHoldSec": 0.16,
     "hookReadBaseSec": 0.8,
     "hookReadSecPerWord": 0.28,
-    "_note2": "Nhịp thở (22/11): bản đầu chỉ nghỉ 0,24s sau mỗi câu và 0,30s sau tiếng Nhật, thẻ hook 8–13 chữ chỉ hiện ~2,3s → người xem thấy khó theo. Thẻ hook giờ ở lại đủ lâu để đọc hết (hookRead*), mỗi câu có khoảng nghỉ, cuối cảnh dừng thêm một nhịp.",
-    "jaInlineGapSec": 0.35,
+    "_note2": "Nhịp thở v4.2 (25/11): nén khoảng lặng nội bộ >0,30s của VieNeu về maxInternalPauseSec (0,24s), hạ afterVoiceSec (0,26s) & sceneEndHoldSec (0,16s) để tránh chết lặng 0,8–1,1s, thêm paceGaps (tight/normal/dramatic) điều chỉnh từng beat.",
+    "jaInlineGapSec": 0.18,
     "countdownLeadSec": 0.25,
-    "countdownTailSec": 0.15
+    "countdownTailSec": 0.15,
+    "maxInternalPauseSec": 0.24,
+    "paceGaps": {
+      "tight": 0.12,
+      "normal": 0.26,
+      "dramatic": 0.48
+    }
   },
   "audio": {
     "targetLufs": -14,
@@ -147,6 +153,31 @@
       "file": "audio-kit/bgm/local_forecast.mp3",
       "startSec": 4,
       "credit": "Nhạc: “Local Forecast – Elevator” — Kevin MacLeod (incompetech.com), CC BY 4.0"
+    },
+    "po_ramen_lofi": {
+      "file": "audio-kit/bgm/po_ramen_lofi.mp3",
+      "startSec": 10,
+      "credit": "Nhạc nền gốc: Langoo Studio (Google Flow Music)"
+    },
+    "po_comedy_bounce": {
+      "file": "audio-kit/bgm/po_comedy_bounce.mp3",
+      "startSec": 9,
+      "credit": "Nhạc nền gốc: Langoo Studio (Google Flow Music)"
+    },
+    "po_quiz_tick": {
+      "file": "audio-kit/bgm/po_quiz_tick.mp3",
+      "startSec": 7,
+      "credit": "Nhạc nền gốc: Langoo Studio (Google Flow Music)"
+    },
+    "po_sneaky_cat": {
+      "file": "audio-kit/bgm/po_sneaky_cat.mp3",
+      "startSec": 9,
+      "credit": "Nhạc nền gốc: Langoo Studio (Google Flow Music)"
+    },
+    "po_sakura_cafe": {
+      "file": "audio-kit/bgm/po_sakura_cafe.mp3",
+      "startSec": 9,
+      "credit": "Nhạc nền gốc: Langoo Studio (Google Flow Music)"
     }
   },
   "voicevox": {
@@ -199,6 +230,127 @@
         "emotion": "08_cta_logo_outro",
         "a": 8,
         "b": 93
+      },
+      "eat": {
+        "emotion": "09_eat_happy",
+        "a": 28,
+        "b": 94
+      },
+      "cry": {
+        "emotion": "10_cry_embarrassed",
+        "a": 42,
+        "b": 94
+      },
+      "panic": {
+        "emotion": "11_run_panic",
+        "a": 24,
+        "b": 92
+      },
+      "bow": {
+        "emotion": "12_bow_sorry",
+        "a": 10,
+        "b": 92
+      },
+      "phone": {
+        "emotion": "13_phone_type",
+        "a": 28,
+        "b": 94
+      },
+      "blanket": {
+        "emotion": "14_lazy_blanket",
+        "a": 24,
+        "b": 94
+      },
+      "smug": {
+        "emotion": "15_smug_grin",
+        "a": 10,
+        "b": 92
+      },
+      "sing": {
+        "emotion": "16_sing_mic",
+        "a": 14,
+        "b": 88
+      },
+      "nervous": {
+        "emotion": "17_sweat_nervous",
+        "a": 12,
+        "b": 92
+      },
+      "study": {
+        "emotion": "18_study_book",
+        "a": 10,
+        "b": 94
+      },
+      "angry": {
+        "emotion": "19_angry_pout",
+        "a": 26,
+        "b": 94
+      },
+      "dizzy": {
+        "emotion": "20_dizzy_faint",
+        "a": 12,
+        "b": 94
+      }
+    }
+  },
+  "shiba": {
+    "name": "Lu",
+    "voice": "lu",
+    "moods": {
+      "idle": {
+        "emotion": "00_idle",
+        "a": 0,
+        "b": 0
+      },
+      "coffee": {
+        "emotion": "01_idle_coffee",
+        "a": 6,
+        "b": 92
+      },
+      "wave": {
+        "emotion": "02_wave_hello",
+        "a": 4,
+        "b": 72
+      },
+      "shock": {
+        "emotion": "03_shock_hook",
+        "a": 10,
+        "b": 82
+      },
+      "point": {
+        "emotion": "04_point_explain",
+        "a": 12,
+        "b": 90
+      },
+      "think": {
+        "emotion": "05_think_confused",
+        "a": 10,
+        "b": 88
+      },
+      "eureka": {
+        "emotion": "06_eureka_idea",
+        "a": 12,
+        "b": 88
+      },
+      "cheer": {
+        "emotion": "07_happy_cheer",
+        "a": 18,
+        "b": 88
+      },
+      "deadline": {
+        "emotion": "08_deadline_tired",
+        "a": 12,
+        "b": 90
+      },
+      "laugh": {
+        "emotion": "09_laugh_tease",
+        "a": 12,
+        "b": 88
+      },
+      "laptop": {
+        "emotion": "10_laptop_type",
+        "a": 10,
+        "b": 90
       }
     }
   },
@@ -319,6 +471,18 @@
       "model": "vieneu-v3-turbo",
       "speed": 1.0,
       "temperature": 0.5
+    },
+    "lu": {
+      "provider": "vieneu",
+      "name": "Cún Lu — 70% Lu + 30% Adam bựa (style Adam bựa, VieNeu v3 Turbo)",
+      "voiceId": "blend:lu-minimax-A:0.70+Adam bựa:0.30@Adam bựa",
+      "refAudio": "voice-refs/lu-minimax-A.wav",
+      "blendPreset": "Adam bựa",
+      "blendWeight": 0.7,
+      "stylePreset": "Adam bựa",
+      "model": "vieneu-v3-turbo",
+      "speed": 1.0,
+      "temperature": 0.8
     },
     "doan-trang": {
       "provider": "vieneu",

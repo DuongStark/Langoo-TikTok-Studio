@@ -66,7 +66,7 @@ Cảnh báo `⚠` không chặn pipeline nhưng **phải** được nhắc lại
 
 | Trường | Ý nghĩa |
 |---|---|
-| `po` | tâm trạng của Pô: `sleepy` `wave` `shock` `stare` `point` `think` `eureka` `cheer` `proud` (định nghĩa ở `studio.config.json → po.moods`) |
+| `po` | tâm trạng của Pô: `sleepy` `wave` `shock` `stare` `point` `think` `eureka` `cheer` `proud` · **mới (24/11):** `eat` `cry` `panic` `bow` `phone` `blanket` `smug` `sing` `nervous` `study` `angry` `dizzy` (định nghĩa ở `studio.config.json → po.moods`) |
 | `say` | câu Pô nói: hộp thoại chỉ hiện **cụm đang đọc** (câu dài tự chia thành cụm ~2 dòng, ngắt ở dấu câu/từ nối — `studio.config.json → dialog`), chữ đã đọc đậm, chữ sắp đọc mờ. `*chữ*` = tô cam. **Bắt buộc ở mọi nhịp.** |
 | `{ja}` trong `say` | chỗ giọng Nhật chen vào **giữa câu**: “…câu này: {ja}, nghĩa là …”. Hộp thoại hiện chữ Nhật (`ja.kanji`, hoặc `ja.show`) ngay tại chỗ đó; giọng Việt đọc phần trước, giọng Nhật đọc, rồi giọng Việt đọc tiếp phần sau (hai clip `vi_<nhịp>_…` và `vi_<nhịp>-2_…`). Không có `{ja}` thì giọng Nhật phát sau cả câu như cũ. Nếu dùng `tts` thì giữ nguyên dấu `{ja}` trong đó. |
 | `tts` | chữ gửi cho giọng đọc khi khác với `say`. **Bắt buộc khi `say` có chữ Nhật** (phiên âm kiểu Việt: `a na ta`, `xan`, `su mi ma xen`), nên dùng cho số (`Ngày một`) và từ mượn (`gim`, `ra men`). `langoo.org` tự được đổi thành cách đọc trong `studio.config.json → brand.urlSpoken`. |

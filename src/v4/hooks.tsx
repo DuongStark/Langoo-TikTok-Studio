@@ -4,8 +4,20 @@ import React from 'react';
 import { SetProps } from './kit';
 import { Izakaya } from './sets/izakaya';
 import { Station } from './sets/station';
+import { ApologyDoor, DoorLangooScan, DoorNote, SpamInbox } from './sets/meiwaku';
+import { ChatDodge, ChatFlip, ChatWait } from './sets/chotto';
 
-const SETS: Record<string, React.FC<SetProps>> = { station: Station, izakaya: Izakaya };
+const SETS: Record<string, React.FC<SetProps>> = {
+  station: Station,
+  izakaya: Izakaya,
+  door_note: DoorNote,
+  door_langoo_scan: DoorLangooScan,
+  spam_inbox: SpamInbox,
+  apology_door: ApologyDoor,
+  chat_wait: ChatWait,
+  chat_flip: ChatFlip,
+  chat_dodge: ChatDodge,
+};
 
 export const Hook: React.FC<SetProps> = (p) => {
   const Set = SETS[p.scene.props.set];
