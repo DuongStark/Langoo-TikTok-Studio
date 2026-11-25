@@ -360,10 +360,12 @@ def compress_internal_pauses(a, max_pause):
 
 VOICE_EQ_AF = (
     "highpass=f=85,"
-    "equalizer=f=240:t=q:w=1.2:g=1.8,"
-    "equalizer=f=3600:t=q:w=1.4:g=-3.5,"
-    "equalizer=f=5800:t=q:w=1.6:g=-3.0,"
-    "acompressor=threshold=-18dB:ratio=3:attack=5:release=60:makeup=1"
+    "lowpass=f=9500,"
+    "equalizer=f=220:t=q:w=1.1:g=2.2,"
+    "equalizer=f=2600:t=q:w=1.2:g=-2.8,"
+    "equalizer=f=4200:t=q:w=1.3:g=-4.2,"
+    "equalizer=f=6000:t=q:w=1.5:g=-3.5,"
+    "acompressor=threshold=-18dB:ratio=3.2:attack=5:release=65:makeup=1"
 )
 
 

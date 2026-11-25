@@ -44,6 +44,7 @@
           "id": "hook",
           "po": "eat",
           "say": "Trời ơi, mình *no vỡ bụng* rồi mà vẫn ăn bánh được nè!",
+          "tts": "Trời ơi, mình no vỡ bụng rồi mà vẫn ăn bánh được nè.",
           "cues": [
             {
               "do": "hit",
@@ -134,7 +135,7 @@
           "id": "ba_ngan",
           "po": "eureka",
           "say": "Như bụng của Pô nè: ngăn một cơm đầy ứ hự, ngăn hai *trà sữa*, ngăn ba *bánh flan* thì lúc nào cũng trống trơn! Ngăn bụng riêng của cậu là món gì vậy ta?",
-          "tts": "Như bụng của Pô nè: ngăn một cơm đầy ứ hự, ngăn hai trà sữa, ngăn ba bánh phơ lăng thì lúc nào cũng trống trơn! Ngăn bụng riêng của cậu là món gì vậy ta?",
+          "tts": "Như bụng của mình nè, ngăn một là cơm đầy ứ hự, ngăn hai là trà sữa, ngăn ba là bánh phơ lăng thì lúc nào cũng trống trơn. Ngăn bụng riêng của cậu là món gì vậy ta?",
           "cues": [
             {
               "do": "r1",
@@ -209,6 +210,7 @@
           "id": "cta",
           "po": "proud",
           "say": "Mình lưu từ này vào bộ thẻ trên *langoo.org* rồi đó nha. Tập sau mình kể chuyện ngủ thêm hiệp hai cũng có từ riêng luôn á!",
+          "tts": "Mình lưu từ này vào bộ thẻ trên langoo.org rồi đó nha. Tập sau mình kể chuyện ngủ thêm hiệp hai cũng có từ riêng luôn á.",
           "cues": [
             {
               "do": "stamp",

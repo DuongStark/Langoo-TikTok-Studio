@@ -48,6 +48,7 @@
           "id": "hook",
           "po": "shock",
           "say": "Trời ơi, có *đại gia* gõ cửa phòng trọ của Pô nè!",
+          "tts": "Trời ơi, có đại gia gõ cửa phòng trọ của mình nè.",
           "cues": [
             {
               "do": "knock",
@@ -92,6 +93,7 @@
           "id": "doan",
           "po": "think",
           "say": "Nghe tới đó là Pô mừng quýnh tưởng sắp được phát tiền rồi, cậu đoán thử xem chú này là *ai* nha?",
+          "tts": "Nghe tới đó là mình mừng quýnh tưởng sắp được phát tiền rồi, cậu đoán thử xem chú này là ai nha?",
           "cues": [
             {
               "do": "ask",
@@ -116,6 +118,7 @@
           "id": "lat_nghia",
           "po": "panic",
           "say": "Té ngửa luôn! Thì ra hai chữ này không phải đại gia, mà nghĩa là *chủ nhà trọ*, tới đòi tiền phòng tháng này!",
+          "tts": "Té ngửa luôn, thì ra hai chữ này không phải đại gia, mà nghĩa là chủ nhà trọ, tới đòi tiền phòng tháng này.",
           "cues": [
             {
               "do": "flip",
@@ -198,6 +201,7 @@
           "id": "tutrao",
           "po": "cry",
           "say": "Nghe sang quá trời ha! Còn riêng Pô ở nhà trọ thì chắc chỉ là bậc thầy nợ tiền nhà thôi à.",
+          "tts": "Nghe sang quá trời ha, còn riêng mình ở nhà trọ thì chắc chỉ là bậc thầy nợ tiền nhà thôi à.",
           "cues": [
             {
               "do": "sad",
@@ -228,6 +232,7 @@
           "id": "cta",
           "po": "proud",
           "say": "Gặp chữ Hán nhiều cách đọc, cậu cứ mở *langoo.org* tra miễn phí khỏi đăng ký nha. Tập sau mình kể vụ được bạn Nhật khen đinh ninh luôn á!",
+          "tts": "Gặp chữ Hán nhiều cách đọc, cậu cứ mở langoo.org ra tra miễn phí khỏi đăng ký nha. Tập sau mình kể vụ được bạn Nhật khen đinh ninh luôn á.",
           "cues": [
             {
               "do": "stamp",
