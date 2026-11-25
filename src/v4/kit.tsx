@@ -16,12 +16,36 @@ export const beatAt = (scene: Scene, f: number) => scene.beats.find((b) => f >= 
 export const shake = (f: number, hits: (number | undefined)[], amp: number) =>
   hits.reduce<number>((n, at) => (at === undefined || f < at ? n : n + Math.sin((f - at) * 2.4) * amp * Math.exp(-(f - at) / 5)), 0);
 
+// Newer Veo-generated sets (09..20) were cropped wider to preserve props (blanket/mic/sparkles),
+// making Pô's body appear ~22% smaller than sets 01..08. Compensate automatically so Pô stays big & consistent!
+const PO_SCALE_COMP: Record<string, number> = {
+  eat: 1.18,
+  cry: 1.24,
+  panic: 1.22,
+  bow: 1.32,
+  phone: 1.2,
+  blanket: 1.18,
+  smug: 1.24,
+  sing: 1.18,
+  nervous: 1.22,
+  study: 1.2,
+  angry: 1.22,
+  dizzy: 1.2,
+};
+
 export const PoSprite: React.FC<{ tl: Timeline; mood: string; k: number; style: React.CSSProperties }> = ({ tl, mood, k, style }) => {
   const m = tl.moods[mood];
   const span = Math.max(1, m.b - m.a);
   const n = Math.floor((k / tl.fps) * SRC_FPS) % (2 * span);
   const idx = m.a + (n <= span ? n : 2 * span - n);
-  return <Img src={staticFile(`po_frames/${m.emotion}/f_${String(idx + 1).padStart(4, '0')}.webp`)} style={{ position: 'absolute', ...style }} />;
+  const comp = PO_SCALE_COMP[mood] ?? 1;
+  const mergedTransform = comp !== 1 ? `${style.transform ? style.transform + ' ' : ''}scale(${comp})` : style.transform;
+  return (
+    <Img
+      src={staticFile(`po_frames/${m.emotion}/f_${String(idx + 1).padStart(4, '0')}.webp`)}
+      style={{ position: 'absolute', transformOrigin: '50% 62%', ...style, transform: mergedTransform }}
+    />
+  );
 };
 
 /** Co-star sprite (e.g., Shiba mascot in public/shiba_frames/<emotion>/f_0001.webp). */
@@ -58,7 +82,20 @@ export type ShibaMood = keyof typeof SHIBA_MOODS;
 
 export const ShibaSprite: React.FC<{ mood: ShibaMood; k: number; fps: number; style: React.CSSProperties }> = ({ mood, k, fps, style }) => {
   const m = SHIBA_MOODS[mood];
-  return <CastSprite folder="shiba_frames" emotion={m.emotion} a={m.a} b={m.b} k={k} fps={fps} style={style} />;
+  // Animated Lu frames (01..10) fill ~65% height vs 81% on idle — scale up 1.22x to stay crisp & match Pô!
+  const comp = mood === 'idle' ? 1 : 1.22;
+  const mergedTransform = comp !== 1 ? `${style.transform ? style.transform + ' ' : ''}scale(${comp})` : style.transform;
+  return (
+    <CastSprite
+      folder="shiba_frames"
+      emotion={m.emotion}
+      a={m.a}
+      b={m.b}
+      k={k}
+      fps={fps}
+      style={{ transformOrigin: '50% 62%', ...style, transform: mergedTransform }}
+    />
+  );
 };
 
 export const LU_MOODS = SHIBA_MOODS;

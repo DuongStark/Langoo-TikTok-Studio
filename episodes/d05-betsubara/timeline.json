@@ -452,7 +452,9 @@
    "stage": "hook",
    "tint": "midnight",
    "props": {
-    "set": "xray_split"
+    "set": "xray_split",
+    "transition": "iris",
+    "transitionColor": "#2DD4BF"
    },
    "start": [],
    "from": 327,
@@ -857,7 +859,9 @@
    "stage": "hook",
    "tint": "peach",
    "props": {
-    "set": "dessert_card"
+    "set": "dessert_card",
+    "transition": "dots",
+    "transitionColor": "#FB7185"
    },
    "start": [],
    "from": 742,

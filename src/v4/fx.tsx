@@ -749,5 +749,75 @@ export const PassportStamp: React.FC<{
   );
 };
 
+// ───────── 20. ImpactFrame: 3-frame high-contrast anime B&W/accent smash flash on big plot twists ─────────
+export const ImpactFrame: React.FC<{
+  f: number;
+  at?: number;
+  accent?: string;
+  cx?: number;
+  cy?: number;
+}> = ({ f, at, accent = RED, cx = 540, cy = 880 }) => {
+  if (at === undefined || f < at || f > at + 3) return null;
+  const k = f - at;
+  const bg = k === 0 ? '#FFFFFF' : k === 1 ? '#0B0B0F' : accent;
+  const fg = k === 0 ? '#0B0B0F' : '#FFFFFF';
+  return (
+    <AbsoluteFill style={{ backgroundColor: bg, opacity: k === 3 ? 0.45 : 0.92, pointerEvents: 'none', zIndex: 40 }}>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}>
+        {Array.from({ length: 28 }, (_, i) => {
+          const a = (i / 28) * Math.PI * 2 + k * 0.14;
+          const r0 = 120 + seed(i, k + 1) * 180;
+          const r1 = 1400;
+          const w = 10 + seed(i, k + 5) * 26;
+          const dx = Math.cos(a), dy = Math.sin(a);
+          const px = -dy * w, py = dx * w;
+          return <polygon key={i} points={`${cx + dx * r0},${cy + dy * r0} ${cx + dx * r1 + px},${cy + dy * r1 + py} ${cx + dx * r1 - px},${cy + dy * r1 - py}`} fill={fg} />;
+        })}
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
+// ───────── 21. InkSplash: Japanese sumi-e ink splatter burst for calligraphy & dramatic reveals ─────────
+export const InkSplash: React.FC<{
+  f: number;
+  fps: number;
+  at?: number;
+  cx?: number;
+  cy?: number;
+  color?: string;
+  scale?: number;
+}> = ({ f, fps, at = 0, cx = 540, cy = 620, color = INK, scale = 1 }) => {
+  if (f < at) return null;
+  const p = pop(f, at, fps, 280, 12);
+  return (
+    <svg
+      width="700"
+      height="700"
+      viewBox="-350 -350 700 700"
+      style={{
+        position: 'absolute',
+        left: cx - 350,
+        top: cy - 350,
+        pointerEvents: 'none',
+        transform: `scale(${interpolate(p, [0, 1], [0.25, scale])})`,
+        opacity: interpolate(p, [0, 0.3], [0, 0.9], CLAMP),
+      }}
+    >
+      {Array.from({ length: 18 }, (_, i) => {
+        const a = (i / 18) * Math.PI * 2 + seed(i, 1) * 0.25;
+        const dist = 110 + seed(i, 2) * 190;
+        const r = 8 + seed(i, 3) * 24;
+        return <circle key={i} cx={Math.cos(a) * dist} cy={Math.sin(a) * dist} r={r} fill={color} />;
+      })}
+      {Array.from({ length: 10 }, (_, i) => {
+        const a = (i / 10) * Math.PI * 2 + 0.12;
+        const r1 = 150 + seed(i, 4) * 165;
+        return <line key={`l${i}`} x1={Math.cos(a) * 40} y1={Math.sin(a) * 40} x2={Math.cos(a) * r1} y2={Math.sin(a) * r1} stroke={color} strokeWidth={10 + seed(i, 5) * 14} strokeLinecap="round" />;
+      })}
+    </svg>
+  );
+};
+
 // Re-export palette helpers for convenience when writing new sets
 export { BLUE, FONT, GREEN, HAND, INK, ORANGE, PAPER, RED, YELLOW };

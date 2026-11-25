@@ -2,6 +2,7 @@ import React from 'react';
 import { AbsoluteFill, Audio, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { STAGES } from './stages';
 import { Hook } from './hooks';
+import { TransitionWipe } from './fx';
 import { PhotoMemeDiary } from './PhotoMemeDiary';
 import { Beat, Els, Scene, Timeline } from './types';
 import { BLUE, Card, FONT, HAND, INK, L, ORANGE, PAPER, Pill, RED, GREEN, TINTS, YELLOW, loadFonts, pop, JP_SANS } from './ui';
@@ -206,10 +207,21 @@ const ClassicDiary: React.FC<Timeline> = (tl) => {
   const beats = tl.scenes.flatMap((s) => s.beats);
   const bi = Math.max(0, beats.findIndex((b) => f >= b.from && f < b.to));
   if (scene.stage === 'hook') {
+    const tr = scene.props?.transition as 'iris' | 'slash' | 'curtain' | 'blinds' | 'zoom' | 'dots' | undefined;
+    const prev = si > 0 ? tl.scenes[si - 1] : undefined;
+    const trDur = 11;
+    const inTr = !!tr && !!prev && prev.stage === 'hook' && f - scene.from < trDur;
     return (
       <AbsoluteFill>
         <Audio src={staticFile(tl.audioSrc)} />
-        <Hook tl={tl} scene={scene} f={f} fps={fps} />
+        {inTr && <Hook tl={tl} scene={prev} f={scene.from - 1} fps={fps} />}
+        {inTr ? (
+          <TransitionWipe kind={tr} progress={(f - scene.from) / trDur} color={scene.props?.transitionColor ?? YELLOW}>
+            <Hook tl={tl} scene={scene} f={f} fps={fps} />
+          </TransitionWipe>
+        ) : (
+          <Hook tl={tl} scene={scene} f={f} fps={fps} />
+        )}
       </AbsoluteFill>
     );
   }

@@ -107,7 +107,9 @@
       "stage": "hook",
       "tint": "peach",
       "props": {
-        "set": "bill_flip"
+        "set": "bill_flip",
+        "transition": "slash",
+        "transitionColor": "#D62828"
       },
       "beats": [
         {
@@ -162,7 +164,9 @@
       "stage": "hook",
       "tint": "cream",
       "props": {
-        "set": "brush_scroll"
+        "set": "brush_scroll",
+        "transition": "blinds",
+        "transitionColor": "#301C12"
       },
       "beats": [
         {
