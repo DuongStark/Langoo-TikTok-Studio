@@ -184,6 +184,10 @@
     "2": "四国めたん",
     "13": "青山龍星"
   },
+  "enTts": {
+    "voice": "en-US-JennyNeural",
+    "rate": "-6%"
+  },
   "po": {
     "moods": {
       "sleepy": {
@@ -413,6 +417,7 @@
   "whisper": {
     "ja": "large-v3-turbo",
     "vi": "large-v3-turbo",
+    "en": "large-v3-turbo",
     "viWarnBelow": 0.75,
     "_note": "Model 'small' nghe nhầm nhiều với clip tiếng Nhật rất ngắn (tập đêm 22/11: 5/6 cờ là báo nhầm); large-v3-turbo nghe đúng cả 5."
   },
@@ -441,6 +446,14 @@
       "idea": "Pô đố trắc nghiệm 2–3 câu, trộn nhiều kiểu câu hỏi (briefs/hoi-dap-cung-po-01.md), lật đáp án kèm giải thích",
       "goal": "comment số câu đúng, xem lại",
       "maxDurationSec": 60
+    },
+    "bay-tu-quen": {
+      "tag": "BẪY TỪ QUEN",
+      "playlist": "Bẫy Từ Quen Cùng Lu",
+      "lang": "en",
+      "host": "lu",
+      "idea": "Từ tiếng Anh quen hoặc lệch 1 chữ cái/1 âm làm đổi nghĩa hoàn toàn — Cún Lu dùng nhầm rồi gỡ bẫy + kéo qua langoo.org học trọn bộ",
+      "goal": "lưu bộ thẻ ôn, tag bạn, ghé langoo.org"
     }
   },
   "schedule": {
@@ -454,7 +467,8 @@
       "_note": "Giờ Việt Nam. Cơ sở và cách kiểm lại: PLAYBOOK §8. Khi kênh có ≥100 follower, đổi theo biểu đồ Follower activity (đăng ở đỉnh hoặc trước đỉnh tối đa 2 giờ)."
     },
     "extra": {
-      "hoi-dap-cung-po": "tự chọn giờ (series đăng thêm, chưa có suất cố định)"
+      "hoi-dap-cung-po": "tự chọn giờ (series đăng thêm, chưa có suất cố định)",
+      "bay-tu-quen": "kênh Tiếng Anh Cún Lu (19:30 hằng ngày)"
     }
   },
   "media": {

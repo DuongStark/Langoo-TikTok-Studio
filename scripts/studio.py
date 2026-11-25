@@ -252,8 +252,9 @@ def say_chunks(full, units, jp_span=None):
     return [(a, b, 0.0 if k == 0 else next((t for t, ce, _ in units if ce > a), 0.0)) for k, (a, b) in enumerate(edges)]
 
 
-# ───────────────────────── Pô's voice (Vietnamese TTS / recorded clips) ─────────────────────────
+# ───────────────────────── Pô/Lu's voice (Vietnamese TTS / recorded clips) ─────────────────────────
 JA_MARK = "{ja}"
+EN_MARK = "{en}"
 
 
 def ja_display(b):
@@ -262,17 +263,43 @@ def ja_display(b):
     return j.get("show") or j.get("kanji") or j.get("text", "")
 
 
+def en_items_of(b):
+    """Normalize beat['en'] into a list of dicts [{text, show?, voice?, rate?}]."""
+    raw = b.get("en")
+    if not raw:
+        return []
+    if isinstance(raw, str):
+        return [{"text": raw}]
+    if isinstance(raw, dict):
+        return [raw]
+    return [({"text": x} if isinstance(x, str) else x) for x in raw]
+
+
+def script_lang(script):
+    return script.get("lang") or CFG["series"].get(script.get("format"), {}).get("lang", "ja")
+
+
+def script_host(script):
+    return script.get("host") or CFG["series"].get(script.get("format"), {}).get("host", "po")
+
+
 def tts_parts(b):
-    """Vietnamese text(s) for the voice. A line "trước {ja} sau" is spoken in two clips with the native
-    Japanese clip in between; a line without {ja} is one clip (Japanese, if any, plays after it).
-    The URL is spelled phonetically; a beat can override everything with "tts" (keep the {ja} mark)."""
+    """Vietnamese text(s) for the voice. Supports inline {ja} or one/more inline {en} markers.
+    The URL is spelled phonetically; a beat can override everything with "tts" (keep the {ja}/{en} marks)."""
     src = b.get("tts") or parse_say(b.get("say", ""))[1]
     src = src.replace(CFG["brand"]["url"], CFG["brand"]["urlSpoken"])
     if JA_MARK in src and b.get("ja"):
         a, _, c = src.partition(JA_MARK)
         c = c.lstrip(" ,").strip()
         return [a.strip(), c if re.search(r"\w", c) else ""]
-    return [src.replace(JA_MARK, "").strip()]
+    if EN_MARK in src and b.get("en"):
+        raw_parts = src.split(EN_MARK)
+        out = []
+        for idx, p in enumerate(raw_parts):
+            c = p.lstrip(" ,").strip() if idx > 0 else p.strip()
+            out.append(c if re.search(r"\w", c) else "")
+        return out
+    return [src.replace(JA_MARK, "").replace(EN_MARK, "").strip()]
 
 
 def tts_text(b):
@@ -457,6 +484,49 @@ def ja_estimate(text, speakers):
     return one * len(speakers) + PACE["jaDuoGapSec"] * (len(speakers) - 1)
 
 
+# ───────────────────────── English voice (Edge Neural TTS) ─────────────────────────
+def en_cache_path(d, text, voice, rate):
+    h = hashlib.sha1(f"{text}|{voice}|{rate}".encode()).hexdigest()[:10]
+    return d / "voice" / f"en_{h}.wav"
+
+
+def fetch_edge_en(d, item):
+    en_cfg = CFG.get("enTts", {"voice": "en-US-AndrewNeural", "rate": "-6%"})
+    text = item["text"]
+    voice = item.get("voice") or en_cfg["voice"]
+    rate = item.get("rate") or en_cfg.get("rate", "-6%")
+    out = en_cache_path(d, text, voice, rate)
+    if out.exists() and out.stat().st_size > 2000:
+        return out
+    import asyncio
+    import edge_tts
+    tmp_mp3 = out.with_suffix(".mp3")
+
+    async def _gen():
+        await edge_tts.Communicate(text, voice, rate=rate).save(str(tmp_mp3))
+
+    asyncio.run(_gen())
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp_mp3), "-ac", "1", "-ar", str(SR), str(out)])
+    tmp_mp3.unlink(missing_ok=True)
+    print(f"  ↓ Edge-EN ({voice}) “{text}” -> {out.relative_to(ROOT)}")
+    return out
+
+
+def en_clip(path):
+    a = decode(path, af="highpass=f=80,equalizer=f=4500:t=q:w=1.4:g=-1.5")
+    thr = max(float(np.max(np.abs(a))) * 10 ** (-40 / 20), 1e-4)
+    idx = np.where(np.abs(a) > thr)[0]
+    pad = int(0.025 * SR)
+    a = a[max(0, idx[0] - pad): idx[-1] + pad]
+    a = to_rms(a, AUD["jaRmsDb"])
+    return (a * min(1.0, 0.9 / max(float(np.max(np.abs(a))), 1e-6))).astype(np.float32)
+
+
+def en_estimate(text):
+    words = max(1, len(re.findall(r"[A-Za-z0-9']+", text)))
+    return 0.28 + 0.34 * words
+
+
 # ───────────────────────────── planning ─────────────────────────────
 def cue_frame(cue, full, units, frame):
     """Khung hình mà Pô bắt đầu đọc cụm `cue` trong câu (không có cue = đầu nhịp)."""
@@ -484,34 +554,9 @@ def plan(script, d, real_audio):
         for bi, b in enumerate(sc["beats"]):
             bid = b.get("id", f"s{si + 1}b{bi + 1}")
             say = b.get("say", "")
+            en_list = en_items_of(b)
+            inline_en = EN_MARK in say and bool(en_list)
             inline = JA_MARK in say and bool(b.get("ja"))
-            pre, _, post = say.partition(JA_MARK) if inline else (say, "", "")
-            segs_a, plain_a = parse_say(pre)
-            segs_b, plain_b = parse_say(post) if inline else ([], "")
-            jtxt = ja_display(b) if inline else ""
-            segs = segs_a + ([{"t": jtxt, "hl": False, "jp": True}] if inline else []) + segs_b
-            units_a, vdur_a = typing_units(plain_a)
-            units_b, vdur_b = typing_units(plain_b) if inline else ([], 0.0)
-            voices = {}
-            if real_audio:
-                for part, vp, _txt in beat_voice_files(d, b, bid, script):
-                    if not vp.exists():
-                        missing.append(bid if part == 0 else f"{bid}-{part + 1}")
-                    else:
-                        voices[part] = vi_clip(vp)
-                if 0 in voices:
-                    vdur_a = len(voices[0]) / SR
-                    units_a = align_units(units_a, voices[0]) if units_a else units_a
-                if 1 in voices:
-                    vdur_b = len(voices[1]) / SR
-                    units_b = align_units(units_b, voices[1]) if units_b else units_b
-            ja = None
-            if b.get("ja"):
-                spk = b["ja"].get("speakers", [2])
-                clips = [ja_clip(fetch_voicevox(d, b["ja"]["text"], s)) for s in spk] if real_audio else None
-                ja_dur = (sum(len(c) for c in clips) / SR + PACE["jaDuoGapSec"] * (len(spk) - 1)
-                          if real_audio else ja_estimate(b["ja"]["text"], spk))
-                ja = {"start": vdur_a + PACE["jaLeadSec"], "dur": ja_dur, "clips": clips, "speakers": spk}
             # Khoảng nghỉ cuối beat: ưu tiên beat.gap -> beat.pace (tight/normal/dramatic) -> mặc định theo stage
             if "gap" in b:
                 after_gap = float(b["gap"])
@@ -519,27 +564,113 @@ def plan(script, d, real_audio):
                 after_gap = float(PACE["paceGaps"][b["pace"]])
             else:
                 after_gap = PACE["hookAfterVoiceSec" if sc["stage"] == "hook" else "afterVoiceSec"]
-            if inline:
-                # "…câu này: [JA], nghĩa là …" — Vietnamese, native clip, Vietnamese again, all in one beat
-                b_start = ja["start"] + ja["dur"] + PACE["jaInlineGapSec"]
-                n_a = len(plain_a)
-                jp_chars = [k for k, ch in enumerate(jtxt) if JP_RE.match(ch)] or [len(jtxt) - 1]
-                units_j = [(ja["start"] + ja["dur"] * n / max(1, len(jp_chars)), n_a + k + 1, jtxt[k]) for n, k in enumerate(jp_chars)]
-                units_j[-1] = (units_j[-1][0], n_a + len(jtxt), units_j[-1][2])
-                units = list(units_a) + units_j + [(b_start + t, n_a + len(jtxt) + ce, tok) for t, ce, tok in units_b]
-                if not plain_b:  # sentence ends with the Japanese
-                    vdur = ja["start"] + ja["dur"]
-                    dur = vdur + (after_gap if ("gap" in b or "pace" in b) else PACE["jaTailSec"])
-                else:
-                    vdur = b_start + vdur_b
-                    dur = vdur + after_gap
-                voice_events = [(0.0, voices.get(0)), (b_start, voices.get(1))]
+
+            voices = {}
+            if real_audio:
+                for part, vp, _txt in beat_voice_files(d, b, bid, script):
+                    if not vp.exists():
+                        missing.append(bid if part == 0 else f"{bid}-{part + 1}")
+                    else:
+                        voices[part] = vi_clip(vp)
+
+            ja = None
+            en_spans = []
+            en_audio_events = []
+            if inline_en:
+                say_parts = say.split(EN_MARK)
+                segs, units, voice_events = [], [], []
+                t_cur, char_off = 0.0, 0
+                last_was_en = False
+                for pidx, sp_text in enumerate(say_parts):
+                    sk, pk = parse_say(sp_text)
+                    uk, dk = typing_units(pk)
+                    if real_audio and pidx in voices:
+                        dk = len(voices[pidx]) / SR
+                        uk = align_units(uk, voices[pidx]) if uk else uk
+                    elif not re.search(r"\w", pk):
+                        dk = 0.0
+                    segs.extend(sk)
+                    if pidx in voices:
+                        voice_events.append((t_cur, voices[pidx]))
+                    for ut, ce, tok in uk:
+                        units.append((t_cur + ut, char_off + ce, tok))
+                    char_off += len(pk)
+                    if dk > 0:
+                        t_cur += dk
+                        last_was_en = False
+                    if pidx < len(en_list):
+                        ei = en_list[pidx]
+                        if t_cur > 0:
+                            t_cur += PACE["jaLeadSec"]
+                        eclip = en_clip(fetch_edge_en(d, ei)) if real_audio else None
+                        edur = (len(eclip) / SR) if eclip is not None else en_estimate(ei["text"])
+                        etxt = ei.get("show") or ei["text"]
+                        segs.append({"t": etxt, "hl": False, "en": True})
+                        etoks = list(re.finditer(r"\S+", etxt))
+                        for k_tok, m_tok in enumerate(etoks):
+                            units.append((t_cur + edur * k_tok / max(1, len(etoks)), char_off + m_tok.end(), m_tok.group(0)))
+                        en_spans.append({"from": f + round(t_cur * FPS), "to": f + round((t_cur + edur) * FPS)})
+                        if eclip is not None:
+                            en_audio_events.append((t_cur, eclip))
+                        char_off += len(etxt)
+                        t_cur += edur
+                        last_was_en = True
+                        if pidx + 1 < len(say_parts) and re.search(r"\w", parse_say(say_parts[pidx + 1])[1]):
+                            t_cur += PACE["jaInlineGapSec"]
+                vdur = t_cur
+                dur = vdur + (after_gap if ("gap" in b or "pace" in b or not last_was_en) else PACE["jaTailSec"])
             else:
-                units, vdur = units_a, vdur_a
-                dur = vdur + after_gap
-                if ja:
-                    dur = max(dur, ja["start"] + ja["dur"] + PACE["jaTailSec"])
-                voice_events = [(0.0, voices.get(0))]
+                pre, _, post = say.partition(JA_MARK) if inline else (say, "", "")
+                segs_a, plain_a = parse_say(pre)
+                segs_b, plain_b = parse_say(post) if inline else ([], "")
+                jtxt = ja_display(b) if inline else ""
+                segs = segs_a + ([{"t": jtxt, "hl": False, "jp": True}] if inline else []) + segs_b
+                units_a, vdur_a = typing_units(plain_a)
+                units_b, vdur_b = typing_units(plain_b) if inline else ([], 0.0)
+                if real_audio:
+                    if 0 in voices:
+                        vdur_a = len(voices[0]) / SR
+                        units_a = align_units(units_a, voices[0]) if units_a else units_a
+                    if 1 in voices:
+                        vdur_b = len(voices[1]) / SR
+                        units_b = align_units(units_b, voices[1]) if units_b else units_b
+                if b.get("ja"):
+                    spk = b["ja"].get("speakers", [2])
+                    clips = [ja_clip(fetch_voicevox(d, b["ja"]["text"], s)) for s in spk] if real_audio else None
+                    ja_dur = (sum(len(c) for c in clips) / SR + PACE["jaDuoGapSec"] * (len(spk) - 1)
+                              if real_audio else ja_estimate(b["ja"]["text"], spk))
+                    ja = {"start": vdur_a + PACE["jaLeadSec"], "dur": ja_dur, "clips": clips, "speakers": spk}
+                if inline:
+                    # "…câu này: [JA], nghĩa là …" — Vietnamese, native clip, Vietnamese again, all in one beat
+                    b_start = ja["start"] + ja["dur"] + PACE["jaInlineGapSec"]
+                    n_a = len(plain_a)
+                    jp_chars = [k for k, ch in enumerate(jtxt) if JP_RE.match(ch)] or [len(jtxt) - 1]
+                    units_j = [(ja["start"] + ja["dur"] * n / max(1, len(jp_chars)), n_a + k + 1, jtxt[k]) for n, k in enumerate(jp_chars)]
+                    units_j[-1] = (units_j[-1][0], n_a + len(jtxt), units_j[-1][2])
+                    units = list(units_a) + units_j + [(b_start + t, n_a + len(jtxt) + ce, tok) for t, ce, tok in units_b]
+                    if not plain_b:  # sentence ends with the Japanese
+                        vdur = ja["start"] + ja["dur"]
+                        dur = vdur + (after_gap if ("gap" in b or "pace" in b) else PACE["jaTailSec"])
+                    else:
+                        vdur = b_start + vdur_b
+                        dur = vdur + after_gap
+                    voice_events = [(0.0, voices.get(0)), (b_start, voices.get(1))]
+                else:
+                    units, vdur = units_a, vdur_a
+                    dur = vdur + after_gap
+                    if ja:
+                        dur = max(dur, ja["start"] + ja["dur"] + PACE["jaTailSec"])
+                    if en_list:
+                        t_en = vdur_a + PACE["jaLeadSec"]
+                        for idx_e, ei in enumerate(en_list):
+                            eclip = en_clip(fetch_edge_en(d, ei)) if real_audio else None
+                            edur = (len(eclip) / SR) if eclip is not None else en_estimate(ei["text"])
+                            en_spans.append({"from": f + round(t_en * FPS), "to": f + round((t_en + edur) * FPS)})
+                            if eclip is not None:
+                                en_audio_events.append((t_en, eclip))
+                            t_en += edur + (PACE["jaDuoGapSec"] if idx_e < len(en_list) - 1 else 0.0)
+                        dur = max(dur, t_en + PACE["jaTailSec"])
+                    voice_events = [(0.0, voices.get(0))]
             if si == 0 and bi == 0 and sc["stage"] == "statement":
                 # Only legacy statement cards show a different sentence from Pô's voice
                 card_words = sum(len(l["t"].split()) for l in sc.get("props", {}).get("lines", []))
@@ -586,6 +717,8 @@ def plan(script, d, real_audio):
                         events.append(("musicBreak", at / FPS, None))
             if ja:
                 beat["ja"] = {"from": f + round(ja["start"] * FPS), "to": f + round((ja["start"] + ja["dur"]) * FPS)}
+            if en_spans:
+                beat["en"] = en_spans
             if cd:
                 beat["countdown"] = {"from": f + round(cd["start"] * FPS), "sec": cd["sec"]}
                 for k in range(cd["sec"]):
@@ -608,14 +741,19 @@ def plan(script, d, real_audio):
                     events.append(("voice", t0 + vt, vclip))
             if ja:
                 events.append(("ja", t0 + ja["start"], ja))
+            for et, eclip in en_audio_events:
+                events.append(("en", t0 + et, eclip))
             f += frames
         scene["to"] = f
         scenes.append(scene)
     if missing:
         sys.exit(f"Thiếu giọng đọc cho {len(missing)} nhịp ({', '.join(missing)}). Chạy: ./scripts/studio voice {script['id']}")
+    host = script_host(script)
+    lang = script_lang(script)
     tl = {"id": script["id"], "day": script["day"], "fps": FPS, "durationInFrames": f,
           "audioSrc": f"episodes/{script['id']}/audio.m4a", "tag": CFG["series"][script["format"]]["tag"],
-          "url": CFG["brand"]["url"], "ctaHint": CFG["brand"].get("ctaHint", ""), "word": script["word"], "moods": CFG["po"]["moods"], "scenes": scenes}
+          "url": CFG["brand"]["url"], "host": host, "lang": lang, "ctaHint": CFG["brand"].get("ctaHint", ""),
+          "word": script["word"], "moods": CFG["shiba"]["moods"] if host == "lu" else CFG["po"]["moods"], "scenes": scenes}
     if script.get("photoMeme"):
         tl["photoMeme"] = CFG["photoMeme"]
     return tl, events
@@ -787,28 +925,44 @@ def check(script, tl, rep, estimated=False):
         rep.err("cảnh đầu phải là 'hook' (hoặc 'statement' của tập cũ) có 'lines' — chữ hook phải hiện ngay frame 0")
     check_hook(first_sc, first_b, rep, estimated)
 
-    jp_at = None
-    for sc, b in beats:
-        on_screen = sc["stage"] in ("word", "versus", "example") or JP_RE.search(json.dumps(sc["props"], ensure_ascii=False))
-        if on_screen or JP_RE.search("".join(s["t"] for s in b["say"]["segs"])):
-            jp_at = sec(sc["from"] if on_screen else b["from"])
-            break
-    if jp_at is None or jp_at > LIM["firstJapaneseBySec"]:
-        rep.err(f"tiếng Nhật đầu tiên xuất hiện ở {jp_at}s (phải ≤ {LIM['firstJapaneseBySec']}s)")
+    lang = script_lang(script)
+    host = script_host(script)
+    valid_moods = CFG["shiba"]["moods"] if host == "lu" else CFG["po"]["moods"]
+
+    if lang == "en":
+        en_at = None
+        for sc, b in beats:
+            has_en = bool(b.get("en")) or bool(re.search(r"\b[A-Za-z]{3,}\b", json.dumps(sc["props"], ensure_ascii=False)))
+            if has_en:
+                en_at = sec(sc["from"] if sc["stage"] == "hook" else b["from"])
+                break
+        if en_at is None or en_at > LIM["firstJapaneseBySec"]:
+            rep.err(f"tiếng Anh đầu tiên xuất hiện ở {en_at}s (phải ≤ {LIM['firstJapaneseBySec']}s)")
+        else:
+            rep.note(f"tiếng Anh lên hình ở {en_at:.1f}s")
     else:
-        rep.note(f"tiếng Nhật lên hình ở {jp_at:.1f}s")
+        jp_at = None
+        for sc, b in beats:
+            on_screen = sc["stage"] in ("word", "versus", "example") or JP_RE.search(json.dumps(sc["props"], ensure_ascii=False))
+            if on_screen or JP_RE.search("".join(s["t"] for s in b["say"]["segs"])):
+                jp_at = sec(sc["from"] if on_screen else b["from"])
+                break
+        if jp_at is None or jp_at > LIM["firstJapaneseBySec"]:
+            rep.err(f"tiếng Nhật đầu tiên xuất hiện ở {jp_at}s (phải ≤ {LIM['firstJapaneseBySec']}s)")
+        else:
+            rep.note(f"tiếng Nhật lên hình ở {jp_at:.1f}s")
 
     for sc, b in beats:
         dur = sec(b["to"] - b["from"])
         plain = "".join(s["t"] for s in b["say"]["segs"])
         if not plain.strip():
-            rep.err(f"[{b['id']}] thiếu 'say' — nhịp nào Pô cũng phải nói")
+            rep.err(f"[{b['id']}] thiếu 'say' — nhịp nào nhân vật cũng phải nói")
         if len(plain) > LIM["sayMaxChars"]:
             rep.err(f"[{b['id']}] câu thoại {len(plain)} ký tự (> {LIM['sayMaxChars']}) — tách nhịp")
         if dur > LIM["beatMaxSec"]:
             rep.err(f"[{b['id']}] nhịp dài {dur:.1f}s (> {LIM['beatMaxSec']}s) — màn hình đứng quá lâu")
-        if b["po"] not in CFG["po"]["moods"]:
-            rep.err(f"[{b['id']}] mood '{b['po']}' không có (chọn: {', '.join(CFG['po']['moods'])})")
+        if b["po"] not in valid_moods:
+            rep.err(f"[{b['id']}] mood '{b['po']}' không có cho {host} (chọn: {', '.join(valid_moods)})")
         for el in b["show"]:
             if el not in STAGE_ELEMENTS.get(sc["stage"], []):
                 rep.err(f"[{b['id']}] stage '{sc['stage']}' không có phần tử '{el}' (có: {STAGE_ELEMENTS.get(sc['stage'])})")
@@ -1046,6 +1200,9 @@ def cmd_build(arg):
                 put(ja, tt, c)
                 duck_ja[int((tt - 0.06) * SR): int(tt * SR) + len(c) + int(0.1 * SR)] = 1
                 tt += len(c) / SR + PACE["jaDuoGapSec"]
+        elif kind == "en":
+            put(ja, t, payload)
+            duck_ja[max(0, int((t - 0.05) * SR)): int(t * SR) + len(payload) + int(0.08 * SR)] = 1
         elif kind == "voice":
             put(voice, t, payload)
             duck_vi[int(t * SR): int(t * SR) + len(payload)] = 1
@@ -1169,6 +1326,19 @@ def cmd_verify(arg):
                     state = "khớp" if ok else "LỆCH — nghe lại bằng tai"
                     results.append({"text": b["ja"]["text"], "speaker": spk, "heard": " / ".join(hs), "match": round(ratio, 2), "state": state})
                     (rep.note if ok else rep.warn)(f"s{spk} “{b['ja']['text']}” → máy nghe “{' / '.join(hs)}” ({ratio:.0%}){'' if ok else ' — NGHE LẠI BẰNG TAI'}")
+            for ei in en_items_of(b):
+                en_cfg = CFG.get("enTts", {"voice": "en-US-AndrewNeural", "rate": "-6%"})
+                p = en_cache_path(d, ei["text"], ei.get("voice") or en_cfg["voice"], ei.get("rate") or en_cfg.get("rate", "-6%"))
+                if not p.exists():
+                    rep.err(f"thiếu clip tiếng Anh “{ei['text']}”")
+                    continue
+                got_en = heard(p, "en")
+                ew = lambda s: re.sub(r"[^\w\s]", " ", s.lower()).split()
+                ratio = difflib.SequenceMatcher(None, ew(ei["text"]), ew(got_en)).ratio()
+                ok = ratio >= 0.8
+                state = "khớp" if ok else "LỆCH — nghe lại bằng tai"
+                results.append({"text": ei["text"], "enVoice": ei.get("voice") or en_cfg["voice"], "heard": got_en, "match": round(ratio, 2), "state": state})
+                (rep.note if ok else rep.warn)(f"EN “{ei['text']}” → máy nghe “{got_en}” ({ratio:.0%}){'' if ok else ' — NGHE LẠI BẰNG TAI'}")
     words = lambda x: re.sub(r"[^\w\s]", " ", x.lower()).split()
     url_words = words(CFG["brand"]["urlSpoken"])
     for _, b, bid in beat_ids(script):
@@ -1312,6 +1482,9 @@ def cmd_post(arg):
     qa = json.loads((out / "qa.json").read_text(encoding="utf-8")) if (out / "qa.json").exists() else {}
     ver = json.loads((out / "verify.json").read_text(encoding="utf-8")) if (out / "verify.json").exists() else []
     ja_lines = [f"- [ ] s{r['speaker']} “{r['text']}” — máy nghe “{r['heard']}” ({r['state']})" for r in ver if "speaker" in r]
+    en_lines = [f"- [ ] EN “{r['text']}” — máy nghe “{r['heard']}” ({r['state']})" for r in ver if "enVoice" in r]
+    native_lines = ja_lines + en_lines
+    deck_name = "Bẫy Từ Quen Cùng Lu" if script_lang(script) == "en" else "Nhật ký Pô"
     vi_flag = [f"- [ ] [{r['beat']}] “{r['want']}” — máy nghe “{r['heard']}” ({r['match']:.0%})"
                for r in ver if "beat" in r and (r["match"] < CFG["whisper"]["viWarnBelow"] or r.get("url") not in (None, "ok"))]
     w = script["word"]
@@ -1341,11 +1514,11 @@ Series: **{CFG['series'][script['format']]['playlist']}** (thêm vào playlist c
 Chọn khung ở giây 0 (`out/{ep_id}/frame0.jpg`). Chữ bìa: **{post.get('coverText', w['jp'] + ' = ?')}**
 
 ## Việc trên langoo.org trước khi đăng
-{chr(10).join(f"- [ ] Từ **{x['jp']}** ({x['kana']}) đã có trong bộ thẻ công khai “Nhật ký Pô” (xem PLAYBOOK §7)" for x in words)}
+{chr(10).join(f"- [ ] Từ **{x['jp']}** ({x['kana']}) đã có trong bộ thẻ công khai “{deck_name}” (xem PLAYBOOK §7)" for x in words)}
 - [ ] Phần mô tả hồ sơ TikTok có ghi `langoo.org` (chưa đủ 1.000 follower thì chưa gắn được link bấm)
 
 ## Chỉ người mới kiểm được (máy không nghe/không cảm được)
-{chr(10).join(ja_lines) if ja_lines else '- (không có câu tiếng Nhật)'}
+{chr(10).join(native_lines) if native_lines else '- (không có câu ngoại ngữ)'}
 {chr(10).join(vi_flag) if vi_flag else '- (mọi câu tiếng Việt máy nghe đều khớp kịch bản)'}
 - [ ] Bật loa điện thoại nghe 1 lượt: giọng có tự nhiên không, tên miền đọc có đúng không, nhạc có lấn giọng không
 - [ ] Tắt tiếng xem 1 lượt: vẫn hiểu và vẫn buồn cười

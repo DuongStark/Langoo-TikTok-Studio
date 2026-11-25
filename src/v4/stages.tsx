@@ -594,12 +594,13 @@ export const Quiz: React.FC<StageProps> = ({ f, fps, scene, els, jaOn }) => {
 
 // ───────── langoo: the 3-second ending — the word is already saved on the product ─────────
 export const Langoo: React.FC<StageProps> = ({ f, fps, scene, tl }) => {
-  const { teaser, words, passport, riddle } = scene.props;
+  const { teaser, words, passport, riddle, badge } = scene.props;
   const local = f - scene.from;
   const card = pop(local, 3, fps, 190, 14);
   const url = pop(local, 9, fps, 240, 11);
   const tz = pop(local, 22, fps, 200, 13);
   const w = tl.word;
+  const isEn = tl.lang === 'en';
   const [tA, tB] = (teaser ?? '').split('▸').map((s: string) => s.trim());
   return (
     <Box>
@@ -614,7 +615,7 @@ export const Langoo: React.FC<StageProps> = ({ f, fps, scene, tl }) => {
           shadow={11}
         >
           <Pill bg="#DCFCE7" color="#15803D" size={34} style={{ boxShadow: 'none', borderWidth: 3 }}>
-            ✓ Đã lưu vào thẻ ôn
+            {badge ?? '✓ Đã lưu vào thẻ ôn'}
           </Pill>
           {words ? (
             words.map((x: any, i: number) => {
@@ -633,16 +634,16 @@ export const Langoo: React.FC<StageProps> = ({ f, fps, scene, tl }) => {
                     transform: `translateX(${interpolate(p, [0, 1], [-40, 0])}px)`,
                   }}
                 >
-                  <span style={{ fontFamily: JP_SERIF, fontWeight: 700, fontSize: Math.min(72, Math.floor(560 / [...x.jp].length)), lineHeight: 1.3, color: INK, whiteSpace: 'nowrap' }}>{x.jp}</span>
+                  <span style={{ fontFamily: isEn ? FONT : JP_SERIF, fontWeight: 800, fontSize: Math.min(isEn ? 64 : 72, Math.floor((isEn ? 720 : 560) / [...x.jp].length)), lineHeight: 1.3, color: INK, whiteSpace: 'nowrap' }}>{x.jp}</span>
                   <span style={{ fontFamily: FONT, fontWeight: 700, fontSize: 40, color: '#15803D', whiteSpace: 'nowrap' }}>{x.meaning}</span>
                 </div>
               );
             })
           ) : (
             <>
-              <div style={{ fontFamily: JP_SERIF, fontWeight: 700, fontSize: Math.min(150, Math.floor(800 / w.jp.length)), lineHeight: 1.22, color: INK }}>{w.jp}</div>
-              <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 46, color: '#15803D' }}>
-                <span style={{ fontFamily: JP_SANS, color: BLUE }}>{w.kana}</span>
+              <div style={{ fontFamily: isEn ? FONT : JP_SERIF, fontWeight: isEn ? 800 : 700, fontSize: Math.min(isEn ? 104 : 150, Math.floor((isEn ? 1050 : 800) / w.jp.length)), lineHeight: 1.22, color: INK }}>{w.jp}</div>
+              <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: isEn ? 40 : 46, color: '#15803D' }}>
+                <span style={{ fontFamily: isEn ? FONT : JP_SANS, color: BLUE }}>{w.kana}</span>
                 {'  ·  '}
                 {w.meaning}
               </div>
@@ -657,6 +658,8 @@ export const Langoo: React.FC<StageProps> = ({ f, fps, scene, tl }) => {
             num={passport.num ?? tl.day}
             total={passport.total ?? 100}
             jp={passport.jp ?? w.jp}
+            title={passport.title ?? (isEn ? 'BẪY TỪ QUEN' : 'HỘ CHIẾU NHẬT')}
+            latin={passport.latin ?? isEn}
             x={W - 148}
             y={72}
           />
@@ -676,9 +679,9 @@ export const Langoo: React.FC<StageProps> = ({ f, fps, scene, tl }) => {
       </div>
       {riddle ? (
         <div style={{ opacity: tz > 0 ? 1 : 0, transform: `translateY(${interpolate(tz, [0, 1], [30, 0])}px) rotate(-1deg)` }}>
-          <Pill bg={PAPER} size={36} style={{ padding: '4px 28px 0', gap: 16 }}>
+          <Pill bg={PAPER} size={34} style={{ padding: '4px 26px 0', gap: 14 }}>
             <span style={{ color: RED }}>ĐỐ TẬP SAU:</span>
-            <span style={{ fontFamily: JP_SERIF, fontSize: 48, color: BLUE }}>{riddle.jp}</span>
+            <span style={{ fontFamily: isEn ? FONT : JP_SERIF, fontSize: isEn ? 40 : 48, color: BLUE }}>{riddle.jp}</span>
             <span style={{ color: ORANGE }}>{riddle.prompt ?? '= ??? (comment đoán đi!)'}</span>
           </Pill>
         </div>

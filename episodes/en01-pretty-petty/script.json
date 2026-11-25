@@ -1,0 +1,150 @@
+{
+  "id": "en01-pretty-petty",
+  "day": 1,
+  "title": "Bị crush block vì gõ thiếu đúng 1 chữ R: pretty vs petty",
+  "format": "bay-tu-quen",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu",
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "pretty ≠ petty",
+    "kana": "/ˈprɪt.i/ · /ˈpet.i/",
+    "meaning": "xinh đẹp ≠ nhỏ mọn"
+  },
+  "creative": {
+    "idea": "Lu nhắn tin khen crush nhưng gõ rớt mất chữ R làm từ PRETTY vỡ thành PETTY (nhỏ mọn) và bị block thẳng mặt, rồi mở langoo.org nghe phân biệt phát âm và chốt mẹo chữ R đội vương miện.",
+    "moments": [
+      "hook: khung chat hồng hiện tin nhắn 'You're so petty!' bị crush BLOCK ngay lập tức + ImpactFrame + tem BLOCKED đỏ",
+      "giữa: 6 ô chữ PRETTY 3D — chữ R bằng vàng rớt rơi theo trọng lực vỡ thành 7 mảnh, ImpactFrame lật nền tối lộ nghĩa 'NHỎ MỌN · CHẤP NHẶT', rồi 2 thẻ loa langoo.org nhảy sóng âm đúng theo giọng bản xứ Mỹ đọc pretty vs petty",
+      "kết: mẹo nhớ 3 giây (R đội vương miện = Rạng rỡ), thẻ lưu bộ 'Bẫy Từ Quen #01/50' trên langoo.org + câu đố tập sau diary vs dairy"
+    ],
+    "different": "Tập mở màn kênh Tiếng Anh Cún Lu cho khán giả trẻ: thế giới khung chat Gen Z + vật lý rớt chữ cái vỡ mảnh + phòng nghe phát âm song song của langoo.org tích hợp giọng bản xứ Mỹ giữa câu."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "crush_block",
+        "lines": [
+          { "t": "Lu bị block thẳng mặt", "accent": true },
+          { "t": "vì thiếu đúng một chữ R!" }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pace": "tight",
+          "say": "Lu vừa bị crush *block thẳng mặt* chỉ vì nhắn thiếu đúng một chữ R trong tiếng Anh!",
+          "tts": "Lu vừa bị cờ rớt bờ lốc thẳng mặt, chỉ vì nhắn thiếu đúng một chữ e rờ trong tiếng Anh.",
+          "cues": [
+            { "do": "block", "on": "block thẳng mặt", "sfx": "impact", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "letter_drop",
+        "transition": "iris",
+        "transitionColor": "#FF4D8D"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "story",
+          "po": "laugh",
+          "pace": "tight",
+          "say": "Chuyện là Lu định nhắn khen cậu ấy xinh đẹp là {en}, ai dè tay gõ nhanh quá lại *rớt mất chữ R* thành {en} lúc nào không hay!",
+          "tts": "Chuyện là Lu định nhắn khen cậu ấy xinh đẹp là {en}, ai dè tay gõ nhanh quá lại rớt mất chữ e rờ thành {en} lúc nào không hay.",
+          "en": [
+            { "text": "You're so pretty.", "show": "You're so pretty" },
+            { "text": "petty", "show": "petty" }
+          ],
+          "cues": [
+            { "do": "drop_r", "on": "rớt mất chữ R", "sfx": "boing", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "twist",
+          "po": "deadline",
+          "pace": "dramatic",
+          "say": "Chỉ thiếu đúng một chữ cái thôi, mà từ xinh đẹp biến thẳng thành *nhỏ mọn, hay chấp nhặt* luôn đó trời ơi!",
+          "tts": "Chỉ thiếu đúng một chữ cái thôi, mà từ xinh đẹp biến thẳng thành nhỏ mọn, hay chấp nhặt luôn đó trời ơi.",
+          "cues": [
+            { "do": "twist", "on": "nhỏ mọn", "sfx": "jingle_que", "vol": 0.9, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": {
+        "set": "langoo_audio_lab",
+        "transition": "slash",
+        "transitionColor": "#2563EB"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "pronounce",
+          "po": "point",
+          "pace": "tight",
+          "say": "Hai từ này đọc cũng khác hẳn nhau nha — Lu phải mở ngay *langoo.org* bật loa nghe lại: xinh đẹp có âm R nhẹ là {en}, còn nhỏ mọn đọc gọn là {en}.",
+          "tts": "Hai từ này đọc cũng khác hẳn nhau nha, Lu phải mở ngay langoo.org bật loa nghe lại, xinh đẹp có âm e rờ nhẹ là {en}, còn nhỏ mọn đọc gọn là {en}.",
+          "en": [
+            { "text": "pretty", "show": "pretty" },
+            { "text": "petty", "show": "petty" }
+          ],
+          "cues": [
+            { "do": "scan", "on": "langoo.org", "sfx": "pop", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "trick",
+          "po": "cheer",
+          "pace": "tight",
+          "say": "Mẹo nhớ cực nhanh cho cậu nè: có chữ R là *rạng rỡ xinh đẹp*, mất chữ R là *rơi hết điểm* thành nhỏ mọn liền!",
+          "tts": "Mẹo nhớ cực nhanh cho cậu nè, có chữ e rờ là rạng rỡ xinh đẹp, mất chữ e rờ là rơi hết điểm thành nhỏ mọn liền.",
+          "cues": [
+            { "do": "crown", "on": "rạng rỡ", "sfx": "jingle_reveal", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "props": {
+        "badge": "✓ Đã lưu: Bẫy Từ Quen #01/50",
+        "passport": { "num": 1, "total": 50, "jp": "pretty", "title": "BẪY TỪ QUEN", "latin": true },
+        "teaser": "TẬP SAU ▸ Dear Dairy?! (nhật ký hay sữa bò)",
+        "riddle": { "jp": "diary vs dairy", "prompt": "cái nào là nhật ký? 👇" }
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "wave",
+          "pace": "normal",
+          "say": "Mình gom sẵn cả bộ thẻ Bẫy Từ Quen trên *langoo.org* rồi, cậu ghé học miễn phí cùng Lu để tập sau né bẫy viết nhật ký thành sữa bò nha!",
+          "tts": "Mình gom sẵn cả bộ thẻ bẫy từ quen trên langoo.org rồi, cậu ghé học miễn phí cùng Lu để tập sau né bẫy viết nhật ký thành sữa bò nha.",
+          "sfx": "jingle_langoo",
+          "sfxVol": 0.85
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "Lu bị block thẳng mặt vì thiếu đúng 1 chữ R!",
+    "caption": "Thả thính crush mà gõ rớt đúng 1 chữ R là xác định bay màu luôn á 😭 Nhớ mẹo 3 giây của Lu: có R là Rạng rỡ (pretty), mất R là Rơi hết điểm (petty = nhỏ mọn)! Lu đã gom sẵn trọn bộ thẻ 'Bẫy Từ Quen' + phát âm chuẩn bản xứ miễn phí trên langoo.org để tụi mình cày mỗi ngày nha 🐶✨",
+    "hashtags": ["hoctienganh", "tienganhgiaotiep", "tuvungtienganh", "langoo", "cunlu"],
+    "pinnedComment": "Đố mấy bạn tập sau: 'diary' hay 'dairy' mới là cuốn nhật ký? Comment bên dưới rồi ghé langoo.org học trọn bộ Bẫy Từ Quen cùng Lu nha 👇🐶"
+  }
+}

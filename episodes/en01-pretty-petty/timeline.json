@@ -1,0 +1,1164 @@
+{
+ "id": "en01-pretty-petty",
+ "day": 1,
+ "fps": 30,
+ "durationInFrames": 1145,
+ "audioSrc": "episodes/en01-pretty-petty/audio.m4a",
+ "tag": "BẪY TỪ QUEN",
+ "url": "langoo.org",
+ "host": "lu",
+ "lang": "en",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "pretty ≠ petty",
+  "kana": "/ˈprɪt.i/ · /ˈpet.i/",
+  "meaning": "xinh đẹp ≠ nhỏ mọn"
+ },
+ "moods": {
+  "idle": {
+   "emotion": "00_idle",
+   "a": 0,
+   "b": 0
+  },
+  "coffee": {
+   "emotion": "01_idle_coffee",
+   "a": 6,
+   "b": 92
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 4,
+   "b": 72
+  },
+  "shock": {
+   "emotion": "03_shock_hook",
+   "a": 10,
+   "b": 82
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 12,
+   "b": 90
+  },
+  "think": {
+   "emotion": "05_think_confused",
+   "a": 10,
+   "b": 88
+  },
+  "eureka": {
+   "emotion": "06_eureka_idea",
+   "a": 12,
+   "b": 88
+  },
+  "cheer": {
+   "emotion": "07_happy_cheer",
+   "a": 18,
+   "b": 88
+  },
+  "deadline": {
+   "emotion": "08_deadline_tired",
+   "a": 12,
+   "b": 90
+  },
+  "laugh": {
+   "emotion": "09_laugh_tease",
+   "a": 12,
+   "b": 88
+  },
+  "laptop": {
+   "emotion": "10_laptop_type",
+   "a": 10,
+   "b": 90
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "crush_block",
+    "lines": [
+     {
+      "t": "Lu bị block thẳng mặt",
+      "accent": true
+     },
+     {
+      "t": "vì thiếu đúng một chữ R!"
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 125,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Lu vừa bị crush ",
+        "hl": false
+       },
+       {
+        "t": "block thẳng mặt",
+        "hl": true
+       },
+       {
+        "t": " chỉ vì nhắn thiếu đúng một chữ R trong tiếng Anh!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        9
+       ],
+       [
+        16,
+        15
+       ],
+       [
+        23,
+        21
+       ],
+       [
+        31,
+        27
+       ],
+       [
+        38,
+        31
+       ],
+       [
+        43,
+        35
+       ],
+       [
+        57,
+        38
+       ],
+       [
+        62,
+        43
+       ],
+       [
+        68,
+        49
+       ],
+       [
+        74,
+        54
+       ],
+       [
+        81,
+        58
+       ],
+       [
+        87,
+        62
+       ],
+       [
+        92,
+        64
+       ],
+       [
+        98,
+        70
+       ],
+       [
+        103,
+        76
+       ],
+       [
+        109,
+        81
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        35,
+        0
+       ],
+       [
+        35,
+        81,
+        57
+       ]
+      ],
+      "doneAt": 116
+     },
+     "cues": [
+      {
+       "do": "block",
+       "at": 23
+      }
+     ]
+    }
+   ],
+   "to": 125
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "letter_drop",
+    "transition": "iris",
+    "transitionColor": "#FF4D8D"
+   },
+   "start": [],
+   "from": 125,
+   "beats": [
+    {
+     "id": "story",
+     "from": 125,
+     "to": 340,
+     "po": "laugh",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chuyện là Lu định nhắn khen cậu ấy xinh đẹp là ",
+        "hl": false
+       },
+       {
+        "t": "You're so pretty",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ", ai dè tay gõ nhanh quá lại ",
+        "hl": false
+       },
+       {
+        "t": "rớt mất chữ R",
+        "hl": true
+       },
+       {
+        "t": " thành ",
+        "hl": false
+       },
+       {
+        "t": "petty",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": " lúc nào không hay!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        6
+       ],
+       [
+        5,
+        9
+       ],
+       [
+        10,
+        12
+       ],
+       [
+        14,
+        17
+       ],
+       [
+        19,
+        22
+       ],
+       [
+        25,
+        27
+       ],
+       [
+        31,
+        31
+       ],
+       [
+        35,
+        34
+       ],
+       [
+        40,
+        39
+       ],
+       [
+        44,
+        43
+       ],
+       [
+        50,
+        46
+       ],
+       [
+        61,
+        53
+       ],
+       [
+        70,
+        56
+       ],
+       [
+        79,
+        63
+       ],
+       [
+        94,
+        67
+       ],
+       [
+        99,
+        70
+       ],
+       [
+        105,
+        74
+       ],
+       [
+        110,
+        77
+       ],
+       [
+        115,
+        83
+       ],
+       [
+        120,
+        87
+       ],
+       [
+        125,
+        91
+       ],
+       [
+        130,
+        95
+       ],
+       [
+        137,
+        99
+       ],
+       [
+        146,
+        103
+       ],
+       [
+        151,
+        105
+       ],
+       [
+        156,
+        111
+       ],
+       [
+        168,
+        117
+       ],
+       [
+        188,
+        121
+       ],
+       [
+        194,
+        125
+       ],
+       [
+        200,
+        131
+       ],
+       [
+        205,
+        136
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        46,
+        0
+       ],
+       [
+        46,
+        91,
+        61
+       ],
+       [
+        91,
+        136,
+        130
+       ]
+      ],
+      "doneAt": 211
+     },
+     "cues": [
+      {
+       "do": "drop_r",
+       "at": 255
+      }
+     ],
+     "en": [
+      {
+       "from": 186,
+       "to": 213
+      },
+      {
+       "from": 293,
+       "to": 306
+      }
+     ]
+    },
+    {
+     "id": "twist",
+     "from": 340,
+     "to": 499,
+     "po": "deadline",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chỉ thiếu đúng một chữ cái thôi, mà từ xinh đẹp biến thẳng thành ",
+        "hl": false
+       },
+       {
+        "t": "nhỏ mọn, hay chấp nhặt",
+        "hl": true
+       },
+       {
+        "t": " luôn đó trời ơi!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        9
+       ],
+       [
+        10,
+        14
+       ],
+       [
+        14,
+        18
+       ],
+       [
+        21,
+        22
+       ],
+       [
+        26,
+        26
+       ],
+       [
+        32,
+        32
+       ],
+       [
+        42,
+        35
+       ],
+       [
+        48,
+        38
+       ],
+       [
+        53,
+        43
+       ],
+       [
+        57,
+        47
+       ],
+       [
+        65,
+        52
+       ],
+       [
+        70,
+        58
+       ],
+       [
+        74,
+        64
+       ],
+       [
+        79,
+        68
+       ],
+       [
+        83,
+        73
+       ],
+       [
+        98,
+        77
+       ],
+       [
+        104,
+        82
+       ],
+       [
+        113,
+        87
+       ],
+       [
+        118,
+        92
+       ],
+       [
+        122,
+        95
+       ],
+       [
+        128,
+        100
+       ],
+       [
+        133,
+        104
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        32,
+        0
+       ],
+       [
+        32,
+        73,
+        42
+       ],
+       [
+        73,
+        104,
+        98
+       ]
+      ],
+      "doneAt": 139
+     },
+     "cues": [
+      {
+       "do": "twist",
+       "at": 419
+      }
+     ]
+    }
+   ],
+   "to": 499
+  },
+  {
+   "stage": "hook",
+   "tint": "blue",
+   "props": {
+    "set": "langoo_audio_lab",
+    "transition": "slash",
+    "transitionColor": "#2563EB"
+   },
+   "start": [],
+   "from": 499,
+   "beats": [
+    {
+     "id": "pronounce",
+     "from": 499,
+     "to": 754,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Hai từ này đọc cũng khác hẳn nhau nha — Lu phải mở ngay ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " bật loa nghe lại: xinh đẹp có âm R nhẹ là ",
+        "hl": false
+       },
+       {
+        "t": "pretty",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ", còn nhỏ mọn đọc gọn là ",
+        "hl": false
+       },
+       {
+        "t": "petty",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        15,
+        14
+       ],
+       [
+        24,
+        19
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        36,
+        28
+       ],
+       [
+        41,
+        33
+       ],
+       [
+        52,
+        37
+       ],
+       [
+        58,
+        39
+       ],
+       [
+        62,
+        42
+       ],
+       [
+        67,
+        47
+       ],
+       [
+        71,
+        50
+       ],
+       [
+        76,
+        55
+       ],
+       [
+        82,
+        66
+       ],
+       [
+        110,
+        70
+       ],
+       [
+        115,
+        74
+       ],
+       [
+        119,
+        79
+       ],
+       [
+        134,
+        84
+       ],
+       [
+        138,
+        89
+       ],
+       [
+        145,
+        93
+       ],
+       [
+        150,
+        96
+       ],
+       [
+        154,
+        99
+       ],
+       [
+        159,
+        101
+       ],
+       [
+        163,
+        105
+       ],
+       [
+        168,
+        108
+       ],
+       [
+        179,
+        115
+       ],
+       [
+        199,
+        120
+       ],
+       [
+        204,
+        124
+       ],
+       [
+        209,
+        128
+       ],
+       [
+        214,
+        132
+       ],
+       [
+        220,
+        136
+       ],
+       [
+        225,
+        139
+       ],
+       [
+        237,
+        145
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        42,
+        0
+       ],
+       [
+        42,
+        84,
+        67
+       ],
+       [
+        84,
+        116,
+        138
+       ],
+       [
+        116,
+        146,
+        199
+       ]
+      ],
+      "doneAt": 251
+     },
+     "cues": [
+      {
+       "do": "scan",
+       "at": 581
+      }
+     ],
+     "en": [
+      {
+       "from": 678,
+       "to": 692
+      },
+      {
+       "from": 736,
+       "to": 750
+      }
+     ]
+    },
+    {
+     "id": "trick",
+     "from": 754,
+     "to": 930,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mẹo nhớ cực nhanh cho cậu nè: có chữ R là ",
+        "hl": false
+       },
+       {
+        "t": "rạng rỡ xinh đẹp",
+        "hl": true
+       },
+       {
+        "t": ", mất chữ R là ",
+        "hl": false
+       },
+       {
+        "t": "rơi hết điểm",
+        "hl": true
+       },
+       {
+        "t": " thành nhỏ mọn liền!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        19,
+        17
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        30,
+        25
+       ],
+       [
+        35,
+        29
+       ],
+       [
+        50,
+        32
+       ],
+       [
+        55,
+        36
+       ],
+       [
+        60,
+        38
+       ],
+       [
+        65,
+        41
+       ],
+       [
+        71,
+        46
+       ],
+       [
+        76,
+        49
+       ],
+       [
+        82,
+        54
+       ],
+       [
+        86,
+        59
+       ],
+       [
+        98,
+        63
+       ],
+       [
+        107,
+        67
+       ],
+       [
+        113,
+        69
+       ],
+       [
+        118,
+        72
+       ],
+       [
+        127,
+        76
+       ],
+       [
+        132,
+        80
+       ],
+       [
+        139,
+        85
+       ],
+       [
+        145,
+        91
+       ],
+       [
+        150,
+        95
+       ],
+       [
+        155,
+        99
+       ],
+       [
+        161,
+        105
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        29,
+        0
+       ],
+       [
+        29,
+        59,
+        50
+       ],
+       [
+        59,
+        105,
+        98
+       ]
+      ],
+      "doneAt": 167
+     },
+     "cues": [
+      {
+       "do": "crown",
+       "at": 825
+      }
+     ]
+    }
+   ],
+   "to": 930
+  },
+  {
+   "stage": "langoo",
+   "tint": "midnight",
+   "props": {
+    "badge": "✓ Đã lưu: Bẫy Từ Quen #01/50",
+    "passport": {
+     "num": 1,
+     "total": 50,
+     "jp": "pretty",
+     "title": "BẪY TỪ QUEN",
+     "latin": true
+    },
+    "teaser": "TẬP SAU ▸ Dear Dairy?! (nhật ký hay sữa bò)",
+    "riddle": {
+     "jp": "diary vs dairy",
+     "prompt": "cái nào là nhật ký? 👇"
+    }
+   },
+   "start": [],
+   "from": 930,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 930,
+     "to": 1145,
+     "po": "wave",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mình gom sẵn cả bộ thẻ Bẫy Từ Quen trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi, cậu ghé học miễn phí cùng Lu để tập sau né bẫy viết nhật ký thành sữa bò nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        10,
+        12
+       ],
+       [
+        15,
+        15
+       ],
+       [
+        20,
+        18
+       ],
+       [
+        26,
+        22
+       ],
+       [
+        30,
+        26
+       ],
+       [
+        35,
+        29
+       ],
+       [
+        41,
+        34
+       ],
+       [
+        45,
+        39
+       ],
+       [
+        50,
+        50
+       ],
+       [
+        82,
+        55
+       ],
+       [
+        86,
+        59
+       ],
+       [
+        91,
+        63
+       ],
+       [
+        106,
+        67
+       ],
+       [
+        110,
+        72
+       ],
+       [
+        116,
+        76
+       ],
+       [
+        123,
+        81
+       ],
+       [
+        129,
+        84
+       ],
+       [
+        134,
+        87
+       ],
+       [
+        138,
+        91
+       ],
+       [
+        150,
+        95
+       ],
+       [
+        158,
+        98
+       ],
+       [
+        163,
+        102
+       ],
+       [
+        167,
+        107
+       ],
+       [
+        174,
+        112
+       ],
+       [
+        181,
+        115
+       ],
+       [
+        185,
+        121
+       ],
+       [
+        192,
+        125
+       ],
+       [
+        196,
+        128
+       ],
+       [
+        201,
+        133
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        55,
+        0
+       ],
+       [
+        55,
+        84,
+        86
+       ],
+       [
+        84,
+        133,
+        134
+       ]
+      ],
+      "doneAt": 207
+     }
+    }
+   ],
+   "to": 1145
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.6,
+  "bgm": "po_comedy_bounce"
+ }
+}

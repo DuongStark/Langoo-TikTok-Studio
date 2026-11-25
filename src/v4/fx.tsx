@@ -704,9 +704,11 @@ export const PassportStamp: React.FC<{
   num: number;
   total?: number;
   jp: string;
+  title?: string;
+  latin?: boolean;
   x?: number;
   y?: number;
-}> = ({ f, fps, at = 8, num, total = 100, jp, x = 860, y = 415 }) => {
+}> = ({ f, fps, at = 8, num, total = 100, jp, title = 'HỘ CHIẾU NHẬT', latin = false, x = 860, y = 415 }) => {
   if (f < at) return null;
   const p = pop(f, at, fps, 340, 12);
   const tag = `#${String(num).padStart(2, '0')}/${total}`;
@@ -740,9 +742,9 @@ export const PassportStamp: React.FC<{
           boxSizing: 'border-box',
         }}
       >
-        <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 22, letterSpacing: 1.5, lineHeight: 1 }}>HỘ CHIẾU NHẬT</div>
+        <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 20, letterSpacing: 1.2, lineHeight: 1 }}>{title}</div>
         <div style={{ width: 150, height: 3, backgroundColor: RED, margin: '6px 0' }} />
-        <div style={{ fontFamily: '"Noto Serif CJK JP", "Yu Gothic", serif', fontWeight: 900, fontSize: Math.min(54, Math.floor(155 / Math.max(2, [...jp].length))), lineHeight: 1.1 }}>{jp}</div>
+        <div style={{ fontFamily: latin ? FONT : '"Noto Serif CJK JP", "Yu Gothic", serif', fontWeight: 900, fontSize: Math.min(latin ? 38 : 54, Math.floor((latin ? 240 : 155) / Math.max(2, [...jp].length))), lineHeight: 1.1 }}>{jp}</div>
         <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 28, lineHeight: 1.1, marginTop: 4 }}>{tag} ✓</div>
       </div>
     </div>

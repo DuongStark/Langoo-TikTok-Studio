@@ -14,6 +14,7 @@ Cách ghi:
 
 ## Trạng thái hiện tại
 
+* **Tập mở màn kênh Tiếng Anh Cún Lu (`en01-pretty-petty` — series mới `Bẫy Từ Quen` cho khán giả trẻ/rộng, chủ kênh duyệt 25/11) đã dựng hoàn thiện trọn gói:** **38,2s**, **−14,1 LUFS**, hook motion **30,0%**, màn hình trống **34%**, đứng hình max **1,4s**, Verify & QA **✓ ĐẠT** (4/4 câu tiếng Anh `en-US-JennyNeural` khớp Whisper **100%**, đã tự nghe kiểm tai trực tiếp audio tổng & mở kiểm `frame0.jpg` + `sheet.jpg`). Bộ set: `src/v4/sets/pretty_petty.tsx`. Studio đã nâng cấp hỗ trợ đầy đủ **tiếng Anh bản xứ `{en}` (Edge Neural TTS)** (nhiều `{en}` trong cùng 1 beat, tự kiểm Whisper `en`) + chế độ **host Cún Lu** (`host: "lu"`, `lang: "en"`) mà không ảnh hưởng các tập Mèo Pô. File đầu ra ở `out/en01-pretty-petty/` (chưa up Drive, chờ chủ kênh xem thử).
 * **Đã tải lên Google Drive (`duongawshaha@gmail.com` → `Langoo-TikTok-Videos/`, ID `1vrbUk4DIXQoi2hLEXrLrUygwKsZ9y3g4`) đủ 12/12 file cho 4 tập Ngày 4 & Ngày 5 (25/11, theo yêu cầu chủ kênh):** mỗi tập gồm đủ `.mp4`, `frame0.jpg`, `post.md` trong thư mục riêng (`d04-chotto`, `d04-meiwaku`, `d05-betsubara`, `d05-ooya`).
 * **Hai tập Ngày 5 (`d05-betsubara`, `d05-ooya` — lịch đăng 27/11) đã hoàn thiện bản điện ảnh WOW (25/11 — phóng to chuẩn hóa Pô/Lu, hiệu ứng anime ImpactFrame/InkSplash/TransitionWipe, bỏ bố cục hộp slide):**
   * `d05-betsubara` (Gói Gọn Một Từ, 11:30 — **cameo đầu tiên của Cún Lu**): **40,5s**, **−14,0 LUFS**, hook motion **17,2%**, màn hình trống **15%**, đứng hình max **0,8s**, Verify & QA **✓ ĐẠT** (đã tự kiểm tai trực tiếp audio tổng sạch không chói/vấp; Diagonal Manga Split-Screen đối mặt Cún Lu, ống kính X-quang chiếu trực tiếp lên bụng Pô + đồ ngọt rơi vật lý, chuyển cảnh `iris` & `dots`). Bộ set: `src/v4/sets/betsubara.tsx`. File ở `out/d05-betsubara/`.
@@ -57,6 +58,15 @@ Cách ghi:
 * PLAYBOOK §5: không làm hàng loạt trước khi chủ kênh đọc duyệt 2–3 kịch bản đầu.
 
 ## Lịch sử
+
+### 2026-11-25 — mở rộng studio hỗ trợ Tiếng Anh + dựng trọn tập mở màn Cún Lu (`en01-pretty-petty`, series `Bẫy Từ Quen`)
+
+* Chủ kênh chốt hướng kênh Tiếng Anh Cún Lu cho tệp khán giả **trẻ và rộng hơn Mèo Pô**, tập trung **học từ vựng kéo người sang `langoo.org`** (bỏ hướng công sở), mở màn bằng series **`Bẫy Từ Quen`** (`bay-tu-quen`, lệch 1 chữ cái/1 âm làm đổi nghĩa hoàn toàn).
+* Mở rộng `scripts/studio.py`, `studio.config.json`, `src/v4/PoDiary.tsx`, `src/v4/stages.tsx`, `src/v4/fx.tsx`, `src/v4/types.ts`:
+  * Cắm **Edge Neural TTS (`en-US-JennyNeural`, rate `-6%`)** hỗ trợ chèn một hoặc nhiều mốc `{en}` ngay giữa câu thoại Việt (tự đồng bộ chữ + sóng âm + tự kiểm Whisper `en`), hoàn toàn tách biệt không ảnh hưởng `{ja}` của Mèo Pô.
+  * Hỗ trợ `host: "lu"` + `lang: "en"` cho cả stage `langoo` cuối tập (`Lu` dialog pill cam, `PassportStamp` tùy biến tiêu đề `BẪY TỪ QUEN`, font Latin rõ nét).
+* Dựng trọn bộ tập mẫu **`en01-pretty-petty`** (*"Bị crush block vì thiếu đúng 1 chữ R: `pretty` vs `petty`"*, bộ set `src/v4/sets/pretty_petty.tsx` gồm `crush_block`, `letter_drop`, `langoo_audio_lab`): **38,2s**, **−14,1 LUFS**, hook motion **30,0%**, đứng hình max **1,4s**, 4/4 câu tiếng Anh khớp Whisper **100%**, tự nghe kiểm tai sạch không chói/vấp, sửa 3 lỗi chồng chữ dưới `TopBar` sau khi soi `sheet.jpg`, Verify & QA **✓ ĐẠT**.
+* Cảnh báo ⚠ duy nhất trong Verify: `[pronounce-2]` Whisper nghe “Còn nhớ mong đọc gọn là” (67%), nhưng đã mở nghe trực tiếp bằng tai clip `vi_pronounce-2_8f35b177.wav` và `audio.m4a` thấy Lu đọc rõ “Còn nhỏ mọn đọc gọn là”.
 
 ### 2026-11-25 — tải lên Google Drive trọn bộ 4 tập Ngày 4 & Ngày 5 (12/12 file)
 

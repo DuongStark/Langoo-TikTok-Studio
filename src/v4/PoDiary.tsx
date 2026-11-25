@@ -39,7 +39,7 @@ const SceneStage: React.FC<{ tl: Timeline; scene: Scene; f: number; isFirst: boo
   return <Stage f={f} fps={fps} scene={scene} els={elsAt(scene, f, isFirst)} jaOn={jaOn} tl={tl} />;
 };
 
-/** Pô — one continuous performance: mood loops, pops on every mood change, bobs while talking, punches in on reactions. */
+/** Host character (Pô or Lu) — one continuous performance: mood loops, pops on every mood change, bobs while talking, punches in on reactions. */
 const Po: React.FC<{ tl: Timeline; beats: Beat[]; i: number; f: number }> = ({ tl, beats, i, f }) => {
   const { fps } = useVideoConfig();
   const beat = beats[i];
@@ -49,16 +49,18 @@ const Po: React.FC<{ tl: Timeline; beats: Beat[]; i: number; f: number }> = ({ t
   const mood = tl.moods[beat.po];
   const span = Math.max(1, mood.b - mood.a);
   const k = Math.floor(((f - runStart) / fps) * SRC_FPS) % (2 * span);
-  const idx = mood.a + (k <= span ? k : 2 * span - k);
-  const src = staticFile(`po_frames/${mood.emotion}/f_${String(idx + 1).padStart(4, '0')}.webp`);
+  const idx = mood.b === mood.a ? mood.a : mood.a + (k <= span ? k : 2 * span - k);
+  const folder = tl.host === 'lu' ? 'shiba_frames' : 'po_frames';
+  const src = staticFile(`${folder}/${mood.emotion}/f_${String(idx + 1).padStart(4, '0')}.webp`);
 
   const enter = runStart === 0 ? 1 : pop(f, runStart, fps, 230, 11);
   const zin = pop(f, beat.from, fps, 190, 13);
   const zoom = beat.zoom ? zin : i > 0 && beats[i - 1].zoom ? 1 - zin : 0;
   const talking = f - beat.from < beat.say.doneAt;
   const bob = talking ? Math.abs(Math.sin((f - beat.from) * 0.55)) * 9 : 0;
+  const hostComp = tl.host === 'lu' && beat.po !== 'idle' ? 1.22 : 1;
   // close-up grows DOWN from the hat (body slips behind the dialog box) so it never covers the stage
-  const scale = interpolate(enter, [0, 1], [0.86, 1]) * (1 + 0.22 * zoom);
+  const scale = interpolate(enter, [0, 1], [0.86, 1]) * (1 + 0.22 * zoom) * hostComp;
   return (
     <div
       style={{
@@ -79,7 +81,7 @@ const Po: React.FC<{ tl: Timeline; beats: Beat[]; i: number; f: number }> = ({ t
 
 /** Dialog box = the caption. A long line is shown one short phrase at a time (say.chunks): each phrase
  *  appears whole when Pô starts saying it, words already spoken are solid, the rest of the phrase is faint. */
-const Dialog: React.FC<{ beat: Beat; f: number }> = ({ beat, f }) => {
+const Dialog: React.FC<{ beat: Beat; f: number; host?: 'po' | 'lu' }> = ({ beat, f, host }) => {
   const { fps } = useVideoConfig();
   const local = f - beat.from;
   let shown = 0;
@@ -142,9 +144,11 @@ const Dialog: React.FC<{ beat: Beat; f: number }> = ({ beat, f }) => {
             const said = Math.max(a, Math.min(b, shown - from));
             const style: React.CSSProperties = s.jp
               ? { fontFamily: JP_SANS, color: BLUE, fontWeight: 700, padding: '0 4px' }
-              : s.hl
-                ? { color: ORANGE, fontWeight: 800 }
-                : {};
+              : s.en
+                ? { fontFamily: FONT, color: BLUE, fontWeight: 800, padding: '0 4px' }
+                : s.hl
+                  ? { color: ORANGE, fontWeight: 800 }
+                  : {};
             return (
               <span key={i} style={style}>
                 {s.t.slice(a, said)}
@@ -154,8 +158,8 @@ const Dialog: React.FC<{ beat: Beat; f: number }> = ({ beat, f }) => {
           })}
         </div>
       </Card>
-      <Pill bg={BLUE} color="#FFFFFF" size={38} style={{ position: 'absolute', left: 30, top: -30, padding: '2px 28px 0' }}>
-        Pô
+      <Pill bg={host === 'lu' ? ORANGE : BLUE} color="#FFFFFF" size={38} style={{ position: 'absolute', left: 30, top: -30, padding: '2px 28px 0' }}>
+        {host === 'lu' ? 'Lu' : 'Pô'}
       </Pill>
       {done && (
         <svg width="34" height="26" viewBox="0 0 34 26" style={{ position: 'absolute', right: 34, bottom: 22 + Math.abs(Math.sin(f * 0.25)) * 8 }}>
@@ -265,7 +269,7 @@ const ClassicDiary: React.FC<Timeline> = (tl) => {
       </div>
 
       <Stamp beat={beats[bi]} f={f} low={scene.stage === 'versus'} />
-      <Dialog beat={beats[bi]} f={f} />
+      <Dialog beat={beats[bi]} f={f} host={tl.host} />
     </AbsoluteFill>
   );
 };

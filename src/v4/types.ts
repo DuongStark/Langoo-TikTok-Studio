@@ -7,6 +7,7 @@ export interface SaySeg {
   t: string;
   hl: boolean;
   jp?: boolean; // Japanese written inside the line (plays as native audio)
+  en?: boolean; // English written inside the line (plays as native audio)
 }
 
 export interface PhotoEdit {
@@ -28,6 +29,7 @@ export interface Beat {
   say: { segs: SaySeg[]; marks: [number, number][]; chunks?: [number, number, number][]; doneAt: number }; // chunks: [charStart, charEnd, frame] — phrase shown alone in the dialog box
   stamp?: { text: string; tone?: 'red' | 'green'; at: number };
   ja?: { from: number; to: number };
+  en?: { from: number; to: number }[];
   countdown?: { from: number; sec: number }; // quiz: clock ticks down after the question
   edits?: PhotoEdit[];
   cues?: { do: string; at: number }[]; // named moments tied to a spoken phrase (absolute frames)
@@ -57,6 +59,8 @@ export interface Timeline {
   audioSrc: string;
   tag: string;
   url: string;
+  host?: 'po' | 'lu';
+  lang?: 'ja' | 'en';
   ctaHint?: string; // small 2-line note next to the url on the end card (studio.config.json → brand.ctaHint)
   word: { jp: string; kana: string; romaji?: string; meaning: string };
   moods: Record<string, Mood>;
