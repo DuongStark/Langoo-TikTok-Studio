@@ -357,15 +357,24 @@ def compress_internal_pauses(a, max_pause):
     return res
 
 
+VOICE_EQ_AF = (
+    "highpass=f=85,"
+    "equalizer=f=240:t=q:w=1.2:g=1.8,"
+    "equalizer=f=3600:t=q:w=1.4:g=-3.5,"
+    "equalizer=f=5800:t=q:w=1.6:g=-3.0,"
+    "acompressor=threshold=-18dB:ratio=3:attack=5:release=60:makeup=1"
+)
+
+
 def vi_clip(path):
-    a = decode(path, af="highpass=f=80")
+    a = decode(path, af=VOICE_EQ_AF)
     thr = max(np.max(np.abs(a)) * 10 ** (-40 / 20), 1e-4)
     idx = np.where(np.abs(a) > thr)[0]
     pad = int(0.03 * SR)
     a = a[max(0, idx[0] - pad): idx[-1] + pad]
     a = compress_internal_pauses(a, PACE.get("maxInternalPauseSec", 0.24))
     a = to_rms(a, AUD["viRmsDb"])
-    return (np.tanh(a / 0.9) * 0.9).astype(np.float32)
+    return np.clip(a, -0.95, 0.95).astype(np.float32)
 
 
 def beat_ids(script):
