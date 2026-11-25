@@ -2,7 +2,7 @@
  "id": "d04-meiwaku",
  "day": 4,
  "fps": 30,
- "durationInFrames": 1319,
+ "durationInFrames": 1324,
  "audioSrc": "episodes/d04-meiwaku/audio.m4a",
  "tag": "GIẢI MÃ HÁN TỰ",
  "url": "langoo.org",
@@ -250,7 +250,7 @@
     {
      "id": "giay",
      "from": 99,
-     "to": 257,
+     "to": 262,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -279,79 +279,79 @@
         7
        ],
        [
-        14,
+        12,
         10
        ],
        [
-        20,
+        19,
         13
        ],
        [
-        26,
+        25,
         17
        ],
        [
-        34,
+        32,
         21
        ],
        [
-        41,
+        40,
         28
        ],
        [
-        56,
+        46,
         33
        ],
        [
-        63,
+        61,
         36
        ],
        [
-        68,
+        67,
         41
        ],
        [
-        74,
+        72,
         45
        ],
        [
-        80,
+        79,
         49
        ],
        [
-        88,
+        85,
         52
        ],
        [
-        94,
+        93,
         57
        ],
        [
-        103,
+        99,
         61
        ],
        [
-        108,
+        104,
         64
        ],
        [
-        113,
+        110,
         69
        ],
        [
-        127,
+        130,
         74
        ],
        [
-        133,
+        137,
         78
        ],
        [
-        140,
+        145,
         83
        ],
        [
-        145,
+        150,
         86
        ]
       ],
@@ -364,26 +364,26 @@
        [
         41,
         86,
-        74
+        72
        ]
       ],
-      "doneAt": 152
+      "doneAt": 157
      },
      "cues": [
       {
        "do": "gloss0",
-       "at": 207
+       "at": 203
       },
       {
        "do": "gloss1",
-       "at": 212
+       "at": 209
       }
      ]
     },
     {
      "id": "doan",
-     "from": 257,
-     "to": 405,
+     "from": 262,
+     "to": 410,
      "po": "think",
      "zoom": false,
      "show": [],
@@ -509,12 +509,12 @@
      "cues": [
       {
        "do": "ask",
-       "at": 379
+       "at": 384
       }
      ]
     }
    ],
-   "to": 405
+   "to": 410
   },
   {
    "stage": "hook",
@@ -523,12 +523,12 @@
     "set": "door_langoo_scan"
    },
    "start": [],
-   "from": 405,
+   "from": 410,
    "beats": [
     {
      "id": "tra",
-     "from": 405,
-     "to": 563,
+     "from": 410,
+     "to": 568,
      "po": "point",
      "zoom": false,
      "show": [],
@@ -631,18 +631,18 @@
      "cues": [
       {
        "do": "scan",
-       "at": 452
+       "at": 457
       }
      ],
      "ja": {
-      "from": 532,
-      "to": 551
+      "from": 537,
+      "to": 556
      }
     },
     {
      "id": "nghia",
-     "from": 563,
-     "to": 684,
+     "from": 568,
+     "to": 689,
      "po": "shock",
      "zoom": false,
      "show": [],
@@ -752,16 +752,16 @@
      "cues": [
       {
        "do": "rip",
-       "at": 613
+       "at": 618
       },
       {
        "do": "mean",
-       "at": 656
+       "at": 661
       }
      ]
     }
    ],
-   "to": 684
+   "to": 689
   },
   {
    "stage": "hook",
@@ -770,12 +770,12 @@
     "set": "spam_inbox"
    },
    "start": [],
-   "from": 684,
+   "from": 689,
    "beats": [
     {
      "id": "mail",
-     "from": 684,
-     "to": 875,
+     "from": 689,
+     "to": 880,
      "po": "stare",
      "zoom": false,
      "show": [],
@@ -939,16 +939,16 @@
      "cues": [
       {
        "do": "trash",
-       "at": 798
+       "at": 803
       }
      ],
      "ja": {
-      "from": 753,
-      "to": 782
+      "from": 758,
+      "to": 787
      }
     }
    ],
-   "to": 875
+   "to": 880
   },
   {
    "stage": "hook",
@@ -957,12 +957,12 @@
     "set": "apology_door"
    },
    "start": [],
-   "from": 875,
+   "from": 880,
    "beats": [
     {
      "id": "xinloi",
-     "from": 875,
-     "to": 1092,
+     "from": 880,
+     "to": 1097,
      "po": "eureka",
      "zoom": false,
      "show": [],
@@ -1154,16 +1154,16 @@
      "cues": [
       {
        "do": "meaning",
-       "at": 1046
+       "at": 1051
       }
      ],
      "ja": {
-      "from": 977,
-      "to": 1028
+      "from": 982,
+      "to": 1033
      }
     }
    ],
-   "to": 1092
+   "to": 1097
   },
   {
    "stage": "langoo",
@@ -1172,12 +1172,12 @@
     "teaser": "TẬP SAU ▸ “Đại gia” gõ cửa nhà Pô"
    },
    "start": [],
-   "from": 1092,
+   "from": 1097,
    "beats": [
     {
      "id": "cta",
-     "from": 1092,
-     "to": 1319,
+     "from": 1097,
+     "to": 1324,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -1339,11 +1339,11 @@
      }
     }
    ],
-   "to": 1319
+   "to": 1324
   }
  ],
  "audio": {
-  "lufs": -14.0,
+  "lufs": -14.1,
   "truePeakDb": -2.5,
   "bgm": "study_and_relax"
  }

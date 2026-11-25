@@ -73,7 +73,7 @@
           "id": "giay",
           "po": "proud",
           "say": "Đêm qua Pô lỡ hát hơi khuya, sáng ra hàng xóm dán tờ giấy ghi *mê hoặc* ngay cửa luôn á.",
-          "tts": "Đêm qua Pô lỡ hát hơi khuya, sáng ra hàng xóm dán tờ giấy ghi chữ mê hoặc ngay cửa luôn á.",
+          "tts": "Đêm qua Pô lỡ hát hơi khuya, sáng ra hàng xóm dán tờ giấy ghi mê hoặc, ngay trước cửa luôn á.",
           "cues": [
             {
               "do": "gloss0",
