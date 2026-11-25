@@ -14,6 +14,12 @@ Cách ghi:
 
 ## Trạng thái hiện tại
 
+* **Hai tập Ngày 5 (`d05-betsubara`, `d05-ooya` — lịch đăng 27/11) đã hoàn thiện bản sạch cuối (25/11 — dùng full pipeline v4.2: EQ khử thé, nén khoảng lặng, `--best 3`, nhạc độc quyền Flow Music, VFX mới, PassportStamp):**
+  * `d05-betsubara` (Gói Gọn Một Từ, 11:30 — **cameo đầu tiên của Cún Lu**): **40,2s**, **−14,0 LUFS**, hook motion **13,2%**, đứng hình max **1,2s**, Verify & QA **✓ ĐẠT** (Cún Lu xuất hiện ngắn 1 nhịp thoại bằng giọng ElevenLabs riêng + `<LuSprite mood="coffee" />`, nhịp `pace: tight` 0,12s). Bộ set mới: `src/v4/sets/betsubara.tsx` (`belly_xray`, `xray_split`, `dessert_card`). File ở `out/d05-betsubara/`.
+  * `d05-ooya` (Giải Mã Hán Tự, 19:30 — chỉ Mèo Pô): **42,7s**, **−14,0 LUFS**, hook motion **12,5%**, đứng hình max **1,2s**, Verify & QA **✓ ĐẠT** (gồm câu đố tập sau `丁寧 = ???` kích comment). Bộ set mới: `src/v4/sets/ooya.tsx` (`intercom_vip`, `bill_flip`, `brush_scroll`). File ở `out/d05-ooya/`.
+* **Hai tập Ngày 4 (`d04-meiwaku`, `d04-chotto` — lịch đăng ngày mai 26/11) đã render lại hoàn tất theo audio v4.2 mới (fix ngắt nghỉ + EQ khử thé):**
+  * `d04-meiwaku`: **44,1s**, **−14,1 LUFS**, hook motion **15,7%**, đứng hình max **1,6s**, QA **✓ ĐẠT** (`out/d04-meiwaku/`).
+  * `d04-chotto`: **47,3s**, **−14,0 LUFS**, hook motion **15,0%**, đứng hình max **2,2s**, QA **✓ ĐẠT** (`out/d04-chotto/`).
 * **3 vũ khí chiến lược mới (25/11):**
   * **Cún Lu (chủ kênh chốt tên “Lu” + giọng mẫu ElevenLabs ngày 25/11) + bộ 10 animation WebP 24fps (0 lỗi tai, 0 mùi AI):** bản chốt vẽ tay indie chibi lùn ngang Pô (sơ mi nhàu + cà vạt đỏ + thẻ Langoo, cụp tai trái ngược chiều Pô) đã có **10 bộ animation động** (`520×520`, 96 khung @ 24fps/bộ, tổng 960 frames) + 1 dáng tĩnh `00_idle` tại `public/shiba_frames/`: `coffee` (cầm ly cà phê đá Starbucks-style logo chân chó xanh rêu đậm), `wave`, `shock`, `point`, `think`, `eureka`, `cheer`, `deadline`, `laugh`, `laptop` (gõ PawBook). Giọng chính thức `voices.lu` trong `studio.config.json`: clone offline bằng VieNeu-TTS v3 Turbo từ mẫu ElevenLabs sôi nổi trẻ trung tách biệt hẳn Mèo Pô `voice-refs/lu-eleven-B.wav` (`temperature: 0.7`), hỗ trợ tag cảm xúc `[cười]` / `[thở dài]` / `[hắng giọng]` và gán `"voice": "lu"` riêng theo từng beat. Component `LuSprite` / `ShibaSprite` tại `src/v4/kit.tsx`. Google Flow còn **700 credits**.
   * **Fix triệt để ngắt nghỉ, khử thé giọng & nâng cấp pipeline giọng v4.2 (25/11):** thêm `VOICE_EQ_AF` (EQ giảm chói `-3,5dB @ 3,6kHz`, `-3dB @ 5,8kHz`, bù ấm `+1,8dB @ 240Hz` + `acompressor` mềm thay `np.tanh` gắt) và `compress_internal_pauses()` trong `vi_clip()` tự nén êm (crossfade 15ms) mọi khoảng lặng nội bộ `>0,30s` của VieNeu-TTS về `0,24s`; cân lại `studio.config.json → pacing` (`afterVoiceSec: 0.26`, `hookAfterVoiceSec: 0.18`, `sceneEndHoldSec: 0.16`, `jaLeadSec: 0.16`, `jaInlineGapSec: 0.18`, `jaTailSec: 0.38`, `beatMinSec: 0.9`); thêm `beat.pace` (`tight` 0,12s / `normal` 0,26s / `dramatic` 0,48s) và `beat.gap`; tích hợp `--best N` (chấm Whisper chọn take sạch nhất) và hỗ trợ Voice Blend vào `scripts/studio.py` + `scripts/tts_vieneu.py`. Đã rebuild & verify audio `d04-meiwaku` (47,6s → **44,0s**, −14,0 LUFS, sửa `"chữ mê hoặc"` hết tách từ, Verify **✓ ĐẠT**) và `d04-chotto` (51,0s → **47,3s**, −14,0 LUFS) — hai file MP4 Ngày 4 cần render lại khi duyệt xong để khớp audio mới.
@@ -49,6 +55,15 @@ Cách ghi:
 * PLAYBOOK §5: không làm hàng loạt trước khi chủ kênh đọc duyệt 2–3 kịch bản đầu.
 
 ## Lịch sử
+
+### 2026-11-25 — hoàn thiện 2 tập Ngày 5 (`d05-betsubara` có cameo Cún Lu + `d05-ooya`) & render lại 2 tập Ngày 4 theo audio v4.2
+
+* Lên lịch đăng 10 ngày mới (26/11 → 05/12, 2 video/ngày: 19:30 hằng ngày Giải Mã Hán Tự; 11:30 xoay vòng 3 ngày `Nói Như Người Nhật` → `Gói Gọn Một Từ` → `Hỏi Đáp Cùng Pô Quiz` để đều đặn 3 ngày/tập Quiz).
+* Dựng trọn gói 2 tập Ngày 5 (lịch đăng 27/11) với toàn bộ set kín khung hoàn toàn mới, nhạc độc quyền (`po_comedy_bounce`, `po_sneaky_cat`), giọng `--best 3` + EQ khử thé + nén khoảng lặng:
+  * `d05-betsubara` (`40,2s`, −14,0 LUFS, QA **✓ ĐẠT**): thế giới máy chụp X-quang bụng 2 ngăn (`src/v4/sets/betsubara.tsx`), lần đầu có **cameo ngắn Cún Lu** (`<LuSprite mood="coffee" />`, giọng `lu-eleven-B.wav`, `pace: tight` 0,12s), `PassportStamp` #05.
+  * `d05-ooya` (`42,7s`, −14,0 LUFS, QA **✓ ĐẠT**): thế giới camera chuông cửa Intercom + danh thiếp vàng 3D lật sang hóa đơn tiền nhà đỏ + cuộn giấy thư pháp (`src/v4/sets/ooya.tsx`), chỉ Mèo Pô, chốt `PassportStamp` #05 + câu đố `丁寧`.
+* Sửa thêm bug nhỏ trong `scripts/studio.py → tts_parts()` (tránh tạo clip phần 2 rỗng khi chỉ còn dấu câu sau `{ja}`), chỉnh vị trí `PassportStamp` trong `src/v4/stages.tsx` khỏi chạm mép phải, và render lại 2 tập Ngày 4 (`d04-meiwaku` 44,1s, `d04-chotto` 47,3s — đều QA **✓ ĐẠT**) theo audio v4.2 mới. Cập nhật `SANG-TAO.md`.
+* Cảnh báo ⚠ còn lưu cho chủ kênh nghe lại (đã tự kiểm tai thấy đọc rõ, nhưng vẫn nhắc theo `AGENTS.md`): `d05-betsubara` câu Nhật `あまいものは、べつばら。` (Whisper nghe chữ Hán 77% — đọc đúng) và CTA `langoo.org` (đã mở nghe trực tiếp đọc rõ `lan gu chấm o rờ gờ`); `d05-ooya` câu Nhật `しょどうのたいか` (Whisper phiên ra đồng âm `初動の大化` — cùng âm đọc 100%).
 
 ### 2026-11-25 — chốt giọng Cún Lu (blend 70/30 + style Adam bựa), fix triệt để ngắt nghỉ bất hợp lý & tích hợp `--best N`
 

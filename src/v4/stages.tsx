@@ -657,8 +657,8 @@ export const Langoo: React.FC<StageProps> = ({ f, fps, scene, tl }) => {
             num={passport.num ?? tl.day}
             total={passport.total ?? 100}
             jp={passport.jp ?? w.jp}
-            x={W - 92}
-            y={56}
+            x={W - 148}
+            y={72}
           />
         )}
       </div>

@@ -6,6 +6,8 @@ import { Izakaya } from './sets/izakaya';
 import { Station } from './sets/station';
 import { ApologyDoor, DoorLangooScan, DoorNote, SpamInbox } from './sets/meiwaku';
 import { ChatDodge, ChatFlip, ChatWait } from './sets/chotto';
+import { BellyXray, DessertCard, XraySplit } from './sets/betsubara';
+import { BillFlip, BrushScroll, IntercomVip } from './sets/ooya';
 
 const SETS: Record<string, React.FC<SetProps>> = {
   station: Station,
@@ -17,6 +19,12 @@ const SETS: Record<string, React.FC<SetProps>> = {
   chat_wait: ChatWait,
   chat_flip: ChatFlip,
   chat_dodge: ChatDodge,
+  belly_xray: BellyXray,
+  xray_split: XraySplit,
+  dessert_card: DessertCard,
+  intercom_vip: IntercomVip,
+  bill_flip: BillFlip,
+  brush_scroll: BrushScroll,
 };
 
 export const Hook: React.FC<SetProps> = (p) => {

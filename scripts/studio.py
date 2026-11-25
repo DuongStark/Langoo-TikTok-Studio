@@ -270,7 +270,8 @@ def tts_parts(b):
     src = src.replace(CFG["brand"]["url"], CFG["brand"]["urlSpoken"])
     if JA_MARK in src and b.get("ja"):
         a, _, c = src.partition(JA_MARK)
-        return [a.strip(), c.strip(" ,")]
+        c = c.lstrip(" ,").strip()
+        return [a.strip(), c if re.search(r"\w", c) else ""]
     return [src.replace(JA_MARK, "").strip()]
 
 
