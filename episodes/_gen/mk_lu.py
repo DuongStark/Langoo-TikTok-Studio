@@ -70,7 +70,7 @@ EPS["lu01-highly"] = ep(
                             cues=[{"do": "trap", "on": "Mất điểm", "sfx": "buzzer_wrong", "vol": 0.7}])]),
         scene("ask", [beat("ask", "think", "Vậy chỗ trống phải điền gì? Cho cậu ba giây, dừng video lại mà chọn nha!", countdown=3)]),
         scene("reveal", [
-            beat("reveal", "point", "Đáp án là *B*, {en}.", tts="Đáp án là câu bê, {en}.", en_=en("effective"),
+            beat("reveal", "point", "Rồi, đáp án đúng của câu này là *B*: {en}", tts="Rồi, đáp án đúng của câu này là câu bê: {en}", en_=en("effective"),
                  cues=[{"do": "reveal", "atSec": 0.0, "sfx": "correct", "vol": 0.75, "musicBreak": True}]),
             beat("read", "cheer", "Đọc nguyên cả câu cho cậu nghe nè: {en}, nghĩa là hệ thống mới *rất hiệu quả*.", en_=en("The new system is highly effective.")),
         ]),

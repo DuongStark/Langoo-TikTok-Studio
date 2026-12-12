@@ -105,7 +105,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Ba đáp án nè, nghe kỹ nha.",
+          "say": "Giờ tới ba đáp án nè, cậu nghe thật kỹ nha.",
           "en": [
             {
               "text": "A. It's in my office.",
@@ -164,8 +164,8 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Đáp án là *B*: {en}",
-          "tts": "Đáp án là câu bê: {en}",
+          "say": "Rồi, đáp án đúng của câu này là *B*: {en}",
+          "tts": "Rồi, đáp án đúng của câu này là câu bê: {en}",
           "en": [
             {
               "text": "Ask Tom in Finance.",

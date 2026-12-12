@@ -240,11 +240,11 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
   const note2P = sp(f, scene.props?.note2 ? C.at('note2', 1e9) : undefined, fps, 300, 14);
   const markP = interpolate(f, [C.at('mark'), C.at('mark') + 14], [0, 1], CLAMP);
   const hits = [C.at('trap'), tRev, C.at('mark')];
-  const jx = shake(f, hits, 7);
+  const jx = shake(f, hits, 12);
 
   const isOutro = phase === 'outro';
   const hookOut = phase === 'hook' ? 1 : 0;
-  const push = phase === 'hook' ? interpolate(local, [0, 90], [1.0, 1.035], CLAMP) : 1.035;
+  const push = phase === 'hook' ? interpolate(local, [0, 60], [1.0, 1.1], { ...CLAMP, easing: easeOut }) : 1.035;
   const cd = beat.countdown;
   const ticking = cd ? Math.floor(Math.max(0, f - cd.from) / fps) : -1;
   const litTick = cd && f >= cd.from && f < cd.from + cd.sec * fps ? ticking % (q.choices?.length ?? 1) : -1;

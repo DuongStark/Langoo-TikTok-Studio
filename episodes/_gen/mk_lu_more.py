@@ -27,7 +27,7 @@ def p5(id, day, title, word, creative, q, lines, hook, why, summary, post, ask="
                             cues=[{"do": "trap", "on": trap_on, "sfx": "buzzer_wrong", "vol": 0.7}])]),
         scene("ask", [beat("ask", "think", ask, countdown=3)]),
         scene("reveal", [
-            beat("reveal", "point", f"Đáp án là *{L}*, {{en}}.", tts=f"Đáp án là {LETTER_TTS[L]}, {{en}}.", en_=en(ans), cues=[CUE_REVEAL]),
+            beat("reveal", "point", f"Rồi, đáp án đúng của câu này là *{L}*: {{en}}", tts=f"Rồi, đáp án đúng của câu này là {LETTER_TTS[L]}: {{en}}", en_=en(ans), cues=[CUE_REVEAL]),
             beat("read", "cheer", "Đọc nguyên cả câu cho cậu nghe nè: {en}" + read_mean, en_=en(full)),
         ]),
         scene("why", why[0], **why[1]),
@@ -53,9 +53,9 @@ def listen_ep(id, day, fmt, title, word, creative, q, lines, hook, why, summary,
     pspoken = "pát một" if one else "pát hai"
     scenes = [
         scene("hook", [hook_beat], enChoice=[-1]),
-        scene("listen", [beat("listen", "think", "Ba đáp án nè, nghe kỹ nha.", en_=opts)], enChoice=[0, 1, 2]),
+        scene("listen", [beat("listen", "think", "Giờ tới ba đáp án nè, cậu nghe thật kỹ nha.", en_=opts)], enChoice=[0, 1, 2]),
         scene("ask", [beat("ask", "point", "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!", countdown=3)]),
-        scene("reveal", [beat("reveal", "cheer", f"Đáp án là *{L}*: {{en}}", tts=f"Đáp án là {LETTER_TTS[L]}: {{en}}", en_=en({"text": ans, "voice": v_ans}), cues=[CUE_REVEAL])]),
+        scene("reveal", [beat("reveal", "cheer", f"Rồi, đáp án đúng của câu này là *{L}*: {{en}}", tts=f"Rồi, đáp án đúng của câu này là {LETTER_TTS[L]}: {{en}}", en_=en({"text": ans, "voice": v_ans}), cues=[CUE_REVEAL])]),
         scene("why", why[0], **why[1]),
         cta(f"Cậu chọn đúng không? {pname} có {n_txt} như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC {pname} nha!",
             f"Cậu chọn đúng không? {pspoken.capitalize()} có {n_txt} như vậy trên langoo.org, mục Luyện thi, chọn tô ích {pspoken} nha!",
@@ -83,7 +83,7 @@ def pron(id, day, title, word, creative, q, lines, hook, ask, words, summary, po
     scenes = [
         scene("hook", [beat("hook", "shock", hook[0], tts=hook[1], speed=1.07, gap=0.1,
                             cues=[{"do": "hook_hit", "on": hook[2], "sfx": "boing", "vol": 0.6}])], list=True),
-        scene("listen", [beat("listen", "think", "Nghe người bản xứ đọc nè.", en_=en(*[w["w"] for w in q["pron"]]))],
+        scene("listen", [beat("listen", "think", "Cậu nghe người bản xứ đọc ba từ này nè.", en_=en(*[w["w"] for w in q["pron"]]))],
               list=True, enChoice=list(range(len(q["pron"])))),
         scene("ask", [beat("ask", "point", ask, countdown=3)], list=True),
     ]
