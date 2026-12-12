@@ -466,7 +466,8 @@
       "host": "lu",
       "idea": "Một câu Part 5 hay bẫy người Việt: đề hiện ngay giây 0, đếm ngược, lật đáp án, một dòng mẹo",
       "goal": "comment đáp án, lưu video, vào langoo.org luyện riêng Part 5",
-      "maxDurationSec": 50
+      "maxDurationSec": 50,
+      "minDurationSec": 24
     },
     "bay-toeic-nghe": {
       "tag": "BẪY TOEIC · NGHE PART 2",
@@ -475,7 +476,8 @@
       "host": "lu",
       "idea": "Một câu Part 2 (hỏi–đáp): giọng bản xứ đọc câu hỏi và 3 đáp án, đếm ngược, lật đáp án, phát lại chậm chỗ bẫy",
       "goal": "comment đáp án, vào langoo.org luyện riêng Part 2",
-      "maxDurationSec": 50
+      "maxDurationSec": 50,
+      "minDurationSec": 24
     },
     "bay-toeic-tranh": {
       "tag": "BẪY TOEIC · TRANH PART 1",
@@ -484,7 +486,8 @@
       "host": "lu",
       "idea": "Một bức tranh Part 1: giọng bản xứ đọc các câu mô tả, đếm ngược, khoanh chỗ trong tranh làm câu sai bị loại",
       "goal": "comment đáp án, vào langoo.org luyện riêng Part 1",
-      "maxDurationSec": 50
+      "maxDurationSec": 50,
+      "minDurationSec": 24
     },
     "tu-vung-toeic": {
       "tag": "TỪ VỰNG TOEIC HAY NHẦM",
@@ -493,7 +496,8 @@
       "host": "lu",
       "idea": "Hai từ TOEIC chỉ lệch một chữ: đố chọn từ, lật đáp án, mẹo nhớ bằng chính chữ cái bị lệch",
       "goal": "lưu video, vào langoo.org học bộ từ TOEIC",
-      "maxDurationSec": 50
+      "maxDurationSec": 50,
+      "minDurationSec": 24
     },
     "doc-sai": {
       "tag": "NGƯỜI VIỆT HAY ĐỌC SAI",
@@ -502,7 +506,8 @@
       "host": "lu",
       "idea": "Lỗi phát âm phổ biến của người Việt: giọng bản xứ đọc chuẩn, chỉ đúng chỗ sai, đọc theo",
       "goal": "đọc theo, comment, vào langoo.org tra từ bật loa xem IPA",
-      "maxDurationSec": 50
+      "maxDurationSec": 50,
+      "minDurationSec": 24
     },
     "po-va-lu": {
       "tag": "PÔ & LU",

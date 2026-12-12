@@ -1052,6 +1052,7 @@ def check(script, tl, rep, estimated=False):
     total = sec(tl["durationInFrames"])
     lo, hi = LIM["durationSec"]
     series_max = CFG["series"].get(script.get("format"), {}).get("maxDurationSec")
+    lo = CFG["series"].get(script.get("format"), {}).get("minDurationSec", lo)
     if is_story and series_max:
         hi = series_max
     elif series_max:
