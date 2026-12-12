@@ -16,7 +16,12 @@ for v in whisper vieneu f5; do
   [ -x ~/.venvs/langoo-$v/bin/python ] || python3.12 -m venv ~/.venvs/langoo-$v
   ~/.venvs/langoo-$v/bin/pip install -q -U pip
 done
-~/.venvs/langoo-whisper/bin/pip install -q faster-whisper numpy edge-tts
+~/.venvs/langoo-whisper/bin/pip install -q faster-whisper numpy edge-tts nvidia-cublas-cu12 "nvidia-cudnn-cu12==9.*"
+LIBS=$(~/.venvs/langoo-whisper/bin/python -c "import nvidia.cublas.lib as a,nvidia.cudnn.lib as b;print(list(a.__path__)[0]+':'+list(b.__path__)[0])")
+# Whisper chạy GPU: trước mỗi lệnh studio gõ `. /content/lu_env.sh`
+printf 'export LD_LIBRARY_PATH=%s:${LD_LIBRARY_PATH:-}
+export LANGOO_WHISPER_DEVICE=cuda
+' "$LIBS" > /content/lu_env.sh
 ~/.venvs/langoo-vieneu/bin/pip install -q vieneu
 ~/.venvs/langoo-f5/bin/pip install -q f5-tts soundfile huggingface_hub
 echo "✓ Xong. Thử: ./scripts/studio lint en01-pretty-petty"
