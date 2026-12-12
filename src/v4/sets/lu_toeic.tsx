@@ -176,7 +176,7 @@ const Note: React.FC<{ text?: string; p: number; y: number; color?: string }> = 
 const HookTitle: React.FC<{ lines: { t: string; accent?: boolean }[]; y: number; f: number; out: number }> = ({ lines, y, f, out }) => (
   <div style={{ position: 'absolute', left: 30, right: 30, top: y, textAlign: 'center', opacity: out, zIndex: 26 }}>
     {lines.map((l, i) => (
-      <div key={i} style={{ fontFamily: FONT, fontWeight: 800, fontSize: 92, lineHeight: 1.06, color: l.accent ? AMBER : '#FFFFFF', WebkitTextStroke: `12px ${INK}`, paintOrder: 'stroke fill', transform: `rotate(${i % 2 ? 1 : -1}deg) scale(${1 + (l.accent ? 0.025 * Math.sin(f * 0.3) : 0)})` }}>
+      <div key={i} style={{ fontFamily: FONT, fontWeight: 800, fontSize: 92, lineHeight: 1.22, color: l.accent ? AMBER : '#FFFFFF', WebkitTextStroke: `9px ${INK}`, paintOrder: 'stroke fill', transform: `rotate(${i % 2 ? 1 : -1}deg) scale(${1 + (l.accent ? 0.025 * Math.sin(f * 0.3) : 0)})` }}>
         {l.t}
       </div>
     ))}
@@ -284,15 +284,17 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
             )}
           </div>
         </div>
-        {lu({ left: 560, top: 1010, size: 480, flip: true })}
-        <Caption beat={beat} f={f} fps={fps} bottom={1590} />
+        {lu({ left: 500, top: 960, size: 600, flip: true })}
+        <AbsoluteFill style={{ zIndex: 40 }}>
+          <Caption beat={beat} f={f} fps={fps} bottom={1590} />
+        </AbsoluteFill>
       </AbsoluteFill>
     );
   }
 
   // ─────────── mode bodies ───────────
   let body: React.ReactNode = null;
-  let luPos = { left: -40, top: 1000, size: 540, flip: false };
+  let luPos = { left: -90, top: 880, size: 700, flip: false };
   let cdPos = { x: 960, y: 300 };
   let noteY = 190;
 
@@ -365,11 +367,11 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
     if (mode === 'p2') {
       cdPos = { x: 905, y: 520 };
       noteY = 140;
-      luPos = { left: -50, top: 1060, size: 500, flip: false };
+      luPos = { left: -80, top: 1000, size: 600, flip: false };
     } else {
       cdPos = { x: 960, y: 250 };
       noteY = 120;
-      luPos = { left: -60, top: 1010, size: 470, flip: false };
+      luPos = { left: -90, top: 960, size: 560, flip: false };
     }
   } else if (mode === 'vocab') {
     const words = q.words ?? [];
@@ -454,7 +456,7 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
     );
     cdPos = { x: 900, y: 300 };
     noteY = 860;
-    luPos = { left: -40, top: 1000, size: 540, flip: false };
+    luPos = { left: -90, top: 900, size: 680, flip: false };
   }
 
   const lines = tl.scenes[0].props?.lines ?? [];
@@ -469,7 +471,11 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
       <Countdown beat={beat} f={f} fps={fps} x={cdPos.x} y={cdPos.y} />
       {!showHookTitle && <Note text={note2P > 0 ? scene.props?.note2 : scene.props?.note} p={note2P > 0 ? note2P : noteP} y={noteY} />}
       {lu(luPos)}
-      {phase !== 'hook' && !scene.props?.hideCap && <Caption beat={beat} f={f} fps={fps} bottom={1590} />}
+      {phase !== 'hook' && !scene.props?.hideCap && (
+        <AbsoluteFill style={{ zIndex: 40 }}>
+          <Caption beat={beat} f={f} fps={fps} bottom={1590} />
+        </AbsoluteFill>
+      )}
     </AbsoluteFill>
   );
 };

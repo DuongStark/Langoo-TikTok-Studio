@@ -12,6 +12,7 @@ Mỗi todo.json: {"voice": {"refAudio", "refText", "ckpt"?, "vocab"?, "speed"?, 
 """
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -42,7 +43,8 @@ def _load_checkpoint_fp32(model, ckpt_path, device, dtype=None, use_ema=True):
     return _orig_load_checkpoint(model, ckpt_path, device, dtype=torch.float32, use_ema=use_ema)
 
 
-utils_infer.load_checkpoint = _load_checkpoint_fp32
+if not os.environ.get("LANGOO_F5_FP16"):  # T4/L4 trên Colab tính fp16 đúng: LANGOO_F5_FP16=1 cho nhanh gấp đôi
+    utils_infer.load_checkpoint = _load_checkpoint_fp32
 
 from f5_tts.api import F5TTS  # noqa: E402
 from huggingface_hub import hf_hub_download  # noqa: E402
