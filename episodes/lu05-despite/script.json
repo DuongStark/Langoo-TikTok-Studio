@@ -1,0 +1,273 @@
+{
+  "id": "lu05-despite",
+  "day": 5,
+  "title": "Bẫy TOEIC Part 5 #2 — Although hay Despite: nhìn phía sau chỗ trống",
+  "format": "bay-toeic-p5",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "Despite the heavy rain",
+    "kana": "/dɪˈspaɪt/",
+    "meaning": "mặc dù mưa to"
+  },
+  "creative": {
+    "idea": "Màn hình máy tính của Lu hiện câu đề; Although bị gạch X, rồi chữ rain phía sau chỗ trống được khoanh để thấy đó chỉ là cụm danh từ.",
+    "moments": [
+      "hook: X đỏ lên Although khi Lu nói bẫy",
+      "giữa: lật Despite, khoanh rain",
+      "kết: Despite + cụm danh từ, Although + cả câu"
+    ],
+    "different": "Mẹo nằm ở phía sau chỗ trống chứ không ở nghĩa: hai từ cùng nghĩa mặc dù."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "q": {
+          "mode": "p5",
+          "sentence": "____ the heavy rain, the event went on.",
+          "choices": [
+            "Although",
+            "Despite",
+            "Because",
+            "Unless"
+          ],
+          "answer": 1,
+          "clue": "rain",
+          "trap": 0
+        },
+        "lines": [
+          {
+            "t": "Although?"
+          },
+          {
+            "t": "BẪY KINH ĐIỂN!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "{en}? *Bẫy kinh điển* đó!",
+          "en": [
+            {
+              "text": "Although"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "Bẫy kinh điển",
+              "sfx": "buzzer_wrong",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chỗ trống điền gì mới đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *B*, {en}.",
+          "tts": "Đáp án là câu bê, {en}.",
+          "en": [
+            {
+              "text": "Despite"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        },
+        {
+          "id": "read",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cả câu đọc là {en}, nghĩa là mặc dù mưa to, sự kiện *vẫn diễn ra*.",
+          "en": [
+            {
+              "text": "Despite the heavy rain, the event went on."
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "Despite + CỤM DANH TỪ",
+        "note2": "Although + CẢ CÂU"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Hai từ đều nghĩa là mặc dù, nhưng nhìn phía sau: {en} chỉ là *cụm danh từ*, không có động từ.",
+          "en": [
+            {
+              "text": "the heavy rain"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "nhìn phía sau",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "note",
+              "on": "cụm danh từ",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "al",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Muốn dùng {en} thì phía sau phải là *cả một câu*: {en}",
+          "en": [
+            {
+              "text": "Although"
+            },
+            {
+              "text": "Although it rained, the event went on."
+            }
+          ],
+          "cues": [
+            {
+              "do": "note2",
+              "on": "cả một câu",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "Cùng nghĩa “mặc dù”",
+          "rows": [
+            "Despite + the heavy rain",
+            "Although + it rained"
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 5"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 5 có ba trăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 5 nha!",
+          "tts": "Cậu chọn đúng không? Pát năm có ba trăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát năm nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "Although? BẪY KINH ĐIỂN!",
+    "caption": "Bẫy TOEIC Part 5 #2: ____ the heavy rain, the event went on.\n(A) Although (B) Despite (C) Because (D) Unless\n\nĐáp án: (B) Despite.\nCả hai đều là “mặc dù”, nhưng:\n• Despite + cụm danh từ (the heavy rain)\n• Although + mệnh đề có chủ ngữ, động từ (it rained)\n\nLuyện riêng Part 5 (300 câu) ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment cho Lu nha!\n(Nói đủ hơn: In spite of dùng giống Despite. Despite of là SAI. Because/Unless sai nghĩa: vì/trừ khi.)"
+  }
+}

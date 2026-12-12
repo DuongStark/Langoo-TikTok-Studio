@@ -1,0 +1,318 @@
+{
+  "id": "lu18-next-to",
+  "day": 18,
+  "title": "Bẫy TOEIC Tranh #4 — next to hay in front of: đứng cạnh cửa sổ",
+  "format": "bay-toeic-tranh",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "She's standing next to a window.",
+    "kana": "Part 1",
+    "meaning": "cô ấy đang đứng cạnh cửa sổ"
+  },
+  "creative": {
+    "idea": "Cô nhân viên đứng cạnh cửa sổ, không chắn nó. Câu in front of nghe rất giống tranh nhưng sai vị trí; khoanh vùng giữa người và cửa sổ.",
+    "moments": [
+      "hook: tranh hiện ngay",
+      "giữa: lật B, khoanh cửa sổ và người",
+      "kết: next to = bên cạnh, in front of = phía trước"
+    ],
+    "different": "Bẫy nằm ở giới từ chỉ vị trí."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "enChoice": [
+          -1
+        ],
+        "q": {
+          "mode": "p1",
+          "photo": "episodes/lu-toeic/art/photo_window.png",
+          "choices": [
+            "She's standing in front of a window.",
+            "She's standing next to a window.",
+            "She's watering a plant."
+          ],
+          "answer": 1,
+          "trap": 0,
+          "marks": [
+            {
+              "x": 0.74,
+              "y": 0.45,
+              "r": 0.2
+            }
+          ]
+        },
+        "lines": [
+          {
+            "t": "SAI MỘT GIỚI TỪ"
+          },
+          {
+            "t": "LÀ MẤT ĐIỂM!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Câu này sai đúng *một giới từ* là mất điểm!",
+          "cues": [
+            {
+              "do": "hook_hit",
+              "atSec": 0.0,
+              "sfx": "whoosh",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "listen",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "enChoice": [
+          0,
+          1,
+          2
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "listen",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ba đáp án nè, nghe kỹ nha.",
+          "en": [
+            {
+              "text": "A. She's standing in front of a window.",
+              "voice": "en-US-JennyNeural"
+            },
+            {
+              "text": "B. She's standing next to a window.",
+              "voice": "en-US-JennyNeural"
+            },
+            {
+              "text": "C. She's watering a plant.",
+              "voice": "en-US-JennyNeural"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *B*: {en}",
+          "tts": "Đáp án là câu bê: {en}",
+          "en": [
+            {
+              "text": "She's standing next to a window.",
+              "voice": "en-US-JennyNeural"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "zoomMark": 0,
+        "note": "next to = BÊN CẠNH",
+        "note2": "in front of = PHÍA TRƯỚC"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cô ấy đứng *bên cạnh* cửa sổ, nên là {en}.",
+          "en": [
+            {
+              "text": "next to"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "bên cạnh",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "note",
+              "on": "bên cạnh",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "trap",
+          "po": "laugh",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} là đứng *phía trước*, chắn luôn cửa sổ, tranh đâu có vậy.",
+          "en": [
+            {
+              "text": "In front of"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "phía trước",
+              "sfx": "buzzer_wrong",
+              "vol": 0.6
+            },
+            {
+              "do": "note2",
+              "on": "phía trước",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Có chậu cây nhưng cô ấy *không tưới*, nên câu C cũng sai.",
+          "tts": "Có chậu cây nhưng cô ấy không tưới, nên câu xê cũng sai.",
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "next to ≠ in front of",
+          "rows": [
+            "next to a window = cạnh cửa sổ",
+            "in front of a window = trước cửa sổ"
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 1"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 1 có năm mươi tư tranh như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 1 nha!",
+          "tts": "Cậu chọn đúng không? Pát một có năm mươi tư tranh như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát một nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "SAI MỘT GIỚI TỪ LÀ MẤT ĐIỂM!",
+    "caption": "Bẫy TOEIC Tranh #4 (Part 1)\n(A) She's standing in front of a window.\n(B) She's standing next to a window.\n(C) She's watering a plant.\n\nĐáp án: (B).\nnext to = bên cạnh · in front of = phía trước (chắn trước).\nCó chậu cây nhưng cô ấy không tưới → (C) sai.\n\nLuyện riêng Part 1 ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment cho Lu nha!\n(Nói đủ hơn: các giới từ vị trí hay gặp trong Part 1: next to / beside, in front of, behind, across from, along.)"
+  }
+}

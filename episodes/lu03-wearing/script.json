@@ -1,0 +1,317 @@
+{
+  "id": "lu03-wearing",
+  "day": 3,
+  "title": "Bẫy TOEIC Tranh #1 — wearing hay putting on: bẫy nằm ở một chữ",
+  "format": "bay-toeic-tranh",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "He's wearing glasses.",
+    "kana": "Part 1",
+    "meaning": "anh ấy đang đeo kính"
+  },
+  "creative": {
+    "idea": "Một bức tranh đề Part 1 vẽ tay: người đàn ông đã đeo kính sẵn. Câu putting on nghe rất đúng nhưng tranh không có động tác đeo vào; khoanh đỏ cặp kính và phóng to vào đó.",
+    "moments": [
+      "hook: tranh hiện ngay frame 0 trong khung ảnh",
+      "giữa: ba câu mô tả hiện theo giọng đọc, lật B, khoanh và phóng to cặp kính",
+      "kết: wearing = đang đeo sẵn, putting on = đang đeo vào"
+    ],
+    "different": "Tập tranh đầu tiên: máy quay phóng thẳng vào chi tiết làm câu sai bị loại."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "enChoice": [
+          -1
+        ],
+        "q": {
+          "mode": "p1",
+          "photo": "episodes/lu-toeic/art/photo_glasses.png",
+          "choices": [
+            "He's putting on glasses.",
+            "He's wearing glasses.",
+            "He's drinking coffee."
+          ],
+          "answer": 1,
+          "trap": 0,
+          "marks": [
+            {
+              "x": 0.48,
+              "y": 0.25,
+              "r": 0.11
+            }
+          ]
+        },
+        "lines": [
+          {
+            "t": "BẪY NẰM Ở"
+          },
+          {
+            "t": "MỘT CHỮ!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Nhìn tranh nè, *bẫy* nằm ở đúng một chữ!",
+          "cues": [
+            {
+              "do": "hook_hit",
+              "atSec": 0.0,
+              "sfx": "whoosh",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "listen",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "enChoice": [
+          0,
+          1,
+          2
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "listen",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ba đáp án nè, nghe kỹ nha.",
+          "en": [
+            {
+              "text": "A. He's putting on glasses.",
+              "voice": "en-US-JennyNeural"
+            },
+            {
+              "text": "B. He's wearing glasses.",
+              "voice": "en-US-JennyNeural"
+            },
+            {
+              "text": "C. He's drinking coffee.",
+              "voice": "en-US-JennyNeural"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *B*: {en}",
+          "tts": "Đáp án là câu bê: {en}",
+          "en": [
+            {
+              "text": "He's wearing glasses.",
+              "voice": "en-US-JennyNeural"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "zoomMark": 0,
+        "note": "wearing = ĐEO SẴN",
+        "note2": "putting on = ĐANG ĐEO VÀO"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} là *đang đeo sẵn* trên mặt, còn {en} là đang làm động tác đeo vào.",
+          "en": [
+            {
+              "text": "wearing"
+            },
+            {
+              "text": "putting on"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "đeo sẵn",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "note",
+              "on": "đeo sẵn",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            },
+            {
+              "do": "note2",
+              "on": "động tác",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "trap",
+          "po": "laugh",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Tay anh ấy đang cầm tờ giấy, đâu có chạm vào kính, nên câu A sai.",
+          "tts": "Tay anh ấy đang cầm tờ giấy, đâu có chạm vào kính, nên câu a sai.",
+          "cues": [
+            {
+              "do": "trap",
+              "on": "câu A sai",
+              "sfx": "buzzer_wrong",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "cup",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn câu C, ly cà phê có trên bàn nhưng anh ấy *không uống*.",
+          "tts": "Còn câu xê, ly cà phê có trên bàn nhưng anh ấy không uống.",
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "wearing ≠ putting on",
+          "rows": [
+            "wearing = đang đeo sẵn",
+            "putting on = đang đeo vào"
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 1"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 1 có năm mươi tư tranh như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 1 nha!",
+          "tts": "Cậu chọn đúng không? Pát một có năm mươi tư tranh như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát một nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "BẪY NẰM Ở MỘT CHỮ! wearing hay putting on?",
+    "caption": "Bẫy TOEIC Tranh #1 (Part 1)\n(A) He's putting on glasses.\n(B) He's wearing glasses.\n(C) He's drinking coffee.\n\nĐáp án: (B).\nwearing = đang đeo sẵn (trạng thái) · putting on = đang làm động tác đeo vào.\nCó ly cà phê trong tranh nhưng anh ấy không uống → (C) sai.\n\nLuyện riêng Part 1 ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment cho Lu nha!\n(Nói đủ hơn: cặp này áp dụng cho cả quần áo, mũ: He's wearing a hat (đang đội sẵn) / He's putting on a hat (đang đội vào). Cởi ra là taking off.)"
+  }
+}

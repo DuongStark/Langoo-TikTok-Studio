@@ -1,0 +1,313 @@
+{
+  "id": "lu06-am-cuoi",
+  "day": 6,
+  "title": "Người Việt Hay Đọc Sai #1 — rice, rise, right: nuốt âm cuối là ba từ thành một",
+  "format": "doc-sai",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_ramen_lofi",
+  "word": {
+    "jp": "rice · rise · right",
+    "kana": "/raɪs/ · /raɪz/ · /raɪt/",
+    "meaning": "gạo · tăng lên · đúng"
+  },
+  "creative": {
+    "idea": "Ba từ rice, rise, right hiện trên tường cách âm của góc thu âm; người Việt hay đọc cả ba thành rai. Từng từ phóng to kèm phiên âm, cách đọc rai bị gạch.",
+    "moments": [
+      "hook: ba từ xếp hàng trên tường mút xốp",
+      "giữa: giọng bản xứ đọc từng từ, micro phát sóng âm; từng từ phóng to với IPA, rai bị gạch",
+      "kết: đừng nuốt âm cuối"
+    ],
+    "different": "Series phát âm đầu tiên: góc thu âm, chữ to, không đề trắc nghiệm."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "list": true,
+        "q": {
+          "mode": "pron",
+          "pron": [
+            {
+              "w": "rice",
+              "ipa": "/raɪs/",
+              "vi": "rai"
+            },
+            {
+              "w": "rise",
+              "ipa": "/raɪz/",
+              "vi": "rai"
+            },
+            {
+              "w": "right",
+              "ipa": "/raɪt/",
+              "vi": "rai"
+            }
+          ]
+        },
+        "lines": [
+          {
+            "t": "BA TỪ NÀY"
+          },
+          {
+            "t": "ĐỌC Y HỆT?",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Ba từ này mà *đọc y hệt nhau* là người nghe hiểu sai đó!",
+          "cues": [
+            {
+              "do": "hook_hit",
+              "on": "đọc y hệt",
+              "sfx": "boing",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "listen",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "list": true,
+        "enChoice": [
+          0,
+          1,
+          2
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "listen",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nghe người bản xứ đọc nè.",
+          "en": [
+            {
+              "text": "rice"
+            },
+            {
+              "text": "rise"
+            },
+            {
+              "text": "right"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "list": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ba từ này khác nhau ở chỗ nào? Cho cậu ba giây nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "word": 0
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "w0",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Khác nhau ở *âm cuối*. Từ đầu là {en}, nghĩa là gạo, cuối từ có hơi gió xì nhẹ.",
+          "en": [
+            {
+              "text": "rice"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            },
+            {
+              "do": "trap",
+              "on": "âm cuối",
+              "sfx": "buzzer_wrong",
+              "vol": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "word": 1
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "w1",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Từ thứ hai là {en}, nghĩa là *tăng lên*, cuối từ rung nhẹ như tiếng con ong.",
+          "en": [
+            {
+              "text": "rise"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "Từ thứ hai",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "word": 2
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "w2",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn {en} nghĩa là *đúng*, cuối từ chặn hơi lại, nghe gọn như chữ tờ.",
+          "en": [
+            {
+              "text": "right"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "Còn",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "Đừng nuốt âm cuối!",
+          "rows": [
+            "rice /raɪs/ = gạo",
+            "rise /raɪz/ = tăng lên",
+            "right /raɪt/ = đúng"
+          ]
+        },
+        "path": "Từ điển › bấm loa · xem IPA"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Từ nào không chắc cách đọc, cậu tra trên *langoo.org*, bấm loa nghe và xem phiên âm nha!",
+          "tts": "Từ nào không chắc cách đọc, cậu tra trên langoo.org, bấm loa nghe và xem phiên âm nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "BA TỪ NÀY ĐỌC Y HỆT? rice · rise · right",
+    "caption": "Người Việt Hay Đọc Sai #1: rice · rise · right\n\nNhiều bạn đọc cả ba thành “rai”, người nghe không biết bạn nói gì.\n• rice /raɪs/ = gạo — cuối có hơi /s/\n• rise /raɪz/ = tăng lên — cuối rung /z/\n• right /raɪt/ = đúng — cuối chặn /t/\n\nTra từ trên langoo.org, bấm loa nghe và xem phiên âm IPA.",
+    "hashtags": [
+      "#phatamtienganh",
+      "#hoctienganh",
+      "#tienganh",
+      "#toeic",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Đọc theo thử rồi comment xem cậu có phân biệt được không nha!\n(Nói đủ hơn: trong phần nghe TOEIC, nhiều câu bẫy dựa vào âm cuối, nên luyện âm cuối giúp nghe đúng hơn.)"
+  }
+}

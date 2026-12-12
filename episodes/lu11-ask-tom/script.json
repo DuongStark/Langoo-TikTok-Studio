@@ -1,0 +1,305 @@
+{
+  "id": "lu11-ask-tom",
+  "day": 11,
+  "title": "Bẫy TOEIC Nghe #3 — Who's in charge of the budget? Câu trả lời vòng vo mới đúng",
+  "format": "bay-toeic-nghe",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "Who's in charge of the budget?",
+    "kana": "Part 2",
+    "meaning": "ai phụ trách ngân sách?"
+  },
+  "creative": {
+    "idea": "Câu hỏi Who không được trả lời bằng một cái tên thẳng mà bằng Ask Tom in Finance; đáp án nhắc tới tiền (vì nghe budget) là bẫy cùng chủ đề.",
+    "moments": [
+      "hook: điện thoại phát câu hỏi",
+      "giữa: ba thẻ đáp án, lật B, gạch chân budget",
+      "kết: trả lời gián tiếp vẫn đúng"
+    ],
+    "different": "Đáp án đúng lại là câu nghe vòng vo nhất."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "enChoice": [
+          -1
+        ],
+        "q": {
+          "mode": "p2",
+          "question": "Who's in charge of the budget?",
+          "choices": [
+            "It's in my office.",
+            "Ask Tom in Finance.",
+            "About ten thousand dollars."
+          ],
+          "answer": 1,
+          "trap": 2,
+          "trapWords": [
+            "budget"
+          ]
+        },
+        "lines": [
+          {
+            "t": "CÂU VÒNG VO"
+          },
+          {
+            "t": "MỚI LÀ ĐÁP ÁN?",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "laugh",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Câu này đáp án lại là *câu vòng vo* nhất!",
+          "en": [
+            {
+              "text": "Who's in charge of the budget?",
+              "voice": "en-US-GuyNeural"
+            }
+          ],
+          "cues": [
+            {
+              "do": "hook_hit",
+              "atSec": 0.0,
+              "sfx": "whoosh",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "listen",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "enChoice": [
+          0,
+          1,
+          2
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "listen",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ba đáp án nè, nghe kỹ nha.",
+          "en": [
+            {
+              "text": "A. It's in my office.",
+              "voice": "en-US-JennyNeural"
+            },
+            {
+              "text": "B. Ask Tom in Finance.",
+              "voice": "en-US-JennyNeural"
+            },
+            {
+              "text": "C. About ten thousand dollars.",
+              "voice": "en-US-JennyNeural"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *B*: {en}",
+          "tts": "Đáp án là câu bê: {en}",
+          "en": [
+            {
+              "text": "Ask Tom in Finance.",
+              "voice": "en-US-JennyNeural"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "TRẢ LỜI GIÁN TIẾP VẪN ĐÚNG",
+        "note2": "CÙNG CHỦ ĐỀ ≠ ĐÚNG"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Hỏi ai phụ trách, trả lời *hỏi Tom bên tài chính*, vẫn là chỉ ra một người.",
+          "cues": [
+            {
+              "do": "note",
+              "on": "hỏi Tom",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "trap",
+          "po": "laugh",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu C nhắc tới tiền vì nghe chữ {en}, nhưng câu hỏi đâu có hỏi *bao nhiêu*.",
+          "tts": "Câu xê nhắc tới tiền vì nghe chữ {en}, nhưng câu hỏi đâu có hỏi bao nhiêu.",
+          "en": [
+            {
+              "text": "budget"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "nghe chữ",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "trap",
+              "on": "bao nhiêu",
+              "sfx": "buzzer_wrong",
+              "vol": 0.6
+            },
+            {
+              "do": "note2",
+              "on": "bao nhiêu",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "Part 2: câu vòng vo vẫn đúng",
+          "rows": [
+            "Who…? → Ask Tom in Finance.",
+            "budget ≠ hỏi số tiền"
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 2"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 2 có hai trăm hai mươi lăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 2 nha!",
+          "tts": "Cậu chọn đúng không? Pát hai có hai trăm hai mươi lăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát hai nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "CÂU VÒNG VO MỚI LÀ ĐÁP ÁN? Who's in charge of the budget?",
+    "caption": "Bẫy TOEIC Nghe #3 (Part 2): Who's in charge of the budget?\n(A) It's in my office.\n(B) Ask Tom in Finance.\n(C) About ten thousand dollars.\n\nĐáp án: (B). Trả lời gián tiếp (“hỏi Tom bên Tài chính”) vẫn chỉ ra người phụ trách.\n(C) cùng chủ đề tiền nhưng không trả lời câu hỏi Who.\n\nLuyện riêng Part 2 ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment cho Lu nha!\n(Nói đủ hơn: các câu trả lời gián tiếp hay gặp: I'm not sure, Let me check, Ask…, It hasn't been decided yet.)"
+  }
+}

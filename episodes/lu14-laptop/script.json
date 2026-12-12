@@ -1,0 +1,316 @@
+{
+  "id": "lu14-laptop",
+  "day": 14,
+  "title": "Bẫy TOEIC Tranh #3 — có laptop trong tranh chưa chắc đúng",
+  "format": "bay-toeic-tranh",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "She's holding a cup.",
+    "kana": "Part 1",
+    "meaning": "cô ấy đang cầm cốc"
+  },
+  "creative": {
+    "idea": "Tranh cô nhân viên ôm cốc, laptop gập trên bàn. Hai câu sai đều nhắc laptop nhưng sai hành động; khoanh laptop gập và phóng to.",
+    "moments": [
+      "hook: tranh hiện ngay",
+      "giữa: lật B, khoanh laptop đang gập",
+      "kết: có đồ vật không có nghĩa đúng hành động"
+    ],
+    "different": "Hai đáp án sai cùng dùng một đồ vật có thật trong tranh."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "enChoice": [
+          -1
+        ],
+        "q": {
+          "mode": "p1",
+          "photo": "episodes/lu-toeic/art/photo_laptop.png",
+          "choices": [
+            "She's typing on a laptop.",
+            "She's holding a cup.",
+            "She's closing a laptop."
+          ],
+          "answer": 1,
+          "trap": 0,
+          "marks": [
+            {
+              "x": 0.48,
+              "y": 0.82,
+              "r": 0.13
+            }
+          ]
+        },
+        "lines": [
+          {
+            "t": "CÓ LAPTOP"
+          },
+          {
+            "t": "MÀ VẪN SAI?",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Tranh có laptop hẳn hoi mà chọn câu laptop vẫn *sai*?",
+          "tts": "Tranh có láp tóp hẳn hoi mà chọn câu láp tóp vẫn sai?",
+          "cues": [
+            {
+              "do": "hook_hit",
+              "atSec": 0.0,
+              "sfx": "whoosh",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "listen",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "enChoice": [
+          0,
+          1,
+          2
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "listen",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ba đáp án nè, nghe kỹ nha.",
+          "en": [
+            {
+              "text": "A. She's typing on a laptop.",
+              "voice": "en-US-JennyNeural"
+            },
+            {
+              "text": "B. She's holding a cup.",
+              "voice": "en-US-JennyNeural"
+            },
+            {
+              "text": "C. She's closing a laptop.",
+              "voice": "en-US-JennyNeural"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *B*: {en}",
+          "tts": "Đáp án là câu bê: {en}",
+          "en": [
+            {
+              "text": "She's holding a cup.",
+              "voice": "en-US-JennyNeural"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "zoomMark": 0,
+        "note": "closing = ĐANG GẬP",
+        "note2": "CÓ ĐỒ VẬT ≠ ĐÚNG HÀNH ĐỘNG"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Laptop đang *gập lại*, tay cô ấy ôm cốc, nên câu A gõ phím là sai.",
+          "tts": "Láp tóp đang gập lại, tay cô ấy ôm cốc, nên câu a gõ phím là sai.",
+          "cues": [
+            {
+              "do": "mark",
+              "on": "gập lại",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "trap",
+              "on": "là sai",
+              "sfx": "buzzer_wrong",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "po": "laugh",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu C {en} là *đang gập*, mà laptop gập sẵn rồi, có ai đang gập đâu.",
+          "tts": "Câu xê {en} là đang gập, mà láp tóp gập sẵn rồi, có ai đang gập đâu.",
+          "en": [
+            {
+              "text": "closing"
+            }
+          ],
+          "cues": [
+            {
+              "do": "note",
+              "on": "đang gập",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "rule2",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nhớ nha: có đồ vật trong tranh *chưa chắc* đúng hành động.",
+          "cues": [
+            {
+              "do": "note2",
+              "on": "chưa chắc",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "Nhìn hành động, không chỉ đồ vật",
+          "rows": [
+            "She's holding a cup. ✓",
+            "typing / closing a laptop ✗"
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 1"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 1 có năm mươi tư tranh như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 1 nha!",
+          "tts": "Cậu chọn đúng không? Pát một có năm mươi tư tranh như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát một nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "CÓ LAPTOP MÀ VẪN SAI?",
+    "caption": "Bẫy TOEIC Tranh #3 (Part 1)\n(A) She's typing on a laptop.\n(B) She's holding a cup.\n(C) She's closing a laptop.\n\nĐáp án: (B).\nLaptop có trong tranh nhưng đang gập sẵn và không ai chạm vào → (A), (C) sai hành động.\n\nLuyện riêng Part 1 ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment cho Lu nha!\n(Nói đủ hơn: Part 1 rất hay nhắc đúng đồ vật trong tranh nhưng gắn sai động từ. Nghe kỹ động từ đi kèm.)"
+  }
+}

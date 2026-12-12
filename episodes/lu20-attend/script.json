@@ -1,0 +1,276 @@
+{
+  "id": "lu20-attend",
+  "day": 20,
+  "title": "Bẫy TOEIC Part 5 #6 — attend có cần giới từ không?",
+  "format": "bay-toeic-p5",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "attend the training session",
+    "kana": "/əˈtend/",
+    "meaning": "tham dự buổi đào tạo"
+  },
+  "creative": {
+    "idea": "Câu đề trên màn hình của Lu với bốn lựa chọn attend kèm giới từ; attend at bị gạch vì người Việt hay dịch tham dự tại, chữ session được khoanh.",
+    "moments": [
+      "hook: X đỏ lên attend at",
+      "giữa: lật attend, khoanh session",
+      "kết: attend + sự kiện, attend to = xử lý"
+    ],
+    "different": "Bẫy do dịch từng chữ từ tiếng Việt sang."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "q": {
+          "mode": "p5",
+          "sentence": "All staff must ____ the training session.",
+          "choices": [
+            "attend",
+            "attend to",
+            "attend at",
+            "attend in"
+          ],
+          "answer": 0,
+          "clue": "session",
+          "trap": 2
+        },
+        "lines": [
+          {
+            "t": "attend at?"
+          },
+          {
+            "t": "DỊCH TỪNG CHỮ LÀ SAI!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "{en}? Dịch từng chữ là *sai* đó!",
+          "en": [
+            {
+              "text": "attend at"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "sai",
+              "sfx": "buzzer_wrong",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chỗ trống điền gì mới đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *A*, {en}.",
+          "tts": "Đáp án là câu a, {en}.",
+          "en": [
+            {
+              "text": "attend"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        },
+        {
+          "id": "read",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cả câu đọc là {en}, nghĩa là toàn bộ nhân viên phải *tham dự buổi đào tạo*.",
+          "en": [
+            {
+              "text": "All staff must attend the training session."
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "attend + SỰ KIỆN",
+        "note2": "attend to = XỬ LÝ, LO LIỆU"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} đi thẳng với sự kiện, *không cần giới từ*: {en}",
+          "en": [
+            {
+              "text": "attend"
+            },
+            {
+              "text": "attend the meeting"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "sự kiện",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "note",
+              "on": "không cần giới từ",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "to",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn {en} lại là nghĩa khác, *xử lý, lo liệu*: {en}",
+          "en": [
+            {
+              "text": "attend to"
+            },
+            {
+              "text": "I need to attend to an urgent matter."
+            }
+          ],
+          "cues": [
+            {
+              "do": "note2",
+              "on": "xử lý",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "attend + sự kiện",
+          "rows": [
+            "attend the training session",
+            "attend to a matter = xử lý một việc"
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 5"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 5 có ba trăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 5 nha!",
+          "tts": "Cậu chọn đúng không? Pát năm có ba trăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát năm nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "attend at? DỊCH TỪNG CHỮ LÀ SAI!",
+    "caption": "Bẫy TOEIC Part 5 #6: All staff must ____ the training session.\n(A) attend (B) attend to (C) attend at (D) attend in\n\nĐáp án: (A) attend.\nattend + sự kiện, không cần giới từ (attend a meeting/class/conference).\nattend to = xử lý, lo liệu (attend to customers).\n\nLuyện riêng Part 5 (300 câu) ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment cho Lu nha!\n(Nói đủ hơn: danh từ attendance (sự có mặt), attendee (người tham dự) cũng hay ra trong Part 5.)"
+  }
+}

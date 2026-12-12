@@ -77,7 +77,7 @@ const Circled: React.FC<{ p: number; color?: string; children: React.ReactNode }
 const Sentence: React.FC<{ text: string; fill?: string; fillP: number; clue?: string; clueP: number; size: number; color?: string; trapWords?: string[]; trapP?: number }> = ({ text, fill, fillP, clue, clueP, size, color = INK, trapWords = [], trapP = 0 }) => (
   <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: size, lineHeight: 1.3, color, textAlign: 'center' }}>
     {text.split(' ').map((tok, i) => {
-      const bare = tok.replace(/[^A-Za-z']/g, '').toLowerCase();
+      const bare = tok.replace(/[^A-Za-z0-9']/g, '').toLowerCase();
       if (tok.includes(BLANK)) {
         const tail = tok.replace(BLANK, '');
         return (
@@ -351,7 +351,7 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
         )}
         <div style={{ position: 'absolute', left: rowX, top: rowsTop, width: rowW, display: 'flex', flexDirection: 'column', gap: 22 }}>
           {Array.from({ length: n }, (_, i) => {
-            const heard = phase !== 'hook' || (beat.en ?? []).some((e, k) => enChoice[k] === i && f >= e.from);
+            const heard = (phase !== 'hook' && phase !== 'listen') || (beat.en ?? []).some((e, k) => enChoice[k] === i && f >= e.from);
             const inP = heard ? 1 : 0;
             return (
               <div key={i} style={{ opacity: inP ? 1 : 0.0, transform: `translateX(${inP ? 0 : -40}px) rotate(${mode === 'p2' ? (i - 1) * 0.8 : 0}deg)` }}>
@@ -458,7 +458,7 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
   }
 
   const lines = tl.scenes[0].props?.lines ?? [];
-  const hookY = mode === 'p5' ? 120 : mode === 'p1' ? 990 : mode === 'pron' ? 760 : mode === 'vocab' ? 1100 : 150;
+  const hookY = mode === 'p5' ? 120 : mode === 'p1' ? 990 : mode === 'pron' ? 760 : mode === 'vocab' ? 1100 : 660;
   const showHookTitle = phase === 'hook' && lines.length > 0;
 
   return (

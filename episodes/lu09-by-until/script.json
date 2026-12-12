@@ -1,0 +1,276 @@
+{
+  "id": "lu09-by-until",
+  "day": 9,
+  "title": "Bẫy TOEIC Part 5 #3 — by hay until: hạn chót hay kéo dài",
+  "format": "bay-toeic-p5",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "by Friday",
+    "kana": "/baɪ/",
+    "meaning": "trước hoặc đúng thứ Sáu"
+  },
+  "creative": {
+    "idea": "Câu đề nộp báo cáo trên màn hình của Lu; until bị gạch, chữ submit được khoanh vì nộp là việc xảy ra một lần, cần hạn chót.",
+    "moments": [
+      "hook: X đỏ lên until",
+      "giữa: lật by, khoanh submit",
+      "kết: by = hạn chót, until = kéo dài tới"
+    ],
+    "different": "Phân biệt bằng loại động từ: làm một lần hay kéo dài."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "q": {
+          "mode": "p5",
+          "sentence": "Please submit the report ____ Friday.",
+          "choices": [
+            "by",
+            "until",
+            "since",
+            "during"
+          ],
+          "answer": 0,
+          "clue": "submit",
+          "trap": 1
+        },
+        "lines": [
+          {
+            "t": "TRỄ HẠN"
+          },
+          {
+            "t": "VÌ CHỌN until!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "*Trễ hạn* chỉ vì chọn {en} đó!",
+          "en": [
+            {
+              "text": "until"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "chọn",
+              "sfx": "buzzer_wrong",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chỗ trống điền gì mới đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *A*, {en}.",
+          "tts": "Đáp án là câu a, {en}.",
+          "en": [
+            {
+              "text": "by"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        },
+        {
+          "id": "read",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cả câu đọc là {en}, nghĩa là vui lòng nộp báo cáo *trước thứ Sáu*.",
+          "en": [
+            {
+              "text": "Please submit the report by Friday."
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "by = HẠN CHÓT",
+        "note2": "until = KÉO DÀI TỚI"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} là nộp, làm *một lần* là xong, nên cần {en}, nghĩa là *hạn chót*.",
+          "en": [
+            {
+              "text": "submit"
+            },
+            {
+              "text": "by"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "là nộp",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "note",
+              "on": "hạn chót",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "un",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn {en} dùng cho việc *kéo dài liên tục* tới lúc đó: {en}",
+          "en": [
+            {
+              "text": "until"
+            },
+            {
+              "text": "The office is open until 6 p.m."
+            }
+          ],
+          "cues": [
+            {
+              "do": "note2",
+              "on": "kéo dài",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "by ≠ until",
+          "rows": [
+            "submit by Friday = nộp trước thứ Sáu",
+            "open until 6 p.m. = mở tới 6 giờ"
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 5"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 5 có ba trăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 5 nha!",
+          "tts": "Cậu chọn đúng không? Pát năm có ba trăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát năm nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "TRỄ HẠN VÌ CHỌN until!",
+    "caption": "Bẫy TOEIC Part 5 #3: Please submit the report ____ Friday.\n(A) by (B) until (C) since (D) during\n\nĐáp án: (A) by.\n• by + mốc = hạn chót, việc làm một lần (submit, finish, arrive)\n• until + mốc = kéo dài liên tục tới lúc đó (stay, wait, be open)\n\nLuyện riêng Part 5 (300 câu) ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment cho Lu nha!\n(Nói đủ hơn: Please wait until Friday (chờ liên tục tới thứ Sáu) / Please reply by Friday (trả lời trước thứ Sáu).)"
+  }
+}

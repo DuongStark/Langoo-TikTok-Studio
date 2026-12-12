@@ -1,0 +1,288 @@
+{
+  "id": "lu10-personnel",
+  "day": 10,
+  "title": "Từ Vựng TOEIC Hay Nhầm #2 — personal hay personnel: thêm một chữ n là phòng nhân sự",
+  "format": "tu-vung-toeic",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "personal / personnel",
+    "kana": "/ˈpɜːrsənəl/ · /ˌpɜːrsəˈnel/",
+    "meaning": "cá nhân / nhân sự"
+  },
+  "creative": {
+    "idea": "Hai hàng chữ gỗ personal và personnel; phần đuôi khác nhau nhô lên. Chữ n thêm vào được ví như thêm nhân viên.",
+    "moments": [
+      "hook: chữ gỗ rơi xuống giá",
+      "giữa: lật personnel, đuôi nhô lên",
+      "kết: personnel department = phòng nhân sự"
+    ],
+    "different": "Mẹo nhớ bằng chính chữ cái thừa ra và trọng âm khác nhau."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "q": {
+          "mode": "vocab",
+          "sentence": "Please send your CV to the ____ department.",
+          "words": [
+            "personal",
+            "personnel"
+          ],
+          "answer": 1,
+          "diff": [
+            6,
+            7,
+            8
+          ],
+          "clue": "department"
+        },
+        "lines": [
+          {
+            "t": "personal HAY personnel?"
+          },
+          {
+            "t": "THÊM MỘT CHỮ N!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "*Thêm một chữ n* là khác hẳn nghĩa: {en} hay {en}?",
+          "tts": "Thêm một chữ en nờ là khác hẳn nghĩa: {en} hay {en}?",
+          "en": [
+            {
+              "text": "personal"
+            },
+            {
+              "text": "personnel"
+            }
+          ],
+          "cues": [
+            {
+              "do": "tiles",
+              "atSec": 0.0,
+              "sfx": "tick_wood",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu này điền từ nào? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là {en}, phòng *nhân sự*.",
+          "en": [
+            {
+              "text": "personnel"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            },
+            {
+              "do": "mark",
+              "on": "nhân sự",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "personnel = NHÂN SỰ",
+        "note2": "personal = CÁ NHÂN"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "n",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Mẹo nhớ: {en} có thêm chữ n, như thêm *nhiều nhân viên*, nên là nhân sự.",
+          "tts": "Mẹo nhớ: {en} có thêm chữ en nờ, như thêm nhiều nhân viên, nên là nhân sự.",
+          "en": [
+            {
+              "text": "personnel"
+            }
+          ],
+          "cues": [
+            {
+              "do": "flip",
+              "on": "thêm chữ",
+              "sfx": "boing",
+              "vol": 0.6
+            },
+            {
+              "do": "note",
+              "on": "nhiều nhân viên",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "p",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn {en} là *cá nhân*, ví dụ {en}, đồ dùng cá nhân.",
+          "en": [
+            {
+              "text": "personal"
+            },
+            {
+              "text": "personal items"
+            }
+          ],
+          "cues": [
+            {
+              "do": "note2",
+              "on": "cá nhân",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "stress",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đọc cũng khác nha: {en} nhấn cuối, còn {en} nhấn đầu.",
+          "en": [
+            {
+              "text": "personnel"
+            },
+            {
+              "text": "personal"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "personnel = nhân sự",
+          "rows": [
+            "personnel department = phòng nhân sự",
+            "personal items = đồ dùng cá nhân"
+          ]
+        },
+        "path": "Từ điển › Lưu vào sổ tay"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Gặp từ nào hay nhầm, cậu tra trên *langoo.org*, bấm lưu vào sổ tay để được nhắc ôn nha!",
+          "tts": "Gặp từ nào hay nhầm, cậu tra trên langoo.org, bấm lưu vào sổ tay để được nhắc ôn nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "personal HAY personnel? THÊM MỘT CHỮ N!",
+    "caption": "Từ Vựng TOEIC Hay Nhầm #2: Please send your CV to the ____ department.\n\nĐáp án: personnel (phòng nhân sự).\n• personnel /ˌpɜːrsəˈnel/ = nhân sự, nhấn âm cuối\n• personal /ˈpɜːrsənəl/ = cá nhân, nhấn âm đầu\nMẹo: thêm chữ n như thêm nhiều nhân viên.\n\nTra từ, bấm lưu vào sổ tay để ôn lại trên langoo.org.",
+    "hashtags": [
+      "#tuvungtoeic",
+      "#toeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu từng viết nhầm cặp này chưa? Comment cho Lu nha!\n(Nói đủ hơn: nhiều công ty giờ gọi phòng nhân sự là Human Resources (HR), nhưng personnel vẫn xuất hiện trong đề TOEIC.)"
+  }
+}

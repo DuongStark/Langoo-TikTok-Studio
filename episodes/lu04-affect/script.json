@@ -1,0 +1,278 @@
+{
+  "id": "lu04-affect",
+  "day": 4,
+  "title": "Từ Vựng TOEIC Hay Nhầm #1 — affect hay effect: khác một chữ cái",
+  "format": "tu-vung-toeic",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "affect / effect",
+    "kana": "/əˈfekt/ · /ɪˈfekt/",
+    "meaning": "ảnh hưởng (động từ) / tác động (danh từ)"
+  },
+  "creative": {
+    "idea": "Hai hàng chữ gỗ affect và effect nằm trên giá; chỉ chữ đầu khác nhau. Chữ A và E nhô lên khi Lu giải thích A = Action, E = End result.",
+    "moments": [
+      "hook: chữ gỗ rơi xuống giá ngay giây đầu",
+      "giữa: đếm ngược, lật affect, chữ A và E nhô lên đổi màu",
+      "kết: will affect / a big effect"
+    ],
+    "different": "Mẹo nhớ nằm ngay trong chữ cái bị lệch, không cần bảng."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "q": {
+          "mode": "vocab",
+          "sentence": "The new rule will ____ our sales.",
+          "words": [
+            "affect",
+            "effect"
+          ],
+          "answer": 0,
+          "diff": [
+            0
+          ],
+          "clue": "will"
+        },
+        "lines": [
+          {
+            "t": "affect HAY effect?"
+          },
+          {
+            "t": "KHÁC MỘT CHỮ!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "{en} hay {en}? *Khác một chữ* thôi mà sai là mất điểm!",
+          "en": [
+            {
+              "text": "affect"
+            },
+            {
+              "text": "effect"
+            }
+          ],
+          "cues": [
+            {
+              "do": "tiles",
+              "atSec": 0.0,
+              "sfx": "tick_wood",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu này điền từ nào? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là {en}, vì sau {en} cần một *động từ*.",
+          "en": [
+            {
+              "text": "affect"
+            },
+            {
+              "text": "will"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            },
+            {
+              "do": "mark",
+              "on": "cần một",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "A = Action → ĐỘNG TỪ",
+        "note2": "E = End result → DANH TỪ"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "a",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Mẹo nhớ: chữ A trong {en} là {en}, *hành động*, nên nó là động từ.",
+          "tts": "Mẹo nhớ: chữ a trong {en} là {en}, hành động, nên nó là động từ.",
+          "en": [
+            {
+              "text": "affect"
+            },
+            {
+              "text": "Action"
+            }
+          ],
+          "cues": [
+            {
+              "do": "flip",
+              "on": "chữ A",
+              "sfx": "boing",
+              "vol": 0.6
+            },
+            {
+              "do": "note",
+              "on": "hành động",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn chữ E trong {en} là {en}, *kết quả*, nên nó là danh từ: {en}.",
+          "tts": "Còn chữ e trong {en} là {en}, kết quả, nên nó là danh từ: {en}.",
+          "en": [
+            {
+              "text": "effect"
+            },
+            {
+              "text": "End result"
+            },
+            {
+              "text": "a big effect on sales"
+            }
+          ],
+          "cues": [
+            {
+              "do": "note2",
+              "on": "kết quả",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "affect = động từ · effect = danh từ",
+          "rows": [
+            "will affect our sales",
+            "a big effect on sales"
+          ]
+        },
+        "path": "Từ điển › Lưu vào sổ tay"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Gặp từ nào hay nhầm, cậu tra trên *langoo.org*, bấm lưu vào sổ tay để được nhắc ôn nha!",
+          "tts": "Gặp từ nào hay nhầm, cậu tra trên langoo.org, bấm lưu vào sổ tay để được nhắc ôn nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "affect HAY effect? KHÁC MỘT CHỮ!",
+    "caption": "Từ Vựng TOEIC Hay Nhầm #1: The new rule will ____ our sales.\n\nĐáp án: affect (sau will cần động từ).\nMẹo: A = Action → affect là động từ (ảnh hưởng đến). E = End result → effect là danh từ (tác động).\n• The new rule will affect our sales.\n• It had a big effect on sales.\n\nTra từ, bấm lưu vào sổ tay để ôn lại trên langoo.org.",
+    "hashtags": [
+      "#tuvungtoeic",
+      "#toeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu từng nhầm cặp này chưa? Comment cho Lu nha!\n(Nói đủ hơn: effect cũng có dạng động từ hiếm gặp, nghĩa là tạo ra/thực hiện (effect change). Trong TOEIC gần như luôn là affect (v) và effect (n).)"
+  }
+}

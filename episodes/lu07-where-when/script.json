@@ -1,0 +1,310 @@
+{
+  "id": "lu07-where-when",
+  "day": 7,
+  "title": "Bẫy TOEIC Nghe #2 — When is the meeting? Nghe nhầm chữ đầu là mất điểm",
+  "format": "bay-toeic-nghe",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "When is the meeting?",
+    "kana": "Part 2",
+    "meaning": "cuộc họp lúc mấy giờ?"
+  },
+  "creative": {
+    "idea": "Chữ đầu tiên của câu hỏi quyết định tất cả: When bị nghe thành Where, nên đáp án nơi chốn In Room 3 thành bẫy. Chữ When được gạch chân đỏ.",
+    "moments": [
+      "hook: điện thoại phát câu hỏi",
+      "giữa: ba thẻ đáp án, lật B, gạch chân When",
+      "kết: When → giờ, Where → nơi"
+    ],
+    "different": "Bẫy nằm ở chữ đầu tiên của câu hỏi, không nằm ở đáp án."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "enChoice": [
+          -1
+        ],
+        "q": {
+          "mode": "p2",
+          "question": "When is the meeting?",
+          "choices": [
+            "In Room 3.",
+            "At 2 p.m.",
+            "Yes, it was."
+          ],
+          "answer": 1,
+          "trap": 0,
+          "trapWords": [
+            "When"
+          ]
+        },
+        "lines": [
+          {
+            "t": "NGHE NHẦM MỘT CHỮ"
+          },
+          {
+            "t": "LÀ MẤT ĐIỂM!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Nghe nhầm một chữ đầu tiên là *mất điểm* luôn!",
+          "en": [
+            {
+              "text": "When is the meeting?",
+              "voice": "en-US-GuyNeural"
+            }
+          ],
+          "cues": [
+            {
+              "do": "hook_hit",
+              "atSec": 0.0,
+              "sfx": "whoosh",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "listen",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "enChoice": [
+          0,
+          1,
+          2
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "listen",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ba đáp án nè, nghe kỹ nha.",
+          "en": [
+            {
+              "text": "A. In Room 3.",
+              "voice": "en-GB-SoniaNeural"
+            },
+            {
+              "text": "B. At 2 p.m.",
+              "voice": "en-GB-SoniaNeural"
+            },
+            {
+              "text": "C. Yes, it was.",
+              "voice": "en-GB-SoniaNeural"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *B*: {en}",
+          "tts": "Đáp án là câu bê: {en}",
+          "en": [
+            {
+              "text": "At 2 p.m.",
+              "voice": "en-GB-SoniaNeural"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "When = KHI NÀO → GIỜ",
+        "note2": "Where = Ở ĐÂU → NƠI"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chữ đầu tiên là {en}, hỏi *khi nào*, nên phải trả lời thời gian.",
+          "en": [
+            {
+              "text": "When"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "Chữ đầu tiên",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "note",
+              "on": "khi nào",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "trap",
+          "po": "laugh",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ai nghe nhầm thành {en}, hỏi ở đâu, là chọn ngay câu A, phòng số ba.",
+          "tts": "Ai nghe nhầm thành {en}, hỏi ở đâu, là chọn ngay câu a, phòng số ba.",
+          "en": [
+            {
+              "text": "Where"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "chọn ngay",
+              "sfx": "buzzer_wrong",
+              "vol": 0.6
+            },
+            {
+              "do": "note2",
+              "on": "hỏi ở đâu",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "Nghe kỹ chữ đầu tiên",
+          "rows": [
+            "When…? → At 2 p.m.",
+            "Where…? → In Room 3."
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 2"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 2 có hai trăm hai mươi lăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 2 nha!",
+          "tts": "Cậu chọn đúng không? Pát hai có hai trăm hai mươi lăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát hai nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NGHE NHẦM MỘT CHỮ LÀ MẤT ĐIỂM! When is the meeting?",
+    "caption": "Bẫy TOEIC Nghe #2 (Part 2): When is the meeting?\n(A) In Room 3.\n(B) At 2 p.m.\n(C) Yes, it was.\n\nĐáp án: (B). When hỏi thời gian. Nghe nhầm thành Where là chọn (A).\n\nLuyện riêng Part 2 ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu nghe ra When hay Where? Comment cho Lu nha!\n(Nói đủ hơn: trong Part 2, nghe chắc từ để hỏi ở đầu câu (Who, When, Where, Why, How) là điều quan trọng nhất.)"
+  }
+}

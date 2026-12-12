@@ -1,0 +1,327 @@
+{
+  "id": "lu19-ed",
+  "day": 19,
+  "title": "Người Việt Hay Đọc Sai #3 — worked, played, wanted: đuôi -ed có ba cách đọc",
+  "format": "doc-sai",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_ramen_lofi",
+  "word": {
+    "jp": "worked · played · wanted",
+    "kana": "/wɜːrkt/ · /pleɪd/ · /ˈwɑːntɪd/",
+    "meaning": "đã làm · đã chơi · đã muốn"
+  },
+  "creative": {
+    "idea": "Ba động từ quá khứ trên tường cách âm; người Việt hay đọc mọi đuôi -ed thành ét. Từng từ phóng to, âm cuối đúng hiện trong IPA, cách đọc ét bị gạch.",
+    "moments": [
+      "hook: ba từ quen xếp hàng",
+      "giữa: worked /t/, played /d/, wanted /ɪd/, cách đọc ét bị gạch",
+      "kết: ba cách đọc -ed"
+    ],
+    "different": "Một đuôi chữ, ba âm khác nhau."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "list": true,
+        "q": {
+          "mode": "pron",
+          "pron": [
+            {
+              "w": "worked",
+              "ipa": "/wɜːrkt/",
+              "vi": "uốc-két"
+            },
+            {
+              "w": "played",
+              "ipa": "/pleɪd/",
+              "vi": "pờ-lây-ét"
+            },
+            {
+              "w": "wanted",
+              "ipa": "/ˈwɑːntɪd/",
+              "vi": "quan-tét",
+              "syl": [
+                "want",
+                "ed"
+              ],
+              "stress": 1
+            }
+          ]
+        },
+        "lines": [
+          {
+            "t": "ĐUÔI ED"
+          },
+          {
+            "t": "ĐỌC THÀNH ÉT?",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Đuôi ed mà cứ *đọc thành ét* là sai rồi!",
+          "tts": "Đuôi e đê mà cứ đọc thành ét là sai rồi!",
+          "cues": [
+            {
+              "do": "hook_hit",
+              "on": "đọc thành ét",
+              "sfx": "boing",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "listen",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "list": true,
+        "enChoice": [
+          0,
+          1,
+          2
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "listen",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nghe người bản xứ đọc nè.",
+          "en": [
+            {
+              "text": "worked"
+            },
+            {
+              "text": "played"
+            },
+            {
+              "text": "wanted"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "list": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ba từ này đuôi ed đọc giống nhau không? Cho cậu ba giây nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "word": 0
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "w0",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} đọc cuối là *tờ* nhẹ, vì trước đó là âm k không rung.",
+          "tts": "{en} đọc cuối là tờ nhẹ, vì trước đó là âm ca không rung.",
+          "en": [
+            {
+              "text": "worked"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            },
+            {
+              "do": "trap",
+              "on": "đọc cuối",
+              "sfx": "buzzer_wrong",
+              "vol": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "word": 1
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "w1",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} đọc cuối là *đờ* nhẹ, nối liền luôn, không thêm ét.",
+          "en": [
+            {
+              "text": "played"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "đọc cuối",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "word": 2
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "w2",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chỉ khi trước đó là t hoặc d, như {en}, mới đọc thêm *một âm ít*.",
+          "tts": "Chỉ khi trước đó là tê hoặc đê, như {en}, mới đọc thêm một âm ít.",
+          "en": [
+            {
+              "text": "wanted"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "Chỉ khi",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "mark",
+              "on": "một âm",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "-ed có ba cách đọc",
+          "rows": [
+            "worked → /t/",
+            "played → /d/",
+            "wanted → /ɪd/ (sau t, d)"
+          ]
+        },
+        "path": "Từ điển › bấm loa · xem IPA"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Từ nào không chắc cách đọc, cậu tra trên *langoo.org*, bấm loa nghe và xem phiên âm nha!",
+          "tts": "Từ nào không chắc cách đọc, cậu tra trên langoo.org, bấm loa nghe và xem phiên âm nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐUÔI -ED ĐỌC THÀNH ÉT? worked · played · wanted",
+    "caption": "Người Việt Hay Đọc Sai #3: đuôi -ed\n• worked /wɜːrkt/ → /t/ (sau âm không rung: k, p, s, f, ch, sh)\n• played /pleɪd/ → /d/ (sau nguyên âm và âm rung)\n• wanted /ˈwɑːntɪd/ → /ɪd/ (chỉ sau t, d)\nĐừng đọc mọi đuôi -ed thành “ét”.\n\nTra từ trên langoo.org, bấm loa nghe và xem phiên âm IPA.",
+    "hashtags": [
+      "#phatamtienganh",
+      "#hoctienganh",
+      "#tienganh",
+      "#toeic",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Đọc thử walked, needed, cleaned rồi comment xem mỗi từ đuôi -ed đọc là gì nha!\n(Đáp án: walked /t/, needed /ɪd/, cleaned /d/.)"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": "lu13-rose",
+  "day": 13,
+  "title": "Bẫy TOEIC Part 5 #4 — rose hay raised: doanh số tự tăng",
+  "format": "bay-toeic-p5",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "Sales rose by 10%.",
+    "kana": "/roʊz/",
+    "meaning": "doanh số tăng 10%"
+  },
+  "creative": {
+    "idea": "Câu đề doanh số trên màn hình của Lu; raised bị gạch vì phía sau chỗ trống không có tân ngữ, chữ by được khoanh.",
+    "moments": [
+      "hook: X đỏ lên raised",
+      "giữa: lật rose, khoanh by",
+      "kết: rise tự tăng, raise phải nâng cái gì"
+    ],
+    "different": "Nhìn chỗ trống không có tân ngữ đi theo."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "q": {
+          "mode": "p5",
+          "sentence": "Sales ____ by 10% last quarter.",
+          "choices": [
+            "rose",
+            "raised",
+            "risen",
+            "raising"
+          ],
+          "answer": 0,
+          "clue": "by",
+          "trap": 1
+        },
+        "lines": [
+          {
+            "t": "CHỌN raised"
+          },
+          {
+            "t": "LÀ SAI!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Chọn {en} là *sai* đó!",
+          "en": [
+            {
+              "text": "raised"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "sai",
+              "sfx": "buzzer_wrong",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chỗ trống điền gì mới đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *A*, {en}.",
+          "tts": "Đáp án là câu a, {en}.",
+          "en": [
+            {
+              "text": "rose"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        },
+        {
+          "id": "read",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cả câu đọc là {en}, nghĩa là doanh số *tăng mười phần trăm* quý trước.",
+          "en": [
+            {
+              "text": "Sales rose by 10% last quarter."
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "rise = TỰ TĂNG",
+        "note2": "raise + CÁI GÌ ĐÓ"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} là *tự tăng*, phía sau không cần cái gì cả. Ở đây sau chỗ trống là {en} luôn.",
+          "en": [
+            {
+              "text": "rise"
+            },
+            {
+              "text": "by"
+            }
+          ],
+          "cues": [
+            {
+              "do": "note",
+              "on": "tự tăng",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            },
+            {
+              "do": "mark",
+              "on": "sau chỗ trống",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "ra",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn {en} là *nâng một cái gì đó lên*: {en}",
+          "en": [
+            {
+              "text": "raise"
+            },
+            {
+              "text": "The company raised prices."
+            }
+          ],
+          "cues": [
+            {
+              "do": "note2",
+              "on": "nâng một",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "rise ≠ raise",
+          "rows": [
+            "Sales rose. = Doanh số tăng.",
+            "They raised prices. = Họ tăng giá."
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 5"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 5 có ba trăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 5 nha!",
+          "tts": "Cậu chọn đúng không? Pát năm có ba trăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát năm nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "CHỌN raised LÀ SAI!",
+    "caption": "Bẫy TOEIC Part 5 #4: Sales ____ by 10% last quarter.\n(A) rose (B) raised (C) risen (D) raising\n\nĐáp án: (A) rose.\n• rise – rose – risen: tự tăng, không có tân ngữ\n• raise – raised – raised: nâng/tăng cái gì đó (raise prices)\n\nLuyện riêng Part 5 (300 câu) ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment cho Lu nha!\n(Nói đủ hơn: risen sai vì thiếu has/have, raising sai vì thiếu was/were. Cặp tương tự: fall (tự giảm) / lower (giảm cái gì).)"
+  }
+}

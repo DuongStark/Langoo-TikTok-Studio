@@ -1,0 +1,311 @@
+{
+  "id": "lu15-why-dont-you",
+  "day": 15,
+  "title": "Bẫy TOEIC Nghe #4 — Why don't you…? là lời mời, đừng trả lời Because",
+  "format": "bay-toeic-nghe",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "Why don't you join us for lunch?",
+    "kana": "Part 2",
+    "meaning": "đi ăn trưa với tụi mình nhé?"
+  },
+  "creative": {
+    "idea": "Câu hỏi bắt đầu bằng Why nên tai bắt Because ngay; nhưng Why don't you là lời mời. Chữ Why gạch chân đỏ, câu Because bị gạch.",
+    "moments": [
+      "hook: điện thoại phát lời mời",
+      "giữa: lật B, gạch chân Why",
+      "kết: Why don't you = lời mời"
+    ],
+    "different": "Câu hỏi Why không hỏi lý do."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "enChoice": [
+          -1
+        ],
+        "q": {
+          "mode": "p2",
+          "question": "Why don't you join us for lunch?",
+          "choices": [
+            "Because I was busy.",
+            "Sure, I'd love to.",
+            "At the new cafe."
+          ],
+          "answer": 1,
+          "trap": 0,
+          "trapWords": [
+            "Why"
+          ]
+        },
+        "lines": [
+          {
+            "t": "HỎI WHY"
+          },
+          {
+            "t": "ĐỪNG TRẢ LỜI BECAUSE!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Hỏi why mà *đừng trả lời because*!",
+          "tts": "Hỏi quai mà đừng trả lời bi cốt!",
+          "en": [
+            {
+              "text": "Why don't you join us for lunch?",
+              "voice": "en-US-GuyNeural"
+            }
+          ],
+          "cues": [
+            {
+              "do": "hook_hit",
+              "atSec": 0.0,
+              "sfx": "whoosh",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "listen",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "enChoice": [
+          0,
+          1,
+          2
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "listen",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ba đáp án nè, nghe kỹ nha.",
+          "en": [
+            {
+              "text": "A. Because I was busy.",
+              "voice": "en-AU-NatashaNeural"
+            },
+            {
+              "text": "B. Sure, I'd love to.",
+              "voice": "en-AU-NatashaNeural"
+            },
+            {
+              "text": "C. At the new cafe.",
+              "voice": "en-AU-NatashaNeural"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *B*: {en}",
+          "tts": "Đáp án là câu bê: {en}",
+          "en": [
+            {
+              "text": "Sure, I'd love to.",
+              "voice": "en-AU-NatashaNeural"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "Why don't you…? = LỜI MỜI",
+        "note2": "Because… = BẪY"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} là *lời mời*, nghĩa là sao cậu không đi cùng tụi mình nhỉ.",
+          "en": [
+            {
+              "text": "Why don't you"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "lời mời",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "note",
+              "on": "lời mời",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "trap",
+          "po": "laugh",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nên ai chọn câu A có chữ {en} là dính bẫy, mời đi ăn chứ đâu có hỏi lý do.",
+          "tts": "Nên ai chọn câu a có chữ {en} là dính bẫy, mời đi ăn chứ đâu có hỏi lý do.",
+          "en": [
+            {
+              "text": "Because"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "dính bẫy",
+              "sfx": "buzzer_wrong",
+              "vol": 0.6
+            },
+            {
+              "do": "note2",
+              "on": "dính bẫy",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "Why don't you…? = lời mời",
+          "rows": [
+            "Sure, I'd love to. = Được chứ, mình rất muốn.",
+            "Because… ✗"
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 2"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 2 có hai trăm hai mươi lăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 2 nha!",
+          "tts": "Cậu chọn đúng không? Pát hai có hai trăm hai mươi lăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát hai nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "HỎI WHY ĐỪNG TRẢ LỜI BECAUSE!",
+    "caption": "Bẫy TOEIC Nghe #4 (Part 2): Why don't you join us for lunch?\n(A) Because I was busy.\n(B) Sure, I'd love to.\n(C) At the new cafe.\n\nĐáp án: (B). Why don't you…? là lời mời/gợi ý, không hỏi lý do → đừng chọn Because.\n\nLuyện riêng Part 2 ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment cho Lu nha!\n(Nói đủ hơn: Why don't we…? cũng là lời rủ. Trả lời hay gặp: Sure / That's a good idea / Sorry, I can't.)"
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "id": "lu12-trong-am",
+  "day": 12,
+  "title": "Người Việt Hay Đọc Sai #2 — hotel, event, develop: nhấn sai chỗ là khó nghe",
+  "format": "doc-sai",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_ramen_lofi",
+  "word": {
+    "jp": "hotel · event · develop",
+    "kana": "/hoʊˈtel/ · /ɪˈvent/ · /dɪˈveləp/",
+    "meaning": "khách sạn · sự kiện · phát triển"
+  },
+  "creative": {
+    "idea": "Ba từ quen trên tường cách âm; mỗi từ tách âm tiết, âm được nhấn nhảy lên to và đổi màu đúng lúc Lu nói nhấn ở đâu.",
+    "moments": [
+      "hook: ba từ quen xếp hàng",
+      "giữa: âm tiết được nhấn nhảy lên, cách đọc kiểu Việt bị gạch",
+      "kết: ho-TEL, e-VENT, de-VEL-op"
+    ],
+    "different": "Trọng âm hiện thành âm tiết nhảy lên, nhìn là biết nhấn đâu."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "list": true,
+        "q": {
+          "mode": "pron",
+          "pron": [
+            {
+              "w": "hotel",
+              "ipa": "/hoʊˈtel/",
+              "vi": "HÔ-tồ",
+              "syl": [
+                "ho",
+                "tel"
+              ],
+              "stress": 1
+            },
+            {
+              "w": "event",
+              "ipa": "/ɪˈvent/",
+              "vi": "I-ven",
+              "syl": [
+                "e",
+                "vent"
+              ],
+              "stress": 1
+            },
+            {
+              "w": "develop",
+              "ipa": "/dɪˈveləp/",
+              "vi": "ĐI-vơ-lốp",
+              "syl": [
+                "de",
+                "vel",
+                "op"
+              ],
+              "stress": 1
+            }
+          ]
+        },
+        "lines": [
+          {
+            "t": "BA TỪ QUEN"
+          },
+          {
+            "t": "MÀ NHẤN SAI!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Ba từ quen thế này mà rất nhiều bạn *nhấn sai* đó!",
+          "cues": [
+            {
+              "do": "hook_hit",
+              "on": "nhấn sai",
+              "sfx": "boing",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "listen",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "list": true,
+        "enChoice": [
+          0,
+          1,
+          2
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "listen",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nghe người bản xứ đọc nè.",
+          "en": [
+            {
+              "text": "hotel"
+            },
+            {
+              "text": "event"
+            },
+            {
+              "text": "develop"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "list": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cậu nghĩ mỗi từ nhấn vào âm nào? Cho cậu ba giây nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "word": 0
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "w0",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} nhấn vào *âm sau*, đừng đọc nặng ở đầu thành hô tồ.",
+          "en": [
+            {
+              "text": "hotel"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            },
+            {
+              "do": "mark",
+              "on": "âm sau",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "trap",
+              "on": "đừng đọc",
+              "sfx": "buzzer_wrong",
+              "vol": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "word": 1
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "w1",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} cũng nhấn *âm sau*, âm đầu đọc nhẹ thôi.",
+          "en": [
+            {
+              "text": "event"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "âm sau",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "trap",
+              "on": "âm đầu",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "word": 2
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "w2",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn {en} nhấn vào *âm giữa*, ba âm mà nhấn âm thứ hai.",
+          "en": [
+            {
+              "text": "develop"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "âm giữa",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "trap",
+              "on": "ba âm",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "Nhấn đúng chỗ",
+          "rows": [
+            "ho-TEL",
+            "e-VENT",
+            "de-VEL-op"
+          ]
+        },
+        "path": "Từ điển › bấm loa · xem IPA"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Từ nào không chắc cách đọc, cậu tra trên *langoo.org*, bấm loa nghe và xem phiên âm nha!",
+          "tts": "Từ nào không chắc cách đọc, cậu tra trên langoo.org, bấm loa nghe và xem phiên âm nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "BA TỪ QUEN MÀ NHẤN SAI! hotel · event · develop",
+    "caption": "Người Việt Hay Đọc Sai #2: trọng âm\n• hotel /hoʊˈtel/ → ho-TEL\n• event /ɪˈvent/ → e-VENT\n• develop /dɪˈveləp/ → de-VEL-op\n\nNhấn sai chỗ thì người bản xứ khó nghe ra, và cậu cũng khó nghe ra họ trong phần nghe TOEIC.\nTra từ trên langoo.org, bấm loa nghe và xem phiên âm IPA (dấu ˈ đứng trước âm được nhấn).",
+    "hashtags": [
+      "#phatamtienganh",
+      "#hoctienganh",
+      "#tienganh",
+      "#toeic",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Đọc theo thử rồi comment từ nào cậu từng nhấn sai nha!\n(Nói đủ hơn: trong IPA, dấu ˈ đặt ngay trước âm tiết được nhấn: /hoʊˈtel/.)"
+  }
+}

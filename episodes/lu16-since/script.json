@@ -1,0 +1,279 @@
+{
+  "id": "lu16-since",
+  "day": 16,
+  "title": "Bẫy TOEIC Part 5 #5 — for hay since: mốc hay khoảng",
+  "format": "bay-toeic-p5",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "since 2019",
+    "kana": "/sɪns/",
+    "meaning": "từ năm 2019"
+  },
+  "creative": {
+    "idea": "Câu đề trên màn hình của Lu; for bị gạch, con số 2019 được khoanh để thấy đó là một mốc.",
+    "moments": [
+      "hook: X đỏ lên for",
+      "giữa: lật since, khoanh 2019",
+      "kết: since + mốc, for + khoảng"
+    ],
+    "different": "Phân biệt bằng con số đứng sau: năm hay số năm."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "q": {
+          "mode": "p5",
+          "sentence": "She has worked here ____ 2019.",
+          "choices": [
+            "for",
+            "since",
+            "from",
+            "in"
+          ],
+          "answer": 1,
+          "clue": "2019",
+          "trap": 0
+        },
+        "lines": [
+          {
+            "t": "for HAY since?"
+          },
+          {
+            "t": "NHÌN CON SỐ!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "{en} hay {en}? *Nhìn con số* phía sau là biết!",
+          "en": [
+            {
+              "text": "for"
+            },
+            {
+              "text": "since"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "Nhìn con số",
+              "sfx": "buzzer_wrong",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chỗ trống điền gì mới đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *B*, {en}.",
+          "tts": "Đáp án là câu bê, {en}.",
+          "en": [
+            {
+              "text": "since"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        },
+        {
+          "id": "read",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cả câu đọc là {en}, nghĩa là cô ấy làm ở đây *từ năm hai không mười chín*.",
+          "en": [
+            {
+              "text": "She has worked here since 2019."
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "since + MỐC THỜI GIAN",
+        "note2": "for + KHOẢNG THỜI GIAN"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} là *một mốc*, một năm cụ thể, nên dùng {en}.",
+          "en": [
+            {
+              "text": "twenty nineteen"
+            },
+            {
+              "text": "since"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "một mốc",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "note",
+              "on": "một mốc",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "fo",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn {en} đi với *một khoảng* thời gian: {en}",
+          "en": [
+            {
+              "text": "for"
+            },
+            {
+              "text": "She has worked here for five years."
+            }
+          ],
+          "cues": [
+            {
+              "do": "note2",
+              "on": "một khoảng",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "since ≠ for",
+          "rows": [
+            "since 2019 = từ năm 2019",
+            "for five years = được 5 năm"
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 5"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 5 có ba trăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 5 nha!",
+          "tts": "Cậu chọn đúng không? Pát năm có ba trăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát năm nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "for HAY since? NHÌN CON SỐ!",
+    "caption": "Bẫy TOEIC Part 5 #5: She has worked here ____ 2019.\n(A) for (B) since (C) from (D) in\n\nĐáp án: (B) since.\n• since + mốc thời gian (2019, Monday, last year)\n• for + khoảng thời gian (five years, two months)\nCả hai hay đi với thì hiện tại hoàn thành (has worked).\n\nLuyện riêng Part 5 (300 câu) ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment cho Lu nha!\n(Nói đủ hơn: from 2019 cần đi kèm to/until hoặc dùng với thì khác: She worked here from 2019 to 2022.)"
+  }
+}

@@ -93,9 +93,13 @@ EPS["lu01-highly"] = ep(
 
 
 def main():
-    ids = sys.argv[1:] or list(EPS)
+    sys.path.insert(0, os.path.dirname(__file__))
+    import mk_lu_more  # noqa: F401  (adds tập 2–20 to mk_lu.EPS)
+    import mk_lu
+    eps = mk_lu.EPS
+    ids = sys.argv[1:] or list(eps)
     for i in ids:
-        d = EPS[i]
+        d = eps[i]
         os.makedirs(os.path.join(ROOT, "episodes", i), exist_ok=True)
         with open(os.path.join(ROOT, "episodes", i, "script.json"), "w", encoding="utf-8") as fh:
             json.dump(d, fh, ensure_ascii=False, indent=2)

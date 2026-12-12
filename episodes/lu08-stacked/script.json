@@ -1,0 +1,318 @@
+{
+  "id": "lu08-stacked",
+  "day": 8,
+  "title": "Bẫy TOEIC Tranh #2 — are being stacked hay have been stacked: phòng không có ai",
+  "format": "bay-toeic-tranh",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "Some chairs have been stacked.",
+    "kana": "Part 1",
+    "meaning": "ghế đã được xếp chồng lên"
+  },
+  "creative": {
+    "idea": "Phòng họp trống không một bóng người, ghế đã xếp chồng sát tường. Câu are being stacked cần có người đang xếp, nên bị loại; khoanh đống ghế và phóng to.",
+    "moments": [
+      "hook: tranh phòng họp trống",
+      "giữa: ba câu theo giọng đọc, lật B, khoanh ghế",
+      "kết: being = đang có người làm, have been = đã xong"
+    ],
+    "different": "Bẫy bị động hai thì: nhìn xem trong tranh có người hay không."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "enChoice": [
+          -1
+        ],
+        "q": {
+          "mode": "p1",
+          "photo": "episodes/lu-toeic/art/photo_chairs.png",
+          "choices": [
+            "Some chairs are being stacked.",
+            "Some chairs have been stacked.",
+            "Some people are sitting at a table."
+          ],
+          "answer": 1,
+          "trap": 0,
+          "marks": [
+            {
+              "x": 0.85,
+              "y": 0.55,
+              "r": 0.11
+            }
+          ]
+        },
+        "lines": [
+          {
+            "t": "PHÒNG KHÔNG CÓ AI,"
+          },
+          {
+            "t": "CHỌN CÂU NÀO?",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Phòng này không có ai cả, vậy *chọn câu nào*?",
+          "cues": [
+            {
+              "do": "hook_hit",
+              "atSec": 0.0,
+              "sfx": "whoosh",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "listen",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "enChoice": [
+          0,
+          1,
+          2
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "listen",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ba đáp án nè, nghe kỹ nha.",
+          "en": [
+            {
+              "text": "A. Some chairs are being stacked.",
+              "voice": "en-US-JennyNeural"
+            },
+            {
+              "text": "B. Some chairs have been stacked.",
+              "voice": "en-US-JennyNeural"
+            },
+            {
+              "text": "C. Some people are sitting at a table.",
+              "voice": "en-US-JennyNeural"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *B*: {en}",
+          "tts": "Đáp án là câu bê: {en}",
+          "en": [
+            {
+              "text": "Some chairs have been stacked.",
+              "voice": "en-US-JennyNeural"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "zoomMark": 0,
+        "note": "being + V3 = ĐANG CÓ NGƯỜI LÀM",
+        "note2": "have been + V3 = ĐÃ XONG"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} nghĩa là *đang có người xếp*, mà trong tranh không có ai hết.",
+          "en": [
+            {
+              "text": "are being stacked"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "đang có người",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "note",
+              "on": "đang có người",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            },
+            {
+              "do": "trap",
+              "on": "không có ai",
+              "sfx": "buzzer_wrong",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "done",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn {en} là *đã xếp xong* rồi, đúng y như tranh.",
+          "en": [
+            {
+              "text": "have been stacked"
+            }
+          ],
+          "cues": [
+            {
+              "do": "note2",
+              "on": "đã xếp xong",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "po": "laugh",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu C cũng sai luôn, phòng trống thì lấy đâu ra người ngồi.",
+          "tts": "Câu xê cũng sai luôn, phòng trống thì lấy đâu ra người ngồi.",
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "Tranh không có người?",
+          "rows": [
+            "have been stacked = đã xếp xong",
+            "are being stacked = đang có người xếp"
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 1"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 1 có năm mươi tư tranh như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 1 nha!",
+          "tts": "Cậu chọn đúng không? Pát một có năm mươi tư tranh như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát một nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "PHÒNG KHÔNG CÓ AI, CHỌN CÂU NÀO?",
+    "caption": "Bẫy TOEIC Tranh #2 (Part 1)\n(A) Some chairs are being stacked.\n(B) Some chairs have been stacked.\n(C) Some people are sitting at a table.\n\nĐáp án: (B).\nare being + V3 = đang có người làm (trong tranh phải thấy người) · have been + V3 = đã xong.\n\nLuyện riêng Part 1 ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment cho Lu nha!\n(Nói đủ hơn: mẹo này đúng với hầu hết tranh Part 1. Ngoại lệ hiếm: vài cụm như be displayed có thể dùng dạng being khi không có người.)"
+  }
+}

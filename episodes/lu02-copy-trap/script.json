@@ -1,0 +1,314 @@
+{
+  "id": "lu02-copy-trap",
+  "day": 2,
+  "title": "Bẫy TOEIC Nghe #1 — Where's the copy machine? Đáp án có chữ copies là bẫy",
+  "format": "bay-toeic-nghe",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "Where's the copy machine?",
+    "kana": "Part 2",
+    "meaning": "máy photo ở đâu?"
+  },
+  "creative": {
+    "idea": "Câu hỏi phát ra từ chiếc điện thoại bàn, ba đáp án hiện thành ba thẻ khi giọng bản xứ đọc; đáp án nghe giống câu hỏi (copies) bị gạch, chữ copy trong câu hỏi gạch chân đỏ.",
+    "moments": [
+      "hook: điện thoại bàn phát sóng âm, câu hỏi hiện đúng lúc được đọc",
+      "giữa: ba thẻ đáp án bật lên theo giọng đọc, đếm ngược, lật B, A mờ đi và bị gạch",
+      "kết: copy gạch chân đỏ, mẹo: âm giống câu hỏi thường là bẫy"
+    ],
+    "different": "Tập nghe đầu tiên của kênh: chữ chỉ hiện khi giọng bản xứ đọc tới."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "enChoice": [
+          -1
+        ],
+        "q": {
+          "mode": "p2",
+          "question": "Where's the copy machine?",
+          "choices": [
+            "We need more copies.",
+            "It's next to the elevator.",
+            "Yes, I'll call him."
+          ],
+          "answer": 1,
+          "trap": 0,
+          "trapWords": [
+            "copy"
+          ]
+        },
+        "lines": [
+          {
+            "t": "NGHE KỸ NHA,"
+          },
+          {
+            "t": "BẪY Ở ĐÂU?",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Nghe kỹ nha, câu TOEIC này *bẫy ở đâu*?",
+          "tts": "Nghe kỹ nha, câu tô ích này bẫy ở đâu?",
+          "en": [
+            {
+              "text": "Where's the copy machine?",
+              "voice": "en-US-GuyNeural"
+            }
+          ],
+          "cues": [
+            {
+              "do": "hook_hit",
+              "atSec": 0.0,
+              "sfx": "whoosh",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "listen",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "enChoice": [
+          0,
+          1,
+          2
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "listen",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ba đáp án nè, nghe kỹ nha.",
+          "en": [
+            {
+              "text": "A. We need more copies.",
+              "voice": "en-US-JennyNeural"
+            },
+            {
+              "text": "B. It's next to the elevator.",
+              "voice": "en-US-JennyNeural"
+            },
+            {
+              "text": "C. Yes, I'll call him.",
+              "voice": "en-US-JennyNeural"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *B*: {en}",
+          "tts": "Đáp án là câu bê: {en}",
+          "en": [
+            {
+              "text": "It's next to the elevator.",
+              "voice": "en-US-JennyNeural"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "ÂM GIỐNG CÂU HỎI = BẪY",
+        "note2": "Where → NƠI CHỐN"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "trap",
+          "po": "laugh",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu A có chữ {en}, nghe giống {en} trong câu hỏi, nên nhiều bạn chọn theo tai.",
+          "tts": "Câu a có chữ {en}, nghe giống {en} trong câu hỏi, nên nhiều bạn chọn theo tai.",
+          "en": [
+            {
+              "text": "copies"
+            },
+            {
+              "text": "copy"
+            }
+          ],
+          "cues": [
+            {
+              "do": "note",
+              "on": "Câu A",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            },
+            {
+              "do": "mark",
+              "on": "nghe giống",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "trap",
+              "on": "chọn theo tai",
+              "sfx": "buzzer_wrong",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nhưng câu hỏi bắt đầu bằng {en}, tức là hỏi *ở đâu*, nên phải trả lời một nơi chốn.",
+          "en": [
+            {
+              "text": "Where"
+            }
+          ],
+          "cues": [
+            {
+              "do": "note2",
+              "on": "ở đâu",
+              "sfx": "sparkle",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "Part 2: đừng chọn theo âm giống",
+          "rows": [
+            "Where…? → trả lời nơi chốn",
+            "It's next to the elevator. = Nó ở cạnh thang máy."
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 2"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 2 có hai trăm hai mươi lăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 2 nha!",
+          "tts": "Cậu chọn đúng không? Pát hai có hai trăm hai mươi lăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát hai nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NGHE KỸ: BẪY Ở ĐÂU? Where's the copy machine?",
+    "caption": "Bẫy TOEIC Nghe #1 (Part 2): Where's the copy machine?\n(A) We need more copies.\n(B) It's next to the elevator.\n(C) Yes, I'll call him.\n\nĐáp án: (B). Câu hỏi Where → trả lời nơi chốn.\nĐáp án lặp lại âm giống câu hỏi (copy → copies) thường là bẫy.\n\nLuyện riêng Part 2 ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment cho Lu nha!\n(Nói đủ hơn: Part 2 hay đặt bẫy bằng từ giống âm hoặc cùng chủ đề với câu hỏi. Câu C sai vì câu hỏi Wh- không trả lời bằng Yes/No.)"
+  }
+}

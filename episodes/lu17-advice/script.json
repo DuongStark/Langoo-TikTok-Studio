@@ -1,0 +1,273 @@
+{
+  "id": "lu17-advice",
+  "day": 17,
+  "title": "Từ Vựng TOEIC Hay Nhầm #3 — advice hay advise: chữ c hay chữ s",
+  "format": "tu-vung-toeic",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "advice / advise",
+    "kana": "/ədˈvaɪs/ · /ədˈvaɪz/",
+    "meaning": "lời khuyên (danh từ) / khuyên (động từ)"
+  },
+  "creative": {
+    "idea": "Hai hàng chữ gỗ advice và advise chỉ khác chữ thứ năm; chữ c và s nhô lên, giọng bản xứ đọc để nghe âm cuối khác nhau.",
+    "moments": [
+      "hook: chữ gỗ rơi",
+      "giữa: lật advice, chữ c và s nhô lên",
+      "kết: some advice / I advise you"
+    ],
+    "different": "Khác một chữ cái và khác cả âm cuối."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "q": {
+          "mode": "vocab",
+          "sentence": "Can you give me some ____?",
+          "words": [
+            "advice",
+            "advise"
+          ],
+          "answer": 0,
+          "diff": [
+            4
+          ],
+          "clue": "some"
+        },
+        "lines": [
+          {
+            "t": "C HAY S?"
+          },
+          {
+            "t": "advice HAY advise?",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "*C hay S*? {en} hay {en}?",
+          "tts": "Xê hay ét? {en} hay {en}?",
+          "en": [
+            {
+              "text": "advice"
+            },
+            {
+              "text": "advise"
+            }
+          ],
+          "cues": [
+            {
+              "do": "tiles",
+              "atSec": 0.0,
+              "sfx": "tick_wood",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Câu này điền từ nào? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là {en}, vì sau {en} cần một *danh từ*.",
+          "en": [
+            {
+              "text": "advice"
+            },
+            {
+              "text": "some"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            },
+            {
+              "do": "mark",
+              "on": "cần một",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "advice = LỜI KHUYÊN (danh từ)",
+        "note2": "advise = KHUYÊN (động từ)"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "c",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{en} với chữ C là *lời khuyên*, danh từ, đọc cuối gió nhẹ.",
+          "tts": "{en} với chữ xê là lời khuyên, danh từ, đọc cuối gió nhẹ.",
+          "en": [
+            {
+              "text": "advice"
+            }
+          ],
+          "cues": [
+            {
+              "do": "flip",
+              "on": "chữ C",
+              "sfx": "boing",
+              "vol": 0.6
+            },
+            {
+              "do": "note",
+              "on": "lời khuyên",
+              "sfx": "tick_wood",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "s",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn {en} với chữ S là *khuyên*, động từ, đọc cuối rung: {en}",
+          "tts": "Còn {en} với chữ ét là khuyên, động từ, đọc cuối rung: {en}",
+          "en": [
+            {
+              "text": "advise"
+            },
+            {
+              "text": "I advise you to rest."
+            }
+          ],
+          "cues": [
+            {
+              "do": "note2",
+              "on": "khuyên",
+              "sfx": "pop",
+              "vol": 0.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "advice (n) · advise (v)",
+          "rows": [
+            "some advice = vài lời khuyên",
+            "I advise you to rest. = Tôi khuyên bạn nghỉ ngơi."
+          ]
+        },
+        "path": "Từ điển › Lưu vào sổ tay"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Gặp từ nào hay nhầm, cậu tra trên *langoo.org*, bấm lưu vào sổ tay để được nhắc ôn nha!",
+          "tts": "Gặp từ nào hay nhầm, cậu tra trên langoo.org, bấm lưu vào sổ tay để được nhắc ôn nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "C HAY S? advice HAY advise?",
+    "caption": "Từ Vựng TOEIC Hay Nhầm #3: Can you give me some ____?\n\nĐáp án: advice (sau some cần danh từ).\n• advice /ədˈvaɪs/ = lời khuyên (danh từ, không đếm được: some advice, KHÔNG nói an advice)\n• advise /ədˈvaɪz/ = khuyên (động từ): I advise you to rest.\n\nTra từ, bấm lưu vào sổ tay để ôn lại trên langoo.org.",
+    "hashtags": [
+      "#tuvungtoeic",
+      "#toeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu từng viết advices chưa? Comment cho Lu nha!\n(Nói đủ hơn: advice không đếm được nên không có advices; muốn đếm thì nói a piece of advice.)"
+  }
+}
