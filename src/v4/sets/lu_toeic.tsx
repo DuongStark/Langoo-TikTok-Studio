@@ -320,8 +320,8 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
     const qShow = mode === 'p2' && (phase !== 'hook' || enK >= 0 || (beat.en?.[0] && f >= beat.en[0].to));
     const listen = enK >= 0;
     const rowsTop = mode === 'p2' ? 600 : 960;
-    const rowW = mode === 'p2' ? 900 : 720;
-    const rowX = mode === 'p2' ? 90 : 310;
+    const rowW = mode === 'p2' ? 900 : 670;
+    const rowX = mode === 'p2' ? 90 : 380;
     const rowH = mode === 'p2' ? 132 : 112;
     const zm = scene.props?.zoomMark as number | undefined;
     const mk = zm !== undefined ? q.marks?.[zm] : undefined;
@@ -371,7 +371,7 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
     } else {
       cdPos = { x: 960, y: 250 };
       noteY = 120;
-      luPos = { left: -90, top: 960, size: 560, flip: false };
+      luPos = { left: -120, top: 1020, size: 520, flip: false };
     }
   } else if (mode === 'vocab') {
     const words = q.words ?? [];
