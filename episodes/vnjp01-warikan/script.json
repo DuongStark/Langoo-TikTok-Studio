@@ -1,0 +1,252 @@
+{
+  "id": "vnjp01-warikan",
+  "day": 1,
+  "title": "Hẹn hò đầu mà chia đôi từng đồng kiểu Nhật: văn minh hay quá tính toán?",
+  "format": "vn-vs-nhat",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "ambience": "restaurant_ambience",
+  "word": {
+    "jp": "割り勘",
+    "kana": "わりかん",
+    "romaji": "warikan",
+    "meaning": "chia đều tiền"
+  },
+  "creative": {
+    "idea": "Thay máu toàn bộ mỹ thuật sang Mixed-Media Collage báo chí + Split-Screen VN vs Nhật tốc độ cao: Pô (phe Việt bao nhau, pan trái) đấu khẩu ngang kèo với Cún Lu (phe Nhật chia đều warikan, pan phải), thanh tỉ số giật qua giật lại sau từng cú phản đòn.",
+    "moments": [
+      "hook: Hóa đơn xé đôi + máy tính ÷2 đập rầm ngay 0s, tách màn hình 🇻🇳 BỎ VỀ?! vs 🇯🇵 BÌNH THƯỜNG!",
+      "giữa: Whip-pan lướt stereo giữa 2 phe, freeze-frame đen trắng + tape-stop record scratch bóc phốt đứa giả vờ đi WC lúc tính tiền, phản đòn 1 bát cơm vs 3 đĩa thịt nướng chia đều",
+      "kết: Màn chia đôi 2 nút vote lớn 1 (Phe Nhật chia đều) vs 2 (Phe Việt bao nhau) kích tranh luận 50/50 + teaser tập sau hẹn bạn trước cả tuần"
+    ],
+    "different": "Lần đầu tiên bỏ hẳn nền tranh gouache cổ tích và hộp thoại dưới đáy: dùng cắt dán báo chí halftone + ảnh cutout viền giấy trắng dày + Kinetic Typography toàn khung + đối thoại 2 nhân vật pan Stereo trái/phải + Audio Engine v5 (Stereo, Ambience quán ăn thật, Multi-BGM, Tape-stop)."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_quiz_tick",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "vnjp01_hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "HẸN HÒ ĐẦU MÀ" },
+          { "t": "CHIA ĐÔI TỪNG ĐỒNG?!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "angry",
+          "pan": -0.24,
+          "speed": 1.07,
+          "gap": 0.08,
+          "say": "Đi hẹn hò đầu mà *chia đôi từng đồng* kiểu Nhật, cậu có bỏ về luôn không?!",
+          "cues": [
+            { "do": "rip", "atSec": 0.02, "sfx": "v5_paper_rip", "vol": 0.95 },
+            { "do": "calc", "on": "chia đôi", "sfx": "v5_calc_burst", "vol": 0.9, "pan": 0.35 },
+            { "do": "boom", "on": "bỏ về", "sfx": "v5_sub_boom", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "bgm": "po_quiz_tick",
+      "bgmGainDb": 0.8,
+      "props": {
+        "set": "vnjp01_warikan",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "warikan",
+          "po": "stare",
+          "voice": "lu",
+          "pan": 0.26,
+          "speed": 1.04,
+          "gap": 0.08,
+          "say": "Ủa sao lại bỏ về? Bên Nhật gọi đó là {ja}, chia đều tới từng yên để *chẳng ai mang ơn ai*!",
+          "ja": {
+            "text": "わりかん",
+            "kanji": "割り勘",
+            "speakers": [2],
+            "pan": 0.28
+          },
+          "cues": [
+            { "do": "whip_jp", "atSec": 0.0, "sfx": "v5_whip_pan", "vol": 0.9, "pan": -0.85, "panTo": 0.85 },
+            { "do": "cash", "on": "chia đều", "sfx": "v5_cash_register", "vol": 0.82, "pan": 0.35 },
+            { "do": "point_jp", "on": "chẳng ai", "sfx": "v5_debate_ding", "vol": 0.8, "pan": 0.4 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.4,
+      "props": {
+        "set": "vnjp01_vnbao",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "vnbao",
+          "po": "proud",
+          "pan": -0.26,
+          "speed": 1.05,
+          "gap": 0.08,
+          "say": "Nghe lạnh lùng muốn xỉu luôn á! Ở Việt Nam đi với bạn thân là phải *giành trả hóa đơn*, hôm nay mình bao mai cậu trả mới ấm áp chứ!",
+          "cues": [
+            { "do": "whip_vn", "atSec": 0.0, "sfx": "v5_whip_pan", "vol": 0.9, "pan": 0.85, "panTo": -0.85 },
+            { "do": "tug", "on": "giành trả", "sfx": "v5_paper_rip", "vol": 0.85, "pan": -0.25 },
+            { "do": "point_vn", "on": "ấm áp", "sfx": "v5_debate_ding", "vol": 0.8, "pan": -0.4 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_sneaky_cat",
+      "bgmGainDb": 1.0,
+      "props": {
+        "set": "vnjp01_wc",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "wc1",
+          "po": "nervous",
+          "voice": "lu",
+          "pan": 0.26,
+          "speed": 1.03,
+          "gap": 0.14,
+          "ytSubNudge": "wc_slam",
+          "say": "Ờ, rồi cái câu mai tao bao lại đó… gặp đúng đứa chuyên *giả vờ đi vệ sinh* lúc tính tiền thì tính sao đây?!",
+          "cues": [
+            { "do": "whip_wc", "atSec": 0.0, "sfx": "v5_whip_pan", "vol": 0.85, "pan": -0.8, "panTo": 0.8 },
+            { "do": "scratch", "on": "giả vờ", "sfx": "v5_record_scratch", "vol": 0.9, "tapeStop": 0.34, "tapeStopHold": 0.26 },
+            { "do": "wc_slam", "on": "vệ sinh", "sfx": "v5_door_slam", "vol": 0.92, "pan": 0.35 },
+            { "do": "wc_boom", "on": "tính tiền", "sfx": "v5_sub_boom", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_quiz_tick",
+      "bgmGainDb": 1.4,
+      "props": {
+        "set": "vnjp01_meat",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "meat1",
+          "po": "angry",
+          "pan": -0.26,
+          "speed": 1.07,
+          "gap": 0.10,
+          "say": "Khoan đã! Thế kiểu Nhật đi ăn nhóm, mình ăn đúng một bát cơm còn thằng kia gọi *ba đĩa thịt nướng* mà vẫn chia đều đầu người thì ai chịu nổi?!",
+          "cues": [
+            { "do": "objection", "atSec": 0.0, "sfx": "v5_debate_buzzer", "vol": 0.82, "pan": -0.4 },
+            { "do": "plates", "on": "ba đĩa thịt", "sfx": "v5_plates_stack", "vol": 0.95, "pan": 0.25 },
+            { "do": "split_hit", "on": "chia đều", "sfx": "v5_calc_burst", "vol": 0.9 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_sneaky_cat",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "vnjp01_deadlock",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "deadlock",
+          "po": "think",
+          "voice": "lu",
+          "pan": 0.22,
+          "speed": 1.0,
+          "gap": 0.12,
+          "say": "Ừ thì ăn ít mà bị chia đều cũng cay thật… nhưng mà ít nhất ăn xong *không ai phải khó xử* vì nợ ân tình nhau hết!",
+          "cues": [
+            { "do": "tick50", "atSec": 0.0, "sfx": "v5_tension_tick", "vol": 0.85 },
+            { "do": "muffle", "on": "cay thật", "bgmLowpass": 1.6, "bgmLowpassHz": 460 },
+            { "do": "balance", "on": "không ai", "sfx": "v5_debate_ding", "vol": 0.78 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.8,
+      "props": {
+        "set": "vnjp01_outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ HẸN BẠN PHẢI ĐẶT LỊCH TRƯỚC CẢ TUẦN?!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "point",
+          "pan": -0.22,
+          "speed": 1.06,
+          "gap": 0.06,
+          "say": "Chọn số một *chia đều kiểu Nhật* hay số hai *bao nhau kiểu Việt*, bình luận đi!",
+          "cues": [
+            { "do": "vote_pop", "on": "số một", "sfx": "v5_pop_vote", "vol": 0.9 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "cheer",
+          "voice": "lu",
+          "pan": 0.22,
+          "speed": 1.06,
+          "pace": "tight",
+          "say": "Lưu từ trên *langoo.org* nha, tập sau cãi vụ *hẹn trước cả tuần*!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "HẸN HÒ ĐẦU MÀ CHIA ĐÔI TỪNG ĐỒNG?!",
+    "caption": "Đi hẹn hò đầu tiên hoặc đi ăn nhóm: cậu chọn phe nào? 🤔\n\n🇯🇵 Phe Nhật (割り勘 — warikan): chia đều sòng phẳng tới từng yên, không ai nợ ân tình ai, khỏi sợ gặp đứa chuyên chuồn đi WC lúc tính tiền.\n🇻🇳 Phe Việt Nam: hôm nay tao bao mai mày bao, giành trả hóa đơn mới ấm áp tình cảm — chứ ăn có 1 bát mà phải chia tiền 3 đĩa thịt của đứa khác thì cay lắm!\n\nBình luận số 1 (Phe Nhật) hay số 2 (Phe Việt) — và tag ngay đứa bạn hay “đi vệ sinh” lúc tính tiền vô đây! 👇\n\nMình lưu sẵn từ 割り勘 (warikan) vào bộ thẻ ôn trên langoo.org (miễn phí) rồi nha.",
+    "hashtags": [
+      "#vnvsnhat",
+      "#vanhoanhatban",
+      "#tiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn phe nào: 1️⃣ Chia đều kiểu Nhật (割り勘) hay 2️⃣ Bao nhau kiểu Việt? Cãi nhiệt tình bên dưới nha! 👇\n(Góc chuẩn Nhật: ở Nhật đi ăn nhóm đôi khi sếp/đàn anh trả nhiều hơn gọi là 傾斜割り勘 — chia lệch tỷ lệ, chứ không phải lúc nào cũng chia cứng 100% đâu nha. Bộ thẻ “Nhật ký Pô” có sẵn miễn phí trên langoo.org!)"
+  }
+}

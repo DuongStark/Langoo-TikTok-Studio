@@ -1,0 +1,1100 @@
+{
+ "id": "stjp04-do-rac",
+ "day": 4,
+ "fps": 30,
+ "durationInFrames": 969,
+ "audioSrc": "episodes/stjp04-do-rac/audio.m4a",
+ "tag": "SINH TỒN 30S NHẬT",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "燃えるゴミ · 燃えないゴミ · ペットボトル",
+  "kana": "もえるごみ・もえないごみ・ぺっとぼとる",
+  "romaji": "moeru gomi · moenai gomi · petto botoru",
+  "meaning": "rác cháy được · rác không cháy được · chai nhựa"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "stjp04_gomi",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "ĐỔ RÁC SAI NGÀY Ở NHẬT,"
+     },
+     {
+      "t": "CHỌN A, B HAY C?!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 124,
+     "po": "panic",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đổ rác ",
+        "hl": false
+       },
+       {
+        "t": "sai ngày ở Nhật",
+        "hl": true
+       },
+       {
+        "t": ", bị dán giấy trả về — cậu chọn A, B hay C?!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        15
+       ],
+       [
+        21,
+        17
+       ],
+       [
+        25,
+        23
+       ],
+       [
+        40,
+        26
+       ],
+       [
+        44,
+        30
+       ],
+       [
+        49,
+        35
+       ],
+       [
+        55,
+        39
+       ],
+       [
+        60,
+        42
+       ],
+       [
+        65,
+        44
+       ],
+       [
+        78,
+        48
+       ],
+       [
+        84,
+        53
+       ],
+       [
+        88,
+        56
+       ],
+       [
+        102,
+        58
+       ],
+       [
+        107,
+        62
+       ],
+       [
+        112,
+        66
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        23,
+        0
+       ],
+       [
+        23,
+        66,
+        40
+       ]
+      ],
+      "doneAt": 118
+     },
+     "cues": [
+      {
+       "do": "hook_cards",
+       "at": 1
+      },
+      {
+       "do": "hook_sticker",
+       "at": 11
+      },
+      {
+       "do": "hook_return",
+       "at": 40
+      },
+      {
+       "do": "hook_abc",
+       "at": 78
+      }
+     ]
+    }
+   ],
+   "to": 124
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "stjp04_gomi",
+    "phase": "optA",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 124,
+   "beats": [
+    {
+     "id": "opt_a",
+     "from": 124,
+     "to": 334,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chọn A, nhét chai nhựa lẫn vào túi ",
+        "hl": false
+       },
+       {
+        "t": "燃えるゴミ",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": " cho nhanh? Thua ngay! Xe rác không thu và dán giấy đỏ nhắc cả xóm thấy luôn!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        12
+       ],
+       [
+        22,
+        17
+       ],
+       [
+        29,
+        22
+       ],
+       [
+        34,
+        26
+       ],
+       [
+        39,
+        30
+       ],
+       [
+        46,
+        34
+       ],
+       [
+        56,
+        36
+       ],
+       [
+        61,
+        37
+       ],
+       [
+        65,
+        38
+       ],
+       [
+        69,
+        39
+       ],
+       [
+        73,
+        40
+       ],
+       [
+        84,
+        44
+       ],
+       [
+        89,
+        51
+       ],
+       [
+        94,
+        56
+       ],
+       [
+        107,
+        62
+       ],
+       [
+        112,
+        65
+       ],
+       [
+        129,
+        69
+       ],
+       [
+        135,
+        75
+       ],
+       [
+        144,
+        79
+       ],
+       [
+        150,
+        82
+       ],
+       [
+        155,
+        86
+       ],
+       [
+        160,
+        91
+       ],
+       [
+        166,
+        94
+       ],
+       [
+        172,
+        99
+       ],
+       [
+        178,
+        102
+       ],
+       [
+        186,
+        106
+       ],
+       [
+        192,
+        111
+       ],
+       [
+        197,
+        117
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        51,
+        0
+       ],
+       [
+        51,
+        79,
+        94
+       ],
+       [
+        79,
+        117,
+        150
+       ]
+      ],
+      "doneAt": 204
+     },
+     "cues": [
+      {
+       "do": "a_pick",
+       "at": 124
+      },
+      {
+       "do": "a_fail",
+       "at": 218
+      },
+      {
+       "do": "a_heart",
+       "at": 236
+      },
+      {
+       "do": "a_sticker",
+       "at": 279
+      }
+     ],
+     "ja": {
+      "from": 180,
+      "to": 201
+     }
+    }
+   ],
+   "to": 334
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "stjp04_gomi",
+    "phase": "optB",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 334,
+   "beats": [
+    {
+     "id": "opt_b",
+     "from": 334,
+     "to": 556,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chọn B, lén mang ra vứt từ đêm hôm trước? Mất tim! Nhiều khu chỉ cho mang ra trước tám giờ sáng đúng ngày ",
+        "hl": false
+       },
+       {
+        "t": "燃えないゴミ",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": " thôi!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        25,
+        16
+       ],
+       [
+        30,
+        19
+       ],
+       [
+        35,
+        23
+       ],
+       [
+        41,
+        26
+       ],
+       [
+        46,
+        30
+       ],
+       [
+        53,
+        34
+       ],
+       [
+        59,
+        41
+       ],
+       [
+        65,
+        45
+       ],
+       [
+        77,
+        50
+       ],
+       [
+        86,
+        56
+       ],
+       [
+        100,
+        60
+       ],
+       [
+        104,
+        64
+       ],
+       [
+        113,
+        68
+       ],
+       [
+        120,
+        73
+       ],
+       [
+        125,
+        76
+       ],
+       [
+        130,
+        82
+       ],
+       [
+        140,
+        86
+       ],
+       [
+        146,
+        90
+       ],
+       [
+        151,
+        95
+       ],
+       [
+        156,
+        100
+       ],
+       [
+        162,
+        105
+       ],
+       [
+        173,
+        107
+       ],
+       [
+        178,
+        108
+       ],
+       [
+        183,
+        109
+       ],
+       [
+        187,
+        110
+       ],
+       [
+        192,
+        111
+       ],
+       [
+        196,
+        112
+       ],
+       [
+        208,
+        118
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        41,
+        0
+       ],
+       [
+        41,
+        82,
+        65
+       ],
+       [
+        82,
+        118,
+        140
+       ]
+      ],
+      "doneAt": 216
+     },
+     "cues": [
+      {
+       "do": "b_pick",
+       "at": 334
+      },
+      {
+       "do": "b_fail",
+       "at": 399
+      },
+      {
+       "do": "b_heart",
+       "at": 420
+      },
+      {
+       "do": "b_clock",
+       "at": 474
+      }
+     ],
+     "ytSubNudge": 411,
+     "ja": {
+      "from": 507,
+      "to": 535
+     }
+    }
+   ],
+   "to": 556
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "stjp04_gomi",
+    "phase": "optC",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 556,
+   "beats": [
+    {
+     "id": "opt_c",
+     "from": 556,
+     "to": 771,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chọn C mới sống sót: riêng chai nhựa ",
+        "hl": false
+       },
+       {
+        "t": "ペットボトル",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": " nhớ ",
+        "hl": false
+       },
+       {
+        "t": "tháo nắp, bóc nhãn, rửa sạch",
+        "hl": true
+       },
+       {
+        "t": ", rồi mang ra đúng sáng lịch phường nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        15,
+        10
+       ],
+       [
+        20,
+        15
+       ],
+       [
+        26,
+        20
+       ],
+       [
+        34,
+        26
+       ],
+       [
+        41,
+        31
+       ],
+       [
+        46,
+        36
+       ],
+       [
+        58,
+        38
+       ],
+       [
+        62,
+        39
+       ],
+       [
+        66,
+        40
+       ],
+       [
+        70,
+        41
+       ],
+       [
+        74,
+        42
+       ],
+       [
+        78,
+        43
+       ],
+       [
+        88,
+        47
+       ],
+       [
+        92,
+        52
+       ],
+       [
+        100,
+        57
+       ],
+       [
+        113,
+        61
+       ],
+       [
+        121,
+        67
+       ],
+       [
+        127,
+        71
+       ],
+       [
+        136,
+        77
+       ],
+       [
+        141,
+        81
+       ],
+       [
+        155,
+        86
+       ],
+       [
+        160,
+        89
+       ],
+       [
+        166,
+        94
+       ],
+       [
+        170,
+        99
+       ],
+       [
+        176,
+        104
+       ],
+       [
+        185,
+        111
+       ],
+       [
+        190,
+        116
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        20,
+        0
+       ],
+       [
+        20,
+        67,
+        34
+       ],
+       [
+        67,
+        116,
+        127
+       ]
+      ],
+      "doneAt": 197
+     },
+     "cues": [
+      {
+       "do": "c_pick",
+       "at": 556
+      },
+      {
+       "do": "c_cap",
+       "at": 648
+      },
+      {
+       "do": "c_label",
+       "at": 669
+      },
+      {
+       "do": "c_clear",
+       "at": 697
+      },
+      {
+       "do": "c_calendar",
+       "at": 732
+      }
+     ],
+     "ja": {
+      "from": 614,
+      "to": 638
+     }
+    }
+   ],
+   "to": 771
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "stjp04_gomi",
+    "phase": "outro",
+    "noSceneSfx": true,
+    "teaser": "TẬP SAU ▸ NGƯỜI NHẬT KHÔNG NÓI OGENKI DESU KA MỖI NGÀY!"
+   },
+   "start": [],
+   "from": 771,
+   "beats": [
+    {
+     "id": "cta1",
+     "from": 771,
+     "to": 866,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cậu từng bị dán giấy trả túi rác bao giờ chưa, bình luận nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        17,
+        15
+       ],
+       [
+        22,
+        20
+       ],
+       [
+        28,
+        24
+       ],
+       [
+        35,
+        28
+       ],
+       [
+        40,
+        32
+       ],
+       [
+        46,
+        36
+       ],
+       [
+        51,
+        40
+       ],
+       [
+        58,
+        46
+       ],
+       [
+        71,
+        51
+       ],
+       [
+        76,
+        56
+       ],
+       [
+        80,
+        61
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        46,
+        0
+       ],
+       [
+        46,
+        61,
+        71
+       ]
+      ],
+      "doneAt": 93
+     },
+     "cues": [
+      {
+       "do": "score_pop",
+       "at": 842
+      }
+     ]
+    },
+    {
+     "id": "cta2",
+     "from": 866,
+     "to": 969,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Lưu bảng phân loại rác Nhật miễn phí trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        18,
+        18
+       ],
+       [
+        23,
+        22
+       ],
+       [
+        31,
+        27
+       ],
+       [
+        39,
+        32
+       ],
+       [
+        46,
+        36
+       ],
+       [
+        53,
+        41
+       ],
+       [
+        58,
+        52
+       ],
+       [
+        92,
+        57
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        27,
+        0
+       ],
+       [
+        27,
+        57,
+        39
+       ]
+      ],
+      "doneAt": 98
+     },
+     "cues": [
+      {
+       "do": "langoo_ping",
+       "at": 924
+      }
+     ]
+    }
+   ],
+   "to": 969
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "po_comedy_bounce"
+ }
+}

@@ -1,0 +1,1491 @@
+{
+ "id": "ph01-neko-kaburu",
+ "day": 2,
+ "fps": 30,
+ "durationInFrames": 1298,
+ "audioSrc": "episodes/ph01-neko-kaburu/audio.m4a",
+ "tag": "CHUYỆN CỦA PÔ",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "猫をかぶる",
+  "kana": "ねこをかぶる",
+  "romaji": "neko o kaburu",
+  "meaning": "giả vờ hiền lành, giấu tính thật"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "ph01_noh",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "BẢO PÔ"
+     },
+     {
+      "t": "ĐỘI LỐT MÈO?!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 88,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chị quản lý bảo Pô ",
+        "hl": false
+       },
+       {
+        "t": "đội lốt mèo",
+        "hl": true
+       },
+       {
+        "t": ", mà Pô là mèo thật mà!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        18,
+        15
+       ],
+       [
+        23,
+        18
+       ],
+       [
+        27,
+        22
+       ],
+       [
+        32,
+        26
+       ],
+       [
+        38,
+        31
+       ],
+       [
+        51,
+        34
+       ],
+       [
+        56,
+        37
+       ],
+       [
+        60,
+        40
+       ],
+       [
+        65,
+        44
+       ],
+       [
+        70,
+        49
+       ],
+       [
+        77,
+        53
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        53,
+        0
+       ]
+      ],
+      "doneAt": 84
+     },
+     "cues": [
+      {
+       "do": "fan_sweep",
+       "at": 0
+      },
+      {
+       "do": "mask_slip",
+       "at": 27
+      },
+      {
+       "do": "real_cat",
+       "at": 65
+      }
+     ]
+    }
+   ],
+   "to": 88
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "ph01_noh",
+    "phase": "story",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 88,
+   "beats": [
+    {
+     "id": "setup",
+     "from": 88,
+     "to": 305,
+     "po": "bow",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chuyện là Pô đi phỏng vấn làm thêm ở tiệm bánh, nên đeo một cái ",
+        "hl": false
+       },
+       {
+        "t": "mặt nạ mèo ngoan",
+        "hl": true
+       },
+       {
+        "t": ", cúi chào thật lễ phép: ",
+        "hl": false
+       },
+       {
+        "t": "よろしくお願いします",
+        "hl": false,
+        "jp": true
+       }
+      ],
+      "marks": [
+       [
+        1,
+        6
+       ],
+       [
+        7,
+        9
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        17,
+        15
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        30,
+        25
+       ],
+       [
+        35,
+        29
+       ],
+       [
+        41,
+        34
+       ],
+       [
+        47,
+        36
+       ],
+       [
+        53,
+        41
+       ],
+       [
+        59,
+        47
+       ],
+       [
+        65,
+        51
+       ],
+       [
+        78,
+        55
+       ],
+       [
+        83,
+        59
+       ],
+       [
+        89,
+        63
+       ],
+       [
+        96,
+        67
+       ],
+       [
+        104,
+        70
+       ],
+       [
+        110,
+        74
+       ],
+       [
+        115,
+        81
+       ],
+       [
+        121,
+        85
+       ],
+       [
+        135,
+        90
+       ],
+       [
+        142,
+        95
+       ],
+       [
+        150,
+        98
+       ],
+       [
+        155,
+        104
+       ],
+       [
+        169,
+        106
+       ],
+       [
+        173,
+        107
+       ],
+       [
+        178,
+        108
+       ],
+       [
+        182,
+        109
+       ],
+       [
+        186,
+        110
+       ],
+       [
+        191,
+        111
+       ],
+       [
+        195,
+        112
+       ],
+       [
+        200,
+        113
+       ],
+       [
+        204,
+        114
+       ],
+       [
+        209,
+        115
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        47,
+        0
+       ],
+       [
+        47,
+        81,
+        65
+       ],
+       [
+        81,
+        115,
+        121
+       ]
+      ],
+      "doneAt": 213
+     },
+     "cues": [
+      {
+       "do": "mask_on",
+       "at": 184
+      },
+      {
+       "do": "bow_down",
+       "at": 209
+      }
+     ],
+     "ja": {
+      "from": 257,
+      "to": 301
+     }
+    },
+    {
+     "id": "slip1",
+     "from": 305,
+     "to": 440,
+     "po": "eat",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ai dè chị ấy vừa bưng khay bánh ra, mặt nạ tuột cái rụp, lộ nguyên cái mặt mèo ",
+        "hl": false
+       },
+       {
+        "t": "tham ăn",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        11,
+        9
+       ],
+       [
+        17,
+        12
+       ],
+       [
+        22,
+        16
+       ],
+       [
+        27,
+        21
+       ],
+       [
+        32,
+        26
+       ],
+       [
+        37,
+        31
+       ],
+       [
+        41,
+        35
+       ],
+       [
+        46,
+        39
+       ],
+       [
+        62,
+        42
+       ],
+       [
+        68,
+        47
+       ],
+       [
+        74,
+        51
+       ],
+       [
+        79,
+        56
+       ],
+       [
+        93,
+        59
+       ],
+       [
+        98,
+        66
+       ],
+       [
+        102,
+        70
+       ],
+       [
+        107,
+        74
+       ],
+       [
+        115,
+        78
+       ],
+       [
+        120,
+        83
+       ],
+       [
+        125,
+        87
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        35,
+        0
+       ],
+       [
+        35,
+        87,
+        46
+       ]
+      ],
+      "doneAt": 131
+     },
+     "cues": [
+      {
+       "do": "tray_in",
+       "at": 337
+      },
+      {
+       "do": "mask_drop",
+       "at": 373
+      },
+      {
+       "do": "greedy",
+       "at": 425
+      }
+     ]
+    },
+    {
+     "id": "slip2",
+     "from": 440,
+     "to": 555,
+     "po": "nervous",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Pô vội đeo lại, ngồi thẳng lưng, thì cái bụng kêu ",
+        "hl": false
+       },
+       {
+        "t": "ọc ọc",
+        "hl": true
+       },
+       {
+        "t": " một tràng dài.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        16,
+        15
+       ],
+       [
+        20,
+        20
+       ],
+       [
+        32,
+        26
+       ],
+       [
+        37,
+        32
+       ],
+       [
+        43,
+        36
+       ],
+       [
+        48,
+        40
+       ],
+       [
+        64,
+        45
+       ],
+       [
+        69,
+        49
+       ],
+       [
+        76,
+        52
+       ],
+       [
+        84,
+        55
+       ],
+       [
+        92,
+        59
+       ],
+       [
+        100,
+        65
+       ],
+       [
+        104,
+        70
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        32,
+        0
+       ],
+       [
+        32,
+        70,
+        43
+       ]
+      ],
+      "doneAt": 111
+     },
+     "cues": [
+      {
+       "do": "mask_back",
+       "at": 450
+      },
+      {
+       "do": "growl",
+       "at": 516
+      }
+     ]
+    },
+    {
+     "id": "manager",
+     "from": 555,
+     "to": 654,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chị quản lý phe phẩy quạt rồi bật cười: ",
+        "hl": false
+       },
+       {
+        "t": "猫をかぶってるね",
+        "hl": false,
+        "jp": true
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        16,
+        15
+       ],
+       [
+        21,
+        20
+       ],
+       [
+        28,
+        25
+       ],
+       [
+        35,
+        29
+       ],
+       [
+        39,
+        33
+       ],
+       [
+        47,
+        39
+       ],
+       [
+        57,
+        41
+       ],
+       [
+        62,
+        42
+       ],
+       [
+        67,
+        43
+       ],
+       [
+        71,
+        44
+       ],
+       [
+        76,
+        45
+       ],
+       [
+        81,
+        46
+       ],
+       [
+        85,
+        47
+       ],
+       [
+        90,
+        48
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        48,
+        0
+       ]
+      ],
+      "doneAt": 94
+     },
+     "cues": [
+      {
+       "do": "fan_open",
+       "at": 571
+      },
+      {
+       "do": "laugh",
+       "at": 594
+      }
+     ],
+     "ja": {
+      "from": 612,
+      "to": 649
+     }
+    }
+   ],
+   "to": 654
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "ph01_noh",
+    "phase": "lesson",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 654,
+   "beats": [
+    {
+     "id": "meaning",
+     "from": 654,
+     "to": 860,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "猫をかぶる",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": " dịch sát là ",
+        "hl": false
+       },
+       {
+        "t": "trùm lên mình một con mèo",
+        "hl": true
+       },
+       {
+        "t": ". Mèo trông hiền, nên câu này nghĩa là giả vờ hiền lành, giấu tính thật.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        5,
+        1
+       ],
+       [
+        10,
+        2
+       ],
+       [
+        15,
+        3
+       ],
+       [
+        20,
+        4
+       ],
+       [
+        26,
+        5
+       ],
+       [
+        37,
+        10
+       ],
+       [
+        44,
+        14
+       ],
+       [
+        51,
+        17
+       ],
+       [
+        58,
+        22
+       ],
+       [
+        63,
+        26
+       ],
+       [
+        68,
+        31
+       ],
+       [
+        76,
+        35
+       ],
+       [
+        81,
+        39
+       ],
+       [
+        96,
+        44
+       ],
+       [
+        101,
+        48
+       ],
+       [
+        106,
+        54
+       ],
+       [
+        112,
+        60
+       ],
+       [
+        126,
+        64
+       ],
+       [
+        133,
+        68
+       ],
+       [
+        138,
+        72
+       ],
+       [
+        143,
+        78
+       ],
+       [
+        148,
+        81
+       ],
+       [
+        154,
+        85
+       ],
+       [
+        159,
+        88
+       ],
+       [
+        165,
+        93
+       ],
+       [
+        169,
+        99
+       ],
+       [
+        175,
+        104
+       ],
+       [
+        189,
+        109
+       ],
+       [
+        195,
+        115
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        44,
+        0
+       ],
+       [
+        44,
+        60,
+        101
+       ],
+       [
+        60,
+        115,
+        126
+       ]
+      ],
+      "doneAt": 202
+     },
+     "cues": [
+      {
+       "do": "scroll_open",
+       "at": 654
+      },
+      {
+       "do": "literal",
+       "at": 712
+      },
+      {
+       "do": "meaning_stamp",
+       "at": 808
+      }
+     ],
+     "ja": {
+      "from": 659,
+      "to": 685
+     }
+    },
+    {
+     "id": "example",
+     "from": 860,
+     "to": 1025,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Người Nhật hay nói ",
+        "hl": false
+       },
+       {
+        "t": "上司の前では猫をかぶっている",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "trước mặt sếp, cậu ấy giả hiền lắm",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        5,
+        10
+       ],
+       [
+        13,
+        14
+       ],
+       [
+        17,
+        18
+       ],
+       [
+        28,
+        20
+       ],
+       [
+        33,
+        21
+       ],
+       [
+        37,
+        22
+       ],
+       [
+        42,
+        23
+       ],
+       [
+        46,
+        24
+       ],
+       [
+        50,
+        25
+       ],
+       [
+        55,
+        26
+       ],
+       [
+        59,
+        27
+       ],
+       [
+        64,
+        28
+       ],
+       [
+        68,
+        29
+       ],
+       [
+        73,
+        30
+       ],
+       [
+        77,
+        31
+       ],
+       [
+        81,
+        32
+       ],
+       [
+        86,
+        33
+       ],
+       [
+        97,
+        40
+       ],
+       [
+        101,
+        43
+       ],
+       [
+        108,
+        49
+       ],
+       [
+        113,
+        53
+       ],
+       [
+        120,
+        58
+       ],
+       [
+        132,
+        62
+       ],
+       [
+        136,
+        65
+       ],
+       [
+        141,
+        69
+       ],
+       [
+        145,
+        74
+       ],
+       [
+        149,
+        79
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        34,
+        0
+       ],
+       [
+        34,
+        79,
+        97
+       ]
+      ],
+      "doneAt": 161
+     },
+     "cues": [
+      {
+       "do": "ex_in",
+       "at": 861
+      },
+      {
+       "do": "ex_mean",
+       "at": 968
+      }
+     ],
+     "ja": {
+      "from": 888,
+      "to": 950
+     }
+    }
+   ],
+   "to": 1025
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "ph01_noh",
+    "phase": "payoff",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 1025,
+   "beats": [
+    {
+     "id": "payoff",
+     "from": 1025,
+     "to": 1111,
+     "po": "eat",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Kết quả chị ấy vẫn nhận Pô, nhưng là vào chân ",
+        "hl": false
+       },
+       {
+        "t": "nếm thử bánh",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        18,
+        14
+       ],
+       [
+        23,
+        18
+       ],
+       [
+        28,
+        23
+       ],
+       [
+        32,
+        27
+       ],
+       [
+        44,
+        33
+       ],
+       [
+        49,
+        36
+       ],
+       [
+        55,
+        40
+       ],
+       [
+        61,
+        45
+       ],
+       [
+        65,
+        49
+       ],
+       [
+        70,
+        53
+       ],
+       [
+        75,
+        59
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        27,
+        0
+       ],
+       [
+        27,
+        59,
+        44
+       ]
+      ],
+      "doneAt": 82
+     },
+     "cues": [
+      {
+       "do": "hired",
+       "at": 1048
+      },
+      {
+       "do": "taster",
+       "at": 1090
+      }
+     ]
+    }
+   ],
+   "to": 1111
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "ph01_noh",
+    "phase": "outro",
+    "noSceneSfx": true
+   },
+   "start": [],
+   "from": 1111,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 1111,
+     "to": 1298,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Pô lưu câu này vào sổ tay trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi, cậu gõ chữ mèo vào ô tra xem còn bao nhiêu từ có mèo nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        12,
+        10
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        22,
+        18
+       ],
+       [
+        27,
+        21
+       ],
+       [
+        32,
+        25
+       ],
+       [
+        38,
+        30
+       ],
+       [
+        45,
+        41
+       ],
+       [
+        77,
+        46
+       ],
+       [
+        83,
+        50
+       ],
+       [
+        95,
+        53
+       ],
+       [
+        101,
+        57
+       ],
+       [
+        107,
+        61
+       ],
+       [
+        112,
+        65
+       ],
+       [
+        117,
+        67
+       ],
+       [
+        122,
+        71
+       ],
+       [
+        128,
+        75
+       ],
+       [
+        134,
+        79
+       ],
+       [
+        141,
+        83
+       ],
+       [
+        148,
+        89
+       ],
+       [
+        152,
+        92
+       ],
+       [
+        158,
+        95
+       ],
+       [
+        166,
+        99
+       ],
+       [
+        172,
+        104
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        50,
+        0
+       ],
+       [
+        50,
+        104,
+        95
+       ]
+      ],
+      "doneAt": 179
+     },
+     "cues": [
+      {
+       "do": "scroll_roll",
+       "at": 1111
+      },
+      {
+       "do": "langoo_ping",
+       "at": 1156
+      }
+     ]
+    }
+   ],
+   "to": 1298
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.3,
+  "bgm": "po_sneaky_cat"
+ }
+}

@@ -1,0 +1,272 @@
+{
+  "id": "jl05-kureru",
+  "day": 19,
+  "title": "Bẫy Đề JLPT #3 — 友だちが私にプレゼントを（　）: あげました hay くれました?",
+  "format": "bay-de-jlpt",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "あげる・くれる・もらう",
+    "kana": "あげる・くれる・もらう",
+    "romaji": "ageru · kureru · morau",
+    "meaning": "cho (người khác) · cho (mình) · nhận"
+  },
+  "creative": {
+    "idea": "Tờ đề N4 trên bàn học, và một hộp quà đỏ bay qua bay lại giữa Pô và bạn: mũi tên quà bay về phía Pô là くれる, bay ra khỏi Pô là あげる, Pô ôm quà vào lòng là もらう. Kết bằng phong bao lì xì năm mới vì tập này lên sóng đúng mùng một.",
+    "moments": [
+      "hook: hộp quà bay vèo về phía Pô, ô あげました bị gạch đỏ và đóng dấu −1 ĐIỂM",
+      "giữa: ba mũi tên quà theo ba hướng; phong bao お年玉 bay tới khi Pô đọc câu おばあちゃんがお年玉をくれた",
+      "kết: thẻ ghi nhớ ba hướng mũi tên + langoo.org"
+    ],
+    "different": "Bẫy Đề #3: lần đầu dạy ngữ pháp cho/nhận bằng hướng bay của món quà, và gắn với ngày đăng là mùng một Tết."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "jl05_gift",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          {
+            "t": "BẠN TẶNG MÌNH:"
+          },
+          {
+            "t": "DÙNG GÌ?",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "*Chọn あげる là mất điểm*: bạn tặng quà cho mình thì dùng gì?",
+          "tts": "Chọn a gê rư là mất điểm: bạn tặng quà cho mình thì dùng gì?",
+          "cues": [
+            {
+              "do": "gift_fly",
+              "sfx": "swish_fast",
+              "vol": 0.7,
+              "atSec": 0.0
+            },
+            {
+              "do": "minus_point",
+              "sfx": "buzzer_wrong",
+              "vol": 0.7,
+              "on": "mất điểm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "jl05_gift",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đề cho câu: bạn tặng quà cho tôi, chọn あげました hay くれました? Ba giây nha!",
+          "tts": "Đề cho câu: bạn tặng quà cho tôi, chọn a gê ma shi ta hay cư rê ma shi ta? Ba giây nha!",
+          "cues": [
+            {
+              "do": "opts",
+              "sfx": "pop",
+              "vol": 0.7,
+              "on": "chọn"
+            }
+          ],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "jl05_gift",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là {ja}, vì món quà đi *về phía mình*.",
+          "ja": {
+            "text": "ともだちがわたしにプレゼントをくれました",
+            "kanji": "友だちが私にプレゼントをくれました",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "fill",
+              "sfx": "correct",
+              "vol": 0.75,
+              "atSec": 0.0,
+              "musicBreak": true
+            },
+            {
+              "do": "toward",
+              "sfx": "whoosh",
+              "vol": 0.6,
+              "on": "về phía mình"
+            }
+          ]
+        },
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Người khác cho mình thì くれる, còn mình cho người khác thì *あげる*.",
+          "tts": "Người khác cho mình thì cư rê rư, còn mình cho người khác thì a gê rư.",
+          "cues": [
+            {
+              "do": "arrow_in",
+              "sfx": "whoosh",
+              "vol": 0.6,
+              "on": "cho mình"
+            },
+            {
+              "do": "arrow_out",
+              "sfx": "whoosh",
+              "vol": 0.6,
+              "on": "cho người khác"
+            }
+          ]
+        },
+        {
+          "id": "morau",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn mình nhận thì dùng もらう: {ja}, nghĩa là *mình nhận quà từ bạn*.",
+          "tts": "Còn mình nhận thì dùng mô ra u: {ja}, nghĩa là mình nhận quà từ bạn.",
+          "ja": {
+            "text": "わたしはともだちにプレゼントをもらいました",
+            "kanji": "私は友だちにプレゼントをもらいました",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "hug",
+              "sfx": "pop",
+              "vol": 0.7,
+              "on": "mình nhận"
+            }
+          ]
+        },
+        {
+          "id": "otoshidama",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Hôm nay mùng một, nhớ câu này nha: {ja}, nghĩa là *bà cho tớ tiền lì xì*.",
+          "ja": {
+            "text": "おばあちゃんがおとしだまをくれた",
+            "kanji": "おばあちゃんがお年玉をくれた",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "pochi",
+              "sfx": "sparkle",
+              "vol": 0.7,
+              "on": "mùng một"
+            },
+            {
+              "do": "pochi_mean",
+              "sfx": "pop",
+              "vol": 0.6,
+              "on": "bà cho tớ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "jl05_gift",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Dạng câu này có trong đề N4, cậu vào *langoo.org*, mục Luyện thi, làm thêm vài câu nha!",
+          "tts": "Dạng câu này có trong đề en bốn, cậu vào langoo.org, mục Luyện thi, làm thêm vài câu nha!",
+          "cues": [
+            {
+              "do": "sum",
+              "atSec": 0.0,
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "BẠN TẶNG MÌNH: DÙNG GÌ? あげる・くれる",
+    "caption": "Bẫy Đề JLPT #3: 友だちが私にプレゼントを（　）。あげました hay くれました?\n\nĐáp án: くれました — quà đi về phía mình.\n\n• くれる = người khác cho mình\n• あげる = mình cho người khác\n• もらう = mình nhận: 私は友だちにプレゼントをもらいました\n\nMùng 1 Tết: おばあちゃんがお年玉をくれた = Bà cho tớ tiền lì xì!\nLàm thêm dạng câu này trong đề N4 ở mục Luyện thi trên langoo.org.",
+    "hashtags": [
+      "#baydejlpt",
+      "#jlptn4",
+      "#otoshidama",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Năm mới cậu được ai くれる lì xì chưa? Comment cho Pô biết nha!\n(Nói đủ hơn: くれる cũng dùng khi người khác cho người nhà/nhóm của mình (妹にくれた). Với người trên dùng くださる, いただく; với người dưới hay động vật có thể dùng やる. Đề N4 hay bẫy đúng chỗ hướng của món quà này.)"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "id": "bo01-thuy",
+  "day": 7,
+  "title": "Nhìn Bộ Đoán Chữ #1 — 氵 ba chấm nước: 海・池・泳・洗・酒",
+  "format": "nhin-bo-doan-chu",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_ramen_lofi",
+  "word": {
+    "jp": "氵（さんずい）",
+    "kana": "さんずい",
+    "romaji": "sanzui",
+    "meaning": "bộ ba chấm nước"
+  },
+  "creative": {
+    "idea": "Một ô cửa kính ngày mưa: ba giọt nước chảy trên kính chính là bộ 氵. Năm chữ Hán được viết lên mặt kính mờ hơi nước, mỗi lần Pô đọc nghĩa thì ô kính lau sạch, lộ ra hình vật bên ngoài (biển, ao, phao bơi, chậu xà phòng, bình rượu).",
+    "moments": [
+      "hook: mưa chảy trên kính, ba giọt nước trượt xuống gom lại thành 氵 rồi gắn vào 毎 thành 海 ngay khi Pô nói đoán luôn nghĩa",
+      "giữa: năm chữ trên kính mờ, đếm ngược 3 giây; mỗi chữ được lau sạch một vệt, hình minh họa hiện ra; chữ 酒 là cú lừa cuối: ba chấm nước + bình rượu 酉",
+      "kết: năm ô kính sạch xếp thành bảng, giọt mưa chạy xuống chữ langoo.org"
+    ],
+    "different": "Series mới Nhìn Bộ Đoán Chữ. Lần đầu dùng kính mờ hơi nước làm bảng chữ và cú lau kính làm hiệu ứng lật nghĩa."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": {
+        "set": "bo01_rain",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [{ "t": "BA GIỌT NƯỚC," }, { "t": "ĐOÁN LUÔN NGHĨA!", "accent": true }]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Ba giọt nước này giúp cậu *đoán luôn nghĩa* chữ Hán!",
+          "cues": [
+            { "do": "drops", "atSec": 0.0, "sfx": "pop", "vol": 0.6 },
+            { "do": "assemble", "on": "đoán luôn", "sfx": "ding_idea", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": { "set": "bo01_rain", "phase": "ask", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "name",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Bộ này tên là {ja}, ba chấm nước, chữ nào có nó thường dính tới *nước*.",
+          "ja": { "text": "さんずい", "kanji": "さんずい", "speakers": [2], "pan": 0.0 },
+          "cues": [{ "do": "name_glow", "on": "ba chấm nước", "sfx": "sparkle", "vol": 0.6 }]
+        },
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Năm chữ này đều có ba chấm nước, cậu đoán nghĩa từng chữ trong ba giây nha!",
+          "countdown": 3,
+          "cues": [{ "do": "grid_in", "on": "Năm chữ", "sfx": "whoosh", "vol": 0.6 }]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": { "set": "bo01_rain", "phase": "reveal", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "k1",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.1,
+          "pace": "tight",
+          "say": "Chữ đầu tiên là {ja}, nghĩa là *biển*, nước mênh mông.",
+          "ja": { "text": "うみ", "kanji": "海", "speakers": [2], "pan": 0.0 },
+          "cues": [{ "do": "wipe1", "on": "biển", "sfx": "swish_fast", "vol": 0.6 }]
+        },
+        {
+          "id": "k2",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.1,
+          "pace": "tight",
+          "say": "Chữ thứ hai là {ja}, nghĩa là *cái ao*.",
+          "ja": { "text": "いけ", "kanji": "池", "speakers": [13], "pan": 0.0 },
+          "cues": [{ "do": "wipe2", "on": "cái ao", "sfx": "swish_fast", "vol": 0.6 }]
+        },
+        {
+          "id": "k3",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.1,
+          "pace": "tight",
+          "say": "Chữ thứ ba là {ja}, nghĩa là *bơi*, phải có nước mới bơi được.",
+          "ja": { "text": "およぐ", "kanji": "泳ぐ", "speakers": [2], "pan": 0.0 },
+          "cues": [{ "do": "wipe3", "on": "bơi", "sfx": "swish_fast", "vol": 0.6 }]
+        },
+        {
+          "id": "k4",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.1,
+          "pace": "tight",
+          "say": "Chữ thứ tư là {ja}, nghĩa là *rửa*, cũng phải có nước.",
+          "ja": { "text": "あらう", "kanji": "洗う", "speakers": [13], "pan": 0.0 },
+          "cues": [{ "do": "wipe4", "on": "rửa", "sfx": "swish_fast", "vol": 0.6 }]
+        },
+        {
+          "id": "k5",
+          "po": "smug",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn chữ cuối là {ja}, nghĩa là *rượu*: ba chấm nước cộng thêm cái bình rượu 酉 bên phải.",
+          "tts": "Còn chữ cuối là {ja}, nghĩa là rượu: ba chấm nước cộng thêm cái bình rượu bên phải.",
+          "ja": { "text": "さけ", "kanji": "酒", "speakers": [2], "pan": 0.0 },
+          "cues": [
+            { "do": "wipe5", "on": "rượu", "sfx": "swish_fast", "vol": 0.6 },
+            { "do": "jar", "on": "bình rượu", "sfx": "pop", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": { "set": "bo01_rain", "phase": "outro", "noSceneSfx": true, "teaser": "TẬP SAU ▸ 忄 trái tim: chữ 忙 vì sao là bận?" },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "say": "Gặp chữ lạ, cậu cứ vẽ tay vào ô tra trên *langoo.org*, mở phần Kanji Breakdown là thấy nó ghép từ bộ nào!",
+          "tts": "Gặp chữ lạ, cậu cứ vẽ tay vào ô tra trên langoo.org, mở phần Kan ji bờ rếch đao là thấy nó ghép từ bộ nào!",
+          "cues": [
+            { "do": "sum", "atSec": 0.0, "sfx": "page_turn", "vol": 0.7 },
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.75 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "BA GIỌT NƯỚC, ĐOÁN LUÔN NGHĨA! 氵",
+    "caption": "Nhìn Bộ Đoán Chữ #1: 氵 (さんずい) = ba chấm nước\nChữ nào có bộ này thường dính tới nước:\n\n• 海 (うみ) = biển\n• 池 (いけ) = cái ao\n• 泳ぐ (およぐ) = bơi\n• 洗う (あらう) = rửa\n• 酒 (さけ) = rượu (氵 + bình rượu 酉)\n\nGặp chữ lạ, vẽ tay vào ô tra trên langoo.org, mở Kanji Breakdown để xem chữ ghép từ bộ nào.",
+    "hashtags": ["#nhinbodoanchu", "#kanji", "#bothu", "#hoctiengnhat", "#meopo", "#langoo"],
+    "pinnedComment": "Cậu đoán đúng mấy/5? Comment điểm cho Pô biết nha!\n(Nói đủ hơn: bộ thủ chỉ gợi ý nhóm nghĩa, không phải chữ nào có 氵 cũng nghĩa là nước, ví dụ 法 (pháp luật). Chữ 海 ở Nhật viết phần bên phải là 毎. Còn nhiều chữ 氵 quen nữa: 汁 (canh), 湯 (nước nóng), 漢 (Hán). Tra từng chữ trên langoo.org để xem đủ âm đọc và thứ tự nét.)"
+  }
+}

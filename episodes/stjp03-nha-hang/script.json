@@ -1,0 +1,198 @@
+{
+  "id": "stjp03-nha-hang",
+  "day": 3,
+  "title": "Sinh Tồn 30 Giây Ở Nhật #3: Vào quán Nhật không có menu ảnh — chọn A, B hay C?",
+  "format": "sinh-ton-nhat",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "おすすめはどれですか · お会計お願いします",
+    "kana": "おすすめはどれですか・おかいけいおねがいします",
+    "romaji": "osusume wa dore desu ka · okaikei onegaishimasu",
+    "meaning": "món đặc sản là món nào ạ · cho tôi thanh toán"
+  },
+  "creative": {
+    "idea": "Màn 3 của game sinh tồn dời vào một quầy Izakaya ban đêm vẽ gouache 2D: Pô ngồi một mình trước bức tường treo 20 thẻ gỗ thực đơn toàn chữ Hán, không một tấm ảnh món ăn. Ba ngả A/B/C là ba cách gọi món — A chỉ đại một thẻ và nhận đĩa lòng nướng dai nhách, B ngồi im chờ tới khi quán vãn khách, chỉ ngả C hỏi món quán gợi ý mới được bưng ra khay đồ nướng thơm lừng.",
+    "moments": [
+      "hook: 20 thẻ gỗ chữ Hán trên tường Izakaya rung lắc lạch cạch dưới ánh đèn lồng đỏ, Pô hoảng nhìn lên, 3 dấu mộc tim HP đỏ và 3 nút chọn A / B / C bật ra ngay 0–2s",
+      "giữa: Ngả A Pô nhắm mắt chỉ đại một thẻ gỗ → thẻ lật úp, đĩa ホルモン xèo xèo trượt ra quầy, Pô nhai mãi không đứt, mất một tim; Ngả B Pô ngồi im, đồng hồ quán quay vèo, đèn lồng tắt dần, mất thêm tim rồi mới rung chuông gọi すみません và nhân viên chạy tới; Ngả C Pô giơ tay hỏi おすすめはどれですか → một thẻ gỗ sáng vàng xoay ra, khay đồ nướng bốc khói, MISSION CLEAR",
+      "kết: Toàn cảnh quầy Izakaya với ba thẻ gỗ A/B/C đã lật, số tim còn lại, tờ hóa đơn kẹp trên quầy ghi お会計お願いします và băng giấy báo màn 4 đổ rác sai ngày"
+    ],
+    "different": "Khác bàn cờ Sugoroku in mộc bản của màn 2 và Cyber-Arcade neon của màn 1: toàn bộ là tranh gouache 2D ấm màu gỗ và đèn lồng đêm, đạo cụ chính là 20 thẻ gỗ thực đơn viết tay (lật, rung, sáng lên theo từng ngả), HP là dấu mộc tim đỏ; một set duy nhất stjp03_izakaya đổi phase theo cảnh, không dùng emoji, chỉ có Pô, không có Cún Lu."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "props": {
+        "set": "stjp03_izakaya",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "QUÁN NHẬT KHÔNG MENU ẢNH," },
+          { "t": "CHỌN A, B HAY C?!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "speed": 1.05,
+          "say": "Vào quán Nhật *không có menu ảnh*, toàn chữ Hán — cậu chọn A, B hay C?!",
+          "tts": "Vào quán Nhật không có menu ảnh, toàn chữ Hán — cậu chọn a, bê hay xê?!",
+          "cues": [
+            { "do": "hook_cards", "atSec": 0.02, "sfx": "v5_sub_boom", "vol": 0.82 },
+            { "do": "hook_menu", "on": "không có menu ảnh", "sfx": "slap", "vol": 0.7 },
+            { "do": "hook_abc", "on": "cậu chọn", "sfx": "st_arcade_select", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "props": {
+        "set": "stjp03_izakaya",
+        "phase": "optA",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "opt_a",
+          "po": "shock",
+          "say": "Chọn A, chỉ đại một thẻ gỗ cầu may? Thua liền! Quán bưng ra ngay đĩa {ja}, tức là *lòng nướng siêu dai* ăn xỉu luôn!",
+          "tts": "Chọn a, chỉ đại một thẻ gỗ cầu may? Thua liền! Quán bưng ra ngay đĩa {ja}, tức là lòng nướng siêu dai ăn xỉu luôn!",
+          "ja": {
+            "text": "ほるもん",
+            "kanji": "ホルモン",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "a_pick", "atSec": 0.0, "sfx": "st_arcade_select", "vol": 0.85 },
+            { "do": "a_fail", "on": "Thua liền", "sfx": "st_gameover", "vol": 0.9 },
+            { "do": "a_heart", "on": "Quán bưng", "sfx": "st_heart_lost", "vol": 0.82 },
+            { "do": "a_sizzle", "on": "lòng nướng", "sfx": "hot_sizzle", "vol": 0.75 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "props": {
+        "set": "stjp03_izakaya",
+        "phase": "optB",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "opt_b",
+          "po": "cry",
+          "ytSubNudge": "b_fail",
+          "say": "Chọn B, ngại quá ngồi im chờ nhân viên tới? Mất tim! Ở quán Nhật phải gọi nhẹ {ja} thì nhân viên mới chạy tới bàn nha!",
+          "tts": "Chọn bê, ngại quá ngồi im chờ nhân viên tới? Mất tim! Ở quán Nhật phải gọi nhẹ {ja} thì nhân viên mới chạy tới bàn nha!",
+          "ja": {
+            "text": "すみません",
+            "kanji": "すみません",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "b_pick", "atSec": 0.0, "sfx": "st_arcade_select", "vol": 0.85 },
+            { "do": "b_fail", "on": "Mất tim", "sfx": "st_gameover", "vol": 0.9 },
+            { "do": "b_heart", "on": "Ở quán Nhật", "sfx": "st_heart_lost", "vol": 0.82 },
+            { "do": "b_bell", "on": "nhân viên mới", "sfx": "bell_shop", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "props": {
+        "set": "stjp03_izakaya",
+        "phase": "optC",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "opt_c",
+          "po": "cheer",
+          "hold": 0.4,
+          "say": "Chọn C sống sót trăm phần trăm: hỏi ngay {ja}, nghĩa là *món đặc sản là món nào ạ*, vừa ngon vừa không bao giờ dính bẫy!",
+          "tts": "Chọn xê sống sót trăm phần trăm: hỏi ngay {ja}, nghĩa là món đặc sản là món nào ạ, vừa ngon vừa không bao giờ dính bẫy!",
+          "ja": {
+            "text": "おすすめはどれですか",
+            "kanji": "おすすめはどれですか",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "c_pick", "atSec": 0.0, "sfx": "st_arcade_select", "vol": 0.85 },
+            { "do": "c_ask", "on": "hỏi ngay", "sfx": "flip", "vol": 0.75 },
+            { "do": "c_clear", "on": "món đặc sản", "sfx": "st_mission_clear", "vol": 0.92 },
+            { "do": "c_dish", "on": "vừa ngon", "sfx": "jingle_reveal", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "props": {
+        "set": "stjp03_izakaya",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "MÀN 4 ▸ ĐỔ RÁC SAI NGÀY Ở NHẬT BỊ HÀNG XÓM NHẮC!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "point",
+          "gap": 0.06,
+          "say": "Cậu chọn A, B hay C, thú nhận dưới bình luận nha!",
+          "tts": "Cậu chọn a, bê hay xê, thú nhận dưới bình luận nha!",
+          "cues": [
+            { "do": "score_pop", "on": "thú nhận", "sfx": "v5_pop_vote", "vol": 0.88 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "proud",
+          "pace": "tight",
+          "say": "Lưu câu gọi món ăn chắc miễn phí trên *langoo.org* nha!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "QUÁN NHẬT KHÔNG MENU ẢNH, CHỌN A, B HAY C?!",
+    "caption": "Sinh tồn 30 giây ở Nhật, màn 3: bước vào quán Izakaya, trên tường chỉ có 20 thẻ gỗ toàn chữ Hán, không một tấm ảnh món ăn. Cậu chọn ngả nào?\n\nA. Chỉ đại một thẻ gỗ cầu may: THUA! Quán bưng ra đĩa ホルモン (horumon), lòng nướng siêu dai.\nB. Ngại quá ngồi im chờ nhân viên tới: MẤT TIM! Ở quán Nhật phải gọi nhẹ すみません (sumimasen) thì nhân viên mới tới bàn.\nC. Hỏi ngay おすすめはどれですか (osusume wa dore desu ka): SỐNG SÓT!\n\nLúc nãy cậu chọn A, B hay C? Thú nhận dưới bình luận nha.\nCâu gọi món mình lưu sẵn trên langoo.org rồi đó.",
+    "hashtags": [
+      "#sinhton30s",
+      "#nhatban",
+      "#tiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Thật lòng đi: cậu chọn A, B hay C?\n(Ba câu sống sót ở quán Nhật:\n1. Gọi nhân viên: すみません (sumimasen). Ở nhiều quán Nhật nhân viên không tự ghé bàn hỏi, mình giơ nhẹ tay và gọi vừa đủ nghe là được; bàn nào có nút gọi thì cứ bấm nút.\n2. Hỏi món nên thử: おすすめはどれですか (osusume wa dore desu ka). おすすめ sát nghĩa là món quán gợi ý, thường chính là món tủ hoặc đặc sản của quán.\n3. Tính tiền: お会計お願いします (okaikei onegaishimasu), nghĩa là cho tôi thanh toán.\nホルモン (horumon) là lòng, nội tạng nướng, nhiều người Nhật rất mê, chỉ là hơi dai với người ăn lần đầu thôi. Ôn miễn phí tại langoo.org nha.)"
+  }
+}

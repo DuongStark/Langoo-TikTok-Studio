@@ -1,0 +1,9 @@
+{
+  "style": "Style: hand-painted 2D gouache illustration, warm indie picture-book feel, visible brush and paper texture, soft slightly wobbly dark-brown ink outlines, flat soft lighting. No 3D render, no photorealism. Never draw any text, letters, numbers, kana, kanji, musical notation or logos. Never draw any person, hand, animal or character.",
+  "refs": ["public/episodes/da01-atsui/art/bg_prism_night.png"],
+  "items": {
+    "bg_music_corner": "Vertical portrait 9:16 background (1024x1536). A cosy small music corner in a Japanese apartment at evening: a teal-green painted wall with a round window showing a purple dusk sky, a wooden shelf with a few closed sheet-music folders and a small potted plant, warm string lights along the top, a worn patterned rug and wooden floor across the lower third. The centre of the wall and floor is empty and calm because objects and text will be placed there.",
+    "prop_accordion": "Landscape image (1536x1024). Single isolated object: a red and cream vintage piano accordion seen from the front, with its pleated bellows stretched WIDE OPEN in the middle (many visible folds), wooden-looking key side on the left and round button side on the right, brass corners. Fills most of the width. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient.",
+    "prop_notebook": "Square image (1024x1024). Single isolated object: a Japanese school homework notebook lying open, seen from slightly above, both pages completely blank with faint blue lines, a yellow pencil resting on it and a small eraser. Fills most of the frame. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient."
+  }
+}

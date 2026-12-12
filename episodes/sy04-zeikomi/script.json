@@ -1,0 +1,449 @@
+{
+  "id": "sy04-zeikomi",
+  "day": 4,
+  "title": "Pô & 3.000 yên #4 — Tiệm 100 yên mà Pô thiếu tiền: ba câu đố 税抜 / 税込",
+  "format": "po-va-3000-yen",
+  "voice": "po-f5",
+  "bgm": "po_quiz_tick",
+  "creative": {
+    "idea": "Người xem đứng cùng Pô ở quầy tự tính tiền tiệm 100 yên: hàng trôi trên băng chuyền, tổng tiền nhảy tới 1.100 và màn hình máy đỏ lên; mỗi câu đố là một nhãn giá soi dưới kính lúp, đáp án là hai khay tiền, đếm ngược là đồng xu rơi vào khay",
+    "moments": [
+      "hook: kệ hàng lia ngang, băng chuyền chở mười món chạy ngược chiều, tia quét đỏ, tổng tiền nhảy 100 → 1.000 rồi vọt 1.100, cả khung đỏ lên, tờ một nghìn yên rũ xuống",
+      "giữa: kính lúp trượt trên nhãn giá phóng to 税抜 / 税込; chữ 抜 rút đồng 10 yên ra khỏi nhãn rồi đồng xu rơi vào khay ở quầy; chữ 込 mở ví, đồng 10 yên nằm sẵn bên trong; nắm cơm tách hai đường (ghế ngồi / cửa ra) và hai hóa đơn ¥110 – ¥108 in song song",
+      "kết: ví quay 1.800 → 700 trên nền quầy tính tiền, cú rơi mạnh nhất loạt; câu hỏi “cậu đúng mấy câu” nằm ở bình luận ghim"
+    ],
+    "different": "Tập đố đầu tiên mà đáp án là số tiền phải trả; lần đầu chữ Hán tự diễn nghĩa bằng tiền thật (抜 rút xu ra, 込 bỏ xu vào ví); đếm ngược bằng đồng xu rơi; thế giới quầy tự tính tiền chưa tập nào dùng"
+  },
+  "word": {
+    "jp": "税抜 / 税込",
+    "kana": "ぜいぬき / ぜいこみ",
+    "romaji": "zeinuki / zeikomi",
+    "meaning": "chưa tính thuế / đã gồm thuế"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "sy04_rush",
+        "lines": [
+          {
+            "t": "TIỆM 100 YÊN"
+          },
+          {
+            "t": "MÀ PÔ"
+          },
+          {
+            "t": "THIẾU TIỀN",
+            "accent": true
+          }
+        ],
+        "tag": {
+          "price": "¥100",
+          "jp": "税抜"
+        },
+        "have": 1000,
+        "total": 1100
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "say": "Tiệm một trăm yên mà Pô *thiếu tiền*!",
+          "tts": "Tiệm một trăm yên mà mình thiếu tiền.",
+          "cues": [
+            {
+              "do": "scan",
+              "sfx": "sy04_scan_rush",
+              "vol": 0.7
+            },
+            {
+              "do": "short",
+              "on": "thiếu tiền",
+              "sfx": "buzzer_wrong",
+              "vol": 0.9,
+              "musicBreak": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "sy04_tally",
+        "wallet": 1800,
+        "tag": {
+          "price": "¥100",
+          "jp": "税抜"
+        },
+        "sum": "10 × 100 = 1.000",
+        "total": 1100
+      },
+      "beats": [
+        {
+          "id": "dem",
+          "po": "stare",
+          "say": "Mình cầm đúng một nghìn yên, nhặt đúng mười món, vậy mà máy vẫn kêu *thiếu*. Cậu thử ba câu này xem có giữ ví giỏi hơn Pô không nha.",
+          "cues": [
+            {
+              "do": "note",
+              "on": "một nghìn yên",
+              "sfx": "pop",
+              "vol": 0.6
+            },
+            {
+              "do": "items",
+              "on": "nhặt đúng",
+              "sfx": "sy04_scan_rush",
+              "vol": 0.55
+            },
+            {
+              "do": "strike",
+              "on": "vậy mà",
+              "sfx": "record_scratch",
+              "vol": 0.8
+            },
+            {
+              "do": "three",
+              "on": "Cậu thử",
+              "sfx": "swish_fast",
+              "vol": 0.6
+            }
+          ],
+          "tts": "Mình cầm đúng một nghìn yên, nhặt đúng mười món, vậy mà máy vẫn kêu thiếu. Cậu thử ba câu này xem có giữ ví giỏi hơn mình không nha."
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "sy04_tag_quiz",
+        "label": "CÂU 1/3",
+        "wallet": 1800,
+        "kind": "nuki",
+        "price": 100,
+        "jp": "税抜",
+        "kana": "ぜいぬき",
+        "meaning": "chưa tính thuế",
+        "options": [
+          {
+            "label": "¥100",
+            "vi": "một trăm yên"
+          },
+          {
+            "label": "¥110",
+            "vi": "một trăm mười yên"
+          }
+        ],
+        "answer": 1
+      },
+      "beats": [
+        {
+          "id": "q1",
+          "po": "think",
+          "show": [
+            "options"
+          ],
+          "countdown": 2,
+          "say": "Câu một, nhãn ghi một trăm yên, bên cạnh có hai chữ nhỏ: {ja}. Pô phải trả một trăm, hay một trăm mười yên?",
+          "ja": {
+            "text": "ぜいぬき",
+            "kanji": "税抜",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "lens",
+              "on": "hai chữ nhỏ",
+              "sfx": "swish_fast",
+              "vol": 0.6
+            },
+            {
+              "do": "optA",
+              "on": "trả một trăm"
+            },
+            {
+              "do": "optB",
+              "on": "hay một trăm mười"
+            }
+          ],
+          "tts": "Câu một, nhãn ghi một trăm yên, bên cạnh có hai chữ nhỏ: {ja}. Mình phải trả một trăm, hay một trăm mười yên?"
+        },
+        {
+          "id": "a1",
+          "po": "shock",
+          "show": [
+            "answer"
+          ],
+          "pace": "tight",
+          "say": "Là *một trăm mười yên*, vì hai chữ đó nghĩa là *chưa tính thuế*, ra quầy mới cộng thêm mười phần trăm.",
+          "cues": [
+            {
+              "do": "mean",
+              "on": "chưa tính thuế",
+              "sfx": "pop",
+              "vol": 0.7
+            },
+            {
+              "do": "coin",
+              "on": "cộng thêm",
+              "sfx": "sy04_coin_drop",
+              "vol": 0.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "sy04_tag_quiz",
+        "label": "CÂU 2/3",
+        "wallet": 1800,
+        "kind": "komi",
+        "price": 110,
+        "jp": "税込",
+        "kana": "ぜいこみ",
+        "meaning": "đã gồm thuế",
+        "options": [
+          {
+            "label": "¥110",
+            "vi": "một trăm mười yên"
+          },
+          {
+            "label": "¥121",
+            "vi": "một trăm hai mươi mốt yên"
+          }
+        ],
+        "answer": 0
+      },
+      "beats": [
+        {
+          "id": "q2",
+          "po": "point",
+          "show": [
+            "options"
+          ],
+          "countdown": 1,
+          "say": "Câu hai, nhãn ghi một trăm mười yên, kèm hai chữ này: {ja}. Pô trả một trăm mười, hay một trăm hai mươi mốt yên?",
+          "ja": {
+            "text": "ぜいこみ",
+            "kanji": "税込",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "lens",
+              "on": "hai chữ này",
+              "sfx": "swish_fast",
+              "vol": 0.6
+            },
+            {
+              "do": "optA",
+              "on": "trả một trăm mười"
+            },
+            {
+              "do": "optB",
+              "on": "hay một trăm hai"
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "po": "cheer",
+          "show": [
+            "answer"
+          ],
+          "pace": "tight",
+          "say": "Là *một trăm mười yên*, vì đây là giá *đã gồm thuế*, ghi bao nhiêu thì cậu trả bấy nhiêu.",
+          "cues": [
+            {
+              "do": "mean",
+              "on": "đã gồm thuế",
+              "sfx": "sy04_coin_drop",
+              "vol": 0.8
+            },
+            {
+              "do": "coin",
+              "on": "ghi bao nhiêu",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": {
+        "set": "sy04_onigiri_quiz",
+        "label": "CÂU 3/3",
+        "wallet": 1800,
+        "price": 100,
+        "jp": "持ち帰りで",
+        "kana": "もちかえりで",
+        "meaning": "mang về",
+        "bills": [
+          {
+            "title": "ĂN TẠI CHỖ",
+            "rate": "10%",
+            "total": "¥110"
+          },
+          {
+            "title": "MANG VỀ",
+            "rate": "8%",
+            "total": "¥108"
+          }
+        ],
+        "options": [
+          {
+            "label": "RẺ HƠN",
+            "vi": "rẻ hơn"
+          },
+          {
+            "label": "ĐẮT HƠN",
+            "vi": "đắt hơn"
+          }
+        ],
+        "answer": 1
+      },
+      "beats": [
+        {
+          "id": "q3",
+          "po": "think",
+          "show": [
+            "options"
+          ],
+          "countdown": 2,
+          "say": "Câu cuối, cùng một nắm cơm ở cửa hàng tiện lợi, Pô ngồi ăn luôn tại tiệm thì rẻ hơn, hay đắt hơn mang về?",
+          "cues": [
+            {
+              "do": "onigiri",
+              "sfx": "pop",
+              "vol": 0.7
+            },
+            {
+              "do": "sit",
+              "on": "ngồi ăn",
+              "sfx": "swish_fast",
+              "vol": 0.6
+            },
+            {
+              "do": "optA",
+              "on": "thì rẻ hơn"
+            },
+            {
+              "do": "optB",
+              "on": "hay đắt hơn"
+            }
+          ]
+        },
+        {
+          "id": "a3",
+          "po": "shock",
+          "show": [
+            "answer"
+          ],
+          "pace": "tight",
+          "say": "Là *đắt hơn*, vì ăn tại chỗ thuế mười phần trăm, còn *mang về* chỉ tám phần trăm, cậu chỉ cần nói: {ja}.",
+          "ja": {
+            "text": "もちかえりで",
+            "kanji": "持ち帰りで",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "billA",
+              "on": "ăn tại chỗ",
+              "sfx": "sy04_receipt_print",
+              "vol": 0.7
+            },
+            {
+              "do": "billB",
+              "on": "mang về",
+              "sfx": "sy04_receipt_print",
+              "vol": 0.7
+            },
+            {
+              "do": "run",
+              "on": "cậu chỉ cần",
+              "sfx": "bell_shop",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Bạn thân dán lên trán Pô hai chữ “ngã mạn”",
+        "bgArt": "episodes/sy04-zeikomi/art/bg-checkout.png",
+        "wallet": {
+          "from": 1800,
+          "to": 700
+        },
+        "words": [
+          {
+            "jp": "税抜",
+            "kana": "ぜいぬき",
+            "meaning": "chưa tính thuế"
+          },
+          {
+            "jp": "税込",
+            "kana": "ぜいこみ",
+            "meaning": "đã gồm thuế"
+          },
+          {
+            "jp": "持ち帰り",
+            "kana": "もちかえり",
+            "meaning": "mang về"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cry",
+          "say": "Mình lưu cả ba từ này vào thẻ ôn trên *langoo.org* rồi. Ví chỉ còn bảy trăm yên, cậu theo dõi xem Pô nhịn được tới đâu nha.",
+          "tts": "Mình lưu cả ba từ này vào thẻ ôn trên langoo.org rồi. Ví chỉ còn bảy trăm yên, cậu theo dõi xem Pô nhịn được tới đâu nha.",
+          "cues": [
+            {
+              "do": "stamp",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            },
+            {
+              "do": "wallet",
+              "on": "bảy trăm yên"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "TIỆM 100 YÊN MÀ PÔ THIẾU TIỀN",
+    "caption": "Pô cầm đúng 1.000 yên vào tiệm 100 yên nhặt 10 món, ra quầy máy báo 1.100 🙀 Thủ phạm là hai chữ nhỏ xíu trên nhãn giá: 税抜. Cậu thử ba câu đố xem có giữ ví giỏi hơn Pô không, đúng mấy câu thì ghi số vào bình luận nha!",
+    "hashtags": [
+      "hoctiengnhat",
+      "tiengnhat",
+      "dulichnhatban",
+      "po3000yen",
+      "langoo"
+    ],
+    "pinnedComment": "Ba câu cậu đúng được mấy câu? Ghi số cho Pô biết nha. Nói thêm cho đủ: 税抜 (ぜいぬき) là giá chưa thuế, 税込 (ぜいこみ) là giá đã gồm thuế. Thuế tiêu dùng ở Nhật là 10%, riêng đồ ăn thức uống mang về là 8% (ăn tại chỗ 10%, rượu bia luôn 10%). Tiệm 100 yên thường ghi 100 yên chưa thuế, trả 110. Ở quầy cậu nói 持ち帰りで (もちかえりで) là mang về, 店内で (てんないで) là ăn tại tiệm."
+  }
+}

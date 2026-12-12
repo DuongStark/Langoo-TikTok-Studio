@@ -1,0 +1,1176 @@
+{
+ "id": "ph08-kamiza",
+ "day": 6,
+ "fps": 30,
+ "durationInFrames": 926,
+ "audioSrc": "episodes/ph08-kamiza/audio.m4a",
+ "tag": "CHUYỆN CỦA PÔ",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "上座・下座",
+  "kana": "かみざ・しもざ",
+  "romaji": "kamiza · shimoza",
+  "meaning": "ghế dành cho sếp · chỗ gần cửa cho người mới"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "ph08_shogi",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "PÔ NGỒI GHẾ SẾP,"
+     },
+     {
+      "t": "CẢ BÀN IM BẶT!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 58,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Pô ngồi luôn ghế sếp, ",
+        "hl": false
+       },
+       {
+        "t": "cả bàn im bặt",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        12
+       ],
+       [
+        14,
+        16
+       ],
+       [
+        19,
+        21
+       ],
+       [
+        23,
+        24
+       ],
+       [
+        37,
+        28
+       ],
+       [
+        41,
+        31
+       ],
+       [
+        48,
+        36
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        36,
+        0
+       ]
+      ],
+      "doneAt": 54
+     },
+     "cues": [
+      {
+       "do": "plop",
+       "at": 0
+      },
+      {
+       "do": "freeze",
+       "at": 23
+      }
+     ]
+    }
+   ],
+   "to": 58
+  },
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "ph08_shogi",
+    "phase": "story",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 58,
+   "beats": [
+    {
+     "id": "setup",
+     "from": 58,
+     "to": 218,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tiệc tất niên công ty ở Nhật gọi là ",
+        "hl": false
+       },
+       {
+        "t": "忘年会",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", và Pô hớn hở chọn ngay chỗ trong cùng, ",
+        "hl": false
+       },
+       {
+        "t": "xa cửa nhất",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        12,
+        13
+       ],
+       [
+        16,
+        18
+       ],
+       [
+        20,
+        21
+       ],
+       [
+        24,
+        23
+       ],
+       [
+        28,
+        28
+       ],
+       [
+        34,
+        32
+       ],
+       [
+        37,
+        35
+       ],
+       [
+        48,
+        37
+       ],
+       [
+        55,
+        38
+       ],
+       [
+        63,
+        39
+       ],
+       [
+        78,
+        43
+       ],
+       [
+        83,
+        46
+       ],
+       [
+        89,
+        50
+       ],
+       [
+        93,
+        53
+       ],
+       [
+        99,
+        58
+       ],
+       [
+        105,
+        63
+       ],
+       [
+        110,
+        67
+       ],
+       [
+        116,
+        73
+       ],
+       [
+        123,
+        79
+       ],
+       [
+        128,
+        82
+       ],
+       [
+        143,
+        86
+       ],
+       [
+        149,
+        92
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        40,
+        0
+       ],
+       [
+        40,
+        92,
+        78
+       ]
+      ],
+      "doneAt": 156
+     },
+     "cues": [
+      {
+       "do": "rewind",
+       "at": 58
+      },
+      {
+       "do": "hop",
+       "at": 157
+      }
+     ],
+     "ja": {
+      "from": 106,
+      "to": 129
+     }
+    },
+    {
+     "id": "kamiza",
+     "from": 218,
+     "to": 318,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ai dè chỗ xa cửa nhất gọi là ",
+        "hl": false
+       },
+       {
+        "t": "上座",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", là ",
+        "hl": false
+       },
+       {
+        "t": "ghế dành cho sếp",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        16,
+        12
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        27,
+        21
+       ],
+       [
+        34,
+        25
+       ],
+       [
+        38,
+        28
+       ],
+       [
+        49,
+        30
+       ],
+       [
+        57,
+        31
+       ],
+       [
+        71,
+        35
+       ],
+       [
+        75,
+        39
+       ],
+       [
+        80,
+        44
+       ],
+       [
+        85,
+        48
+       ],
+       [
+        90,
+        53
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        53,
+        0
+       ]
+      ],
+      "doneAt": 96
+     },
+     "cues": [
+      {
+       "do": "kamiza_stamp",
+       "at": 293
+      }
+     ],
+     "ja": {
+      "from": 267,
+      "to": 282
+     }
+    },
+    {
+     "id": "shimoza",
+     "from": 318,
+     "to": 455,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Người mới thì ngồi ",
+        "hl": false
+       },
+       {
+        "t": "下座",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", ",
+        "hl": false
+       },
+       {
+        "t": "gần cửa nhất",
+        "hl": true
+       },
+       {
+        "t": ", để còn gọi món và rót nước cho cả bàn.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        6,
+        9
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        17,
+        18
+       ],
+       [
+        28,
+        20
+       ],
+       [
+        37,
+        21
+       ],
+       [
+        51,
+        26
+       ],
+       [
+        56,
+        30
+       ],
+       [
+        62,
+        36
+       ],
+       [
+        67,
+        39
+       ],
+       [
+        81,
+        43
+       ],
+       [
+        86,
+        47
+       ],
+       [
+        90,
+        51
+       ],
+       [
+        96,
+        54
+       ],
+       [
+        101,
+        58
+       ],
+       [
+        107,
+        63
+       ],
+       [
+        114,
+        67
+       ],
+       [
+        121,
+        70
+       ],
+       [
+        126,
+        75
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        36,
+        0
+       ],
+       [
+        36,
+        75,
+        67
+       ]
+      ],
+      "doneAt": 133
+     },
+     "cues": [
+      {
+       "do": "arrow",
+       "at": 369
+      },
+      {
+       "do": "order",
+       "at": 404
+      }
+     ],
+     "ja": {
+      "from": 346,
+      "to": 363
+     }
+    }
+   ],
+   "to": 455
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "ph08_shogi",
+    "phase": "kanpai",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 455,
+   "beats": [
+    {
+     "id": "kanpai",
+     "from": 455,
+     "to": 575,
+     "po": "bow",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Lúc cụng ly và cùng hô to ",
+        "hl": false
+       },
+       {
+        "t": "乾杯",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nhớ để ly mình ",
+        "hl": false
+       },
+       {
+        "t": "thấp hơn ly sếp",
+        "hl": true
+       },
+       {
+        "t": " một chút.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        22,
+        19
+       ],
+       [
+        26,
+        22
+       ],
+       [
+        31,
+        25
+       ],
+       [
+        41,
+        27
+       ],
+       [
+        50,
+        28
+       ],
+       [
+        64,
+        33
+       ],
+       [
+        69,
+        36
+       ],
+       [
+        73,
+        39
+       ],
+       [
+        77,
+        44
+       ],
+       [
+        81,
+        49
+       ],
+       [
+        87,
+        53
+       ],
+       [
+        94,
+        56
+       ],
+       [
+        99,
+        60
+       ],
+       [
+        103,
+        64
+       ],
+       [
+        108,
+        70
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        29,
+        0
+       ],
+       [
+        29,
+        70,
+        64
+       ]
+      ],
+      "doneAt": 116
+     },
+     "cues": [
+      {
+       "do": "glasses_in",
+       "at": 455
+      },
+      {
+       "do": "clink",
+       "at": 536
+      }
+     ],
+     "ja": {
+      "from": 496,
+      "to": 513
+     }
+    },
+    {
+     "id": "tea",
+     "from": 575,
+     "to": 668,
+     "po": "wave",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Không uống được rượu thì cụng ly bằng ",
+        "hl": false
+       },
+       {
+        "t": "trà ô long",
+        "hl": true
+       },
+       {
+        "t": " cũng được nha.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        5
+       ],
+       [
+        8,
+        10
+       ],
+       [
+        13,
+        15
+       ],
+       [
+        20,
+        20
+       ],
+       [
+        26,
+        24
+       ],
+       [
+        38,
+        29
+       ],
+       [
+        43,
+        32
+       ],
+       [
+        48,
+        37
+       ],
+       [
+        54,
+        41
+       ],
+       [
+        59,
+        43
+       ],
+       [
+        64,
+        48
+       ],
+       [
+        70,
+        53
+       ],
+       [
+        76,
+        58
+       ],
+       [
+        82,
+        63
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        20,
+        0
+       ],
+       [
+        20,
+        63,
+        26
+       ]
+      ],
+      "doneAt": 89
+     },
+     "cues": [
+      {
+       "do": "tea_swap",
+       "at": 629
+      }
+     ]
+    }
+   ],
+   "to": 668
+  },
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "ph08_shogi",
+    "phase": "payoff",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 668,
+   "beats": [
+    {
+     "id": "payoff",
+     "from": 668,
+     "to": 771,
+     "po": "phone",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn Pô thì bị dời ra sát cửa, kiêm luôn chân ",
+        "hl": false
+       },
+       {
+        "t": "gọi món",
+        "hl": true
+       },
+       {
+        "t": " cả buổi tối.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        22,
+        17
+       ],
+       [
+        27,
+        20
+       ],
+       [
+        32,
+        24
+       ],
+       [
+        40,
+        29
+       ],
+       [
+        46,
+        34
+       ],
+       [
+        58,
+        39
+       ],
+       [
+        63,
+        44
+       ],
+       [
+        69,
+        48
+       ],
+       [
+        74,
+        52
+       ],
+       [
+        80,
+        55
+       ],
+       [
+        86,
+        60
+       ],
+       [
+        92,
+        65
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        29,
+        0
+       ],
+       [
+        29,
+        65,
+        46
+       ]
+      ],
+      "doneAt": 99
+     },
+     "cues": [
+      {
+       "do": "slide_down",
+       "at": 690
+      },
+      {
+       "do": "orders",
+       "at": 737
+      }
+     ]
+    }
+   ],
+   "to": 771
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "ph08_shogi",
+    "phase": "outro",
+    "noSceneSfx": true
+   },
+   "start": [],
+   "from": 771,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 771,
+     "to": 926,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Pô lưu bốn từ này trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi, cậu tra rồi lưu lại trước tiệc cuối năm nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        23,
+        17
+       ],
+       [
+        28,
+        22
+       ],
+       [
+        35,
+        33
+       ],
+       [
+        70,
+        38
+       ],
+       [
+        75,
+        42
+       ],
+       [
+        80,
+        46
+       ],
+       [
+        94,
+        50
+       ],
+       [
+        101,
+        54
+       ],
+       [
+        107,
+        58
+       ],
+       [
+        112,
+        64
+       ],
+       [
+        118,
+        69
+       ],
+       [
+        125,
+        74
+       ],
+       [
+        133,
+        78
+       ],
+       [
+        139,
+        83
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        38,
+        0
+       ],
+       [
+        38,
+        83,
+        75
+       ]
+      ],
+      "doneAt": 147
+     },
+     "cues": [
+      {
+       "do": "sum",
+       "at": 771
+      },
+      {
+       "do": "langoo_ping",
+       "at": 806
+      }
+     ]
+    }
+   ],
+   "to": 926
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "po_sneaky_cat"
+ }
+}

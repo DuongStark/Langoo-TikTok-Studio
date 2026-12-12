@@ -136,6 +136,10 @@
     "correct": {
       "kind": "correct",
       "vol": 0.85
+    },
+    "snip": {
+      "kind": "scissor_snip",
+      "vol": 0.85
     }
   },
   "bgm": {
@@ -299,7 +303,7 @@
   },
   "shiba": {
     "name": "Lu",
-    "voice": "lu",
+    "voice": "lu-f5",
     "moods": {
       "idle": {
         "emotion": "00_idle",
@@ -454,6 +458,102 @@
       "host": "lu",
       "idea": "Từ tiếng Anh quen hoặc lệch 1 chữ cái/1 âm làm đổi nghĩa hoàn toàn — Cún Lu dùng nhầm rồi gỡ bẫy + kéo qua langoo.org học trọn bộ",
       "goal": "lưu bộ thẻ ôn, tag bạn, ghé langoo.org"
+    },
+    "po-va-lu": {
+      "tag": "PÔ & LU",
+      "playlist": "Pô & Lu — Hoạt Hình Ngắn",
+      "mode": "story",
+      "maxDurationSec": 95,
+      "idea": "Hoạt hình hài – đấu trí hai tầng trải nghiệm: khán giả đại chúng xem giải trí 100%, người học tiếng Nhật thấm từ vựng tự nhiên qua ngữ cảnh",
+      "goal": "xem hết, xem lại, gửi bạn thân"
+    },
+    "po-va-3000-yen": {
+      "tag": "PÔ & 3.000 YÊN",
+      "playlist": "Pô & 3.000 Yên",
+      "idea": "Loạt 6 tập liền mạch: Pô còn 3.000 yên phải sống tới ngày lĩnh lương, mỗi tập một từ tiếng Nhật làm ví đổi số",
+      "goal": "theo dõi để xem tập sau, cược số tiền ở bình luận",
+      "maxDurationSec": 59.5,
+      "hookMotionMinPct": 40
+    },
+    "po-tra-no-6500": {
+      "tag": "PÔ TRẢ NỢ ¥6.500",
+      "playlist": "Pô Đi Làm Thêm Trả Nợ ¥6.500",
+      "idea": "Mùa 2 nối thẳng sy06-ogori: Pô đi làm thêm kiếm đủ ¥6.500 trả nợ bữa thịt nướng với 3 tim thử việc; tình huống hài đời thực ở Nhật, tiếng Nhật là cú twist tự nhiên",
+      "goal": "theo dõi hành trình trả nợ & xem Pô có bị sếp đuổi không",
+      "maxDurationSec": 59.5,
+      "hookMotionMinPct": 45
+    },
+    "po-thu-song-nhat": {
+      "tag": "PÔ THỬ SỐNG NHẬT",
+      "playlist": "Pô Thử Sống Kiểu Nhật",
+      "idea": "Pô đụng độ những thứ kỳ dị ngoài đời thật ở Nhật (bồn cầu 20 nút, khách sạn con nhộng, luật rác 7 màu...) và chấm điểm sang chấn; giải trí đại chúng, học lỏm tiếng Nhật qua đạo cụ",
+      "goal": "theo dõi xem món kỳ lạ tiếp theo, chia sẻ cho bạn bè",
+      "maxDurationSec": 59.5,
+      "hookMotionMinPct": 45
+    },
+    "vn-vs-nhat": {
+      "tag": "VN VS NHẬT",
+      "playlist": "VN vs Nhật — Pô Đấu Khẩu Lu",
+      "idea": "Tranh luận 2 phe 50/50 giữa văn hóa Việt Nam và Nhật Bản (Pô phe Việt vs Cún Lu phe Nhật), edit Mixed-Media Collage & Split-Screen tốc độ cao + Audio v5 Stereo",
+      "goal": "cãi nhau chọn phe 1/2 ở bình luận, tag bạn thân, theo dõi tập sau",
+      "maxDurationSec": 59.5,
+      "hookMotionMinPct": 45
+    },
+    "sinh-ton-nhat": {
+      "tag": "SINH TỒN 30S NHẬT",
+      "playlist": "Sinh Tồn 30 Giây Ở Nhật",
+      "idea": "Game tương tác POV 3 lựa chọn A/B/C trong các tình huống oái oăm ở Nhật: 2 cửa Game Over cười xỉu mất tim HP, cửa cuối sống sót + câu tiếng Nhật cứu mạng, tối đa giữ chân & thả tim",
+      "goal": "xem hết đến đáp án sống sót, thả tim, comment chọn cửa nào",
+      "maxDurationSec": 59.5,
+      "hookMotionMinPct": 45
+    },
+    "hoc-nhanh-cung-po": {
+      "tag": "HỌC NHANH CÙNG PÔ",
+      "playlist": "Học Nhanh Tiếng Nhật Cùng Pô",
+      "idea": "Dạy tiếng Nhật trực diện từ giây 0 (5 cấp độ, test nghe tốc độ thật, hack Kanji 2.5D giấy Washi cắt lớp) tối ưu lưu/xem lại và kéo học viên về langoo.org",
+      "goal": "lưu bộ thẻ, comment đáp án/điểm số, ghé langoo.org ôn tập",
+      "maxDurationSec": 59.5,
+      "hookMotionMinPct": 18
+    },
+    "bay-de-jlpt": {
+      "tag": "BẪY ĐỀ JLPT",
+      "playlist": "Bẫy Đề JLPT Cùng Pô",
+      "idea": "Mỗi tập một câu theo dạng đề JLPT N5–N4, đúng chỗ người Việt hay sai: hỏi ngay giây 0, đếm ngược, lật đáp án, chốt quy tắc một câu",
+      "goal": "làm tiếp dạng câu đó ở mục Luyện thi trên langoo.org",
+      "maxDurationSec": 59.5,
+      "hookMotionMinPct": 18
+    },
+    "mot-am-nhieu-chu": {
+      "tag": "MỘT ÂM NHIỀU CHỮ",
+      "playlist": "Một Âm Nhiều Chữ",
+      "idea": "Cùng một cách đọc mà nhiều chữ Hán, nhiều nghĩa: nghe trước, đoán chữ, mỗi chữ một ví dụ dùng ngay",
+      "goal": "tra cách đọc trên langoo.org/dictionary và lưu vào sổ tay",
+      "maxDurationSec": 59.5,
+      "hookMotionMinPct": 18
+    },
+    "nhin-bo-doan-chu": {
+      "tag": "NHÌN BỘ ĐOÁN CHỮ",
+      "playlist": "Nhìn Bộ Đoán Chữ",
+      "idea": "Một bộ thủ, năm chữ chứa bộ đó: hiện bộ trước, người xem đoán nghĩa, chốt bằng một mẹo nhớ",
+      "goal": "viết tay chữ vào ô tra langoo.org, mở Kanji Breakdown",
+      "maxDurationSec": 59.5,
+      "hookMotionMinPct": 18
+    },
+    "nghe-ra-khong": {
+      "tag": "NGHE RA KHÔNG?",
+      "playlist": "Nghe Ra Không? Tiếng Nhật Nói Tắt",
+      "idea": "Một cách nói rút gọn trong hội thoại: phát tốc độ thật, đếm ngược, phát chậm tách từng mảnh, so dạng đầy đủ",
+      "goal": "luyện phần nghe 聴解 ở mục Luyện thi trên langoo.org",
+      "maxDurationSec": 59.5,
+      "hookMotionMinPct": 18
+    },
+    "chuyen-cua-po": {
+      "tag": "CHUYỆN CỦA PÔ",
+      "playlist": "Chuyện Của Pô Ở Nhật",
+      "idea": "Hoạt hình ngắn: Pô gặp một chuyện vui ở Nhật, một từ hoặc câu tiếng Nhật độc đáo được cài vào chuyện",
+      "goal": "nhớ từ nhờ chuyện, tra và lưu từ trên langoo.org",
+      "maxDurationSec": 59.5,
+      "hookMotionMinPct": 25
     }
   },
   "schedule": {
@@ -468,8 +568,21 @@
     },
     "extra": {
       "hoi-dap-cung-po": "tự chọn giờ (series đăng thêm, chưa có suất cố định)",
-      "bay-tu-quen": "kênh Tiếng Anh Cún Lu (19:30 hằng ngày)"
-    }
+      "bay-tu-quen": "kênh Tiếng Anh Cún Lu (19:30 hằng ngày)",
+      "po-va-lu": "series hoạt hình giải trí (19:30)",
+      "po-va-3000-yen": "loạt 6 tập liền mạch (đăng theo thứ tự 1→6)",
+      "po-tra-no-6500": "Mùa 2 nối sau sy06-ogori (11:30 hằng ngày)",
+      "po-thu-song-nhat": "series trải nghiệm kỳ lạ ở Nhật (11:30 / 19:30)",
+      "vn-vs-nhat": "series đấu khẩu tranh luận VN vs Nhật (11:30 / 19:30)",
+      "sinh-ton-nhat": "series game sinh tồn POV 3 lựa chọn ở Nhật (11:30 / 19:30)",
+      "hoc-nhanh-cung-po": "series dạy tiếng Nhật trực diện (11:30 / 19:30)",
+      "bay-de-jlpt": "lịch 14/12/2026 → 2/1/2027: mỗi ngày 1 video lúc 11:30 (briefs/tuan-14-20-12-chu-de.md); day = số thứ tự trong lịch này",
+      "mot-am-nhieu-chu": "lịch 14/12/2026 → 2/1/2027: mỗi ngày 1 video lúc 11:30 (briefs/tuan-14-20-12-chu-de.md); day = số thứ tự trong lịch này",
+      "nhin-bo-doan-chu": "lịch 14/12/2026 → 2/1/2027: mỗi ngày 1 video lúc 11:30 (briefs/tuan-14-20-12-chu-de.md); day = số thứ tự trong lịch này",
+      "nghe-ra-khong": "lịch 14/12/2026 → 2/1/2027: mỗi ngày 1 video lúc 11:30 (briefs/tuan-14-20-12-chu-de.md); day = số thứ tự trong lịch này",
+      "chuyen-cua-po": "lịch 14/12/2026 → 2/1/2027: mỗi ngày 1 video lúc 11:30 (briefs/tuan-14-20-12-chu-de.md); day = số thứ tự trong lịch này"
+    },
+    "_note2": "12/12/2026: chủ kênh chốt mỗi ngày 1 video lúc 11:30 cho 20 tập mới (5 series trong schedule.extra). daily/evenDays/oddDays chỉ còn dùng cho các tập cũ."
   },
   "media": {
     "licenses": "cc0,pdm,by,by-sa",
@@ -477,6 +590,19 @@
   },
   "voices": {
     "_note": "Giọng phụ để thử: LANGOO_VOICE=<tên> ./scripts/studio voice <id>. Ghi đè các trường của 'voice' cho riêng lần chạy đó.",
+    "po-f5": {
+      "provider": "f5",
+      "name": "Pô — F5-TTS tiếng Việt (clone mẫu B)",
+      "voiceId": "f5:po-duong-B",
+      "refAudio": "voice-refs/po-duong-B.wav",
+      "refText": "Hả? Cái gì cơ? Ai lấy bánh của tớ đấy? Thật là quá đáng. Tớ đã để dành chiếc bánh ấy từ sáng đến giờ cơ mà. Xin lỗi nha. Tớ hơi mất bình tĩnh một chút.",
+      "model": "f5-vi-6000h",
+      "ckpt": "model_last_6000h.pt",
+      "vocab": "config_6000h.json",
+      "speed": 1.0,
+      "nfe": 32,
+      "_note": "27/11: chủ kênh nghe A/B, chọn F5 hơn hẳn VieNeu. Model hynt/F5-TTS-Vietnamese-ViVoice giấy phép CC-BY-NC-SA-4.0 (phi thương mại) — đã báo chủ kênh. Chạy fp32 trên GPU (GTX 16xx lỗi fp16). Venv ~/.venvs/langoo-f5."
+    },
     "clone-duong-B": {
       "provider": "vieneu",
       "name": "Clone mẫu B (ElevenLabs Duong, VieNeu v3 Turbo)",
@@ -494,6 +620,19 @@
       "model": "vieneu-v3-turbo",
       "speed": 1.0,
       "temperature": 0.7
+    },
+    "lu-f5": {
+      "provider": "f5",
+      "name": "Cún Lu — F5-TTS tiếng Việt (clone ElevenLabs lu-eleven-B)",
+      "voiceId": "f5:lu-eleven-B",
+      "refAudio": "voice-refs/lu-eleven-B.wav",
+      "refText": "Ê cậu ơi, mình là Lu đây! Sáng nay vừa uống xong cốc cà phê nóng hổi là đã tỉnh táo hẳn, sẵn sàng cày hết đống bài luôn nha! Cậu cứ yên tâm đi theo mình, mấy chỗ khó nhằn nhất cũng xử gọn trong đúng một nốt nhạc. Bắt đầu ngay thôi nào!",
+      "model": "f5-vi-6000h",
+      "ckpt": "model_last_6000h.pt",
+      "vocab": "config_6000h.json",
+      "speed": 1.0,
+      "nfe": 32,
+      "_note": "13/12: chủ kênh chọn F5 làm giọng chính của Lu cho tập mới (tập cũ giữ khóa 'lu' = VieNeu để không phải tạo lại clip). refText do Whisper chép từ lu-eleven-B.wav rồi sửa tay — cần chủ kênh nghe đối chiếu lại. Model CC-BY-NC-SA-4.0."
     },
     "lu-blend-minimax": {
       "provider": "vieneu",

@@ -1,0 +1,1203 @@
+{
+ "id": "da01-atsui",
+ "day": 3,
+ "fps": 30,
+ "durationInFrames": 1084,
+ "audioSrc": "episodes/da01-atsui/audio.m4a",
+ "tag": "MỘT ÂM NHIỀU CHỮ",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "暑い・熱い・厚い",
+  "kana": "あつい",
+  "romaji": "atsui",
+  "meaning": "trời nóng · đồ nóng · dày"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "da01_prism",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "TRÀ NÓNG THÀNH"
+     },
+     {
+      "t": "SÁCH DÀY?!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 70,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Sai một chữ thôi, ",
+        "hl": false
+       },
+       {
+        "t": "trà nóng thành sách dày",
+        "hl": true
+       },
+       {
+        "t": " luôn!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        3,
+        3
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        15,
+        11
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        34,
+        21
+       ],
+       [
+        38,
+        26
+       ],
+       [
+        44,
+        32
+       ],
+       [
+        49,
+        37
+       ],
+       [
+        55,
+        41
+       ],
+       [
+        60,
+        47
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        47,
+        0
+       ]
+      ],
+      "doneAt": 66
+     },
+     "cues": [
+      {
+       "do": "beam_in",
+       "at": 0
+      },
+      {
+       "do": "swap",
+       "at": 44
+      }
+     ]
+    }
+   ],
+   "to": 70
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "da01_prism",
+    "phase": "ask",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 70,
+   "beats": [
+    {
+     "id": "ask",
+     "from": 70,
+     "to": 317,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cả ba đều đọc là ",
+        "hl": false
+       },
+       {
+        "t": "あつい",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ". Trời nóng, trà nóng, sách dày, cậu đoán chữ nào đi với cái nào?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        9,
+        9
+       ],
+       [
+        13,
+        13
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        29,
+        18
+       ],
+       [
+        34,
+        19
+       ],
+       [
+        38,
+        20
+       ],
+       [
+        50,
+        26
+       ],
+       [
+        55,
+        32
+       ],
+       [
+        60,
+        36
+       ],
+       [
+        72,
+        42
+       ],
+       [
+        76,
+        47
+       ],
+       [
+        87,
+        52
+       ],
+       [
+        94,
+        56
+       ],
+       [
+        99,
+        61
+       ],
+       [
+        111,
+        65
+       ],
+       [
+        116,
+        69
+       ],
+       [
+        121,
+        72
+       ],
+       [
+        126,
+        76
+       ],
+       [
+        132,
+        80
+       ],
+       [
+        138,
+        85
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        42,
+        0
+       ],
+       [
+        42,
+        85,
+        76
+       ]
+      ],
+      "doneAt": 145
+     },
+     "cues": [
+      {
+       "do": "chips_in",
+       "at": 120
+      }
+     ],
+     "ja": {
+      "from": 99,
+      "to": 113
+     },
+     "countdown": {
+      "from": 222,
+      "sec": 3
+     }
+    }
+   ],
+   "to": 317
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "da01_prism",
+    "phase": "reveal",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 317,
+   "beats": [
+    {
+     "id": "r1",
+     "from": 317,
+     "to": 452,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Trời nóng là chữ có ",
+        "hl": false
+       },
+       {
+        "t": "mặt trời 日",
+        "hl": true
+       },
+       {
+        "t": " ngay trên đầu: ",
+        "hl": false
+       },
+       {
+        "t": "今日は暑いですね",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là hôm nay nóng ghê.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        4,
+        9
+       ],
+       [
+        8,
+        12
+       ],
+       [
+        13,
+        16
+       ],
+       [
+        16,
+        19
+       ],
+       [
+        23,
+        23
+       ],
+       [
+        27,
+        28
+       ],
+       [
+        34,
+        30
+       ],
+       [
+        37,
+        35
+       ],
+       [
+        43,
+        40
+       ],
+       [
+        47,
+        45
+       ],
+       [
+        57,
+        47
+       ],
+       [
+        62,
+        48
+       ],
+       [
+        67,
+        49
+       ],
+       [
+        71,
+        50
+       ],
+       [
+        76,
+        51
+       ],
+       [
+        80,
+        52
+       ],
+       [
+        85,
+        53
+       ],
+       [
+        90,
+        54
+       ],
+       [
+        100,
+        61
+       ],
+       [
+        105,
+        64
+       ],
+       [
+        110,
+        68
+       ],
+       [
+        115,
+        72
+       ],
+       [
+        120,
+        77
+       ],
+       [
+        124,
+        82
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        45,
+        0
+       ],
+       [
+        45,
+        82,
+        57
+       ]
+      ],
+      "doneAt": 131
+     },
+     "cues": [
+      {
+       "do": "r1",
+       "at": 317
+      },
+      {
+       "do": "r1_rad",
+       "at": 340
+      },
+      {
+       "do": "r1_mean",
+       "at": 427
+      }
+     ],
+     "ja": {
+      "from": 374,
+      "to": 411
+     }
+    },
+    {
+     "id": "r2",
+     "from": 452,
+     "to": 585,
+     "po": "eat",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đồ nóng là chữ có ",
+        "hl": false
+       },
+       {
+        "t": "bốn chấm lửa 灬",
+        "hl": true
+       },
+       {
+        "t": " ở phía dưới: ",
+        "hl": false
+       },
+       {
+        "t": "お茶が熱い",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là trà nóng quá.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        29,
+        26
+       ],
+       [
+        35,
+        30
+       ],
+       [
+        39,
+        32
+       ],
+       [
+        43,
+        34
+       ],
+       [
+        49,
+        39
+       ],
+       [
+        53,
+        45
+       ],
+       [
+        70,
+        47
+       ],
+       [
+        75,
+        48
+       ],
+       [
+        80,
+        49
+       ],
+       [
+        85,
+        50
+       ],
+       [
+        90,
+        51
+       ],
+       [
+        102,
+        58
+       ],
+       [
+        107,
+        61
+       ],
+       [
+        113,
+        65
+       ],
+       [
+        117,
+        70
+       ],
+       [
+        122,
+        75
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        45,
+        0
+       ],
+       [
+        45,
+        75,
+        70
+       ]
+      ],
+      "doneAt": 129
+     },
+     "cues": [
+      {
+       "do": "r2",
+       "at": 452
+      },
+      {
+       "do": "r2_rad",
+       "at": 477
+      },
+      {
+       "do": "r2_mean",
+       "at": 565
+      }
+     ],
+     "ja": {
+      "from": 522,
+      "to": 547
+     }
+    },
+    {
+     "id": "r3",
+     "from": 585,
+     "to": 736,
+     "po": "study",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn dày là chữ có ",
+        "hl": false
+       },
+       {
+        "t": "vách đá 厂",
+        "hl": true
+       },
+       {
+        "t": " trùm bên ngoài, như lớp đá dày: ",
+        "hl": false
+       },
+       {
+        "t": "厚い本",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là cuốn sách dày.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        21,
+        17
+       ],
+       [
+        29,
+        22
+       ],
+       [
+        35,
+        25
+       ],
+       [
+        39,
+        27
+       ],
+       [
+        44,
+        32
+       ],
+       [
+        48,
+        36
+       ],
+       [
+        52,
+        43
+       ],
+       [
+        66,
+        47
+       ],
+       [
+        71,
+        51
+       ],
+       [
+        76,
+        54
+       ],
+       [
+        80,
+        59
+       ],
+       [
+        91,
+        61
+       ],
+       [
+        98,
+        62
+       ],
+       [
+        105,
+        63
+       ],
+       [
+        119,
+        70
+       ],
+       [
+        123,
+        73
+       ],
+       [
+        130,
+        78
+       ],
+       [
+        134,
+        83
+       ],
+       [
+        141,
+        88
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        43,
+        0
+       ],
+       [
+        43,
+        88,
+        66
+       ]
+      ],
+      "doneAt": 147
+     },
+     "cues": [
+      {
+       "do": "r3",
+       "at": 585
+      },
+      {
+       "do": "r3_rad",
+       "at": 614
+      },
+      {
+       "do": "r3_mean",
+       "at": 715
+      }
+     ],
+     "ja": {
+      "from": 676,
+      "to": 697
+     }
+    },
+    {
+     "id": "recap",
+     "from": 736,
+     "to": 903,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tóm lại nè: ",
+        "hl": false
+       },
+       {
+        "t": "mặt trời trên đầu",
+        "hl": true
+       },
+       {
+        "t": " là trời nóng, lửa ở dưới là đồ nóng, vách đá bên ngoài là dày cộp.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        17,
+        15
+       ],
+       [
+        26,
+        20
+       ],
+       [
+        32,
+        25
+       ],
+       [
+        38,
+        29
+       ],
+       [
+        44,
+        32
+       ],
+       [
+        52,
+        37
+       ],
+       [
+        57,
+        43
+       ],
+       [
+        73,
+        47
+       ],
+       [
+        78,
+        49
+       ],
+       [
+        84,
+        54
+       ],
+       [
+        89,
+        57
+       ],
+       [
+        95,
+        60
+       ],
+       [
+        100,
+        66
+       ],
+       [
+        106,
+        71
+       ],
+       [
+        126,
+        74
+       ],
+       [
+        132,
+        78
+       ],
+       [
+        137,
+        84
+       ],
+       [
+        143,
+        87
+       ],
+       [
+        148,
+        91
+       ],
+       [
+        154,
+        96
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        43,
+        0
+       ],
+       [
+        43,
+        96,
+        73
+       ]
+      ],
+      "doneAt": 163
+     },
+     "cues": [
+      {
+       "do": "recap_all",
+       "at": 736
+      },
+      {
+       "do": "rc1",
+       "at": 753
+      },
+      {
+       "do": "rc2",
+       "at": 809
+      },
+      {
+       "do": "rc3",
+       "at": 842
+      }
+     ]
+    }
+   ],
+   "to": 903
+  },
+  {
+   "stage": "langoo",
+   "tint": "midnight",
+   "props": {
+    "set": "da01_prism",
+    "phase": "outro",
+    "noSceneSfx": true,
+    "teaser": "TẬP SAU ▸ はやい: 早い hay 速い?"
+   },
+   "start": [],
+   "from": 903,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 903,
+     "to": 1084,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cậu gõ ",
+        "hl": false
+       },
+       {
+        "t": "あつい",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": " vào ô tra trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " là ra đủ ba chữ, lưu một chạm vào sổ tay nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        20,
+        8
+       ],
+       [
+        25,
+        9
+       ],
+       [
+        30,
+        10
+       ],
+       [
+        42,
+        14
+       ],
+       [
+        47,
+        16
+       ],
+       [
+        52,
+        20
+       ],
+       [
+        58,
+        25
+       ],
+       [
+        65,
+        36
+       ],
+       [
+        97,
+        39
+       ],
+       [
+        103,
+        42
+       ],
+       [
+        108,
+        45
+       ],
+       [
+        113,
+        48
+       ],
+       [
+        120,
+        53
+       ],
+       [
+        124,
+        57
+       ],
+       [
+        137,
+        61
+       ],
+       [
+        144,
+        66
+       ],
+       [
+        150,
+        70
+       ],
+       [
+        154,
+        73
+       ],
+       [
+        160,
+        77
+       ],
+       [
+        165,
+        82
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        53,
+        0
+       ],
+       [
+        53,
+        82,
+        124
+       ]
+      ],
+      "doneAt": 172
+     },
+     "cues": [
+      {
+       "do": "sum",
+       "at": 903
+      },
+      {
+       "do": "langoo_ping",
+       "at": 968
+      }
+     ],
+     "ja": {
+      "from": 923,
+      "to": 938
+     }
+    }
+   ],
+   "to": 1084
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.3,
+  "bgm": "po_sakura_cafe"
+ }
+}

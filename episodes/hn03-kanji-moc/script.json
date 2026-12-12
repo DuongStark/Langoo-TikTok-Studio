@@ -1,0 +1,274 @@
+{
+  "id": "hn03-kanji-moc",
+  "day": 2,
+  "title": "1 chữ 木 hack thuộc 5 Kanji: 木 → 林 → 森 → 本 → 休",
+  "format": "hoc-nhanh-cung-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sakura_cafe",
+  "word": {
+    "jp": "木・林・森・本・休",
+    "kana": "き・はやし・もり・ほん・やすむ",
+    "romaji": "ki / hayashi / mori / hon / yasumu",
+    "meaning": "5 chữ Kanji từ chữ 木"
+  },
+  "creative": {
+    "idea": "Cả tập là một cái cây giấy kirigami mọc trên bàn học của Pô: Pô ngủ gục dựa gốc cây và chính dáng ngủ đó là chữ 休. Từ một cây 木, mỗi chữ mới là một thao tác tay với giấy (trồng thêm, chồng lên, dán vạch, dựa vào), nên người xem nhớ chữ bằng hành động chứ không bằng bảng liệt kê.",
+    "moments": [
+      "hook: Pô ngủ gục dựa gốc cây giấy, tiếng ngáy vang lên rồi cả Pô lẫn cây bật nén lại thành đúng một chữ 休 khổng lồ ngay trong 2 giây đầu",
+      "giữa: cây giấy 木 mọc dựng lên từ mặt bàn → cây thứ hai bật lên cạnh thành 林 → cây thứ ba chồng lên đầu, bóng nắng cửa giấy tối sầm thành rừng rậm 森 (nhạc đổi sang rình rập) → vạch đỏ dán vào gốc, cả cây gấp lại thành quyển sách 本",
+      "kết: người 亻 dựa vào cây 木 thành 休, trả lại đúng dáng ngủ của Pô ở mở đầu; câu cuối của Pô nối thẳng về frame 0 để video lặp liền mạch"
+    ],
+    "different": "Khác hn06 (khối 3D xoay trong studio ánh sáng): tập này là giấy cắt dựng trên bàn, có cốt truyện vòng tròn (ngủ → học → ngủ lại), chữ cuối cùng chính là hình ảnh mở đầu, và cao trào nằm ở ánh sáng + nhạc tối lại tại chữ 森 thay vì ở hiệu ứng xoay khối."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn03_moc",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "NGỦ GỤC DƯỚI GỐC CÂY," },
+          { "t": "THÀNH MỘT CHỮ KANJI?!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "sleepy",
+          "allowSleepyHook": true,
+          "pan": -0.18,
+          "speed": 1.06,
+          "gap": 0.14,
+          "say": "Tớ *ngủ gục* dưới gốc cây, và biến luôn thành một chữ Kanji?!",
+          "cues": [
+            { "do": "snore", "atSec": 0.02, "sfx": "snore_zzz", "vol": 0.8 },
+            { "do": "morph", "on": "biến luôn", "sfx": "v5_sub_boom", "vol": 0.88 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn03_moc",
+        "phase": "ki",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ki",
+          "po": "point",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.14,
+          "say": "Chữ một là {ja}: một thân, hai cành xòe ngang, rễ bám xuống đất, nghĩa là *cái cây*.",
+          "ja": {
+            "text": "き",
+            "kanji": "木",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "ki_grow", "atSec": 0.0, "sfx": "boing", "vol": 0.82 },
+            { "do": "ki_root", "on": "rễ bám", "sfx": "pop", "vol": 0.78 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn03_moc",
+        "phase": "hayashi",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hayashi",
+          "po": "eureka",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.14,
+          "say": "Chữ hai: trồng thêm một cây ngay bên cạnh là {ja}, hai cây đứng thưa thưa, nghĩa là *rừng thưa*!",
+          "ja": {
+            "text": "はやし",
+            "kanji": "林",
+            "speakers": [2],
+            "pan": 0.08
+          },
+          "cues": [
+            { "do": "hayashi_pop", "on": "trồng thêm", "sfx": "boing", "vol": 0.85 },
+            { "do": "hayashi_ok", "on": "rừng thưa", "sfx": "v5_debate_ding", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_sneaky_cat",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "hn03_moc",
+        "phase": "mori",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "mori",
+          "po": "nervous",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "ytSubNudge": "mori_stack",
+          "say": "Chữ ba: chồng thêm cây thứ ba lên đầu là {ja}, cây che kín hết nắng, nghĩa là *rừng rậm*!",
+          "ja": {
+            "text": "もり",
+            "kanji": "森",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "mori_stack", "on": "chồng thêm", "sfx": "v5_plates_stack", "vol": 0.9 },
+            { "do": "mori_dark", "on": "che kín", "sfx": "night_wind", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn03_moc",
+        "phase": "hon",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hon",
+          "po": "cheer",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.14,
+          "say": "Chữ bốn: dán một vạch ngang vào gốc cây là {ja}, nghĩa là *gốc rễ*, và cũng là *quyển sách*!",
+          "ja": {
+            "text": "ほん",
+            "kanji": "本",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "hon_mark", "on": "một vạch", "sfx": "v5_paper_rip", "vol": 0.82 },
+            { "do": "hon_fold", "on": "quyển sách", "sfx": "page_turn", "vol": 0.88 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn03_moc",
+        "phase": "yasumu",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "yasumu",
+          "po": "sleepy",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.14,
+          "say": "Chữ năm: một người đứng dựa vào gốc cây là {ja}, nghĩa là *nghỉ ngơi*, y chang tớ lúc nãy!",
+          "ja": {
+            "text": "やすむ",
+            "kanji": "休む",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "yasumu_lean", "on": "dựa vào", "sfx": "whoosh", "vol": 0.8 },
+            { "do": "yasumu_done", "on": "nghỉ ngơi", "sfx": "st_mission_clear", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "sage",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "hn03_moc",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ 1 CHỮ 日 HACK THUỘC 5 KANJI!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "cheer",
+          "voice": "lu",
+          "pan": 0.20,
+          "speed": 1.05,
+          "gap": 0.06,
+          "say": "Hôm nay cậu đã được nghỉ ngơi chưa, bình luận chữ cậu nhớ nhất đi!",
+          "cues": [
+            { "do": "gallery_pop", "on": "bình luận", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "sleepy",
+          "pan": -0.18,
+          "speed": 1.05,
+          "pace": "tight",
+          "say": "Tập viết miễn phí trên *langoo.org* nha, còn tớ lại *ngủ gục* dưới gốc cây đây!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 },
+            { "do": "loop_snore", "on": "ngủ gục", "sfx": "snore_zzz", "vol": 0.7 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NGỦ GỤC DƯỚI GỐC CÂY, THÀNH MỘT CHỮ KANJI?!",
+    "caption": "Ngủ gục dưới gốc cây mà cũng thành một chữ Kanji?! 😴🌳 Từ đúng 1 chữ 木, thuộc luôn 5 chữ:\n\n1️⃣ 木 (き · ki) — Cái cây\n2️⃣ 林 (はやし · hayashi) — 2 cây đứng cạnh nhau = Rừng thưa\n3️⃣ 森 (もり · mori) — 3 cây chồng lên = Rừng rậm\n4️⃣ 本 (ほん · hon) — Vạch ngang ở gốc cây = Gốc rễ / Quyển sách\n5️⃣ 休 (やすむ · yasumu) — Người 亻 dựa vào cây 木 = Nghỉ ngơi\n\nCậu nhớ liền chữ nào nhất? Bình luận bên dưới nha! 👇\nTập viết nét & ôn bộ thẻ miễn phí trên langoo.org.",
+    "hashtags": [
+      "#hocnhanhcungpo",
+      "#kanji",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Trong 5 chữ 木・林・森・本・休, cậu thuộc liền chữ nào nhất? Bình luận nha! 👇\n(Góc chuẩn Nhật: 木 là chữ tượng hình vẽ cái cây có cành và rễ. 林 (はやし) và 森 (もり) là chữ hội ý ghép 2 và 3 chữ 木, 森 rậm và sâu hơn 林. 本 là chữ 木 thêm một vạch đánh dấu ở phần gốc nên nghĩa gốc là “gốc rễ, nguồn gốc”; nghĩa “quyển sách” (ほん) là nghĩa phát triển về sau, và 本 cũng là chữ trong 日本. 休 gồm bộ nhân đứng 亻 + 木; động từ viết là 休む (やすむ), còn 休み (やすみ) là kỳ nghỉ, ngày nghỉ. Tập viết nét miễn phí ở mục Từ điển trên langoo.org!)"
+  }
+}

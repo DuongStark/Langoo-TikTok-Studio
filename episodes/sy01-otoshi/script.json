@@ -1,0 +1,163 @@
+{
+  "id": "sy01-otoshi",
+  "day": 1,
+  "title": "Pô & 3.000 Yên #1 — Chưa gọi món nào mà mất 400 yên (お通し)",
+  "format": "po-va-3000-yen",
+  "voice": "po-f5",
+  "bgm": "po_ramen_lofi",
+  "creative": {
+    "idea": "Cả tập nhìn thẳng từ trần xuống mặt bàn gỗ quán nhậu vẽ gouache: máy quay rơi xoáy xuống bàn, bốn đồng 100 yên lăn khỏi ví, hóa đơn giấy nhiệt chạy dọc tới dòng お通し ¥400, rồi chữ お通し nhấc khỏi hóa đơn dán lên chính cái đĩa đậu",
+    "moments": [
+      "hook: máy quay rơi xoáy từ trần xuống mặt bàn, đĩa đậu và hóa đơn đỏ trượt vào ngược chiều, bốn đồng 100 yên lăn chéo qua khung, cả bàn nháy đỏ",
+      "giữa: vỏ đậu bay vòng cung, hóa đơn in dài chạy dọc khung dừng ở dòng お通し ¥400 khoanh đỏ; chữ お通し nhấc ra dán lên đĩa, đệm ngồi lộ thẻ giá ¥400; câu hỏi viết từng chữ lên miếng lót ly theo giọng Nhật",
+      "kết: Pô liếm cái đĩa 400 yên xoay tròn bóng loáng, số ví quay 3.000 → 2.600"
+    ],
+    "different": "Tập đầu của loạt 6 tập có ví tiền chạy xuyên suốt; lần đầu cả tập dựng ở góc nhìn thẳng từ trần xuống mặt bàn, tiền rời ví là đồng xu lăn thật trên bàn"
+  },
+  "word": {
+    "jp": "お通し",
+    "kana": "おとおし",
+    "romaji": "otōshi",
+    "meaning": "món khai vị tính tiền"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "sy01_drop",
+        "lines": [
+          { "t": "CHƯA GỌI MÓN NÀO" },
+          { "t": "MÀ PÔ MẤT 400 YÊN", "accent": true }
+        ],
+        "bill": { "jp": "お通し", "price": 400 }
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Chưa gọi món nào mà Pô *mất bốn trăm yên*!",
+          "tts": "Chưa gọi món nào mà Pô mất bốn trăm yên.",
+          "cues": [
+            { "do": "fall", "sfx": "whoosh", "vol": 0.7 },
+            { "do": "lose", "on": "mất bốn trăm", "sfx": "impact", "vol": 0.85, "musicBreak": true },
+            { "do": "coins", "on": "bốn trăm", "sfx": "sy01_coins", "vol": 0.9 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": { "set": "sy01_rewind", "wallet": 3000 },
+      "beats": [
+        {
+          "id": "vi",
+          "po": "nervous",
+          "say": "Mình chỉ còn đúng *ba nghìn yên* để sống tới ngày lĩnh lương, vậy mà vừa ngồi xuống quán nhậu đã thấy một đĩa đậu nhỏ được đặt ngay trước mặt.",
+          "cues": [
+            { "do": "wallet", "on": "ba nghìn yên", "sfx": "pop", "vol": 0.8 },
+            { "do": "count", "on": "sống tới", "sfx": "tick_wood", "vol": 0.6 },
+            { "do": "sit", "on": "vừa ngồi xuống", "sfx": "bell_shop", "vol": 0.6 },
+            { "do": "plate", "on": "một đĩa đậu", "sfx": "sy01_plate", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": { "set": "sy01_receipt", "wallet": 3000, "bill": { "jp": "お通し", "price": 400 } },
+      "beats": [
+        {
+          "id": "hoadon",
+          "po": "eat",
+          "say": "Pô tưởng quán tặng nên ăn sạch, ai dè lúc tính tiền, trên hóa đơn có thêm dòng này nè: {ja}.",
+          "ja": { "text": "おとおし", "kanji": "お通し", "speakers": [2] },
+          "cues": [
+            { "do": "eat", "on": "ăn sạch", "sfx": "slurp", "vol": 0.7 },
+            { "do": "print", "on": "lúc tính tiền", "sfx": "sy01_printer", "vol": 0.8 },
+            { "do": "line", "on": "dòng này", "sfx": "type_key", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": { "set": "sy01_seat", "wallet": 3000, "jp": "お通し", "kana": "おとおし", "vi": "món khai vị quán tự mang ra", "price": 400 },
+      "beats": [
+        {
+          "id": "nghia",
+          "po": "shock",
+          "say": "Thì ra đó là *món khai vị quán tự mang ra*, cậu không gọi thì vẫn bị tính tiền, coi như phí chỗ ngồi của quán nhậu Nhật đó nha.",
+          "cues": [
+            { "do": "label", "sfx": "jingle_reveal", "vol": 0.8 },
+            { "do": "vi", "on": "món khai vị" },
+            { "do": "noorder", "on": "không gọi", "sfx": "buzzer_wrong", "vol": 0.35 },
+            { "do": "charge", "on": "vẫn bị tính tiền", "sfx": "sy01_coins", "vol": 0.6 },
+            { "do": "seat", "on": "phí chỗ ngồi", "sfx": "boing", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": { "set": "sy01_ask", "wallet": 3000, "jp": ["お通しは、", "いくらですか。"], "kana": "おとおしは、いくらですか。", "vi": "Món khai vị giá bao nhiêu ạ?" },
+      "beats": [
+        {
+          "id": "hoi",
+          "po": "point",
+          "say": "Nên lần sau vừa ngồi xuống, cậu chỉ cần hỏi trước câu này: {ja} nghĩa là *Món khai vị giá bao nhiêu ạ?*",
+          "ja": { "text": "おとおしは、いくらですか。", "kanji": "お通しは、いくらですか。", "speakers": [2] },
+          "cues": [
+            { "do": "menu", "sfx": "page_turn", "vol": 0.7 },
+            { "do": "coaster", "on": "hỏi trước", "sfx": "sy01_plate", "vol": 0.5 },
+            { "do": "vi", "on": "Món khai vị", "sfx": "pop", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": { "set": "sy01_lick", "wallet": 3000, "jp": "お通し", "price": 400 },
+      "beats": [
+        {
+          "id": "liem",
+          "po": "eat",
+          "say": "Còn Pô thì lỡ ăn rồi, nên đành ngồi *liếm sạch* cái đĩa bốn trăm yên cho đỡ tiếc.",
+          "cues": [
+            { "do": "lick", "on": "liếm sạch", "sfx": "slurp", "vol": 0.75 },
+            { "do": "shine", "on": "đỡ tiếc", "sfx": "jingle_que", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "teaser": "TẬP SAU ▸ Tấm áp phích treo thưởng làm Pô bỏ chạy",
+        "wallet": { "from": 3000, "to": 2600 }
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "nervous",
+          "say": "Mình lưu từ này vào thẻ ôn trên *langoo.org* rồi. Ví chỉ còn hai nghìn sáu, cậu theo dõi xem Pô có trụ nổi tới ngày lĩnh lương không nha.",
+          "cues": [
+            { "do": "wallet", "on": "hai nghìn sáu", "sfx": "sy01_coins", "vol": 0.6 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "CHƯA GỌI MÓN NÀO MÀ PÔ MẤT 400 YÊN",
+    "caption": "Pô còn đúng 3.000 yên để sống tới ngày lĩnh lương, vậy mà mới ngồi xuống quán nhậu đã mất 400 yên vì một đĩa đậu không hề gọi. Thủ phạm là お通し (おとおし). Tập 1/6 của loạt Pô & 3.000 Yên, cậu cược xem Pô còn bao nhiêu nha.",
+    "hashtags": ["#tiengnhat", "#hoctiengnhat", "#duhocnhatban", "#izakaya", "#meopo", "#langoo"],
+    "pinnedComment": "お通し (おとおし; vùng Kansai hay gọi 突き出し) thường 300–500 yên một người, gần như là phí bàn của quán nhậu; quán ăn thường, quán ramen thì không có. Một số quán cho bỏ nếu hỏi trước, nhiều quán thì không. Cậu cược sau 6 tập Pô còn bao nhiêu yên?"
+  }
+}

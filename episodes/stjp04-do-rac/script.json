@@ -1,0 +1,199 @@
+{
+  "id": "stjp04-do-rac",
+  "day": 4,
+  "title": "Sinh Tồn 30 Giây Ở Nhật #4: Đổ rác sai ngày ở Nhật bị dán giấy trả về — chọn A, B hay C?",
+  "format": "sinh-ton-nhat",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "燃えるゴミ · 燃えないゴミ · ペットボトル",
+    "kana": "もえるごみ・もえないごみ・ぺっとぼとる",
+    "romaji": "moeru gomi · moenai gomi · petto botoru",
+    "meaning": "rác cháy được · rác không cháy được · chai nhựa"
+  },
+  "creative": {
+    "idea": "Màn 4 của game sinh tồn bước ra góc phố Tokyo lúc 7:55 sáng, vẽ màu nước 2D loang nhẹ: Pô ôm túi rác đứng trước điểm tập kết phủ lưới xanh, bên cạnh là bảng lịch đổ rác của phường chia ô theo thứ trong tuần. Túi rác của Pô bị dán tem cảnh báo đỏ và trả về tận cửa. Ba ngả A/B/C là ba cách đổ rác — A nhét chai nhựa lẫn vào túi rác cháy được và bị dán giấy đỏ, B lén vứt từ đêm hôm trước và mất tim, chỉ ngả C tháo nắp, bóc nhãn, rửa sạch chai rồi mang ra đúng sáng theo lịch phường mới được xe rác thu.",
+    "moments": [
+      "hook: góc phố màu nước 7:55 sáng, đồng hồ cột điện nhích kim, túi rác của Pô bị tem cảnh báo đỏ đập xuống rồi trượt ngược về chân Pô, bảng lịch phường bung ra bên cạnh, 3 dấu mộc tim HP và 3 nút chọn A / B / C bật lên ngay 0–2s",
+      "giữa: Ngả A Pô nhét chai nhựa vào túi 燃えるゴミ → xe rác chạy lướt qua không thu, tờ giấy đỏ dán bốp lên túi, rèm cửa sổ cả xóm hé ra nhìn, mất một tim; Ngả B trời chuyển màu nước tím đêm, Pô rón rén đặt túi xuống rồi kim đồng hồ quay vèo tới sáng, ô 燃えないゴミ trên bảng lịch nháy sai ngày, mất thêm tim; Ngả C chai ペットボトル tách làm ba theo lời Pô: nắp bật ra, nhãn bóc ra, nước xối sạch, ô đúng ngày trên bảng lịch sáng lên, xe rác dừng lại thu, MISSION CLEAR",
+      "kết: toàn cảnh góc phố sạch trơn sau khi xe rác đi, bảng lịch phường còn ba ô A/B/C đã đóng dấu, số tim còn lại, tờ giấy đỏ lúc đầu lật mặt sau thành băng giấy báo tập sau về câu おげんきですか"
+    ],
+    "different": "Khác quầy Izakaya gouache ấm màu đèn lồng đêm của màn 3, bàn cờ Sugoroku in mộc bản của màn 2 và Cyber-Arcade neon của màn 1: lần này là tranh màu nước 2D sáng, loang mép giấy, cảnh ngoài trời buổi sáng; đạo cụ chính là bảng lịch đổ rác của phường (ô ngày nháy, đóng dấu theo từng ngả) và tờ giấy cảnh báo đỏ dán lên túi rác, đồng hồ 7:55 chạy xuyên suốt làm áp lực thời gian; HP vẫn là dấu mộc tim đỏ; một set duy nhất stjp04_gomi đổi phase theo cảnh, không dùng emoji, chỉ có Pô, không có Cún Lu."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "props": {
+        "set": "stjp04_gomi",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "ĐỔ RÁC SAI NGÀY Ở NHẬT," },
+          { "t": "CHỌN A, B HAY C?!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "speed": 1.05,
+          "say": "Đổ rác *sai ngày ở Nhật*, bị dán giấy trả về — cậu chọn A, B hay C?!",
+          "tts": "Đổ rác sai ngày ở Nhật, bị dán giấy trả về — cậu chọn a, bê hay xê?!",
+          "cues": [
+            { "do": "hook_cards", "atSec": 0.02, "sfx": "v5_sub_boom", "vol": 0.82 },
+            { "do": "hook_sticker", "on": "sai ngày ở Nhật", "sfx": "slap", "vol": 0.7 },
+            { "do": "hook_return", "on": "bị dán giấy", "sfx": "trash", "vol": 0.7 },
+            { "do": "hook_abc", "on": "cậu chọn", "sfx": "st_arcade_select", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "props": {
+        "set": "stjp04_gomi",
+        "phase": "optA",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "opt_a",
+          "po": "shock",
+          "say": "Chọn A, nhét chai nhựa lẫn vào túi {ja} cho nhanh? Thua ngay! Xe rác không thu và dán giấy đỏ nhắc cả xóm thấy luôn!",
+          "tts": "Chọn a, nhét chai nhựa lẫn vào túi {ja} cho nhanh? Thua ngay! Xe rác không thu và dán giấy đỏ nhắc cả xóm thấy luôn!",
+          "ja": {
+            "text": "もえるごみ",
+            "kanji": "燃えるゴミ",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "a_pick", "atSec": 0.0, "sfx": "st_arcade_select", "vol": 0.85 },
+            { "do": "a_fail", "on": "Thua ngay", "sfx": "st_gameover", "vol": 0.9 },
+            { "do": "a_heart", "on": "Xe rác", "sfx": "st_heart_lost", "vol": 0.82 },
+            { "do": "a_sticker", "on": "dán giấy đỏ", "sfx": "slap", "vol": 0.78 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "props": {
+        "set": "stjp04_gomi",
+        "phase": "optB",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "opt_b",
+          "po": "cry",
+          "ytSubNudge": "b_fail",
+          "say": "Chọn B, lén mang ra vứt từ đêm hôm trước? Mất tim! Nhiều khu chỉ cho mang ra trước tám giờ sáng đúng ngày {ja} thôi!",
+          "tts": "Chọn bê, lén mang ra vứt từ đêm hôm trước? Mất tim! Nhiều khu chỉ cho mang ra trước tám giờ sáng đúng ngày {ja} thôi!",
+          "ja": {
+            "text": "もえないごみ",
+            "kanji": "燃えないゴミ",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "b_pick", "atSec": 0.0, "sfx": "st_arcade_select", "vol": 0.85 },
+            { "do": "b_fail", "on": "Mất tim", "sfx": "st_gameover", "vol": 0.9 },
+            { "do": "b_heart", "on": "Nhiều khu", "sfx": "st_heart_lost", "vol": 0.82 },
+            { "do": "b_clock", "on": "tám giờ sáng", "sfx": "clock_fast", "vol": 0.75 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "props": {
+        "set": "stjp04_gomi",
+        "phase": "optC",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "opt_c",
+          "po": "cheer",
+          "hold": 0.4,
+          "say": "Chọn C mới sống sót: riêng chai nhựa {ja} nhớ *tháo nắp, bóc nhãn, rửa sạch*, rồi mang ra đúng sáng lịch phường nha!",
+          "tts": "Chọn xê mới sống sót: riêng chai nhựa {ja} nhớ tháo nắp, bóc nhãn, rửa sạch, rồi mang ra đúng sáng lịch phường nha!",
+          "ja": {
+            "text": "ぺっとぼとる",
+            "kanji": "ペットボトル",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "c_pick", "atSec": 0.0, "sfx": "st_arcade_select", "vol": 0.85 },
+            { "do": "c_cap", "on": "tháo nắp", "sfx": "pop", "vol": 0.75 },
+            { "do": "c_label", "on": "bóc nhãn", "sfx": "flip", "vol": 0.75 },
+            { "do": "c_clear", "on": "rồi mang ra", "sfx": "st_mission_clear", "vol": 0.92 },
+            { "do": "c_calendar", "on": "lịch phường", "sfx": "jingle_reveal", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "props": {
+        "set": "stjp04_gomi",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ NGƯỜI NHẬT KHÔNG NÓI OGENKI DESU KA MỖI NGÀY!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "point",
+          "gap": 0.06,
+          "say": "Cậu từng bị dán giấy trả túi rác bao giờ chưa, bình luận nha!",
+          "cues": [
+            { "do": "score_pop", "on": "bình luận", "sfx": "v5_pop_vote", "vol": 0.88 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "proud",
+          "pace": "tight",
+          "say": "Lưu bảng phân loại rác Nhật miễn phí trên *langoo.org* nha!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐỔ RÁC SAI NGÀY Ở NHẬT, CHỌN A, B HAY C?!",
+    "caption": "Sinh tồn 30 giây ở Nhật, màn 4: 7 giờ 55 sáng ở Tokyo, túi rác của cậu bị dán giấy đỏ và trả về tận cửa. Cậu chọn ngả nào?\n\nA. Nhét chai nhựa lẫn vào túi 燃えるゴミ (moeru gomi) cho nhanh: THUA! Xe rác không thu, dán giấy đỏ nhắc cả xóm thấy.\nB. Lén mang ra vứt từ đêm hôm trước: MẤT TIM! Nhiều khu chỉ cho mang ra trước tám giờ sáng đúng ngày 燃えないゴミ (moenai gomi).\nC. Riêng chai nhựa ペットボトル (petto botoru) thì tháo nắp, bóc nhãn, rửa sạch, rồi mang ra đúng sáng theo lịch phường: SỐNG SÓT!\n\nCậu từng bị dán giấy trả túi rác bao giờ chưa? Kể dưới bình luận nha.\nBảng phân loại rác Nhật mình lưu sẵn trên langoo.org rồi đó.",
+    "hashtags": [
+      "#sinhton30s",
+      "#nhatban",
+      "#tiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Thật lòng đi: cậu từng bị dán giấy trả túi rác chưa?\n(Ba loại rác cần nhớ khi sống ở Nhật:\n1. 燃えるゴミ (moeru gomi), rác cháy được: rác bếp, giấy vụn, đồ ăn thừa. Thường thu hai lần mỗi tuần. Có nơi ghi là 可燃ごみ (kanen gomi), cùng một nghĩa.\n2. 燃えないゴミ (moenai gomi), rác không cháy được: đồ kim loại nhỏ, thủy tinh vỡ, gốm sứ. Thu thưa hơn nhiều, có nơi chỉ một hai lần mỗi tháng, nên lỡ ngày là phải ôm về chờ lâu. Có nơi ghi là 不燃ごみ (funen gomi).\n3. ペットボトル (petto botoru), chai nhựa: tháo nắp, bóc nhãn, rửa sạch bên trong rồi mới bỏ. Ở nhiều nơi nắp và nhãn đi theo nhóm bao bì nhựa, không bỏ chung với thân chai.\nLịch phường: mỗi phường, mỗi thành phố tự quy định ngày thu, giờ mang ra và cách phân loại, không nơi nào giống hẳn nơi nào. Nhiều khu yêu cầu mang ra trước khoảng tám giờ sáng đúng ngày thu và không để từ đêm trước; chung cư có phòng rác riêng thì theo nội quy tòa nhà. Túi sai loại hoặc sai ngày thường bị dán giấy nhắc và để lại chỗ cũ. Mới chuyển tới thì xin tờ lịch đổ rác ở ủy ban phường hoặc hỏi quản lý nhà là chắc nhất. Ôn miễn phí tại langoo.org nha.)"
+  }
+}

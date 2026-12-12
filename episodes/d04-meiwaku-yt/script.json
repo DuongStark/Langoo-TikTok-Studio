@@ -1,0 +1,278 @@
+{
+  "id": "d04-meiwaku-yt",
+  "platform": "youtube",
+  "day": 4,
+  "title": "迷惑 — Pô hát khuya bị chê quê xệ vì hai chữ “mê hoặc” (YouTube Shorts)",
+  "format": "giai-ma-han-tu",
+  "bgm": "study_and_relax",
+  "creative": {
+    "idea": "Bản dành riêng cho YouTube Shorts của d04-meiwaku: giữ nguyên toàn bộ mạch truyện tờ giấy 迷惑 dán cửa + quét ảnh langoo.org đã duyệt, bổ sung toast đăng ký nhẹ 2,6s ở cảnh học câu xin lỗi, nâng cấp màn cuối thành Hộ chiếu #04/100 + câu đố chữ 大家 (ĐẠI GIA) nối thẳng sang tập ngày mai d05-ooya + nút chỉ dẫn Đăng ký & Bình luận động kèm nhịp cắt tight để dễ loop.",
+    "moments": [
+      "hook: giữ nguyên cửa chung cư rung nhạc karaoke và tờ giấy 迷惑 đập bụp lên cửa",
+      "giữa (xinloi): thanh toast Nhật Ký Pô tự bấm Đăng ký + rung chuông trượt gọn trên vùng TopBar (2,6s) đúng lúc người xem nhận câu xin lỗi hữu ích, không ngắt lời Pô",
+      "kết (langoo): Hộ chiếu #04/100 đóng dấu + thẻ đố tập sau 大家 (Hán Việt: ĐẠI GIA — Thật ra là ai?) + nút Đăng ký ↓ góc trái và Đoán đi! → góc phải khớp đúng lời Pô nói, cắt đuôi tight để tự loop khi người xem đoán ở bình luận"
+    ],
+    "different": "Tối ưu riêng cho hành vi người xem YouTube Shorts: cài toast sub không gián đoạn + dùng chính cú lừa chữ Hán tập sau (大家 = Đại Gia) làm mồi bình luận tò mò kéo sub trực tiếp sang ngày mai"
+  },
+  "word": {
+    "jp": "迷惑",
+    "kana": "めいわく",
+    "romaji": "meiwaku",
+    "meaning": "phiền"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "door_note",
+        "lines": [
+          {
+            "t": "MÌNH BỊ CHÊ QUÊ XỆ",
+            "accent": true
+          },
+          {
+            "t": "VÌ HAI CHỮ NÀY"
+          }
+        ],
+        "sign": [
+          "迷",
+          "惑"
+        ],
+        "gloss": [
+          "MÊ",
+          "HOẶC"
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "cheer",
+          "say": "Trời ơi, mình bị *chê quê xệ* chỉ vì hai chữ này nè!",
+          "cues": [
+            {
+              "do": "slap",
+              "sfx": "slap",
+              "vol": 0.85
+            },
+            {
+              "do": "hit",
+              "on": "chê quê xệ",
+              "sfx": "impact",
+              "vol": 0.8
+            },
+            {
+              "do": "circle",
+              "on": "hai chữ",
+              "sfx": "flip",
+              "vol": 0.65
+            }
+          ]
+        },
+        {
+          "id": "giay",
+          "po": "proud",
+          "say": "Đêm qua Pô lỡ hát hơi khuya, sáng ra hàng xóm dán tờ giấy ghi *mê hoặc* ngay cửa luôn á.",
+          "tts": "Đêm qua Pô lỡ hát hơi khuya, sáng ra hàng xóm dán tờ giấy ghi mê hoặc, ngay trước cửa luôn á.",
+          "cues": [
+            {
+              "do": "gloss0",
+              "on": "mê",
+              "sfx": "sparkle",
+              "vol": 0.75
+            },
+            {
+              "do": "gloss1",
+              "on": "hoặc",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "doan",
+          "po": "think",
+          "say": "Mới đầu mình còn mừng thầm tưởng được khen hát hay. Cậu đoán thử xem hai chữ này nghĩa là *gì* ta?",
+          "cues": [
+            {
+              "do": "ask",
+              "on": "gì",
+              "sfx": "pop",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "door_langoo_scan"
+      },
+      "beats": [
+        {
+          "id": "tra",
+          "po": "point",
+          "say": "Mình mở *langoo.org* chụp ảnh quét thử tờ giấy, thì máy đọc ra: {ja}",
+          "ja": {
+            "text": "めいわく",
+            "kanji": "迷惑",
+            "speakers": [
+              13
+            ]
+          },
+          "cues": [
+            {
+              "do": "scan",
+              "on": "chụp ảnh",
+              "sfx": "scan_beep",
+              "vol": 0.75
+            }
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "shock",
+          "say": "Té ngửa luôn! Thì ra hai chữ này không phải mê hoặc, mà nghĩa là *phiền* đó nha!",
+          "cues": [
+            {
+              "do": "rip",
+              "on": "không phải",
+              "sfx": "rip",
+              "vol": 0.85,
+              "musicBreak": true
+            },
+            {
+              "do": "mean",
+              "on": "phiền",
+              "sfx": "impact",
+              "vol": 0.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "spam_inbox"
+      },
+      "beats": [
+        {
+          "id": "mail",
+          "po": "stare",
+          "say": "Không tin cậu mở hộp thư điện thoại lên xem nè: {ja}, nghĩa là *thư rác*, đâu có mê hoặc chỗ nào đâu trời!",
+          "ja": {
+            "text": "めいわくメール",
+            "kanji": "迷惑メール",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "trash",
+              "on": "thư rác",
+              "sfx": "trash",
+              "vol": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "apology_door"
+      },
+      "beats": [
+        {
+          "id": "xinloi",
+          "po": "eureka",
+          "ytSubNudge": true,
+          "say": "Lỡ làm ồn hay làm phiền ai ở Nhật, cậu chỉ cần nói câu này nè: {ja}, nghĩa là *Xin lỗi đã làm phiền* đó.",
+          "ja": {
+            "text": "ごめいわくをおかけしました。",
+            "kanji": "ご迷惑をおかけしました。",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "meaning",
+              "on": "Xin lỗi đã làm phiền",
+              "sfx": "correct",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ “Đại gia” gõ cửa nhà Pô",
+        "passport": {
+          "num": 4,
+          "total": 100
+        },
+        "riddle": {
+          "jp": "大家",
+          "kana": "Hán Việt: ĐẠI GIA",
+          "prompt": "Thật ra là ai? Bình luận đoán đi!"
+        },
+        "ytCta": {
+          "subLabel": "ĐĂNG KÝ",
+          "subDone": "ĐÃ ĐĂNG KÝ",
+          "commentLabel": "ĐOÁN ĐI!"
+        }
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pace": "tight",
+          "say": "Mở *langoo.org* quét chữ miễn phí nha! Tập sau hai chữ *大家* gõ cửa — đố cậu là ai? Bình luận đoán rồi theo dõi xem đáp án nè!",
+          "tts": "Mở langoo.org quét chữ miễn phí nha! Tập sau hai chữ đại gia gõ cửa, đố cậu là ai? Bình luận đoán rồi theo dõi xem đáp án nè.",
+          "cues": [
+            {
+              "do": "stamp",
+              "sfx": "jingle_langoo",
+              "vol": 0.72
+            },
+            {
+              "do": "ytComment",
+              "on": "Bình luận",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "ytSub",
+              "on": "theo dõi",
+              "sfx": "ding_idea",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "MÌNH BỊ CHÊ QUÊ XỆ VÌ HAI CHỮ NÀY",
+    "caption": "Hát khuya bị hàng xóm dán giấy “迷惑” (mê hoặc), tưởng được khen ai dè là… 😭 Đố cậu tập sau hai chữ “大家” (đại gia) gõ cửa nhà Pô thật ra là ai? Bình luận đoán bên dưới nha!",
+    "hashtags": [
+      "shorts",
+      "tiengnhat",
+      "hoctiengnhat",
+      "kanji",
+      "nhatkypo",
+      "langoo"
+    ],
+    "pinnedComment": "Đố tập sau: hai chữ 大家 (âm Hán Việt: ĐẠI GIA) gõ cửa nhà Pô thật ra là ai? Bình luận đoán ở dưới, mai 19:30 Pô lật đáp án nha! 👇\n\nNói thêm về tập này: 迷惑 (めいわく) âm Hán Việt là “mê hoặc”, nhưng trong tiếng Nhật là phiền toái, làm phiền người khác. 迷惑メール là thư rác, 近所迷惑 là làm phiền hàng xóm, còn ご迷惑をおかけしました là câu xin lỗi chuẩn khi lỡ làm phiền. Gặp chữ Hán lạ ngoài đường cậu cứ gõ langoo.org chụp ảnh hoặc vẽ nét tra miễn phí không cần đăng ký nha!"
+  }
+}

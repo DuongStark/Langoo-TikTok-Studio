@@ -1,0 +1,1204 @@
+{
+ "id": "ph02-kusa",
+ "day": 12,
+ "fps": 30,
+ "durationInFrames": 1037,
+ "audioSrc": "episodes/ph02-kusa/audio.m4a",
+ "tag": "CHUYỆN CỦA PÔ",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "草・草生える",
+  "kana": "くさ・くさはえる",
+  "romaji": "kusa · kusa haeru",
+  "meaning": "cười (tiếng lóng mạng)"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "sage",
+   "props": {
+    "set": "ph02_keyboard",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "GÕ WWW,"
+     },
+     {
+      "t": "CỎ MỌC ĐẦY!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 94,
+     "po": "sing",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cỏ mọc đầy màn hình",
+        "hl": true
+       },
+       {
+        "t": " vì Pô gõ www cho bạn Nhật!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        16,
+        10
+       ],
+       [
+        22,
+        14
+       ],
+       [
+        28,
+        19
+       ],
+       [
+        40,
+        22
+       ],
+       [
+        46,
+        25
+       ],
+       [
+        52,
+        28
+       ],
+       [
+        60,
+        32
+       ],
+       [
+        70,
+        36
+       ],
+       [
+        76,
+        40
+       ],
+       [
+        82,
+        46
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        46,
+        0
+       ]
+      ],
+      "doneAt": 90
+     },
+     "cues": [
+      {
+       "do": "typing",
+       "at": 0
+      },
+      {
+       "do": "sprout",
+       "at": 7
+      }
+     ]
+    }
+   ],
+   "to": 94
+  },
+  {
+   "stage": "hook",
+   "tint": "sage",
+   "props": {
+    "set": "ph02_keyboard",
+    "phase": "story",
+    "noEndHold": true,
+    "noSceneSfx": true
+   },
+   "start": [],
+   "from": 94,
+   "beats": [
+    {
+     "id": "w",
+     "from": 94,
+     "to": 202,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ở Nhật, chữ w là viết tắt của ",
+        "hl": false
+       },
+       {
+        "t": "笑う",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "cười",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        1
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        20,
+        11
+       ],
+       [
+        28,
+        13
+       ],
+       [
+        33,
+        16
+       ],
+       [
+        38,
+        21
+       ],
+       [
+        43,
+        25
+       ],
+       [
+        55,
+        29
+       ],
+       [
+        66,
+        31
+       ],
+       [
+        73,
+        32
+       ],
+       [
+        86,
+        39
+       ],
+       [
+        91,
+        42
+       ],
+       [
+        98,
+        48
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        48,
+        0
+       ]
+      ],
+      "doneAt": 104
+     },
+     "cues": [
+      {
+       "do": "w_card",
+       "at": 132
+      }
+     ],
+     "ja": {
+      "from": 160,
+      "to": 174
+     }
+    },
+    {
+     "id": "grass",
+     "from": 202,
+     "to": 363,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Gõ nhiều chữ w liền nhau trông như ",
+        "hl": false
+       },
+       {
+        "t": "một bãi cỏ",
+        "hl": true
+       },
+       {
+        "t": ", nên dân mạng gọi luôn là ",
+        "hl": false
+       },
+       {
+        "t": "草",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", tức là cỏ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        2
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        21,
+        14
+       ],
+       [
+        29,
+        19
+       ],
+       [
+        35,
+        24
+       ],
+       [
+        41,
+        30
+       ],
+       [
+        47,
+        34
+       ],
+       [
+        57,
+        38
+       ],
+       [
+        64,
+        42
+       ],
+       [
+        72,
+        46
+       ],
+       [
+        86,
+        50
+       ],
+       [
+        92,
+        54
+       ],
+       [
+        98,
+        59
+       ],
+       [
+        104,
+        63
+       ],
+       [
+        110,
+        68
+       ],
+       [
+        116,
+        71
+       ],
+       [
+        129,
+        73
+       ],
+       [
+        146,
+        78
+       ],
+       [
+        150,
+        81
+       ],
+       [
+        152,
+        85
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        46,
+        0
+       ],
+       [
+        46,
+        85,
+        86
+       ]
+      ],
+      "doneAt": 157
+     },
+     "cues": [
+      {
+       "do": "lawn",
+       "at": 259
+      },
+      {
+       "do": "kusa_card",
+       "at": 294
+      }
+     ],
+     "ja": {
+      "from": 331,
+      "to": 342
+     }
+    },
+    {
+     "id": "haeru",
+     "from": 363,
+     "to": 493,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Buồn cười quá thì gõ ",
+        "hl": false
+       },
+       {
+        "t": "草生える",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "cỏ mọc rồi",
+        "hl": true
+       },
+       {
+        "t": ", ý là cười muốn xỉu.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        9
+       ],
+       [
+        12,
+        13
+       ],
+       [
+        19,
+        17
+       ],
+       [
+        23,
+        20
+       ],
+       [
+        35,
+        22
+       ],
+       [
+        40,
+        23
+       ],
+       [
+        46,
+        24
+       ],
+       [
+        51,
+        25
+       ],
+       [
+        62,
+        32
+       ],
+       [
+        67,
+        35
+       ],
+       [
+        74,
+        38
+       ],
+       [
+        79,
+        42
+       ],
+       [
+        86,
+        47
+       ],
+       [
+        99,
+        49
+       ],
+       [
+        103,
+        52
+       ],
+       [
+        110,
+        57
+       ],
+       [
+        115,
+        62
+       ],
+       [
+        120,
+        67
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        26,
+        0
+       ],
+       [
+        26,
+        67,
+        62
+       ]
+      ],
+      "doneAt": 126
+     },
+     "cues": [
+      {
+       "do": "grow",
+       "at": 437
+      }
+     ],
+     "ja": {
+      "from": 398,
+      "to": 419
+     }
+    },
+    {
+     "id": "ex",
+     "from": 493,
+     "to": 591,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn Nhật hay nhắn ",
+        "hl": false
+       },
+       {
+        "t": "マジで草",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "buồn cười thật sự luôn",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        16,
+        17
+       ],
+       [
+        27,
+        19
+       ],
+       [
+        33,
+        20
+       ],
+       [
+        39,
+        21
+       ],
+       [
+        46,
+        22
+       ],
+       [
+        58,
+        29
+       ],
+       [
+        62,
+        32
+       ],
+       [
+        67,
+        37
+       ],
+       [
+        71,
+        42
+       ],
+       [
+        79,
+        47
+       ],
+       [
+        83,
+        50
+       ],
+       [
+        88,
+        56
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        23,
+        0
+       ],
+       [
+        23,
+        56,
+        58
+       ]
+      ],
+      "doneAt": 94
+     },
+     "cues": [
+      {
+       "do": "ex_card",
+       "at": 505
+      }
+     ],
+     "ja": {
+      "from": 520,
+      "to": 545
+     }
+    },
+    {
+     "id": "mower",
+     "from": 591,
+     "to": 701,
+     "po": "panic",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Pô cười nhiều quá, cỏ mọc kín bàn phím, phải ",
+        "hl": false
+       },
+       {
+        "t": "đẩy máy cắt cỏ",
+        "hl": true
+       },
+       {
+        "t": " đi dọn.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        16,
+        18
+       ],
+       [
+        21,
+        21
+       ],
+       [
+        36,
+        25
+       ],
+       [
+        41,
+        29
+       ],
+       [
+        47,
+        33
+       ],
+       [
+        52,
+        39
+       ],
+       [
+        59,
+        44
+       ],
+       [
+        72,
+        48
+       ],
+       [
+        77,
+        52
+       ],
+       [
+        82,
+        56
+       ],
+       [
+        90,
+        59
+       ],
+       [
+        95,
+        62
+       ],
+       [
+        100,
+        67
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        39,
+        0
+       ],
+       [
+        39,
+        67,
+        59
+       ]
+      ],
+      "doneAt": 106
+     },
+     "cues": [
+      {
+       "do": "mow",
+       "at": 668
+      }
+     ]
+    },
+    {
+     "id": "lesson",
+     "from": 701,
+     "to": 806,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cuối cùng Pô rút ra bài học: cười ít thôi, cho ",
+        "hl": false
+       },
+       {
+        "t": "đỡ phải cắt cỏ",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        18,
+        16
+       ],
+       [
+        26,
+        19
+       ],
+       [
+        31,
+        23
+       ],
+       [
+        35,
+        28
+       ],
+       [
+        43,
+        33
+       ],
+       [
+        49,
+        36
+       ],
+       [
+        56,
+        42
+       ],
+       [
+        69,
+        46
+       ],
+       [
+        74,
+        49
+       ],
+       [
+        79,
+        54
+       ],
+       [
+        86,
+        58
+       ],
+       [
+        94,
+        62
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        28,
+        0
+       ],
+       [
+        28,
+        62,
+        43
+       ]
+      ],
+      "doneAt": 101
+     },
+     "cues": [
+      {
+       "do": "lesson_note",
+       "at": 775
+      }
+     ]
+    },
+    {
+     "id": "polite",
+     "from": 806,
+     "to": 905,
+     "po": "bow",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nhớ nha, đây là tiếng lóng trên mạng, ",
+        "hl": false
+       },
+       {
+        "t": "không dùng",
+        "hl": true
+       },
+       {
+        "t": " khi nhắn với sếp.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        10,
+        12
+       ],
+       [
+        26,
+        15
+       ],
+       [
+        31,
+        21
+       ],
+       [
+        37,
+        26
+       ],
+       [
+        42,
+        31
+       ],
+       [
+        48,
+        37
+       ],
+       [
+        53,
+        43
+       ],
+       [
+        68,
+        48
+       ],
+       [
+        73,
+        52
+       ],
+       [
+        79,
+        57
+       ],
+       [
+        84,
+        61
+       ],
+       [
+        89,
+        66
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        37,
+        0
+       ],
+       [
+        37,
+        66,
+        53
+       ]
+      ],
+      "doneAt": 95
+     },
+     "cues": [
+      {
+       "do": "warn",
+       "at": 859
+      }
+     ]
+    }
+   ],
+   "to": 905
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "ph02_keyboard",
+    "phase": "outro",
+    "noEndHold": true,
+    "noSceneSfx": true
+   },
+   "start": [],
+   "from": 905,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 905,
+     "to": 1037,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Pô lưu chữ 草 trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi, cậu tra thử xem nghĩa gốc của nó nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        19,
+        12
+       ],
+       [
+        24,
+        17
+       ],
+       [
+        30,
+        28
+       ],
+       [
+        62,
+        33
+       ],
+       [
+        67,
+        37
+       ],
+       [
+        81,
+        41
+       ],
+       [
+        87,
+        45
+       ],
+       [
+        93,
+        49
+       ],
+       [
+        98,
+        55
+       ],
+       [
+        103,
+        59
+       ],
+       [
+        109,
+        63
+       ],
+       [
+        116,
+        66
+       ],
+       [
+        121,
+        71
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        33,
+        0
+       ],
+       [
+        33,
+        71,
+        67
+       ]
+      ],
+      "doneAt": 128
+     },
+     "cues": [
+      {
+       "do": "sum",
+       "at": 905
+      },
+      {
+       "do": "langoo_ping",
+       "at": 935
+      }
+     ]
+    }
+   ],
+   "to": 1037
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "po_comedy_bounce"
+ }
+}

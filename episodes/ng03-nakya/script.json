@@ -1,0 +1,488 @@
+{
+  "id": "ng03-nakya",
+  "day": 11,
+  "title": "Nghe Ra Không? #2 — もう行かなきゃ: なきゃ là なければ nói tắt",
+  "format": "nghe-ra-khong",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "〜なきゃ（〜なければ）",
+    "kana": "なきゃ",
+    "romaji": "nakya = nakereba",
+    "meaning": "phải… thôi"
+  },
+  "creative": {
+    "idea": "Đàn xếp của series ép なければならない thành なきゃ; cạnh đó một cái đồng hồ báo thức đỏ reng liên tục vì Pô sắp trễ.",
+    "moments": [
+      "hook: câu もう行かなきゃ phát tốc độ thật, đàn xếp bóp mạnh, đồng hồ báo thức đỏ rung bần bật",
+      "giữa: lật đáp án thì ならない bị lược khỏi câu, なければ ép thành なきゃ; anh em sinh đôi なくちゃ với câu 勉強しなくちゃ",
+      "kết: thẻ ghi nhớ なきゃ / なくちゃ, langoo.org"
+    ],
+    "different": "Nghe Ra Không? #2 giữ đàn xếp làm dấu hiệu series, thêm đồng hồ báo thức reng theo nghĩa phải đi thôi, và cú lược cả cụm ならない."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "ng_series",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          {
+            "t": "NÓI RỒI"
+          },
+          {
+            "t": "CHẠY MẤT!",
+            "accent": true
+          }
+        ],
+        "extra": {
+          "img": "episodes/ng03-nakya/art/t/prop_alarm.png",
+          "x": 790,
+          "y": 1200,
+          "w": 200,
+          "motion": "ring"
+        },
+        "rows": {
+          "hook": {
+            "t": "もう行かなきゃ",
+            "hl": [
+              4,
+              7
+            ]
+          }
+        }
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Bạn Nhật nói xong câu này là *chạy mất*: {ja}",
+          "ja": {
+            "text": "もういかなきゃ",
+            "kanji": "もう行かなきゃ",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0,
+            "tempo": 1.15
+          },
+          "cues": [
+            {
+              "do": "squeeze",
+              "atSec": 0.0,
+              "sfx": "clock_fast",
+              "vol": 0.6
+            },
+            {
+              "do": "run",
+              "on": "chạy mất",
+              "sfx": "swish_fast",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "ng_series",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "extra": {
+          "img": "episodes/ng03-nakya/art/t/prop_alarm.png",
+          "x": 790,
+          "y": 1200,
+          "w": 200,
+          "motion": "ring"
+        },
+        "rows": {
+          "ask": {
+            "t": "なきゃ",
+            "hl": [
+              0,
+              3
+            ],
+            "open": 0.25
+          }
+        }
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cái đuôi なきゃ ở cuối câu là nói tắt từ cái gì? Cho cậu ba giây nha!",
+          "tts": "Cái đuôi na kya ở cuối câu là nói tắt từ cái gì? Cho cậu ba giây nha!",
+          "cues": [
+            {
+              "do": "ask_mark",
+              "on": "nói tắt",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "ng_series",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "extra": {
+          "img": "episodes/ng03-nakya/art/t/prop_alarm.png",
+          "x": 790,
+          "y": 1200,
+          "w": 200,
+          "motion": "ring"
+        },
+        "rows": {
+          "reveal": {
+            "t": "なければ",
+            "hl": [
+              0,
+              4
+            ],
+            "stretchCue": "stretch",
+            "notes": [
+              {
+                "text": "なきゃ = なければ",
+                "cue": "stretch",
+                "x": 430,
+                "y": 1030,
+                "bg": "#FBF6EA",
+                "size": 54
+              }
+            ]
+          },
+          "drop": {
+            "t": "なければならない",
+            "hl": [
+              4,
+              8
+            ],
+            "open": 1.0,
+            "notes": [
+              {
+                "text": "ならない → (lược)",
+                "cue": "cut",
+                "x": 400,
+                "y": 1010,
+                "bg": "#FBF6EA",
+                "size": 50
+              },
+              {
+                "text": "= PHẢI LÀM",
+                "cue": "must",
+                "x": 520,
+                "y": 1120
+              }
+            ]
+          },
+          "slow": {
+            "t": "もう行かなきゃ",
+            "hl": [
+              4,
+              7
+            ],
+            "kana": "もう いかなきゃ",
+            "open": 0.95,
+            "notes": [
+              {
+                "text": "PHẢI ĐI THÔI",
+                "cue": "slow_mean",
+                "x": 480,
+                "y": 1030
+              }
+            ]
+          },
+          "full": {
+            "t": "行かなければなりません",
+            "hl": [
+              2,
+              6
+            ],
+            "open": 1.0,
+            "notes": [
+              {
+                "text": "ĐẦY ĐỦ · LỊCH SỰ",
+                "cue": "full_in",
+                "x": 420,
+                "y": 1030,
+                "bg": "#FBF6EA"
+              }
+            ]
+          },
+          "kucha": {
+            "t": "勉強しなくちゃ",
+            "hl": [
+              4,
+              7
+            ],
+            "open": 0.5,
+            "notes": [
+              {
+                "text": "なくちゃ = なきゃ",
+                "cue": "twin",
+                "x": 420,
+                "y": 1010,
+                "bg": "#FBF6EA",
+                "size": 50
+              },
+              {
+                "text": "PHẢI HỌC THÔI",
+                "cue": "study_mean",
+                "x": 520,
+                "y": 1120
+              }
+            ]
+          },
+          "polite": {
+            "table": [
+              [
+                "BẠN BÈ",
+                "行かなきゃ",
+                "#1F6F68"
+              ],
+              [
+                "SẾP",
+                "行かなければなりません",
+                "#C8372D"
+              ]
+            ]
+          }
+        }
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là {ja}, bị ép lại cho nhanh.",
+          "ja": {
+            "text": "なければ",
+            "kanji": "なければ",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0,
+            "tempo": 0.8
+          },
+          "cues": [
+            {
+              "do": "stretch",
+              "atSec": 0.0,
+              "sfx": "jingle_reveal",
+              "vol": 0.6,
+              "musicBreak": true
+            }
+          ]
+        },
+        {
+          "id": "drop",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Phần ならない phía sau cũng bị lược luôn, nên なきゃ nghĩa là *phải làm*.",
+          "tts": "Phần na ra na i phía sau cũng bị lược luôn, nên na kya nghĩa là phải làm.",
+          "cues": [
+            {
+              "do": "cut",
+              "on": "bị lược",
+              "sfx": "rip",
+              "vol": 0.7
+            },
+            {
+              "do": "must",
+              "on": "phải làm",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "slow",
+          "po": "nervous",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nghe chậm nè: {ja}, nghĩa là *phải đi thôi*.",
+          "ja": {
+            "text": "もういかなきゃ",
+            "kanji": "もう行かなきゃ",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0,
+            "tempo": 0.75
+          },
+          "cues": [
+            {
+              "do": "slow_mean",
+              "on": "phải đi thôi",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "po": "study",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Dạng đầy đủ, lịch sự là {ja}, nghĩa y hệt.",
+          "ja": {
+            "text": "もういかなければなりません",
+            "kanji": "もう行かなければなりません",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0,
+            "tempo": 0.85
+          },
+          "cues": [
+            {
+              "do": "full_in",
+              "on": "Dạng đầy đủ",
+              "sfx": "flip",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "kucha",
+          "po": "eat",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Anh em sinh đôi của nó là なくちゃ, ví dụ {ja}, nghĩa là *phải học thôi*.",
+          "tts": "Anh em sinh đôi của nó là na ku cha, ví dụ {ja}, nghĩa là phải học thôi.",
+          "ja": {
+            "text": "べんきょうしなくちゃ",
+            "kanji": "勉強しなくちゃ",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0,
+            "tempo": 1.0
+          },
+          "cues": [
+            {
+              "do": "twin",
+              "on": "Anh em sinh đôi",
+              "sfx": "boing",
+              "vol": 0.7
+            },
+            {
+              "do": "study_mean",
+              "on": "phải học thôi",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "polite",
+          "po": "bow",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cách nói này dùng với *bạn bè*, với sếp thì nói dạng đầy đủ nha.",
+          "cues": [
+            {
+              "do": "boss",
+              "on": "với sếp",
+              "sfx": "tick_wood",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "ng_series",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ 明日休みだって: って là gì?",
+        "summary": {
+          "title": "NÓI TẮT = “PHẢI… THÔI”",
+          "rows": [
+            [
+              "なければ → なきゃ",
+              "行かなきゃ"
+            ],
+            [
+              "なくては → なくちゃ",
+              "勉強しなくちゃ"
+            ]
+          ],
+          "foot": "Chỉ dùng với bạn bè"
+        }
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Mấy kiểu nói tắt này hay gặp trong phần nghe đề JLPT, cậu vào *langoo.org*, mục Luyện thi, luyện tai nha!",
+          "cues": [
+            {
+              "do": "sum",
+              "atSec": 0.0,
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NÓI RỒI CHẠY MẤT! もう行かなきゃ",
+    "caption": "Nghe Ra Không? #2: もう行かなきゃ (もう いかなきゃ) = Phải đi thôi.\n\nなきゃ = なければ(ならない) nói tắt → phải làm\n• Anh em sinh đôi: なくちゃ → 勉強しなくちゃ = Phải học thôi\n• Đầy đủ, lịch sự: 行かなければなりません\n\nChỉ dùng với bạn bè. Luyện tai thêm ở phần nghe đề JLPT, mục Luyện thi trên langoo.org.",
+    "hashtags": [
+      "#ngherakhong",
+      "#nghetiengnhat",
+      "#jlpt",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Lần đầu nghe cậu bắt được なきゃ không? Comment cho Pô biết nha!\n(Nói đủ hơn: なきゃ đến từ なければ(ならない/いけない), なくちゃ đến từ なくては(ならない/いけない). Cả hai đều là văn nói thân mật. Viết bài hay nói với cấp trên thì dùng 〜なければなりません hoặc 〜なくてはいけません.)"
+  }
+}

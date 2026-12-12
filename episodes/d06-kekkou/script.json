@@ -1,170 +1,152 @@
 {
   "id": "d06-kekkou",
   "day": 6,
-  "title": "結構です — tớ tưởng là “tốt quá”, hóa ra là “thôi khỏi”",
+  "title": "結構です — Được mời trà sữa mà Pô khen “tuyệt vời”, ai dè bị bưng mất ly!",
   "format": "noi-nhu-nguoi-nhat",
-  "bgm": "local_forecast",
+  "voice": "po-f5",
+  "bgm": "po_sakura_cafe",
+  "creative": {
+    "idea": "Quán trà sữa kissaten nắng chiều (tranh gouache xanh ngọc – vàng mật): khay gỗ trượt ngang quầy từ frame 0, bàn tay nhân viên giật phăng ly trà sữa trân châu ngay trước mũi Pô đúng lúc Pô khen 'tuyệt vời'; cuốn sách giáo khoa mở ra gạch đỏ để lật hai nghĩa thật của 結構",
+    "moments": [
+      "hook: khay trà sữa trượt ngang quầy gỗ nắng chiều, bàn tay nhân viên vươn ra giật mất ly trà sữa ngay lúc nghe 'mất ly', khung rung kèm tia chớp tốc độ và Pô há hốc",
+      "giữa: cuốn sách túi mở rộng chữ 結構 tỏa sáng vàng, trân châu lấp lánh quanh ly trà sữa rồi bị giật phăng kèm dấu đỏ TỪ CHỐI KHÉO và chữ manga ガーン!!; thẻ so sánh lật hai mặt đỏ/xanh 結構です vs 結構おいしい",
+      "kết: ly trà sữa trân châu đầy ú ụ trượt ngược lại bên câu お願いします cho Pô uống thỏa thích, chuyển thẻ langoo.org nhá hàng tập sếp phòng họp なるほど"
+    ],
+    "different": "Thế giới quán trà sữa kissaten tông xanh ngọc và vàng mật ong hoàn toàn mới; bàn tay nhân viên cướp ly trà sữa theo chuyển động vật lý trượt ngang từ frame 0 và thẻ lật hai mặt phân biệt 結構です với 結構おいしい"
+  },
   "word": {
     "jp": "結構です",
     "kana": "けっこうです",
     "romaji": "kekkō desu",
-    "meaning": "thôi, không cần"
+    "meaning": "thôi, không cần đâu"
   },
   "scenes": [
     {
-      "stage": "statement",
-      "tint": "midnight",
+      "stage": "hook",
+      "tint": "sage",
       "props": {
-        "kicker": "Ở CỬA HÀNG",
+        "set": "d06_snatch_hook",
         "lines": [
-          {
-            "t": "Tớ nói"
-          },
-          {
-            "t": "“けっこうです”"
-          },
-          {
-            "t": "Mất luôn cái túi.",
-            "accent": true
-          }
-        ]
+          { "t": "MÌNH MẤT LY", "accent": true },
+          { "t": "TRÀ SỮA" },
+          { "t": "CHỈ VÌ KHEN" },
+          { "t": "TUYỆT VỜI" }
+        ],
+        "note": "結構です"
       },
       "beats": [
         {
           "id": "hook",
           "po": "shock",
-          "say": "Tớ ôm *mười món đồ* về nhà."
-        }
-      ]
-    },
-    {
-      "stage": "versus",
-      "tint": "cream",
-      "props": {
-        "top": {
-          "tone": "bad",
-          "label": "SÁCH DẠY",
-          "jp": "けっこう",
-          "romaji": "kekkō",
-          "vi": "= tuyệt, tốt"
-        },
-        "bottom": {
-          "tone": "good",
-          "label": "KHI ĐƯỢC MỜI",
-          "rows": [
-            {
-              "jp": "けっこうです",
-              "vi": "= thôi, không cần"
-            }
+          "say": "Mình *mất ly* trà sữa chỉ vì khen tuyệt vời!",
+          "cues": [
+            { "do": "grab", "on": "mất ly", "sfx": "swish_fast", "vol": 0.9, "musicBreak": true },
+            { "do": "shock", "on": "tuyệt vời", "sfx": "vine_boom", "vol": 0.7 }
           ]
         }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "d06_order",
+        "note": "結構です",
+        "transition": "iris",
+        "transitionColor": "#2F6F5E"
       },
       "beats": [
         {
-          "id": "sach",
-          "po": "think",
-          "say": "Sách ghi chữ này là *tuyệt, tốt*.",
-          "ja": {
-            "text": "けっこう",
-            "kanji": "結構",
-            "speakers": [
-              13
-            ]
-          }
-        },
-        {
-          "id": "hoi",
-          "po": "point",
-          "show": [
-            "bottom"
-          ],
-          "say": "Thu ngân hỏi lấy túi không. Tớ đáp vầy.",
-          "ja": {
-            "text": "けっこうです。",
-            "kanji": "結構です",
-            "speakers": [
-              2
-            ]
-          }
-        },
-        {
-          "id": "khong",
-          "po": "shock",
-          "zoom": true,
-          "show": [
-            "strike"
-          ],
-          "stamp": {
-            "text": "MẤT TÚI",
-            "tone": "red"
-          },
-          "say": "Ai dè là *thôi, không cần*. Thế là ôm tay."
+          "id": "moi",
+          "po": "eureka",
+          "say": "Hôm bữa vào quán ở Nhật, nhân viên mời Pô thêm trân châu miễn phí, mình mở sách thấy hai chữ này nghĩa là *tuyệt vời* nên đáp liền: {ja}.",
+          "tts": "Hôm bữa vào quán ở Nhật, nhân viên mời mình thêm trân châu miễn phí, mình mở sách thấy hai chữ này nghĩa là tuyệt vời nên đáp liền: {ja}.",
+          "ja": { "text": "けっこうです", "kanji": "結構です", "speakers": [2] },
+          "cues": [
+            { "do": "bell", "sfx": "bell_shop", "vol": 0.65 },
+            { "do": "book", "on": "mở sách", "sfx": "page_turn", "vol": 0.75 },
+            { "do": "glow", "on": "tuyệt vời", "sfx": "sparkle", "vol": 0.7 }
+          ]
         }
       ]
     },
     {
-      "stage": "example",
-      "tint": "sage",
+      "stage": "hook",
+      "tint": "peach",
       "props": {
-        "label": "MUỐN LẤY THÌ NÓI",
-        "jp": "お願いします。",
-        "kana": "おねがいします",
-        "romaji": "Onegai shimasu.",
-        "vi": "Cho tớ xin ạ."
+        "set": "d06_reject",
+        "note": "結構です",
+        "meaning": "thôi, không cần đâu",
+        "transition": "slash",
+        "transitionColor": "#D62828"
       },
       "beats": [
         {
+          "id": "snatch",
+          "po": "cry",
+          "say": "Ai dè anh nhân viên cười gật đầu rồi bưng ly đi mất tiêu, thì ra khi được mời mà nói {ja} nghĩa là *thôi, không cần đâu* đó nha!",
+          "ja": { "text": "けっこうです", "kanji": "結構です", "speakers": [2] },
+          "cues": [
+            { "do": "take", "on": "bưng ly", "sfx": "swish_fast", "vol": 0.85 },
+            { "do": "stamp", "on": "thôi, không cần đâu", "sfx": "jingle_que", "vol": 0.8, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "d06_compare",
+        "transition": "dots",
+        "transitionColor": "#FFD666"
+      },
+      "beats": [
+        {
+          "id": "khen",
+          "po": "point",
+          "say": "Nhưng mà đứng trước tính từ thì chữ này lại đổi nghĩa liền, như khen trà sữa ngon thì nói: {ja}, nghĩa là *khá ngon đấy*.",
+          "ja": { "text": "けっこうおいしい", "kanji": "結構おいしい", "speakers": [2] },
+          "cues": [
+            { "do": "flip", "on": "đổi nghĩa", "sfx": "flip", "vol": 0.8 },
+            { "do": "tasty", "on": "khá ngon đấy", "sfx": "jingle_reveal", "vol": 0.75 }
+          ]
+        },
+        {
           "id": "xin",
-          "po": "eureka",
-          "say": "Muốn lấy túi thì nói câu này.",
-          "ja": {
-            "text": "おねがいします。",
-            "kanji": "お願いします",
-            "speakers": [
-              13
-            ]
-          }
-        },
-        {
-          "id": "nghia",
-          "po": "cheer",
-          "show": [
-            "vi"
-          ],
-          "say": "*Cho tớ xin ạ.* Thế là có túi."
-        },
-        {
-          "id": "taymoi",
-          "po": "sleepy",
-          "say": "Còn hôm nay… *tay tớ mỏi rã*."
+          "po": "eat",
+          "say": "Còn lần sau được mời mà muốn lấy thật, cậu đừng khen tuyệt vời nữa mà đáp ngay: {ja}, nghĩa là *cho mình xin ạ* là ăn chắc nha!",
+          "ja": { "text": "おねがいします", "kanji": "お願いします", "speakers": [2] },
+          "cues": [
+            { "do": "serve", "on": "muốn lấy thật", "sfx": "ding_idea", "vol": 0.75 },
+            { "do": "sip", "on": "cho mình xin ạ", "sfx": "gulp_milk", "vol": 0.8 }
+          ]
         }
       ]
     },
     {
       "stage": "langoo",
-      "tint": "blue",
+      "tint": "cream",
       "props": {
-        "teaser": "TẬP SAU ▸ Câu chào tớ không dịch nổi"
+        "teaser": "TẬP SAU ▸ Khen sếp “ra là vậy” mà cả phòng họp đóng băng"
       },
       "beats": [
         {
           "id": "cta",
           "po": "proud",
-          "say": "Tớ lưu vào thẻ ôn trên *langoo.org* rồi. Lần sau có túi."
+          "say": "Mình lưu vào *langoo.org* rồi nha. Theo dõi Pô đi, tập sau mình khen sếp mà cả phòng đóng băng luôn á.",
+          "tts": "Mình lưu vào langoo.org rồi nha. Theo dõi mình đi, tập sau mình khen sếp mà cả phòng đóng băng luôn á.",
+          "cues": [
+            { "do": "stamp", "sfx": "jingle_langoo", "vol": 0.75 }
+          ]
         }
       ]
     }
   ],
   "post": {
-    "coverText": "結構です = KHÔNG CẦN",
-    "caption": "Thu ngân hỏi có lấy túi không, Pô đáp 結構です vì tưởng là “tốt quá”. Kết quả: ôm mười món đồ về nhà bằng tay. Bạn từng mất gì vì một câu tiếng Nhật chưa?",
-    "hashtags": [
-      "tiengnhat",
-      "hoctiengnhat",
-      "nhatkypo",
-      "tiengnhatgiaotiep",
-      "langoo"
-    ],
-    "pinnedComment": "Cho đủ ý: 結構 vẫn có nghĩa “tốt, tuyệt” (結構な景色 = cảnh đẹp) và “khá” (結構おいしい = khá ngon). Nhưng khi đáp lại lời mời hay đề nghị, 結構です thường là từ chối lịch sự: “thôi, không cần ạ”. Muốn nhận thì nói お願いします. Tớ để trong bộ thẻ “Nhật ký Pô” trên langoo.org."
+    "coverText": "MÌNH MẤT LY TRÀ SỮA CHỈ VÌ KHEN TUYỆT VỜI",
+    "caption": "Trả lời câu đố tập ちょっと hôm trước nè 🧋 結構です (kekkō desu) khi được mời hay được hỏi mua thêm là TỪ CHỐI KHÉO (“thôi, không cần đâu”), không phải khen “tuyệt vời” nha! Cậu đoán đúng chưa? Theo dõi Pô xem tập sau khen sếp một câu mà cả phòng họp đóng băng!",
+    "hashtags": ["hoctiengnhat", "tiengnhat", "noinhunguoinhat", "nhatkypo", "langoo"],
+    "pinnedComment": "Đáp án câu đố tập ちょっと: 2. Từ chối! 結構です (けっこうです) lịch sự hơn いいえ khi từ chối lời mời, lấy túi, gọi thêm món. Nhưng khi đứng trước tính từ như 結構おいしい (khá ngon), 結構大きい (khá to) thì 結構 lại mang nghĩa “khá là”. Cậu đã thêm 結構です vào bộ thẻ Nhật ký Pô trên langoo.org để ôn lại chưa?"
   }
 }

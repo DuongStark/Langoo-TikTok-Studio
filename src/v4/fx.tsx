@@ -2,7 +2,7 @@
 // 100% deterministic (depends only on `f` and `fps` — no Math.random, no CSS transitions).
 // Every effect matches Pô's ink-outlined comic palette so any set can drop them in with 1 line.
 import React from 'react';
-import { AbsoluteFill, Easing, interpolate } from 'remotion';
+import { AbsoluteFill, Easing, Img, interpolate, spring, staticFile } from 'remotion';
 import { CLAMP, outlined } from './kit';
 import { BLUE, FONT, GREEN, HAND, INK, ORANGE, PAPER, RED, YELLOW, pop } from './ui';
 
@@ -818,6 +818,466 @@ export const InkSplash: React.FC<{
         return <line key={`l${i}`} x1={Math.cos(a) * 40} y1={Math.sin(a) * 40} x2={Math.cos(a) * r1} y2={Math.sin(a) * r1} stroke={color} strokeWidth={10 + seed(i, 5) * 14} strokeLinecap="round" />;
       })}
     </svg>
+  );
+};
+
+// ───────── 22. YtSubToast: Non-intrusive 2.6s YouTube Shorts mid-video Subscribe toast (top bar zone) ─────────
+export const YtSubToast: React.FC<{
+  f: number;
+  fps: number;
+  at?: number;
+  channel?: string;
+}> = ({ f, fps, at, channel = 'Nhật Ký Pô' }) => {
+  if (at === undefined || f < at) return null;
+  const dur = Math.round(2.6 * fps); // 78 frames
+  const k = f - at;
+  if (k > dur) return null;
+
+  const enter = pop(f, at, fps, 240, 14);
+  const exit = interpolate(k, [dur - 10, dur], [0, 1], { ...CLAMP, easing: Easing.in(Easing.cubic) });
+  const clickAt = at + Math.round(0.95 * fps);
+  const clicked = f >= clickAt;
+  const clickPop = pop(f, clickAt, fps, 340, 11);
+  const cursorT = interpolate(f, [at + 10, clickAt - 2], [0, 1], { ...CLAMP, easing: Easing.out(Easing.cubic) });
+  const cursorOut = interpolate(f, [clickAt + 4, clickAt + 14], [1, 0], CLAMP);
+  const bellShake = clicked ? Math.sin((f - clickAt) * 1.4) * Math.exp(-(f - clickAt) / 14) * 22 : 0;
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 162,
+        left: 52,
+        right: 52,
+        display: 'flex',
+        justifyContent: 'center',
+        pointerEvents: 'none',
+        zIndex: 35,
+        transform: `translateY(${interpolate(enter, [0, 1], [-120, 0]) - exit * 130}px)`,
+        opacity: (1 - exit) * interpolate(enter, [0, 0.3], [0, 1], CLAMP),
+      }}
+    >
+      <div
+        style={{
+          position: 'relative',
+          width: '100%',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 16,
+          backgroundColor: PAPER,
+          border: `5px solid ${INK}`,
+          borderRadius: 999,
+          padding: '10px 16px 10px 14px',
+          boxShadow: `7px 8px 0 ${INK}`,
+          boxSizing: 'border-box',
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
+          <div
+            style={{
+              width: 56,
+              height: 56,
+              borderRadius: 999,
+              backgroundColor: '#FF0033',
+              border: `4px solid ${INK}`,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              flexShrink: 0,
+            }}
+          >
+            <svg width="26" height="26" viewBox="0 0 24 24">
+              <polygon points="8,5 20,12 8,19" fill="#FFFFFF" />
+            </svg>
+          </div>
+          <div>
+            <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 34, color: INK, lineHeight: 1.05, whiteSpace: 'nowrap' }}>
+              {channel}
+            </div>
+            <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 22, color: '#64748B', lineHeight: 1.05, whiteSpace: 'nowrap' }}>
+              Mỗi ngày 1 từ Nhật vui
+            </div>
+          </div>
+        </div>
+        <div
+          style={{
+            position: 'relative',
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: 8,
+            backgroundColor: clicked ? '#1F2937' : '#FF0033',
+            color: '#FFFFFF',
+            border: `4px solid ${INK}`,
+            borderRadius: 999,
+            padding: '6px 26px 4px',
+            fontFamily: FONT,
+            fontWeight: 800,
+            fontSize: 32,
+            lineHeight: 1.25,
+            whiteSpace: 'nowrap',
+            transform: `scale(${clicked ? interpolate(clickPop, [0, 1], [0.82, 1]) : 1})`,
+          }}
+        >
+          <span>{clicked ? '✓ Đã đăng ký' : 'Đăng ký'}</span>
+          {clicked && (
+            <span style={{ display: 'inline-block', transform: `rotate(${bellShake}deg)`, fontSize: 30 }}>🔔</span>
+          )}
+          {/* Mini click sparkles */}
+          {clicked &&
+            f < clickAt + 18 &&
+            [0, 1, 2, 3, 4, 5].map((i) => {
+              const a = (i / 6) * Math.PI * 2 + 0.3;
+              const d = interpolate(f - clickAt, [0, 18], [16, 78], CLAMP);
+              const op = interpolate(f - clickAt, [8, 18], [1, 0], CLAMP);
+              return (
+                <div
+                  key={i}
+                  style={{
+                    position: 'absolute',
+                    left: '50%',
+                    top: '50%',
+                    width: 12,
+                    height: 12,
+                    borderRadius: 999,
+                    backgroundColor: i % 2 ? YELLOW : '#FF0033',
+                    border: `2px solid ${INK}`,
+                    transform: `translate(${Math.cos(a) * d - 6}px, ${Math.sin(a) * d - 6}px)`,
+                    opacity: op,
+                  }}
+                />
+              );
+            })}
+        </div>
+        {/* Animated tap pointer */}
+        {cursorT > 0.05 && cursorOut > 0.02 && (
+          <div
+            style={{
+              position: 'absolute',
+              right: 52 - (1 - cursorT) * 70,
+              bottom: -24 - (1 - cursorT) * 44,
+              fontSize: 44,
+              opacity: cursorOut,
+              transform: `scale(${clicked ? 0.85 : 1}) rotate(-18deg)`,
+              filter: 'drop-shadow(2px 3px 0 rgba(48,28,18,0.45))',
+            }}
+          >
+            👆
+          </div>
+        )}
+      </div>
+    </div>
+  );
+};
+
+// ───────── 23. YtActionSideBadges: End-card Subscribe (bottom-left pointer) & Comment (right pointer) pills ─────────
+export const YtActionSideBadges: React.FC<{
+  f: number;
+  fps: number;
+  subAt: number;
+  commentAt: number;
+  subLabel?: string;
+  subDone?: string;
+  commentLabel?: string;
+}> = ({ f, fps, subAt, commentAt, subLabel = 'ĐĂNG KÝ', subDone = 'ĐÃ ĐĂNG KÝ', commentLabel = 'BÌNH LUẬN' }) => {
+  const subIn = pop(f, Math.max(0, subAt - 28), fps, 220, 13);
+  const subClicked = f >= subAt;
+  const subPop = pop(f, subAt, fps, 340, 11);
+  const bellShake = subClicked ? Math.sin((f - subAt) * 1.4) * Math.exp(-(f - subAt) / 14) * 20 : 0;
+  const arrowBob = Math.sin(f * 0.45) * 8;
+
+  const cmtIn = pop(f, commentAt, fps, 260, 12);
+  const cmtPulse = f >= commentAt ? 1 + 0.045 * Math.sin((f - commentAt) * 0.45) : 1;
+
+  return (
+    <>
+      {/* Left side of Pô -> guides eye straight down to YouTube's bottom-left Subscribe button */}
+      {subIn > 0.02 && (
+        <div
+          style={{
+            position: 'absolute',
+            left: 34,
+            top: 1020,
+            zIndex: 18,
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            gap: 8,
+            transform: `scale(${interpolate(subIn, [0, 1], [0.5, 1]) * (subClicked ? interpolate(subPop, [0, 1], [1.14, 1]) : 1)}) rotate(-4deg)`,
+            opacity: interpolate(subIn, [0, 0.3], [0, 1], CLAMP),
+          }}
+        >
+          <div
+            style={{
+              backgroundColor: subClicked ? '#1F2937' : '#FF0033',
+              color: '#FFFFFF',
+              border: `5px solid ${INK}`,
+              borderRadius: 22,
+              padding: '8px 16px 6px',
+              boxShadow: `6px 6px 0 ${INK}`,
+              fontFamily: FONT,
+              fontWeight: 800,
+              fontSize: 29,
+              lineHeight: 1.15,
+              whiteSpace: 'nowrap',
+              display: 'flex',
+              alignItems: 'center',
+              gap: 8,
+            }}
+          >
+            <span>{subClicked ? `✓ ${subDone}` : `▶ ${subLabel}`}</span>
+            {subClicked && <span style={{ display: 'inline-block', transform: `rotate(${bellShake}deg)` }}>🔔</span>}
+          </div>
+          <div
+            style={{
+              fontFamily: FONT,
+              fontWeight: 800,
+              fontSize: 42,
+              lineHeight: 1,
+              color: YELLOW,
+              WebkitTextStroke: `6px ${INK}`,
+              paintOrder: 'stroke fill',
+              transform: `translateY(${arrowBob}px)`,
+            }}
+          >
+            ↓
+          </div>
+        </div>
+      )}
+
+      {/* Right side of Pô (safely left of x=950 YouTube rail) -> points right toward YT Comment icon */}
+      {cmtIn > 0.02 && (
+        <div
+          style={{
+            position: 'absolute',
+            right: 126,
+            top: 1030,
+            zIndex: 18,
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            gap: 6,
+            transform: `scale(${interpolate(cmtIn, [0, 1], [0.45, 1]) * cmtPulse}) rotate(4deg)`,
+            opacity: interpolate(cmtIn, [0, 0.3], [0, 1], CLAMP),
+          }}
+        >
+          <div
+            style={{
+              backgroundColor: YELLOW,
+              color: INK,
+              border: `5px solid ${INK}`,
+              borderRadius: 22,
+              padding: '8px 20px 6px',
+              boxShadow: `6px 6px 0 ${INK}`,
+              fontFamily: FONT,
+              fontWeight: 800,
+              fontSize: 32,
+              lineHeight: 1.15,
+              whiteSpace: 'nowrap',
+            }}
+          >
+            💬 {commentLabel}
+          </div>
+          <div
+            style={{
+              fontFamily: FONT,
+              fontWeight: 800,
+              fontSize: 40,
+              lineHeight: 1,
+              color: '#FFFFFF',
+              WebkitTextStroke: `6px ${INK}`,
+              paintOrder: 'stroke fill',
+              transform: `translateX(${arrowBob}px)`,
+            }}
+          >
+            →
+          </div>
+        </div>
+      )}
+    </>
+  );
+};
+
+// ───────── 24. FollowToast: Silky-smooth, platform-neutral 3-channel (YT Shorts TV/Mobile + TikTok + FB Reels) follow pill ─────────
+export const FollowToast: React.FC<{
+  f: number;
+  fps: number;
+  at?: number;
+  top?: number;
+  title?: string;
+  subtitle?: string;
+}> = ({ f, fps, at, top = 128, title = 'Theo dõi Pô', subtitle = 'Tập mới 11:30 hằng ngày' }) => {
+  if (at === undefined || f < at) return null;
+  const dur = Math.round(2.7 * fps); // 81 frames (~2.7s)
+  const k = f - at;
+  if (k > dur) return null;
+
+  const enter = spring({ frame: k, fps, config: { stiffness: 190, damping: 18, mass: 0.9 } });
+  const fadeIn = interpolate(k, [0, 8], [0, 1], { ...CLAMP, easing: Easing.out(Easing.cubic) });
+  const exit = interpolate(k, [dur - 14, dur], [0, 1], { ...CLAMP, easing: Easing.inOut(Easing.cubic) });
+
+  const clickK = Math.round(0.95 * fps); // ~frame 28
+  const clicked = k >= clickK;
+  const dt = Math.max(0, k - clickK);
+  const clickSpring = clicked ? spring({ frame: dt, fps, config: { stiffness: 280, damping: 14, mass: 0.8 } }) : 0;
+  const btnScale = clicked ? 1 - 0.1 * Math.exp(-dt / 3.5) + 0.05 * Math.sin(dt * 0.7) * Math.exp(-dt / 8) : 1 + 0.025 * Math.sin(k * 0.25);
+  const bellRot = clicked ? Math.sin(dt * 0.95) * Math.exp(-dt / 12) * 20 : 0;
+  const sheenX = interpolate(k, [12, 46], [-180, 960], { ...CLAMP, easing: Easing.inOut(Easing.quad) });
+  const rippleP = clicked ? interpolate(dt, [0, 18], [0, 1], { ...CLAMP, easing: Easing.out(Easing.cubic) }) : 0;
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top,
+        left: 58,
+        right: 58,
+        display: 'flex',
+        justifyContent: 'center',
+        pointerEvents: 'none',
+        zIndex: 48,
+        transform: `translateY(${interpolate(enter, [0, 1], [-88, 0]) - exit * 82}px) scale(${interpolate(enter, [0, 1], [0.92, 1]) * (1 - exit * 0.06)})`,
+        opacity: fadeIn * (1 - exit),
+      }}
+    >
+      <div
+        style={{
+          position: 'relative',
+          overflow: 'hidden',
+          width: '100%',
+          maxWidth: 880,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 16,
+          background: 'linear-gradient(135deg, rgba(16,22,40,0.92) 0%, rgba(28,36,64,0.92) 100%)',
+          border: '3.5px solid #FFD166',
+          borderRadius: 999,
+          padding: '10px 14px 10px 12px',
+          boxShadow: '0 14px 28px rgba(8,12,24,0.48)',
+          boxSizing: 'border-box',
+        }}
+      >
+        {/* Silky sweeping highlight sheen */}
+        <div
+          style={{
+            position: 'absolute',
+            top: -20,
+            bottom: -20,
+            left: sheenX,
+            width: 150,
+            background: 'linear-gradient(110deg, transparent 15%, rgba(255,255,255,0.18) 50%, transparent 85%)',
+            transform: 'skewX(-18deg)',
+            pointerEvents: 'none',
+          }}
+        />
+        <div style={{ display: 'flex', alignItems: 'center', gap: 14, position: 'relative' }}>
+          <div
+            style={{
+              width: 62,
+              height: 62,
+              borderRadius: 999,
+              backgroundColor: '#FFF7E6',
+              border: '3px solid #FFD166',
+              overflow: 'hidden',
+              flexShrink: 0,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            <Img
+              src={staticFile('po_frames/07_happy_celebrate/f_0040.webp')}
+              style={{ width: 84, height: 84, objectFit: 'cover', transform: 'translateY(6px)' }}
+            />
+          </div>
+          <div>
+            <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 31, color: '#FFFDF7', lineHeight: 1.08, whiteSpace: 'nowrap' }}>
+              {title}
+            </div>
+            <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 21, color: '#FDE68A', lineHeight: 1.15, whiteSpace: 'nowrap' }}>
+              {subtitle}
+            </div>
+          </div>
+        </div>
+
+        <div style={{ position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+          {/* Soft golden ripple expanding on activation */}
+          {clicked && rippleP < 0.99 && (
+            <div
+              style={{
+                position: 'absolute',
+                inset: -6,
+                borderRadius: 999,
+                border: '3px solid #FFD166',
+                transform: `scale(${1 + rippleP * 0.42})`,
+                opacity: (1 - rippleP) * 0.85,
+                pointerEvents: 'none',
+              }}
+            />
+          )}
+          <div
+            style={{
+              position: 'relative',
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 8,
+              background: clicked
+                ? 'linear-gradient(135deg, #16A34A 0%, #22C55E 100%)'
+                : 'linear-gradient(135deg, #FF5A36 0%, #FF8A3D 100%)',
+              color: '#FFFFFF',
+              border: '3px solid rgba(255,255,255,0.85)',
+              borderRadius: 999,
+              padding: '8px 24px 6px',
+              fontFamily: FONT,
+              fontWeight: 800,
+              fontSize: 28,
+              lineHeight: 1.2,
+              whiteSpace: 'nowrap',
+              boxShadow: clicked ? '0 0 18px rgba(34,197,94,0.55)' : '0 0 18px rgba(255,90,54,0.5)',
+              transform: `scale(${btnScale})`,
+            }}
+          >
+            <span>{clicked ? '✓ Đã theo dõi' : '+ Theo dõi'}</span>
+            <span
+              style={{
+                display: 'inline-block',
+                transform: `rotate(${bellRot}deg) scale(${clicked ? interpolate(clickSpring, [0, 1], [1.3, 1]) : 1})`,
+                fontSize: 26,
+              }}
+            >
+              🔔
+            </span>
+          </div>
+          {/* 8 delicate glowing gold sparkles on click */}
+          {clicked &&
+            dt < 20 &&
+            Array.from({ length: 8 }, (_, i) => {
+              const a = (i / 8) * Math.PI * 2 + 0.2;
+              const d = interpolate(dt, [0, 20], [18, 86], { ...CLAMP, easing: Easing.out(Easing.cubic) });
+              const op = interpolate(dt, [6, 20], [0.95, 0], CLAMP);
+              return (
+                <div
+                  key={i}
+                  style={{
+                    position: 'absolute',
+                    left: '50%',
+                    top: '50%',
+                    width: i % 2 ? 10 : 7,
+                    height: i % 2 ? 10 : 7,
+                    borderRadius: 999,
+                    backgroundColor: i % 2 ? '#FFD166' : '#FFFDF7',
+                    boxShadow: '0 0 8px #FFD166',
+                    transform: `translate(${Math.cos(a) * d - 5}px, ${Math.sin(a) * d - 5}px)`,
+                    opacity: op,
+                    pointerEvents: 'none',
+                  }}
+                />
+              );
+            })}
+        </div>
+      </div>
+    </div>
   );
 };
 

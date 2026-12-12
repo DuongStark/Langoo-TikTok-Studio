@@ -1,0 +1,9 @@
+{
+  "style": "Style: hand-painted 2D gouache illustration, warm indie picture-book feel, visible brush and paper texture, soft slightly wobbly dark-brown ink outlines, flat soft lighting. No 3D render, no photorealism. Never draw any text, letters, numbers, kana, kanji or logos. Never draw any person, hand, animal or character.",
+  "refs": ["public/episodes/ph01-neko-kaburu/art/bg_noh_stage.png"],
+  "items": {
+    "bg_shogi_room": "Vertical portrait 9:16 background (1024x1536). Straight top-down view of a big traditional Japanese shogi board made of golden kaya wood with a fine black grid of squares filling most of the frame, resting on a tatami mat room floor; along the bottom edge a strip of a sliding paper door (fusuma) with a dark frame, along the top edge a tokonoma alcove corner with a hanging scroll edge and a small ikebana vase, warm izakaya lamplight from above, a few scattered small dishes of edamame at the board corners. No pieces on the board.",
+    "prop_shogi_piece": "Square image (1024x1024). Single isolated object: one large traditional Japanese shogi piece, pentagonal wedge shape, pale yellow boxwood with fine wood grain, seen straight from the front, completely BLANK with no characters at all, a subtle soft shadow on its bevelled edge. Fills most of the frame. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient.",
+    "prop_glasses": "Landscape image (1536x1024). Two separate objects side by side with a wide green gap, none touching the edges: (1) a tall glass of golden beer with a thick white foam head; (2) a tall glass of iced oolong tea, amber-brown with ice cubes. Front view. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient."
+  }
+}

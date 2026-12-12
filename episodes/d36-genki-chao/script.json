@@ -1,0 +1,241 @@
+{
+  "id": "d36-genki-chao",
+  "day": 36,
+  "title": "Người Nhật không nói Ogenki desu ka mỗi ngày!",
+  "format": "noi-nhu-nguoi-nhat",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sakura_cafe",
+  "word": {
+    "jp": "お元気ですか → 最近どう？ · お疲れ様",
+    "kana": "おげんきですか / さいきんどう・おつかれさま",
+    "romaji": "ogenki desu ka → saikin dō? · otsukaresama",
+    "meaning": "lâu ngày không gặp mới hỏi · dạo này sao rồi"
+  },
+  "creative": {
+    "idea": "Cả tập diễn ra trên một mặt bàn viết thư kiểu Nhật xưa, vẽ tay gouache 2D: Pô ngồi giữa chồng bưu thiếp cổ và phong thư máy bay viền sọc đỏ-xanh. Câu お元気ですか nằm trên một tấm bưu thiếp đường dài, bị con dấu bưu điện LÂU NGÀY KHÔNG GẶP đóng lên, tức là câu này thuộc về thư từ và những lần rất lâu mới gặp lại. Ba câu dùng hằng ngày thì không cần tem, không cần phong bì: chúng là ba mẩu giấy nhắn nhỏ Pô trao tận tay. Tấm bưu thiếp お元気ですか là đạo cụ xuyên suốt: rơi xuống bàn ở khung đầu, bị cất vào phong thư ở giữa, và được thả vào thùng thư đỏ ở khung cuối.",
+    "moments": [
+      "hook: ngay frame 0 tấm bưu thiếp máy bay viền đỏ-xanh ghi お元気ですか nằm kín mặt bàn, Pô giật mình cầm bút lông; con dấu bưu điện tròn LÂU NGÀY KHÔNG GẶP đập xuống làm lọ mực và chồng tem nảy lên đúng lúc Pô nói sắp đi xa",
+      "giữa: tấm bưu thiếp được lật mặt sau, hiện đường bay nét đứt nối hai thành phố xa nhau và dòng chữ rất lâu mới gặp lại, rồi trượt vào phong thư máy bay; sau đó ba mẩu giấy nhắn lần lượt bung ra khỏi ngăn kéo bàn: おはよう kèm mặt trời vẽ màu nước, 最近どう？ kèm hai tách trà, お疲れ様 kèm lon cà phê đặt lên bàn làm việc, mỗi mẩu được Pô đẩy thẳng sang tay người nhận chứ không dán tem",
+      "kết: ba mẩu giấy nhắn xếp thành hàng trên bàn, Pô thả tấm bưu thiếp お元気ですか vào thùng thư đỏ, phong thư bay ngược lên rồi rơi lại xuống mặt bàn đúng tư thế của khung mở đầu để video lặp liền mạch"
+    ],
+    "different": "Khác d34 (trang manga công sở đen trắng, cao trào là cả phòng đóng băng vì một cú hiểu lầm): tập này dùng chất liệu gouache màu ấm trên bàn bưu thiếp cổ, không có cảnh hiểu lầm xã hội mà kể bằng phép so sánh vật lý giữa thứ phải gửi qua bưu điện (お元気ですか) và thứ trao tận tay mỗi ngày (ba mẩu giấy nhắn). Chỉ có một mình Pô, đạo cụ nối vòng lặp là tấm bưu thiếp máy bay và con dấu bưu điện."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "d36_postcard",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "NGƯỜI NHẬT KHÔNG NÓI" },
+          { "t": "OGENKI DESU KA MỖI NGÀY!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.16,
+          "speed": 1.06,
+          "gap": 0.14,
+          "say": "Người Nhật *không nói Ogenki desu ka* mỗi ngày đâu, nói vậy bạn tưởng cậu sắp đi xa đó!",
+          "tts": "Người Nhật không nói ô ghen ki đê sự ca mỗi ngày đâu, nói vậy bạn tưởng cậu sắp đi xa đó!",
+          "cues": [
+            { "do": "postcard_drop", "atSec": 0.02, "sfx": "whoosh", "vol": 0.8 },
+            { "do": "postmark_stamp", "on": "sắp đi xa", "sfx": "slap", "vol": 0.88 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "d36_postcard",
+        "phase": "why",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "why",
+          "po": "think",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Hồi mới học ai cũng tưởng câu {ja} dùng để hỏi thăm mỗi sáng, ai dè câu này chỉ dùng khi *rất lâu mới gặp lại* hoặc viết thư!",
+          "ja": {
+            "text": "おげんきですか",
+            "kanji": "お元気ですか",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "postcard_flip", "on": "ai dè", "sfx": "flip", "vol": 0.82 },
+            { "do": "airmail_seal", "on": "viết thư", "sfx": "v5_paper_rip", "vol": 0.78 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "d36_postcard",
+        "phase": "daily1",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "daily1",
+          "po": "wave",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Gặp bạn cùng lớp hay đồng nghiệp buổi sáng, chỉ cần cười tươi chào gọn {ja}, là *chào buổi sáng* siêu tự nhiên!",
+          "ja": {
+            "text": "おはよう",
+            "kanji": "おはよう",
+            "speakers": [13],
+            "pan": 0.08
+          },
+          "cues": [
+            { "do": "ohayou_pop", "on": "chào gọn", "sfx": "bell_shop", "vol": 0.78 },
+            { "do": "ohayou_ok", "on": "chào buổi sáng", "sfx": "v5_debate_ding", "vol": 0.78 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "d36_postcard",
+        "phase": "daily2",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "daily2",
+          "po": "cheer",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.12,
+          "ytSubNudge": "saikin_pop",
+          "say": "Còn muốn hỏi thăm bạn thân vài tuần chưa gặp, cứ nói nhẹ nhàng {ja}, nghĩa là *dạo này sao rồi*!",
+          "ja": {
+            "text": "さいきんどう",
+            "kanji": "最近どう？",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "saikin_pop", "on": "cứ nói", "sfx": "jingle_reveal", "vol": 0.85 },
+            { "do": "saikin_meaning", "on": "dạo này", "sfx": "pop", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "d36_postcard",
+        "phase": "daily3",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "daily3",
+          "po": "proud",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Với đồng nghiệp gặp hằng ngày ở công ty, câu mở lời tự nhiên nhất vẫn là {ja}, nghĩa là *hôm nay vất vả rồi*!",
+          "ja": {
+            "text": "おつかれさま",
+            "kanji": "お疲れ様",
+            "speakers": [13],
+            "pan": 0.08
+          },
+          "cues": [
+            { "do": "otsukare_pop", "on": "câu mở lời", "sfx": "page_turn", "vol": 0.8 },
+            { "do": "otsukare_ok", "on": "hôm nay", "sfx": "st_mission_clear", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "peach",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "d36_postcard",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ 3 CÂU NHẬT NGHE TƯỞNG KHEN AI DÈ ĐUỔI KHÉO!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "stare",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.06,
+          "say": "Cậu từng chào bạn Nhật bằng Ogenki desu ka mỗi sáng chưa, bình luận đi!",
+          "tts": "Cậu từng chào bạn Nhật bằng ô ghen ki đê sự ca mỗi sáng chưa, bình luận đi!",
+          "cues": [
+            { "do": "comment_pop", "on": "bình luận", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "wave",
+          "pan": -0.16,
+          "speed": 1.05,
+          "pace": "tight",
+          "say": "Ôn câu giao tiếp chuẩn người Nhật miễn phí trên *langoo.org* nha!",
+          "cues": [
+            { "do": "loop_mailbox", "atSec": 0.0, "sfx": "whoosh", "vol": 0.72 },
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NGƯỜI NHẬT KHÔNG NÓI OGENKI DESU KA MỖI NGÀY!",
+    "caption": "Người Nhật không nói Ogenki desu ka mỗi ngày đâu!\n\nお元気ですか (ogenki desu ka) — dùng khi rất lâu mới gặp lại hoặc viết thư, bưu thiếp\nGặp nhau buổi sáng: おはよう (ohayō) — chào buổi sáng\nBạn thân vài tuần chưa gặp: 最近どう？ (saikin dō?) — dạo này sao rồi\nĐồng nghiệp gặp hằng ngày: お疲れ様 (otsukaresama) — hôm nay vất vả rồi\n\nCậu từng chào bạn Nhật bằng Ogenki desu ka mỗi sáng chưa? Bình luận đi!\nÔn câu giao tiếp chuẩn người Nhật miễn phí trên langoo.org.",
+    "hashtags": [
+      "#noinhunguoinhat",
+      "#tiengnhatgiaotiep",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu từng chào bạn Nhật bằng お元気ですか mỗi sáng chưa? Bình luận đi!\n(Góc chuẩn Nhật: お元気ですか (おげんきですか) không sai ngữ pháp và cũng không thô lỗ, nhưng nghĩa của nó là hỏi “bạn có khỏe không” sau một khoảng thời gian không biết tin nhau. Vì vậy người Nhật dùng câu này trong thư từ, bưu thiếp, email, tin nhắn cho người ở xa, hoặc khi rất lâu mới gặp lại, thường đi cùng お久しぶりです. Hỏi câu này với người hôm qua vừa gặp sẽ nghe lạ, như thể hai người đã xa nhau lâu lắm. Gặp nhau buổi sáng thì chào おはよう với bạn bè, おはようございます với thầy cô, sếp, người lớn tuổi hơn. Với bạn thân một thời gian chưa gặp, 最近どう？ (さいきんどう) là cách hỏi “dạo này sao rồi” thân mật, chỉ dùng với người ngang hàng. Ở công ty, お疲れ様 hoặc lịch sự hơn là お疲れ様です (おつかれさまです) được dùng như câu chào và mở lời giữa đồng nghiệp suốt cả ngày, nghĩa đen là ghi nhận người kia đã vất vả. Ôn bộ câu giao tiếp hằng ngày miễn phí trên langoo.org!)"
+  }
+}

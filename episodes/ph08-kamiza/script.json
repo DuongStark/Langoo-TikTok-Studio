@@ -1,0 +1,176 @@
+{
+  "id": "ph08-kamiza",
+  "day": 6,
+  "title": "Chuyện Của Pô — 上座: tiệc tất niên, Pô ngồi luôn ghế sếp",
+  "format": "chuyen-cua-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sneaky_cat",
+  "word": {
+    "jp": "上座・下座",
+    "kana": "かみざ・しもざ",
+    "romaji": "kamiza · shimoza",
+    "meaning": "ghế dành cho sếp · chỗ gần cửa cho người mới"
+  },
+  "creative": {
+    "idea": "Phòng tiệc tất niên nhìn từ trên xuống thành một bàn cờ Shogi: mỗi người trong công ty là một quân cờ có ghi chức vụ, ô xa cửa nhất là ô của quân vua. Pô nhảy phóc vào đúng ô vua, cả bàn cờ đứng hình, rồi bị đẩy từng ô về sát cánh cửa.",
+    "moments": [
+      "hook: Pô ngồi chễm chệ trên ô vua giữa hàng quân 部長, 課長; các quân cờ rung lên quay mặt nhìn Pô, chữ 上座 đóng dấu đỏ dưới mông Pô",
+      "giữa: đường mũi tên chạy từ cửa lên ô vua để chỉ 上座 và 下座; hai ly bia và trà ô long cụng nhau, ly của Pô hạ thấp hơn",
+      "kết: quân Pô bị đẩy lùi từng ô về sát cửa, ôm sổ gọi món; thẻ tổng kết bốn từ + langoo.org"
+    ],
+    "different": "Lần đầu dùng bàn cờ Shogi làm sơ đồ chỗ ngồi, chức vụ thành quân cờ. Một tình huống có thật của mùa tiệc cuối năm ở Nhật."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "ph08_shogi",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [{ "t": "PÔ NGỒI GHẾ SẾP," }, { "t": "CẢ BÀN IM BẶT!", "accent": true }]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "smug",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Pô ngồi luôn ghế sếp, *cả bàn im bặt*!",
+          "tts": "Mình ngồi luôn ghế sếp, cả bàn im bặt!",
+          "cues": [
+            { "do": "plop", "atSec": 0.0, "sfx": "tick_wood", "vol": 0.85 },
+            { "do": "freeze", "on": "cả bàn im bặt", "sfx": "freeze", "vol": 0.7, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": { "set": "ph08_shogi", "phase": "story", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "setup",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Tiệc tất niên công ty ở Nhật gọi là {ja}, và Pô hớn hở chọn ngay chỗ trong cùng, *xa cửa nhất*.",
+          "tts": "Tiệc tất niên công ty ở Nhật gọi là {ja}, và mình hớn hở chọn ngay chỗ trong cùng, xa cửa nhất.",
+          "ja": { "text": "ぼうねんかい", "kanji": "忘年会", "speakers": [13], "pan": 0.0 },
+          "cues": [
+            { "do": "rewind", "atSec": 0.0, "sfx": "v5_whip_pan", "vol": 0.6 },
+            { "do": "hop", "on": "chọn ngay", "sfx": "boing", "vol": 0.6 }
+          ]
+        },
+        {
+          "id": "kamiza",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ai dè chỗ xa cửa nhất gọi là {ja}, là *ghế dành cho sếp*.",
+          "ja": { "text": "かみざ", "kanji": "上座", "speakers": [2], "pan": 0.0 },
+          "cues": [
+            { "do": "kamiza_stamp", "on": "ghế dành cho sếp", "sfx": "slap", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "shimoza",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Người mới thì ngồi {ja}, *gần cửa nhất*, để còn gọi món và rót nước cho cả bàn.",
+          "ja": { "text": "しもざ", "kanji": "下座", "speakers": [2], "pan": 0.0 },
+          "cues": [
+            { "do": "arrow", "on": "gần cửa nhất", "sfx": "whoosh", "vol": 0.6 },
+            { "do": "order", "on": "gọi món", "sfx": "bell_shop", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": { "set": "ph08_shogi", "phase": "kanpai", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "kanpai",
+          "po": "bow",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Lúc cụng ly và cùng hô to {ja}, nhớ để ly mình *thấp hơn ly sếp* một chút.",
+          "ja": { "text": "かんぱい", "kanji": "乾杯", "speakers": [13], "pan": 0.0 },
+          "cues": [
+            { "do": "glasses_in", "atSec": 0.0, "sfx": "swish_fast", "vol": 0.6 },
+            { "do": "clink", "on": "thấp hơn", "sfx": "answer_chime", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "tea",
+          "po": "wave",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Không uống được rượu thì cụng ly bằng *trà ô long* cũng được nha.",
+          "cues": [{ "do": "tea_swap", "on": "trà ô long", "sfx": "pop", "vol": 0.7 }]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": { "set": "ph08_shogi", "phase": "payoff", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "payoff",
+          "po": "phone",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn Pô thì bị dời ra sát cửa, kiêm luôn chân *gọi món* cả buổi tối.",
+          "tts": "Còn mình thì bị dời ra sát cửa, kiêm luôn chân gọi món cả buổi tối.",
+          "cues": [
+            { "do": "slide_down", "on": "dời ra", "sfx": "v5_whip_pan", "vol": 0.7 },
+            { "do": "orders", "on": "gọi món", "sfx": "bell_shop", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": { "set": "ph08_shogi", "phase": "outro", "noSceneSfx": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "say": "Pô lưu bốn từ này trên *langoo.org* rồi, cậu tra rồi lưu lại trước tiệc cuối năm nha!",
+          "tts": "Mình lưu bốn từ này trên langoo.org rồi, cậu tra rồi lưu lại trước tiệc cuối năm nha!",
+          "cues": [
+            { "do": "sum", "atSec": 0.0, "sfx": "page_turn", "vol": 0.7 },
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.75 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "PÔ NGỒI GHẾ SẾP, CẢ BÀN IM BẶT! 上座",
+    "caption": "Tiệc tất niên công ty Nhật, Pô ngồi luôn ghế sếp…\n\n• 忘年会 (ぼうねんかい) = tiệc tất niên\n• 上座 (かみざ) = chỗ xa cửa nhất, dành cho sếp / khách\n• 下座 (しもざ) = chỗ gần cửa, người mới ngồi để gọi món, rót nước\n• 乾杯 (かんぱい) = cụng ly, để ly mình thấp hơn ly sếp\n\nKhông uống được rượu thì cụng ly bằng trà ô long cũng không sao.\nLưu bốn từ này trên langoo.org trước tiệc cuối năm nha!",
+    "hashtags": ["#chuyencuapo", "#bonenkai", "#congtynhat", "#hoctiengnhat", "#meopo", "#langoo"],
+    "pinnedComment": "Công ty cậu có vụ chọn chỗ ngồi này không? Kể Pô nghe với!\n(Nói đủ hơn: 上座 thường là chỗ xa cửa ra vào nhất, gần hốc tường tokonoma nếu là phòng kiểu Nhật; 下座 là chỗ sát cửa. Nhiều công ty bây giờ thoải mái hơn, sếp có thể bảo cứ ngồi tự nhiên, khi đó cứ nghe theo sếp. Không ai bắt buộc phải uống rượu, cụng ly bằng nước ngọt hay trà là bình thường.)"
+  }
+}

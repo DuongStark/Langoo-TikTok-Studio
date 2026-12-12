@@ -1,0 +1,1321 @@
+{
+ "id": "d34-sayonara",
+ "day": 34,
+ "fps": 30,
+ "durationInFrames": 1104,
+ "audioSrc": "episodes/d34-sayonara/audio.m4a",
+ "tag": "NÓI NHƯ NGƯỜI NHẬT",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "お先に失礼します",
+  "kana": "おさきにしつれいします",
+  "romaji": "osaki ni shitsurei shimasu",
+  "meaning": "em xin phép về trước"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "d34_manga",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "ĐỪNG NÓI SAYONARA VỚI SẾP,"
+     },
+     {
+      "t": "TƯỞNG TỚ NGHỈ VIỆC!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 133,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đừng nói Sayonara với sếp, tớ vừa chào một câu mà cả công ty tưởng tớ ",
+        "hl": false
+       },
+       {
+        "t": "nghỉ việc",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        13,
+        17
+       ],
+       [
+        19,
+        21
+       ],
+       [
+        25,
+        26
+       ],
+       [
+        31,
+        29
+       ],
+       [
+        37,
+        33
+       ],
+       [
+        43,
+        38
+       ],
+       [
+        56,
+        42
+       ],
+       [
+        62,
+        46
+       ],
+       [
+        69,
+        49
+       ],
+       [
+        77,
+        52
+       ],
+       [
+        86,
+        57
+       ],
+       [
+        95,
+        60
+       ],
+       [
+        101,
+        66
+       ],
+       [
+        109,
+        69
+       ],
+       [
+        115,
+        74
+       ],
+       [
+        121,
+        80
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        26,
+        0
+       ],
+       [
+        26,
+        80,
+        31
+       ]
+      ],
+      "doneAt": 128
+     },
+     "cues": [
+      {
+       "do": "boom",
+       "at": 1
+      },
+      {
+       "do": "rip",
+       "at": 43
+      },
+      {
+       "do": "freeze",
+       "at": 115
+      }
+     ]
+    }
+   ],
+   "to": 133
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "d34_manga",
+    "phase": "flashback",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 133,
+   "beats": [
+    {
+     "id": "flashback",
+     "from": 133,
+     "to": 274,
+     "po": "panic",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Lúc sáu giờ chiều tớ cười tươi chào sếp ",
+        "hl": false
+       },
+       {
+        "t": "さようなら",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", tưởng lịch sự ai dè cả phòng đóng băng!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        17,
+        17
+       ],
+       [
+        23,
+        20
+       ],
+       [
+        31,
+        25
+       ],
+       [
+        37,
+        30
+       ],
+       [
+        43,
+        35
+       ],
+       [
+        48,
+        39
+       ],
+       [
+        59,
+        41
+       ],
+       [
+        64,
+        42
+       ],
+       [
+        68,
+        43
+       ],
+       [
+        72,
+        44
+       ],
+       [
+        77,
+        45
+       ],
+       [
+        87,
+        52
+       ],
+       [
+        91,
+        57
+       ],
+       [
+        99,
+        60
+       ],
+       [
+        105,
+        63
+       ],
+       [
+        109,
+        66
+       ],
+       [
+        114,
+        69
+       ],
+       [
+        121,
+        75
+       ],
+       [
+        126,
+        80
+       ],
+       [
+        130,
+        86
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        46,
+        0
+       ],
+       [
+        46,
+        86,
+        87
+       ]
+      ],
+      "doneAt": 136
+     },
+     "cues": [
+      {
+       "do": "clock_six",
+       "at": 133
+      },
+      {
+       "do": "room_freeze",
+       "at": 259
+      }
+     ],
+     "ja": {
+      "from": 192,
+      "to": 214
+     }
+    }
+   ],
+   "to": 274
+  },
+  {
+   "stage": "hook",
+   "tint": "blue",
+   "props": {
+    "set": "d34_manga",
+    "phase": "why",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 274,
+   "beats": [
+    {
+     "id": "why",
+     "from": 274,
+     "to": 460,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Thực ra ",
+        "hl": false
+       },
+       {
+        "t": "さようなら",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": " mang cảm giác ",
+        "hl": false
+       },
+       {
+        "t": "chia tay rất lâu",
+        "hl": true
+       },
+       {
+        "t": " mới gặp lại, nên người đi làm gần như không nói mỗi ngày!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        18,
+        9
+       ],
+       [
+        23,
+        10
+       ],
+       [
+        28,
+        11
+       ],
+       [
+        32,
+        12
+       ],
+       [
+        37,
+        13
+       ],
+       [
+        48,
+        18
+       ],
+       [
+        54,
+        22
+       ],
+       [
+        60,
+        27
+       ],
+       [
+        70,
+        32
+       ],
+       [
+        77,
+        36
+       ],
+       [
+        82,
+        40
+       ],
+       [
+        90,
+        44
+       ],
+       [
+        96,
+        48
+       ],
+       [
+        103,
+        52
+       ],
+       [
+        108,
+        57
+       ],
+       [
+        123,
+        61
+       ],
+       [
+        128,
+        67
+       ],
+       [
+        133,
+        70
+       ],
+       [
+        139,
+        74
+       ],
+       [
+        145,
+        78
+       ],
+       [
+        150,
+        82
+       ],
+       [
+        157,
+        88
+       ],
+       [
+        163,
+        92
+       ],
+       [
+        169,
+        96
+       ],
+       [
+        174,
+        102
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        48,
+        0
+       ],
+       [
+        48,
+        102,
+        103
+       ]
+      ],
+      "doneAt": 182
+     },
+     "cues": [
+      {
+       "do": "strike_sayonara",
+       "at": 344
+      },
+      {
+       "do": "stamp_no",
+       "at": 431
+      }
+     ],
+     "ja": {
+      "from": 292,
+      "to": 316
+     }
+    }
+   ],
+   "to": 460
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "d34_manga",
+    "phase": "osakini",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 460,
+   "beats": [
+    {
+     "id": "osakini",
+     "from": 460,
+     "to": 612,
+     "po": "bow",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Muốn về trước ở công ty Nhật, cậu phải nói ",
+        "hl": false
+       },
+       {
+        "t": "お先に失礼します",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "em xin phép về trước",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        9,
+        13
+       ],
+       [
+        15,
+        15
+       ],
+       [
+        20,
+        20
+       ],
+       [
+        25,
+        23
+       ],
+       [
+        28,
+        29
+       ],
+       [
+        41,
+        33
+       ],
+       [
+        46,
+        38
+       ],
+       [
+        50,
+        42
+       ],
+       [
+        60,
+        44
+       ],
+       [
+        66,
+        45
+       ],
+       [
+        71,
+        46
+       ],
+       [
+        77,
+        47
+       ],
+       [
+        83,
+        48
+       ],
+       [
+        88,
+        49
+       ],
+       [
+        94,
+        50
+       ],
+       [
+        99,
+        51
+       ],
+       [
+        111,
+        58
+       ],
+       [
+        115,
+        61
+       ],
+       [
+        119,
+        64
+       ],
+       [
+        123,
+        68
+       ],
+       [
+        129,
+        73
+       ],
+       [
+        136,
+        76
+       ],
+       [
+        142,
+        83
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        29,
+        0
+       ],
+       [
+        29,
+        52,
+        41
+       ],
+       [
+        52,
+        83,
+        111
+       ]
+      ],
+      "doneAt": 147
+     },
+     "cues": [
+      {
+       "do": "osakini_reveal",
+       "at": 506
+      },
+      {
+       "do": "meaning_pop",
+       "at": 579
+      }
+     ],
+     "ytSubNudge": 518,
+     "ja": {
+      "from": 520,
+      "to": 565
+     }
+    }
+   ],
+   "to": 612
+  },
+  {
+   "stage": "hook",
+   "tint": "sage",
+   "props": {
+    "set": "d34_manga",
+    "phase": "reply",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 612,
+   "beats": [
+    {
+     "id": "reply1",
+     "from": 612,
+     "to": 738,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đồng nghiệp ở lại sẽ đáp ",
+        "hl": false
+       },
+       {
+        "t": "お疲れ様でした",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "hôm nay vất vả rồi",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        11
+       ],
+       [
+        10,
+        13
+       ],
+       [
+        14,
+        17
+       ],
+       [
+        19,
+        20
+       ],
+       [
+        24,
+        24
+       ],
+       [
+        39,
+        26
+       ],
+       [
+        45,
+        27
+       ],
+       [
+        50,
+        28
+       ],
+       [
+        55,
+        29
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        65,
+        31
+       ],
+       [
+        71,
+        32
+       ],
+       [
+        82,
+        39
+       ],
+       [
+        87,
+        42
+       ],
+       [
+        92,
+        46
+       ],
+       [
+        98,
+        50
+       ],
+       [
+        106,
+        54
+       ],
+       [
+        111,
+        57
+       ],
+       [
+        116,
+        62
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        33,
+        0
+       ],
+       [
+        33,
+        62,
+        82
+       ]
+      ],
+      "doneAt": 122
+     },
+     "cues": [
+      {
+       "do": "otsukare_pop",
+       "at": 631
+      },
+      {
+       "do": "otsukare_ok",
+       "at": 704
+      }
+     ],
+     "ja": {
+      "from": 651,
+      "to": 688
+     }
+    },
+    {
+     "id": "reply2",
+     "from": 738,
+     "to": 850,
+     "po": "wave",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn chào bạn thân mỗi ngày thì cứ nói ngắn gọn ",
+        "hl": false
+       },
+       {
+        "t": "またね",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": " cho tự nhiên nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        17,
+        17
+       ],
+       [
+        22,
+        21
+       ],
+       [
+        27,
+        26
+       ],
+       [
+        32,
+        30
+       ],
+       [
+        40,
+        33
+       ],
+       [
+        46,
+        37
+       ],
+       [
+        50,
+        42
+       ],
+       [
+        55,
+        46
+       ],
+       [
+        67,
+        48
+       ],
+       [
+        72,
+        49
+       ],
+       [
+        77,
+        50
+       ],
+       [
+        89,
+        54
+       ],
+       [
+        94,
+        57
+       ],
+       [
+        98,
+        63
+       ],
+       [
+        102,
+        68
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        26,
+        0
+       ],
+       [
+        26,
+        68,
+        32
+       ]
+      ],
+      "doneAt": 108
+     },
+     "cues": [
+      {
+       "do": "matane_swipe",
+       "at": 750
+      },
+      {
+       "do": "matane_done",
+       "at": 832
+      }
+     ],
+     "ja": {
+      "from": 805,
+      "to": 820
+     }
+    }
+   ],
+   "to": 850
+  },
+  {
+   "stage": "langoo",
+   "tint": "peach",
+   "props": {
+    "set": "d34_manga",
+    "phase": "outro",
+    "noSceneSfx": true,
+    "teaser": "TẬP SAU ▸ TẤT THỦNG Ở NHÀ BẠN NHẬT: CHỌN A, B HAY C?"
+   },
+   "start": [],
+   "from": 850,
+   "beats": [
+    {
+     "id": "cta1",
+     "from": 850,
+     "to": 966,
+     "po": "stare",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cậu cũng từng tưởng sayonara dùng hằng ngày đúng không, bình luận thú nhận đi!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        10,
+        8
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        25,
+        19
+       ],
+       [
+        31,
+        28
+       ],
+       [
+        38,
+        33
+       ],
+       [
+        44,
+        38
+       ],
+       [
+        51,
+        43
+       ],
+       [
+        58,
+        48
+       ],
+       [
+        64,
+        55
+       ],
+       [
+        71,
+        60
+       ],
+       [
+        85,
+        65
+       ],
+       [
+        92,
+        69
+       ],
+       [
+        99,
+        74
+       ],
+       [
+        106,
+        78
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        55,
+        0
+       ],
+       [
+        55,
+        78,
+        71
+       ]
+      ],
+      "doneAt": 113
+     },
+     "cues": [
+      {
+       "do": "comment_pop",
+       "at": 921
+      }
+     ]
+    },
+    {
+     "id": "cta2",
+     "from": 966,
+     "to": 1104,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ôn câu công sở miễn phí trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " nha, tớ đi trả bó hoa cho sếp đây!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        24,
+        19
+       ],
+       [
+        31,
+        23
+       ],
+       [
+        37,
+        28
+       ],
+       [
+        42,
+        39
+       ],
+       [
+        73,
+        44
+       ],
+       [
+        78,
+        47
+       ],
+       [
+        91,
+        50
+       ],
+       [
+        95,
+        54
+       ],
+       [
+        103,
+        57
+       ],
+       [
+        107,
+        61
+       ],
+       [
+        113,
+        65
+       ],
+       [
+        118,
+        69
+       ],
+       [
+        124,
+        74
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        44,
+        0
+       ],
+       [
+        44,
+        74,
+        78
+       ]
+      ],
+      "doneAt": 133
+     },
+     "cues": [
+      {
+       "do": "langoo_ping",
+       "at": 1008
+      },
+      {
+       "do": "loop_bouquet",
+       "at": 1069
+      }
+     ]
+    }
+   ],
+   "to": 1104
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.4,
+  "bgm": "po_sneaky_cat"
+ }
+}

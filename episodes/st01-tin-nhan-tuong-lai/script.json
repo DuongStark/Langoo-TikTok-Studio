@@ -1,0 +1,426 @@
+{
+  "id": "st01-tin-nhan-tuong-lai",
+  "day": 1,
+  "mode": "story",
+  "format": "po-va-lu",
+  "title": "Tin nhắn từ 5 phút sau — Phi vụ tranh hộp gà rán giữa Pô và Lu",
+  "bgm": "po_sneaky_cat",
+  "bgmStartSec": 9,
+  "creative": {
+    "idea": "Pô nhận tin nhắn từ nick mới mang tên chính mình tự xưng là Pô ở 5 phút sau, bị Cún Lu thao túng tự bê hộp gà ra đặt đúng bàn sát vách ngăn ban công, rồi Pô phản công bằng đúng sự thật khiến Lu hiếu thắng cắn trúng miếng gà siêu cay và phải trả lại đủ 1.200 yên tiền gà để đổi lấy ly sữa",
+    "moments": [
+      "hook: Pô rưới tương ớt 激辛 lên miếng gà to nhất song song tin nhắn từ 5 phút sau -> đèn tắt tối om chỉ còn ánh màn hình điện thoại",
+      "giữa: bỏ mặc ví tiền ôm gà chạy trốn, bụng réo dưới chăn bị Pô mắng, rồi khoảng lặng 1,5s không nhạc khi mở rèm thấy bàn trống + tờ ごちそうさま và tiếng nhai gà giòn tan bên cạnh",
+      "kết: 3 khung giải mã gọn (Story + app đèn 照明 オフ + sơ đồ ngang 2 ban công), Pô hé rèm gài bẫy ngược bằng sự thật khiến Lu cay xè phải chuyển khoản ¥1,200 và nhận ly sữa qua đúng bàn ban công kèm câu ごゆっくりどうぞ"
+    ],
+    "different": "Tập đầu tiên chuyển hướng hoạt hình giải trí hai tầng trải nghiệm (mode story): không giảng bài, không CTA quảng cáo, cốt truyện đấu trí đối xứng giữa Pô và Lu với tiếng Nhật cài ngầm tự nhiên"
+  },
+  "word": {
+    "jp": "ごゆっくりどうぞ",
+    "kana": "ごゆっくりどうぞ",
+    "romaji": "goyukkuri dōzo",
+    "meaning": "cứ từ từ thưởng thức nha"
+  },
+  "vocab": [
+    { "jp": "激辛", "kana": "げきから", "meaning": "siêu cay" },
+    { "jp": "未来からのメッセージ", "kana": "みらいからのめっせーじ", "meaning": "tin nhắn từ tương lai" },
+    { "jp": "絶対に開けるな", "kana": "ぜったいにあけるな", "meaning": "tuyệt đối đừng mở" },
+    { "jp": "今すぐ！", "kana": "いますぐ", "meaning": "ngay bây giờ!" },
+    { "jp": "ごちそうさま！", "kana": "ごちそうさま", "meaning": "cảm ơn vì bữa ăn!" },
+    { "jp": "照明 オフ", "kana": "しょうめい おふ", "meaning": "tắt đèn" },
+    { "jp": "ごゆっくりどうぞ", "kana": "ごゆっくりどうぞ", "meaning": "cứ từ từ thưởng thức nha" }
+  ],
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "fm_hook",
+        "noEndHold": true
+      },
+      "beats": [
+        {
+          "id": "s1_sauce",
+          "po": "smug",
+          "say": "",
+          "durationSec": 2.1,
+          "cues": [
+            { "do": "phone_ding", "atSec": 1.65, "sfx": "msg_pop", "vol": 0.78 }
+          ]
+        },
+        {
+          "id": "s1_read",
+          "po": "think",
+          "say": "",
+          "durationSec": 2.7
+        },
+        {
+          "id": "s1_off",
+          "po": "think",
+          "pace": "tight",
+          "say": "Thằng nào *rảnh chuyện* vậy trời?",
+          "tts": "Thằng nào rảnh chuyện vậy trời?"
+        },
+        {
+          "id": "s1_blackout",
+          "po": "shock",
+          "say": "",
+          "durationSec": 1.35,
+          "musicMute": true,
+          "sfx": "light_switch",
+          "sfxVol": 0.92
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "fm_knock",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "beats": [
+        {
+          "id": "s2_msg2",
+          "po": "nervous",
+          "say": "",
+          "durationSec": 2.5,
+          "cues": [
+            { "do": "light_on", "atSec": 0.0, "sfx": "light_switch", "vol": 0.65 },
+            { "do": "msg2", "atSec": 0.45, "sfx": "msg_pop", "vol": 0.78 }
+          ]
+        },
+        {
+          "id": "s2_doubt",
+          "po": "nervous",
+          "pace": "tight",
+          "say": "Khoan đã, *trùng hợp* thôi chứ?",
+          "tts": "Khoan đã, trùng hợp thôi chứ?"
+        },
+        {
+          "id": "s2_knocksfx",
+          "po": "shock",
+          "say": "",
+          "durationSec": 0.9,
+          "sfx": "knock_door",
+          "sfxVol": 0.92
+        },
+        {
+          "id": "s2_knock",
+          "po": "shock",
+          "voice": "lu",
+          "pace": "tight",
+          "say": "Này, mở cửa đi, thơm mùi *gà rán* quá!",
+          "tts": "Này, mở cửa đi, thơm mùi gà rán quá!"
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "fm_trap",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "beats": [
+        {
+          "id": "s3_key",
+          "po": "nervous",
+          "voice": "lu",
+          "pace": "tight",
+          "say": "Đợi tao về lấy *chìa khóa dự phòng* mày gửi tao nhé!",
+          "tts": "Đợi tao về lấy chìa khóa dự phòng mày gửi tao nhé!",
+          "cues": [
+            { "do": "lamp_off", "atSec": 0.0, "sfx": "light_switch", "vol": 0.55 }
+          ]
+        },
+        {
+          "id": "s3_msg3",
+          "po": "nervous",
+          "say": "",
+          "durationSec": 3.2,
+          "cues": [
+            { "do": "steps", "atSec": 0.0, "sfx": "footsteps_away", "vol": 0.85 },
+            { "do": "msg3", "atSec": 0.85, "sfx": "msg_pop", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "s3_decide",
+          "po": "think",
+          "pace": "tight",
+          "say": "Tin hay không tính sau, *giấu gà* trước đã!",
+          "tts": "Tin hay không tính sau, giấu gà trước đã!"
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "fm_hide",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "beats": [
+        {
+          "id": "s4_wallet",
+          "po": "think",
+          "say": "",
+          "durationSec": 3.4,
+          "cues": [
+            { "do": "push_wallet", "atSec": 1.65, "sfx": "swish_fast", "vol": 0.72 },
+            { "do": "grab_chicken", "atSec": 2.25, "sfx": "pop", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "s4_place",
+          "po": "panic",
+          "say": "",
+          "durationSec": 3.9,
+          "cues": [
+            { "do": "set_down", "atSec": 1.35, "sfx": "pop", "vol": 0.65 },
+            { "do": "close_curtain", "atSec": 3.15, "sfx": "curtain_slide", "vol": 0.82 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "fm_blanket",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "beats": [
+        {
+          "id": "s5_belly",
+          "po": "blanket",
+          "say": "",
+          "durationSec": 2.2,
+          "musicMute": true,
+          "cues": [
+            { "do": "growl", "atSec": 0.8, "sfx": "stomach_growl", "vol": 0.9 }
+          ]
+        },
+        {
+          "id": "s5_shush",
+          "po": "blanket",
+          "pace": "normal",
+          "hold": 1.25,
+          "musicMute": true,
+          "say": "Im đi, nó *nghe thấy* bây giờ!",
+          "tts": "Im đi, nó nghe thấy bây giờ!"
+        },
+        {
+          "id": "s5_relief",
+          "po": "cheer",
+          "pace": "tight",
+          "say": "May quá, chắc nó *bỏ cuộc* rồi!",
+          "tts": "May quá, chắc nó bỏ cuộc rồi!"
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "fm_empty",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "beats": [
+        {
+          "id": "s6_silence",
+          "po": "dizzy",
+          "say": "",
+          "durationSec": 3.8,
+          "musicMute": true,
+          "cues": [
+            { "do": "open_curtain", "atSec": 0.0, "sfx": "curtain_slide", "vol": 0.82 },
+            { "do": "wind", "atSec": 0.55, "sfx": "night_wind", "vol": 0.52 }
+          ]
+        },
+        {
+          "id": "s6_crunch",
+          "po": "shock",
+          "say": "",
+          "durationSec": 2.3,
+          "musicMute": true,
+          "cues": [
+            { "do": "crunch", "atSec": 0.25, "sfx": "crunch_bite", "vol": 0.95 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "fm_flashback",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "beats": [
+        {
+          "id": "s7_lu",
+          "po": "dizzy",
+          "voice": "lu",
+          "pace": "tight",
+          "say": "Cảm ơn *mày ở tương lai* nhé!",
+          "tts": "Cảm ơn mày ở tương lai nhé!"
+        },
+        {
+          "id": "s7_fb1",
+          "po": "smug",
+          "say": "",
+          "durationSec": 2.5,
+          "cues": [
+            { "do": "snap1", "atSec": 0.0, "sfx": "camera_shutter", "vol": 0.72 },
+            { "do": "tap_light", "atSec": 1.35, "sfx": "light_switch", "vol": 0.75 }
+          ]
+        },
+        {
+          "id": "s7_fb2",
+          "po": "smug",
+          "say": "",
+          "durationSec": 2.5,
+          "cues": [
+            { "do": "snap2", "atSec": 0.0, "sfx": "camera_shutter", "vol": 0.72 },
+            { "do": "walk_back", "atSec": 0.9, "sfx": "footsteps_away", "vol": 0.65 }
+          ]
+        },
+        {
+          "id": "s7_fb3",
+          "po": "smug",
+          "say": "",
+          "durationSec": 2.8,
+          "cues": [
+            { "do": "snap3", "atSec": 0.0, "sfx": "camera_shutter", "vol": 0.72 },
+            { "do": "grab_over", "atSec": 1.2, "sfx": "pop", "vol": 0.75 }
+          ]
+        },
+        {
+          "id": "s7_lastpiece",
+          "po": "angry",
+          "voice": "lu",
+          "pace": "normal",
+          "say": "Miếng to ngon nhất phải *để ăn cuối* chứ!",
+          "tts": "Miếng to ngon nhất phải để ăn cuối chứ!"
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "fm_counter",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "beats": [
+        {
+          "id": "s8_hesitate",
+          "po": "smug",
+          "say": "",
+          "durationSec": 3.7,
+          "cues": [
+            { "do": "put_down", "atSec": 1.85, "sfx": "pop", "vol": 0.55 },
+            { "do": "po_send", "atSec": 2.85, "sfx": "msg_pop", "vol": 0.75 }
+          ]
+        },
+        {
+          "id": "s8_msg_rev",
+          "po": "think",
+          "say": "",
+          "durationSec": 3.1,
+          "cues": [
+            { "do": "msg_lu", "atSec": 0.1, "sfx": "msg_pop", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "s8_bite",
+          "po": "smug",
+          "voice": "lu",
+          "pace": "tight",
+          "hold": 0.95,
+          "say": "À, muốn tao *chừa lại* cho mày chứ gì?",
+          "tts": "À, muốn tao chừa lại cho mày chứ gì?",
+          "cues": [
+            { "do": "bite_big", "afterVoice": true, "afterVoiceSec": 0.12, "sfx": "crunch_bite", "vol": 0.95, "musicBreakSec": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "fm_payoff",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "beats": [
+        {
+          "id": "s9_spicy",
+          "po": "smug",
+          "voice": "lu",
+          "pace": "tight",
+          "say": "Cay quá! *Cứu tao với!* Nước đâu rồi!",
+          "tts": "Cay quá! Cứu tao với! Nước đâu rồi!",
+          "cues": [
+            { "do": "sizzle", "atSec": 0.0, "sfx": "hot_sizzle", "vol": 0.55 }
+          ]
+        },
+        {
+          "id": "s9_bill",
+          "po": "smug",
+          "pace": "tight",
+          "say": "Tiền gà, *một nghìn hai*.",
+          "tts": "Tiền gà, một nghìn hai.",
+          "cues": [
+            { "do": "show_bill", "atSec": 0.1, "sfx": "pop", "vol": 0.78 }
+          ]
+        },
+        {
+          "id": "s9_transfer",
+          "po": "proud",
+          "say": "",
+          "durationSec": 1.9,
+          "cues": [
+            { "do": "paid", "atSec": 0.15, "sfx": "transfer_ding", "vol": 0.88 }
+          ]
+        },
+        {
+          "id": "s9_serve",
+          "po": "smug",
+          "pace": "dramatic",
+          "hold": 1.05,
+          "say": "{ja}",
+          "ja": {
+            "text": "ごゆっくりどうぞ",
+            "kanji": "ごゆっくりどうぞ",
+            "speakers": [2]
+          },
+          "cues": [
+            { "do": "slide_milk", "atSec": 0.05, "sfx": "gulp_milk", "vol": 0.82 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NẾU MÀY Ở 5 PHÚT SAU NHẮN TIN?",
+    "caption": "Bạn sẽ làm gì nếu nhận được tin nhắn từ chính mình ở 5 phút sau? 😭🍗 Hai đứa bạn thân bày kế như phim điệp viên chỉ vì một hộp gà rán.",
+    "hashtags": [
+      "hoathinh",
+      "phimngan",
+      "meopo",
+      "pov",
+      "langoo"
+    ],
+    "pinnedComment": "Ai soi đủ mấy cụm tiếng Nhật giấu trong tập này không? 👀\n• 激辛 (gekikara): siêu cay\n• 絶対に開けるな (zettai ni akeru na): tuyệt đối đừng mở\n• 照明 オフ (shoumei ofu): tắt đèn\n• ごちそうさま (gochisousama): cảm ơn vì bữa ăn\n• ごゆっくりどうぞ (goyukkuri douzo): cứ từ từ thưởng thức nha (câu lịch sự dùng cà khịa cực dính 😂)\nAi đang học tiếng Nhật ghé langoo.org tra từ miễn phí nha!"
+  }
+}

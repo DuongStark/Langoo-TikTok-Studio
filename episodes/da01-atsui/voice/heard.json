@@ -1,0 +1,23 @@
+{
+ "ja_s2_9d5f20e3f1.wav|large-v3-turbo|p": "あつい!",
+ "ja_s2_9d5f20e3f1.wav|large-v3-turbo|-": "暑い",
+ "ja_s2_a941be93bf.wav|large-v3-turbo|p": "今日は 暑い です ね。",
+ "ja_s2_a941be93bf.wav|large-v3-turbo|-": "今日は暑いですね",
+ "ja_s13_3f39bdc5e7.wav|large-v3-turbo|p": "お茶が熱い。",
+ "ja_s13_3f39bdc5e7.wav|large-v3-turbo|-": "お茶が熱い",
+ "ja_s2_def187721a.wav|large-v3-turbo|p": "あついほん。",
+ "ja_s2_def187721a.wav|large-v3-turbo|-": "厚い本",
+ "vi_hook_55ae56b9.wav|large-v3-turbo|-": "Sai một chữ thôi, trà nóng thành sách dày luôn",
+ "vi_ask_fe1af58e.wav|large-v3-turbo|-": "Cả ba đều đọc là",
+ "vi_ask-2_b25aa77b.wav|large-v3-turbo|-": "Trời nóng, trà nóng, sách dày Cậu đoán chữ nào đi với cái nào?",
+ "vi_r1_73ddf6f5.wav|large-v3-turbo|-": "Trời nóng là chữ có mặt trời ngay trên đầu",
+ "vi_r1-2_89893bc9.wav|large-v3-turbo|-": "Nghĩa là hôm nay nóng ghê",
+ "vi_r2-2_ad998dff.wav|large-v3-turbo|-": "Nghĩa là trà nóng quá",
+ "vi_r3_4f4a233e.wav|large-v3-turbo|-": "Còn dày là chữ có vách đá trùm bên ngoài, như lớp đá dày.",
+ "vi_r3-2_a635fab7.wav|large-v3-turbo|-": "Nghĩa là cuốn sách dây",
+ "vi_cta_54791a60.wav|large-v3-turbo|-": "Cậu gõ?",
+ "vi_cta-2_345605a6.wav|large-v3-turbo|-": "Và ô tra trên langgu.org là ra đủ 3 chữ Lưu một chạm vào sổ tay nha",
+ "vi_r2_3e192c40.wav|large-v3-turbo|-": "Đồ nóng là chữ có bốn chấm lửa ở phía dưới.",
+ "vi_recap_f2ba7643.wav|large-v3-turbo|-": "Tóm lại nè, mặt trời trên đầu là trời nóng Lửa ở dưới là đồ nóng Vách đá bên ngoài là dây",
+ "vi_recap_988097f0.wav|large-v3-turbo|-": "Tóm lại nè, mặt trời trên đầu là trời nóng, lửa ở dưới là đồ nóng, vách đá bên ngoài là dày cộp"
+}

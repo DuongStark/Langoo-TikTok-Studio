@@ -2,7 +2,8 @@ import React from 'react';
 import { Img, Loop, OffthreadVideo, interpolate, staticFile } from 'remotion';
 import { StageProps } from './types';
 import { BLUE, Card, FONT, GREEN, HAND, INK, JP_SANS, JP_SERIF, L, Listening, ORANGE, PAPER, Pill, RED, YELLOW, fade, pop } from './ui';
-import { PassportStamp } from './fx';
+import { PassportStamp, YtActionSideBadges } from './fx';
+import { WalletRoll } from './wallet';
 
 const W = 1080 - L.stageLeft - L.stageRight;
 const H = L.stageBottom - L.stageTop;
@@ -594,7 +595,7 @@ export const Quiz: React.FC<StageProps> = ({ f, fps, scene, els, jaOn }) => {
 
 // ───────── langoo: the 3-second ending — the word is already saved on the product ─────────
 export const Langoo: React.FC<StageProps> = ({ f, fps, scene, tl }) => {
-  const { teaser, words, passport, riddle, badge } = scene.props;
+  const { teaser, words, passport, riddle, badge, ytCta, wallet } = scene.props;
   const local = f - scene.from;
   const card = pop(local, 3, fps, 190, 14);
   const url = pop(local, 9, fps, 240, 11);
@@ -602,103 +603,159 @@ export const Langoo: React.FC<StageProps> = ({ f, fps, scene, tl }) => {
   const w = tl.word;
   const isEn = tl.lang === 'en';
   const [tA, tB] = (teaser ?? '').split('▸').map((s: string) => s.trim());
+  const ctaCues = scene.beats.flatMap((b) => b.cues ?? []);
+  const ytSubAt = ctaCues.find((c) => c.do === 'ytSub')?.at ?? scene.from + Math.round(4.5 * fps);
+  const ytCommentAt = ctaCues.find((c) => c.do === 'ytComment')?.at ?? scene.from + Math.round(3.0 * fps);
+  const compact = !!ytCta;
   return (
-    <Box>
-      <div style={{ position: 'relative' }}>
-        <Card
-          style={{
-            width: W - 40,
-            padding: '26px 30px 24px',
-            textAlign: 'center',
-            transform: `scale(${interpolate(card, [0, 1], [0.8, 1])}) rotate(-1.2deg)`,
-          }}
-          shadow={11}
-        >
-          <Pill bg="#DCFCE7" color="#15803D" size={34} style={{ boxShadow: 'none', borderWidth: 3 }}>
-            {badge ?? '✓ Đã lưu vào thẻ ôn'}
-          </Pill>
-          {words ? (
-            words.map((x: any, i: number) => {
-              const p = pop(local, 6 + i * 5, fps, 240, 12);
-              return (
-                <div
-                  key={i}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'baseline',
-                    justifyContent: 'center',
-                    gap: 22,
-                    paddingTop: 6,
-                    borderTop: i ? `4px dashed rgba(48,28,18,0.2)` : 'none',
-                    opacity: fade(local, 6 + i * 5, 4),
-                    transform: `translateX(${interpolate(p, [0, 1], [-40, 0])}px)`,
-                  }}
-                >
-                  <span style={{ fontFamily: isEn ? FONT : JP_SERIF, fontWeight: 800, fontSize: Math.min(isEn ? 64 : 72, Math.floor((isEn ? 720 : 560) / [...x.jp].length)), lineHeight: 1.3, color: INK, whiteSpace: 'nowrap' }}>{x.jp}</span>
-                  <span style={{ fontFamily: FONT, fontWeight: 700, fontSize: 40, color: '#15803D', whiteSpace: 'nowrap' }}>{x.meaning}</span>
-                </div>
-              );
-            })
-          ) : (
-            <>
-              <div style={{ fontFamily: isEn ? FONT : JP_SERIF, fontWeight: isEn ? 800 : 700, fontSize: Math.min(isEn ? 104 : 150, Math.floor((isEn ? 1050 : 800) / w.jp.length)), lineHeight: 1.22, color: INK }}>{w.jp}</div>
-              <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: isEn ? 40 : 46, color: '#15803D' }}>
-                <span style={{ fontFamily: isEn ? FONT : JP_SANS, color: BLUE }}>{w.kana}</span>
-                {'  ·  '}
-                {w.meaning}
-              </div>
-            </>
-          )}
-        </Card>
-        {passport && (
-          <PassportStamp
-            f={local}
-            fps={fps}
-            at={12}
-            num={passport.num ?? tl.day}
-            total={passport.total ?? 100}
-            jp={passport.jp ?? w.jp}
-            title={passport.title ?? (isEn ? 'BẪY TỪ QUEN' : 'HỘ CHIẾU NHẬT')}
-            latin={passport.latin ?? isEn}
-            x={W - 148}
-            y={72}
-          />
-        )}
-      </div>
-      <div style={{ display: 'flex', alignItems: 'center', gap: 26, transform: `scale(${interpolate(url, [0, 1], [0.7, 1])})` }}>
-        <Pill size={80} style={{ padding: '4px 48px 0', boxShadow: `8px 8px 0 ${INK}`, borderWidth: 5, lineHeight: 1.35 }}>
-          {tl.url}
-        </Pill>
-        {tl.ctaHint && (
-          <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 40, lineHeight: 1.15, color: '#DCE8FF' }}>
-            {tl.ctaHint.split('\n').map((line, i) => (
-              <div key={i}>{line}</div>
-            ))}
-          </div>
-        )}
-      </div>
-      {riddle ? (
-        <div style={{ opacity: tz > 0 ? 1 : 0, transform: `translateY(${interpolate(tz, [0, 1], [30, 0])}px) rotate(-1deg)` }}>
-          <Pill bg={PAPER} size={34} style={{ padding: '4px 26px 0', gap: 14 }}>
-            <span style={{ color: RED }}>ĐỐ TẬP SAU:</span>
-            <span style={{ fontFamily: isEn ? FONT : JP_SERIF, fontSize: isEn ? 40 : 48, color: BLUE }}>{riddle.jp}</span>
-            <span style={{ color: ORANGE }}>{riddle.prompt ?? '= ??? (comment đoán đi!)'}</span>
-          </Pill>
-        </div>
-      ) : (
-        teaser && (
-          <div style={{ opacity: tz > 0 ? 1 : 0, transform: `translateY(${interpolate(tz, [0, 1], [30, 0])}px) rotate(1.2deg)` }}>
-            <Pill bg={PAPER} size={38} style={{ padding: '4px 30px 0' }}>
-              <span style={{ color: ORANGE }}>{tA}</span>
-              <svg width="22" height="26" viewBox="0 0 22 26">
-                <polygon points="2,2 20,13 2,24" fill={INK} />
-              </svg>
-              <span>{tB}</span>
+    <>
+      <Box>
+        <div style={{ position: 'relative' }}>
+          <Card
+            style={{
+              width: W - 40,
+              padding: compact ? '16px 26px 14px' : '26px 30px 24px',
+              textAlign: 'center',
+              transform: `scale(${interpolate(card, [0, 1], [0.8, 1])}) rotate(-1.2deg)`,
+            }}
+            shadow={11}
+          >
+            <Pill bg="#DCFCE7" color="#15803D" size={compact ? 30 : 34} style={{ boxShadow: 'none', borderWidth: 3 }}>
+              {badge ?? '✓ Đã lưu vào thẻ ôn'}
             </Pill>
-          </div>
-        )
+            {words ? (
+              words.map((x: any, i: number) => {
+                const p = pop(local, 6 + i * 5, fps, 240, 12);
+                return (
+                  <div
+                    key={i}
+                    style={{
+                      display: 'flex',
+                      alignItems: 'baseline',
+                      justifyContent: 'center',
+                      gap: 22,
+                      paddingTop: 6,
+                      borderTop: i ? `4px dashed rgba(48,28,18,0.2)` : 'none',
+                      opacity: fade(local, 6 + i * 5, 4),
+                      transform: `translateX(${interpolate(p, [0, 1], [-40, 0])}px)`,
+                    }}
+                  >
+                    <span style={{ fontFamily: isEn ? FONT : JP_SERIF, fontWeight: 800, fontSize: Math.min(isEn ? 64 : 72, Math.floor((isEn ? 720 : 560) / [...x.jp].length)), lineHeight: 1.3, color: INK, whiteSpace: 'nowrap' }}>{x.jp}</span>
+                    <span style={{ fontFamily: FONT, fontWeight: 700, fontSize: 40, color: '#15803D', whiteSpace: 'nowrap' }}>{x.meaning}</span>
+                  </div>
+                );
+              })
+            ) : (
+              <>
+                <div style={{ fontFamily: isEn ? FONT : JP_SERIF, fontWeight: isEn ? 800 : 700, fontSize: Math.min(isEn ? 104 : compact ? 116 : 150, Math.floor((isEn ? 1050 : compact ? 680 : 800) / w.jp.length)), lineHeight: 1.2, color: INK }}>{w.jp}</div>
+                <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: isEn ? 40 : compact ? 42 : 46, color: '#15803D' }}>
+                  <span style={{ fontFamily: isEn ? FONT : JP_SANS, color: BLUE }}>{w.kana}</span>
+                  {'  ·  '}
+                  {w.meaning}
+                </div>
+              </>
+            )}
+          </Card>
+          {passport && (
+            <PassportStamp
+              f={local}
+              fps={fps}
+              at={12}
+              num={passport.num ?? tl.day}
+              total={passport.total ?? 100}
+              jp={passport.jp ?? w.jp}
+              title={passport.title ?? (isEn ? 'BẪY TỪ QUEN' : 'HỘ CHIẾU NHẬT')}
+              latin={passport.latin ?? isEn}
+              x={W - 148}
+              y={compact ? 58 : 72}
+            />
+          )}
+        </div>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 22, transform: `scale(${interpolate(url, [0, 1], [0.7, 1])})` }}>
+          <Pill size={compact ? 62 : 80} style={{ padding: compact ? '2px 38px 0' : '4px 48px 0', boxShadow: `8px 8px 0 ${INK}`, borderWidth: 5, lineHeight: 1.35 }}>
+            {tl.url}
+          </Pill>
+          {tl.ctaHint && (
+            <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: compact ? 34 : 40, lineHeight: 1.15, color: '#DCE8FF' }}>
+              {tl.ctaHint.split('\n').map((line, i) => (
+                <div key={i}>{line}</div>
+              ))}
+            </div>
+          )}
+        </div>
+        {riddle ? (
+          ytCta ? (
+            <div style={{ width: W - 40, opacity: tz > 0 ? 1 : 0, transform: `translateY(${interpolate(tz, [0, 1], [26, 0])}px) rotate(-0.8deg)` }}>
+              <Card bg={PAPER} radius={28} shadow={9} style={{ padding: '12px 24px 14px', textAlign: 'center' }}>
+                <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'center', gap: 14, flexWrap: 'wrap' }}>
+                  <span style={{ fontFamily: FONT, fontWeight: 800, fontSize: 34, color: RED }}>💬 ĐỐ TẬP SAU:</span>
+                  <span style={{ fontFamily: isEn ? FONT : JP_SERIF, fontWeight: 900, fontSize: isEn ? 44 : 52, color: BLUE, lineHeight: 1.1 }}>{riddle.jp}</span>
+                  {riddle.kana && <span style={{ fontFamily: FONT, fontWeight: 700, fontSize: 30, color: '#64748B' }}>({riddle.kana})</span>}
+                </div>
+                {riddle.choices ? (
+                  <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 16, marginTop: 8 }}>
+                    {riddle.choices.map((ch: string, idx: number) => (
+                      <div
+                        key={idx}
+                        style={{
+                          backgroundColor: idx === 0 ? '#DCFCE7' : '#FFE4E6',
+                          color: idx === 0 ? '#15803D' : RED,
+                          border: `4px solid ${INK}`,
+                          borderRadius: 16,
+                          padding: '2px 22px',
+                          fontFamily: FONT,
+                          fontWeight: 800,
+                          fontSize: 34,
+                        }}
+                      >
+                        {ch}
+                      </div>
+                    ))}
+                    <span style={{ fontFamily: FONT, fontWeight: 800, fontSize: 32, color: ORANGE }}>{riddle.prompt ?? 'Bình luận đi!'}</span>
+                  </div>
+                ) : (
+                  <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 36, color: ORANGE, marginTop: 4 }}>
+                    {riddle.prompt ?? '= ??? (bình luận đoán đi!)'}
+                  </div>
+                )}
+              </Card>
+            </div>
+          ) : (
+            <div style={{ opacity: tz > 0 ? 1 : 0, transform: `translateY(${interpolate(tz, [0, 1], [30, 0])}px) rotate(-1deg)` }}>
+              <Pill bg={PAPER} size={34} style={{ padding: '4px 26px 0', gap: 14 }}>
+                <span style={{ color: RED }}>ĐỐ TẬP SAU:</span>
+                <span style={{ fontFamily: isEn ? FONT : JP_SERIF, fontSize: isEn ? 40 : 48, color: BLUE }}>{riddle.jp}</span>
+                <span style={{ color: ORANGE }}>{riddle.prompt ?? '= ??? (comment đoán đi!)'}</span>
+              </Pill>
+            </div>
+          )
+        ) : (
+          teaser && (
+            <div style={{ opacity: tz > 0 ? 1 : 0, transform: `translateY(${interpolate(tz, [0, 1], [30, 0])}px) rotate(1.2deg)` }}>
+              <Pill bg={PAPER} size={38} style={{ padding: '4px 30px 0' }}>
+                <span style={{ color: ORANGE }}>{tA}</span>
+                <svg width="22" height="26" viewBox="0 0 22 26">
+                  <polygon points="2,2 20,13 2,24" fill={INK} />
+                </svg>
+                <span>{tB}</span>
+              </Pill>
+            </div>
+          )
+        )}
+      </Box>
+      {wallet && <WalletRoll from={wallet.from} to={wallet.to} f={f} fps={fps} at={ctaCues.find((c) => c.do === 'wallet')?.at ?? scene.from + 20} size={56} style={{ left: 'auto', right: 64, top: 905 }} />}
+      {ytCta && (
+        <YtActionSideBadges
+          f={f}
+          fps={fps}
+          subAt={ytSubAt}
+          commentAt={ytCommentAt}
+          subLabel={ytCta.subLabel}
+          subDone={ytCta.subDone}
+          commentLabel={ytCta.commentLabel}
+        />
       )}
-    </Box>
+    </>
   );
 };
 

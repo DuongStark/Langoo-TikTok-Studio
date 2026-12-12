@@ -1,0 +1,266 @@
+{
+  "id": "d04-chotto-yt",
+  "platform": "youtube",
+  "day": 4,
+  "title": "ちょっと… — Pô bị từ chối mà không hay biết vì câu này (YouTube Shorts)",
+  "format": "noi-nhu-nguoi-nhat",
+  "bgm": "lobby_time",
+  "creative": {
+    "idea": "Bản dành riêng cho YouTube Shorts của d04-chotto: giữ nguyên toàn bộ mạch truyện màn hình chat sống đã duyệt, bổ sung toast đăng ký nhẹ 2,6s ở cao trào giữa clip (không ngắt lời), nâng cấp màn cuối thành Hộ chiếu #04/100 + thẻ đố 1-giây tập sau (結構です: 1. Đồng ý / 2. Từ chối) + nút chỉ dẫn Đăng ký & Bình luận động kèm nhịp cắt tight để dễ loop.",
+    "moments": [
+      "hook: giữ nguyên khung chat 明日はちょっと… và đồng hồ tua nhanh 18:00→23:00",
+      "giữa (dich): ngay sau khi Pô gửi chiêu né 今日はちょっと…, thanh toast Nhật Ký Pô tự bấm Đăng ký + rung chuông trượt gọn trên vùng TopBar (2,6s) không ngắt nhịp nói",
+      "kết (langoo): Hộ chiếu #04/100 đóng dấu + thẻ đố 1 giây 結構です (1. Đồng ý | 2. Từ chối) + nút Đăng ký ↓ góc trái và Bình luận 1 hay 2 → góc phải khớp đúng lời Pô nói, cắt đuôi tight để tự loop khi người xem gõ bình luận"
+    ],
+    "different": "Tối ưu riêng cho hành vi người xem YouTube Shorts (ngại sub & ngại gõ dài): cài toast sub không gián đoạn ở đỉnh cảm xúc + chuyển câu hỏi cuối sang lựa chọn 1 ký tự (1 hay 2) gắn trực tiếp lý do đăng ký xem đáp án tập sau"
+  },
+  "word": {
+    "jp": "ちょっと…",
+    "kana": "ちょっと",
+    "romaji": "chotto…",
+    "meaning": "từ chối khéo"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": {
+        "set": "chat_wait",
+        "lines": [
+          {
+            "t": "MÌNH BỊ TỪ CHỐI",
+            "accent": true
+          },
+          {
+            "t": "MÀ KHÔNG HAY BIẾT"
+          }
+        ],
+        "bubble": [
+          "明日は",
+          "ちょっと…"
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Trời ơi, mình *bị từ chối* mà không hay biết, chỉ vì câu này nè: {ja}",
+          "ja": {
+            "text": "あしたは、ちょっと。",
+            "kanji": "明日はちょっと…",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "msg",
+              "sfx": "msg_pop",
+              "vol": 0.8
+            },
+            {
+              "do": "hit",
+              "on": "bị từ chối",
+              "sfx": "impact",
+              "vol": 0.75
+            }
+          ]
+        },
+        {
+          "id": "cho",
+          "po": "stare",
+          "say": "Hôm bữa Pô rủ bạn Nhật mai đi ăn ramen, tưởng bạn bảo đợi *một chút* nên ngồi chờ cả buổi luôn đó.",
+          "tts": "Hôm bữa Pô rủ bạn Nhật mai đi ăn ra men, tưởng bạn bảo đợi một chút nên ngồi chờ cả buổi luôn đó.",
+          "cues": [
+            {
+              "do": "clock",
+              "on": "ngồi chờ",
+              "sfx": "clock_fast",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "doan",
+          "po": "think",
+          "say": "Sách rõ ràng ghi là một chút mà ta, theo cậu lúc đó bạn ý đang *nói gì* vậy trời?",
+          "cues": [
+            {
+              "do": "ask",
+              "on": "nói gì",
+              "sfx": "pop",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "chat_flip"
+      },
+      "beats": [
+        {
+          "id": "lat1",
+          "po": "point",
+          "say": "Trong sách dạy chữ này đọc là: {ja}",
+          "ja": {
+            "text": "ちょっと",
+            "kanji": "ちょっと…",
+            "speakers": [
+              13
+            ]
+          }
+        },
+        {
+          "id": "lat2",
+          "po": "shock",
+          "say": "Nhưng khi được rủ mà đáp bỏ lửng như vậy, thì ra nghĩa là *không đi đâu* đó nha!",
+          "cues": [
+            {
+              "do": "stretch",
+              "on": "bỏ lửng",
+              "sfx": "whoosh",
+              "vol": 0.55
+            },
+            {
+              "do": "flip",
+              "on": "không đi đâu",
+              "sfx": "impact",
+              "vol": 0.85,
+              "musicBreak": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "chat_dodge"
+      },
+      "beats": [
+        {
+          "id": "day",
+          "po": "eureka",
+          "say": "Có điều này hay lắm nè: muốn từ chối khéo khỏi bịa lý do, cậu chỉ cần nhắn câu này: {ja}",
+          "ja": {
+            "text": "きょうは、ちょっと。",
+            "kanji": "今日はちょっと…",
+            "speakers": [
+              13
+            ]
+          },
+          "cues": [
+            {
+              "do": "invite",
+              "sfx": "msg_pop",
+              "vol": 0.8
+            },
+            {
+              "do": "type",
+              "on": "nhắn câu này",
+              "sfx": "type_key",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "dich",
+          "po": "cheer",
+          "ytSubNudge": true,
+          "say": "Dịch sát là hôm nay thì hơi, bỏ lửng vậy thôi nhưng người Nhật hiểu ngay *hôm nay thì hơi kẹt rồi* đó.",
+          "cues": [
+            {
+              "do": "mean",
+              "on": "hôm nay thì hơi kẹt rồi",
+              "sfx": "correct",
+              "vol": 0.75
+            }
+          ]
+        },
+        {
+          "id": "chaybo",
+          "po": "sleepy",
+          "say": "Thấy chưa, tiện quá trời ha! Giờ ai rủ đi chạy bộ là mình nhắn lại liền cho *lịch sự*, đỡ mệt ghê luôn á.",
+          "cues": [
+            {
+              "do": "stamp",
+              "on": "lịch sự",
+              "sfx": "flip",
+              "vol": 0.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ 結構です: đồng ý hay từ chối?",
+        "passport": {
+          "num": 4,
+          "total": 100
+        },
+        "riddle": {
+          "jp": "結構です",
+          "kana": "けっこうです",
+          "choices": [
+            "1. Đồng ý",
+            "2. Từ chối"
+          ],
+          "prompt": "Gõ 1 hay 2!"
+        },
+        "ytCta": {
+          "subLabel": "ĐĂNG KÝ",
+          "subDone": "ĐÃ ĐĂNG KÝ",
+          "commentLabel": "1 HAY 2?"
+        }
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pace": "tight",
+          "say": "Vào *langoo.org* dịch câu miễn phí nha! Đố cậu tập sau là *đồng ý* hay *từ chối*? Bình luận một hay hai, theo dõi xem đáp án nè!",
+          "tts": "Vào langoo.org dịch câu miễn phí nha! Đố cậu tập sau là đồng ý hay từ chối? Bình luận một hay hai, theo dõi xem đáp án nè.",
+          "cues": [
+            {
+              "do": "stamp",
+              "sfx": "jingle_langoo",
+              "vol": 0.72
+            },
+            {
+              "do": "ytComment",
+              "on": "Bình luận",
+              "sfx": "pop",
+              "vol": 0.65
+            },
+            {
+              "do": "ytSub",
+              "on": "theo dõi",
+              "sfx": "ding_idea",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "MÌNH BỊ TỪ CHỐI MÀ KHÔNG HAY BIẾT",
+    "caption": "Bị bạn Nhật từ chối mà ngồi chờ cả buổi chỉ vì câu “明日はちょっと…” 😭 Đố cậu tập sau 結構です là 1. Đồng ý hay 2. Từ chối? Bình luận số 1 hay 2 ở dưới nha!",
+    "hashtags": [
+      "shorts",
+      "tiengnhat",
+      "hoctiengnhat",
+      "nhatkypo",
+      "langoo"
+    ],
+    "pinnedComment": "Đố tập sau: 結構です (kekkō desu) là 1. Đồng ý hay 2. Từ chối? Bình luận số 1 hoặc 2 ở dưới nha! 👇\n\nNói thêm về tập này: ちょっと nghĩa gốc là “một chút, một lát” (ちょっと待って = đợi chút). Nhưng khi được rủ hay được nhờ mà đáp “〜はちょっと…” bỏ lửng thì người Nhật hiểu là từ chối nhẹ nhàng. Gặp câu Nhật nào lạ cậu cứ mở langoo.org dịch câu, bật Furigana và nghe phát âm miễn phí không cần đăng ký nha!"
+  }
+}

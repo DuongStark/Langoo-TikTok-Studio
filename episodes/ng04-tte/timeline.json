@@ -1,0 +1,1479 @@
+{
+ "id": "ng04-tte",
+ "day": 17,
+ "fps": 30,
+ "durationInFrames": 1144,
+ "audioSrc": "episodes/ng04-tte/audio.m4a",
+ "tag": "NGHE RA KHÔNG?",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "〜って（〜と言っていた）",
+  "kana": "って",
+  "romaji": "tte = to itte ita",
+  "meaning": "nghe nói"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "sage",
+   "props": {
+    "set": "ng_series",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "PÔ ĐI HỌC"
+     },
+     {
+      "t": "MỘT MÌNH!",
+      "accent": true
+     }
+    ],
+    "extra": {
+     "img": "episodes/ng04-tte/art/t/prop_cup_phone.png",
+     "x": 420,
+     "y": 1250,
+     "w": 560,
+     "motion": "swing"
+    },
+    "rows": {
+     "hook": {
+      "t": "明日、休みだって",
+      "hl": [
+       6,
+       8
+      ]
+     }
+    }
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 106,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Không nghe ra câu này, Pô ",
+        "hl": false
+       },
+       {
+        "t": "đi học một mình",
+        "hl": true
+       },
+       {
+        "t": ": ",
+        "hl": false
+       },
+       {
+        "t": "明日、休みだって",
+        "hl": false,
+        "jp": true
+       }
+      ],
+      "marks": [
+       [
+        2,
+        5
+       ],
+       [
+        6,
+        10
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        16,
+        17
+       ],
+       [
+        21,
+        22
+       ],
+       [
+        35,
+        25
+       ],
+       [
+        39,
+        28
+       ],
+       [
+        44,
+        32
+       ],
+       [
+        49,
+        36
+       ],
+       [
+        55,
+        42
+       ],
+       [
+        66,
+        44
+       ],
+       [
+        71,
+        45
+       ],
+       [
+        77,
+        47
+       ],
+       [
+        82,
+        48
+       ],
+       [
+        87,
+        49
+       ],
+       [
+        92,
+        50
+       ],
+       [
+        98,
+        51
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        22,
+        0
+       ],
+       [
+        22,
+        51,
+        35
+       ]
+      ],
+      "doneAt": 103
+     },
+     "cues": [
+      {
+       "do": "squeeze",
+       "at": 0
+      },
+      {
+       "do": "alone",
+       "at": 39
+      }
+     ],
+     "ja": {
+      "from": 66,
+      "to": 103
+     }
+    }
+   ],
+   "to": 106
+  },
+  {
+   "stage": "hook",
+   "tint": "sage",
+   "props": {
+    "set": "ng_series",
+    "phase": "ask",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "extra": {
+     "img": "episodes/ng04-tte/art/t/prop_cup_phone.png",
+     "x": 420,
+     "y": 1250,
+     "w": 560,
+     "motion": "swing"
+    },
+    "rows": {
+     "ask": {
+      "t": "って",
+      "hl": [
+       0,
+       2
+      ],
+      "open": 0.25
+     }
+    }
+   },
+   "start": [],
+   "from": 106,
+   "beats": [
+    {
+     "id": "ask",
+     "from": 106,
+     "to": 294,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chữ って ở cuối câu là nói tắt từ cái gì? Cho cậu ba giây nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        5
+       ],
+       [
+        10,
+        6
+       ],
+       [
+        16,
+        8
+       ],
+       [
+        21,
+        13
+       ],
+       [
+        25,
+        17
+       ],
+       [
+        28,
+        20
+       ],
+       [
+        32,
+        24
+       ],
+       [
+        37,
+        28
+       ],
+       [
+        44,
+        31
+       ],
+       [
+        48,
+        35
+       ],
+       [
+        52,
+        39
+       ],
+       [
+        65,
+        43
+       ],
+       [
+        69,
+        47
+       ],
+       [
+        73,
+        50
+       ],
+       [
+        76,
+        55
+       ],
+       [
+        80,
+        60
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        39,
+        0
+       ],
+       [
+        39,
+        60,
+        65
+       ]
+      ],
+      "doneAt": 86
+     },
+     "cues": [
+      {
+       "do": "ask_mark",
+       "at": 138
+      }
+     ],
+     "countdown": {
+      "from": 199,
+      "sec": 3
+     }
+    }
+   ],
+   "to": 294
+  },
+  {
+   "stage": "hook",
+   "tint": "sage",
+   "props": {
+    "set": "ng_series",
+    "phase": "reveal",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "extra": {
+     "img": "episodes/ng04-tte/art/t/prop_cup_phone.png",
+     "x": 420,
+     "y": 1250,
+     "w": 560,
+     "motion": "swing"
+    },
+    "rows": {
+     "reveal": {
+      "t": "と言っていた",
+      "hl": [
+       0,
+       6
+      ],
+      "stretchCue": "stretch",
+      "notes": [
+       {
+        "text": "って = と言っていた",
+        "cue": "stretch",
+        "x": 360,
+        "y": 1030,
+        "bg": "#FBF6EA",
+        "size": 52
+       },
+       {
+        "text": "= NGHE NÓI",
+        "cue": "hearsay",
+        "x": 520,
+        "y": 1140
+       }
+      ]
+     },
+     "slow": {
+      "t": "明日、休みだって",
+      "hl": [
+       6,
+       8
+      ],
+      "kana": "あした、やすみだって",
+      "open": 0.95,
+      "notes": [
+       {
+        "text": "NGHE NÓI MAI ĐƯỢC NGHỈ",
+        "cue": "slow_mean",
+        "x": 300,
+        "y": 1030
+       }
+      ]
+     },
+     "oops": {
+      "t": "明日、休みだって",
+      "hl": [
+       6,
+       8
+      ],
+      "open": 0.6,
+      "notes": [
+       {
+        "text": "TRƯỜNG VẮNG TANH…",
+        "cue": "empty",
+        "x": 360,
+        "y": 1040,
+        "bg": "#FBF6EA"
+       }
+      ]
+     },
+     "full": {
+      "t": "休みだと言っていました",
+      "hl": [
+       3,
+       9
+      ],
+      "open": 1.0,
+      "notes": [
+       {
+        "text": "ĐẦY ĐỦ · LỊCH SỰ",
+        "cue": "full_in",
+        "x": 420,
+        "y": 1030,
+        "bg": "#FBF6EA"
+       }
+      ]
+     },
+     "ex2": {
+      "t": "田中さん、風邪だって",
+      "hl": [
+       8,
+       10
+      ],
+      "open": 0.5,
+      "notes": [
+       {
+        "text": "NGHE NÓI TANAKA BỊ CẢM",
+        "cue": "ex_mean",
+        "x": 300,
+        "y": 1030
+       }
+      ]
+     },
+     "polite": {
+      "table": [
+       [
+        "BẠN BÈ",
+        "休みだって",
+        "#1F6F68"
+       ],
+       [
+        "SẾP",
+        "休みだそうです",
+        "#C8372D"
+       ]
+      ]
+     }
+    }
+   },
+   "start": [],
+   "from": 294,
+   "beats": [
+    {
+     "id": "reveal",
+     "from": 294,
+     "to": 397,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đáp án: って là nói tắt của ",
+        "hl": false
+       },
+       {
+        "t": "と言っていた",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "nghe nói",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        18,
+        13
+       ],
+       [
+        21,
+        17
+       ],
+       [
+        26,
+        21
+       ],
+       [
+        33,
+        25
+       ],
+       [
+        43,
+        27
+       ],
+       [
+        47,
+        28
+       ],
+       [
+        52,
+        29
+       ],
+       [
+        56,
+        30
+       ],
+       [
+        61,
+        31
+       ],
+       [
+        66,
+        32
+       ],
+       [
+        77,
+        39
+       ],
+       [
+        82,
+        42
+       ],
+       [
+        87,
+        47
+       ],
+       [
+        92,
+        52
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        33,
+        0
+       ],
+       [
+        33,
+        52,
+        77
+       ]
+      ],
+      "doneAt": 99
+     },
+     "cues": [
+      {
+       "do": "stretch",
+       "at": 294
+      },
+      {
+       "do": "hearsay",
+       "at": 381
+      }
+     ],
+     "ja": {
+      "from": 337,
+      "to": 364
+     }
+    },
+    {
+     "id": "slow",
+     "from": 397,
+     "to": 524,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nghe chậm nè: ",
+        "hl": false
+       },
+       {
+        "t": "明日、休みだって",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "nghe nói mai được nghỉ",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        9
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        22,
+        15
+       ],
+       [
+        30,
+        16
+       ],
+       [
+        38,
+        18
+       ],
+       [
+        46,
+        19
+       ],
+       [
+        53,
+        20
+       ],
+       [
+        61,
+        21
+       ],
+       [
+        69,
+        22
+       ],
+       [
+        83,
+        29
+       ],
+       [
+        88,
+        32
+       ],
+       [
+        93,
+        37
+       ],
+       [
+        99,
+        41
+       ],
+       [
+        104,
+        45
+       ],
+       [
+        109,
+        50
+       ],
+       [
+        116,
+        56
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        23,
+        0
+       ],
+       [
+        23,
+        56,
+        83
+       ]
+      ],
+      "doneAt": 123
+     },
+     "cues": [
+      {
+       "do": "slow_mean",
+       "at": 490
+      }
+     ],
+     "ja": {
+      "from": 419,
+      "to": 474
+     }
+    },
+    {
+     "id": "oops",
+     "from": 524,
+     "to": 627,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn Pô thì không nghe ra, nên sáng hôm sau ôm cặp tới trường ",
+        "hl": false
+       },
+       {
+        "t": "một mình",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        17,
+        16
+       ],
+       [
+        22,
+        21
+       ],
+       [
+        27,
+        25
+       ],
+       [
+        40,
+        29
+       ],
+       [
+        46,
+        34
+       ],
+       [
+        50,
+        38
+       ],
+       [
+        55,
+        42
+       ],
+       [
+        61,
+        45
+       ],
+       [
+        65,
+        49
+       ],
+       [
+        71,
+        53
+       ],
+       [
+        80,
+        60
+       ],
+       [
+        86,
+        64
+       ],
+       [
+        92,
+        70
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        25,
+        0
+       ],
+       [
+        25,
+        70,
+        40
+       ]
+      ],
+      "doneAt": 99
+     },
+     "cues": [
+      {
+       "do": "empty",
+       "at": 610
+      }
+     ]
+    },
+    {
+     "id": "full",
+     "from": 627,
+     "to": 744,
+     "po": "study",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Dạng đầy đủ là ",
+        "hl": false
+       },
+       {
+        "t": "明日は休みだと言っていました",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa y hệt.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        18,
+        14
+       ],
+       [
+        30,
+        16
+       ],
+       [
+        34,
+        17
+       ],
+       [
+        38,
+        18
+       ],
+       [
+        43,
+        19
+       ],
+       [
+        47,
+        20
+       ],
+       [
+        52,
+        21
+       ],
+       [
+        56,
+        22
+       ],
+       [
+        60,
+        23
+       ],
+       [
+        65,
+        24
+       ],
+       [
+        69,
+        25
+       ],
+       [
+        74,
+        26
+       ],
+       [
+        78,
+        27
+       ],
+       [
+        82,
+        28
+       ],
+       [
+        87,
+        29
+       ],
+       [
+        97,
+        36
+       ],
+       [
+        102,
+        38
+       ],
+       [
+        107,
+        43
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        30,
+        0
+       ],
+       [
+        30,
+        43,
+        97
+       ]
+      ],
+      "doneAt": 113
+     },
+     "cues": [
+      {
+       "do": "full_in",
+       "at": 629
+      }
+     ],
+     "ja": {
+      "from": 657,
+      "to": 718
+     }
+    },
+    {
+     "id": "ex2",
+     "from": 744,
+     "to": 871,
+     "po": "nervous",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Thêm ví dụ nè: ",
+        "hl": false
+       },
+       {
+        "t": "田中さん、風邪だって",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "nghe nói Tanaka bị cảm",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        25,
+        16
+       ],
+       [
+        30,
+        17
+       ],
+       [
+        35,
+        18
+       ],
+       [
+        41,
+        19
+       ],
+       [
+        46,
+        21
+       ],
+       [
+        51,
+        22
+       ],
+       [
+        56,
+        23
+       ],
+       [
+        61,
+        24
+       ],
+       [
+        67,
+        25
+       ],
+       [
+        78,
+        32
+       ],
+       [
+        83,
+        35
+       ],
+       [
+        89,
+        40
+       ],
+       [
+        94,
+        44
+       ],
+       [
+        102,
+        51
+       ],
+       [
+        108,
+        54
+       ],
+       [
+        115,
+        59
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        26,
+        0
+       ],
+       [
+        26,
+        59,
+        78
+       ]
+      ],
+      "doneAt": 123
+     },
+     "cues": [
+      {
+       "do": "ex_mean",
+       "at": 833
+      }
+     ],
+     "ja": {
+      "from": 769,
+      "to": 816
+     }
+    },
+    {
+     "id": "polite",
+     "from": 871,
+     "to": 980,
+     "po": "bow",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Với bạn bè thì dùng って, còn với sếp thì nói そうです cho lịch sự.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        20,
+        19
+       ],
+       [
+        26,
+        21
+       ],
+       [
+        31,
+        23
+       ],
+       [
+        45,
+        27
+       ],
+       [
+        50,
+        31
+       ],
+       [
+        54,
+        35
+       ],
+       [
+        61,
+        39
+       ],
+       [
+        65,
+        43
+       ],
+       [
+        70,
+        45
+       ],
+       [
+        75,
+        46
+       ],
+       [
+        79,
+        47
+       ],
+       [
+        84,
+        48
+       ],
+       [
+        89,
+        52
+       ],
+       [
+        94,
+        57
+       ],
+       [
+        99,
+        61
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        23,
+        0
+       ],
+       [
+        23,
+        61,
+        45
+       ]
+      ],
+      "doneAt": 105
+     },
+     "cues": [
+      {
+       "do": "boss",
+       "at": 921
+      }
+     ]
+    }
+   ],
+   "to": 980
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "ng_series",
+    "phase": "outro",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "summary": {
+     "title": "って = “NGHE NÓI”",
+     "rows": [
+      [
+       "と言っていた → って",
+       "休みだって"
+      ],
+      [
+       "lịch sự → そうです",
+       "休みだそうです"
+      ]
+     ],
+     "foot": "って chỉ dùng với bạn bè"
+    }
+   },
+   "start": [],
+   "from": 980,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 980,
+     "to": 1144,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Kiểu って này gặp hoài trong phần nghe đề JLPT, cậu vào ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ", mục Luyện thi, nghe thử nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        13,
+        7
+       ],
+       [
+        17,
+        11
+       ],
+       [
+        25,
+        15
+       ],
+       [
+        30,
+        20
+       ],
+       [
+        35,
+        26
+       ],
+       [
+        40,
+        31
+       ],
+       [
+        45,
+        36
+       ],
+       [
+        50,
+        39
+       ],
+       [
+        68,
+        45
+       ],
+       [
+        73,
+        49
+       ],
+       [
+        77,
+        53
+       ],
+       [
+        82,
+        65
+       ],
+       [
+        120,
+        69
+       ],
+       [
+        127,
+        75
+       ],
+       [
+        131,
+        80
+       ],
+       [
+        143,
+        85
+       ],
+       [
+        149,
+        89
+       ],
+       [
+        154,
+        94
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        45,
+        0
+       ],
+       [
+        45,
+        94,
+        73
+       ]
+      ],
+      "doneAt": 160
+     },
+     "cues": [
+      {
+       "do": "sum",
+       "at": 980
+      },
+      {
+       "do": "langoo_ping",
+       "at": 1062
+      }
+     ]
+    }
+   ],
+   "to": 1144
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.3,
+  "bgm": "po_comedy_bounce"
+ }
+}

@@ -1,0 +1,193 @@
+{
+  "id": "stjp02-tat-thung",
+  "day": 2,
+  "title": "Sinh Tồn 30 Giây Ở Nhật #2: Tất thủng ở nhà bạn Nhật — chọn A, B hay C?",
+  "format": "sinh-ton-nhat",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "お邪魔します",
+    "kana": "おじゃまします",
+    "romaji": "ojama shimasu",
+    "meaning": "xin phép làm phiền"
+  },
+  "creative": {
+    "idea": "Màn 2 của game sinh tồn biến thành bàn cờ Sugoroku thời Edo in mộc bản ukiyo-e: quân cờ Pô đi tất thủng đứng trước ô genkan nhà bạn Nhật, gieo xúc xắc chọn 3 ngả A/B/C — A và B bị đóng dấu mộc đen 負 mất tim, chỉ ngả C tới ô 上がり bung quạt đỏ.",
+    "moments": [
+      "hook: Xúc xắc gỗ lăn trên giấy washi ngả vàng, quân cờ Pô nhảy vào ô genkan, ngón chân thò qua lỗ tất, ba ngả đường A/B/C in chàm bung ra ngay 0–2s",
+      "giữa: Ngả A quân cờ đi cả giày lên tatami → dấu mộc đen 負 đập xuống, dấu tim HP đỏ gạch bong mất một cái, bảng gỗ 土足厳禁 trượt vào; Ngả B quân cờ chĩa lưng về phía chủ nhà → dấu 負 thứ hai, mất thêm tim; Ngả C quân cờ cúi chào お邪魔します, xoay mũi giày ra cửa, xỏ スリッパ che lỗ thủng → tới ô 上がり, quạt đỏ bung MISSION CLEAR",
+      "kết: Toàn cảnh bàn Sugoroku với đường đi đã in mực của cả ba ngả, dấu tim còn lại, băng giấy báo màn 3 thang máy kẹp sếp"
+    ],
+    "different": "Bỏ hẳn Cyber-Arcade neon của màn 1: toàn bộ là tranh khắc gỗ 2D phẳng trên giấy washi (chàm đậm #1B365D, đỏ gạch #B83A28, xanh rêu #4B6B4D), HP là dấu mộc tim, Game Over là dấu mộc đen 負, Mission Clear là ô 上がり bung quạt đỏ; một set duy nhất stjp02_sugoroku đổi phase theo cảnh, chỉ có Pô, không có Cún Lu."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_quiz_tick",
+      "props": {
+        "set": "stjp02_sugoroku",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "TẤT THỦNG NHÀ BẠN NHẬT," },
+          { "t": "A, B HAY C?!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "speed": 1.07,
+          "say": "Tất *thủng một lỗ* ngay cửa nhà bạn Nhật — cậu chọn A, B hay C?!",
+          "tts": "Tất thủng một lỗ ngay cửa nhà bạn Nhật — cậu chọn a, bê hay xê?!",
+          "cues": [
+            { "do": "hook_dice", "atSec": 0.02, "sfx": "v5_sub_boom", "vol": 0.82 },
+            { "do": "hook_abc", "on": "cậu chọn", "sfx": "st_arcade_select", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_quiz_tick",
+      "props": {
+        "set": "stjp02_sugoroku",
+        "phase": "optA",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "opt_a",
+          "po": "shock",
+          "speed": 1.04,
+          "say": "Chọn A, đi cả giày vào cho khỏi lộ? Thua ngay lập tức! Ở Nhật gọi là {ja}, cấm mang giày vào nhà!",
+          "tts": "Chọn a, đi cả giày vào cho khỏi lộ? Thua ngay lập tức! Ở Nhật gọi là {ja}, cấm mang giày vào nhà!",
+          "ja": {
+            "text": "どそくげんきん",
+            "kanji": "土足厳禁",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "a_pick", "atSec": 0.0, "sfx": "st_arcade_select", "vol": 0.85 },
+            { "do": "a_fail", "on": "Thua ngay", "sfx": "st_gameover", "vol": 0.9 },
+            { "do": "a_heart", "on": "lập tức", "sfx": "st_heart_lost", "vol": 0.82 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_quiz_tick",
+      "props": {
+        "set": "stjp02_sugoroku",
+        "phase": "optB",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "opt_b",
+          "po": "cry",
+          "speed": 1.04,
+          "ytSubNudge": "b_fail",
+          "say": "Chọn B, quay lưng vào nhà cởi rồi xếp giày? Vẫn mất tim! Chĩa lưng về phía chủ nhà là cực kỳ thất lễ luôn!",
+          "tts": "Chọn bê, quay lưng vào nhà cởi rồi xếp giày? Vẫn mất tim! Chĩa lưng về phía chủ nhà là cực kỳ thất lễ luôn!",
+          "cues": [
+            { "do": "b_pick", "atSec": 0.0, "sfx": "st_arcade_select", "vol": 0.85 },
+            { "do": "b_fail", "on": "Vẫn mất tim", "sfx": "st_gameover", "vol": 0.9 },
+            { "do": "b_heart", "on": "thất lễ", "sfx": "st_heart_lost", "vol": 0.82 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "props": {
+        "set": "stjp02_sugoroku",
+        "phase": "optC",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "opt_c",
+          "po": "bow",
+          "speed": 1.04,
+          "hold": 0.6,
+          "say": "Chọn C mới sống: mặt hướng vào nhà, nói {ja}, nghĩa là *xin phép làm phiền*, xoay mũi giày ra cửa rồi xỏ dép che luôn lỗ thủng!",
+          "tts": "Chọn xê mới sống: mặt hướng vào nhà, nói {ja}, nghĩa là xin phép làm phiền, xoay mũi giày ra cửa rồi xỏ dép che luôn lỗ thủng!",
+          "ja": {
+            "text": "おじゃまします",
+            "kanji": "お邪魔します",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "c_pick", "atSec": 0.0, "sfx": "st_arcade_select", "vol": 0.85 },
+            { "do": "c_clear", "on": "xin phép", "sfx": "st_mission_clear", "vol": 0.92 },
+            { "do": "c_slipper", "on": "xỏ dép", "sfx": "jingle_reveal", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "props": {
+        "set": "stjp02_sugoroku",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "MÀN 3 ▸ BẤM NHẦM NÚT THANG MÁY KẸP LUÔN SẾP!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "cheer",
+          "speed": 1.06,
+          "gap": 0.06,
+          "say": "Cậu chọn A, B hay C, thú nhận dưới bình luận đi!",
+          "tts": "Cậu chọn a, bê hay xê, thú nhận dưới bình luận đi!",
+          "cues": [
+            { "do": "score_pop", "on": "thú nhận", "sfx": "v5_pop_vote", "vol": 0.88 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "point",
+          "speed": 1.06,
+          "pace": "tight",
+          "say": "Ôn miễn phí trên *langoo.org* nha, màn sau kẹp luôn sếp ở thang máy!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "TẤT THỦNG NHÀ BẠN NHẬT, A, B HAY C?!",
+    "caption": "Sinh tồn 30 giây ở Nhật, màn 2: vừa tới cửa nhà bạn Nhật thì phát hiện tất thủng một lỗ. Cậu chọn ngả nào?\n\nA. Đi cả giày vào cho khỏi lộ: THUA! Nhà Nhật là 土足厳禁 (dosoku genkin), cấm mang giày vào nhà.\nB. Quay lưng vào nhà để cởi và xếp giày: MẤT TIM! Chĩa lưng về phía chủ nhà là thất lễ.\nC. Mặt hướng vào nhà, nói お邪魔します (ojama shimasu), xoay mũi giày ra cửa rồi xỏ dép: SỐNG SÓT!\n\nLúc nãy cậu chọn A, B hay C? Thú nhận dưới bình luận nha.\nCâu お邪魔します (xin phép làm phiền) mình lưu sẵn trên langoo.org rồi đó.",
+    "hashtags": [
+      "#sinhton30s",
+      "#nhatban",
+      "#tiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Thật lòng đi: cậu chọn A, B hay C?\n(Mẹo thật khi tới nhà người Nhật: cởi giày ở bậc genkan, mặt vẫn hướng vào nhà, bước lên rồi mới ngồi xuống xoay mũi giày ra phía cửa và xếp sát mép. Lúc về thì nói お邪魔しました (ojama shimashita). Ôn miễn phí tại langoo.org nha.)"
+  }
+}

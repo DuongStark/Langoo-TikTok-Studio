@@ -1,0 +1,1055 @@
+{
+ "id": "jl03-aku-akeru",
+ "day": 9,
+ "fps": 30,
+ "durationInFrames": 912,
+ "audioSrc": "episodes/jl03-aku-akeru/audio.m4a",
+ "tag": "BẪY ĐỀ JLPT",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "開く・開ける",
+  "kana": "あく・あける",
+  "romaji": "aku · akeru",
+  "meaning": "(cửa) mở · mở (cửa)"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "jl03_door",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "CỬA TỰ MỞ"
+     },
+     {
+      "t": "HAY BỊ MỞ?",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 65,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chọn sai là mất điểm",
+        "hl": true
+       },
+       {
+        "t": ": cửa tự mở hay bị mở?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        16,
+        15
+       ],
+       [
+        22,
+        21
+       ],
+       [
+        26,
+        25
+       ],
+       [
+        35,
+        28
+       ],
+       [
+        40,
+        31
+       ],
+       [
+        45,
+        35
+       ],
+       [
+        50,
+        38
+       ],
+       [
+        55,
+        42
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        42,
+        0
+       ]
+      ],
+      "doneAt": 61
+     },
+     "cues": [
+      {
+       "do": "door_bang",
+       "at": 0
+      },
+      {
+       "do": "minus_point",
+       "at": 16
+      }
+     ]
+    }
+   ],
+   "to": 65
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "jl03_door",
+    "phase": "ask",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 65,
+   "beats": [
+    {
+     "id": "ask",
+     "from": 65,
+     "to": 266,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đề cho ドアが, chỗ trống chọn 開いて hay 開けて? Ba giây nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        8
+       ],
+       [
+        14,
+        9
+       ],
+       [
+        19,
+        11
+       ],
+       [
+        23,
+        15
+       ],
+       [
+        32,
+        21
+       ],
+       [
+        37,
+        26
+       ],
+       [
+        43,
+        28
+       ],
+       [
+        47,
+        29
+       ],
+       [
+        52,
+        30
+       ],
+       [
+        56,
+        34
+       ],
+       [
+        60,
+        36
+       ],
+       [
+        66,
+        37
+       ],
+       [
+        70,
+        39
+       ],
+       [
+        83,
+        42
+       ],
+       [
+        89,
+        47
+       ],
+       [
+        93,
+        52
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        11,
+        0
+       ],
+       [
+        11,
+        52,
+        23
+       ]
+      ],
+      "doneAt": 99
+     },
+     "cues": [
+      {
+       "do": "opts",
+       "at": 88
+      }
+     ],
+     "countdown": {
+      "from": 171,
+      "sec": 3
+     }
+    }
+   ],
+   "to": 266
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "jl03_door",
+    "phase": "reveal",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 266,
+   "beats": [
+    {
+     "id": "reveal",
+     "from": 266,
+     "to": 358,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đáp án là ",
+        "hl": false
+       },
+       {
+        "t": "ドアが開いています",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", vì đứng trước là ",
+        "hl": false
+       },
+       {
+        "t": "が",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        5,
+        3
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        11,
+        9
+       ],
+       [
+        20,
+        11
+       ],
+       [
+        24,
+        12
+       ],
+       [
+        28,
+        13
+       ],
+       [
+        31,
+        14
+       ],
+       [
+        35,
+        15
+       ],
+       [
+        39,
+        16
+       ],
+       [
+        43,
+        17
+       ],
+       [
+        47,
+        18
+       ],
+       [
+        51,
+        19
+       ],
+       [
+        61,
+        23
+       ],
+       [
+        65,
+        28
+       ],
+       [
+        71,
+        34
+       ],
+       [
+        77,
+        37
+       ],
+       [
+        82,
+        40
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        40,
+        0
+       ]
+      ],
+      "doneAt": 88
+     },
+     "cues": [
+      {
+       "do": "fill",
+       "at": 266
+      },
+      {
+       "do": "ga_tag",
+       "at": 331
+      }
+     ],
+     "ja": {
+      "from": 286,
+      "to": 321
+     }
+    },
+    {
+     "id": "aku",
+     "from": 358,
+     "to": 460,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "開く là ",
+        "hl": false
+       },
+       {
+        "t": "tự động từ",
+        "hl": true
+       },
+       {
+        "t": ": cánh cửa tự ở trạng thái mở, nên đi với が.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        1
+       ],
+       [
+        7,
+        2
+       ],
+       [
+        12,
+        5
+       ],
+       [
+        18,
+        8
+       ],
+       [
+        23,
+        13
+       ],
+       [
+        28,
+        17
+       ],
+       [
+        34,
+        22
+       ],
+       [
+        40,
+        26
+       ],
+       [
+        46,
+        29
+       ],
+       [
+        50,
+        31
+       ],
+       [
+        56,
+        37
+       ],
+       [
+        60,
+        42
+       ],
+       [
+        65,
+        46
+       ],
+       [
+        77,
+        50
+       ],
+       [
+        82,
+        53
+       ],
+       [
+        86,
+        57
+       ],
+       [
+        91,
+        60
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        17,
+        0
+       ],
+       [
+        17,
+        60,
+        34
+       ]
+      ],
+      "doneAt": 98
+     },
+     "cues": [
+      {
+       "do": "wind",
+       "at": 376
+      },
+      {
+       "do": "self_open",
+       "at": 414
+      }
+     ]
+    },
+    {
+     "id": "akeru",
+     "from": 460,
+     "to": 640,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn 開ける là ",
+        "hl": false
+       },
+       {
+        "t": "tha động từ",
+        "hl": true
+       },
+       {
+        "t": ", có người ra tay mở, đi với を: ",
+        "hl": false
+       },
+       {
+        "t": "私がドアを開けます",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là tớ mở cửa.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        5
+       ],
+       [
+        14,
+        6
+       ],
+       [
+        19,
+        7
+       ],
+       [
+        23,
+        10
+       ],
+       [
+        29,
+        14
+       ],
+       [
+        34,
+        19
+       ],
+       [
+        38,
+        23
+       ],
+       [
+        46,
+        26
+       ],
+       [
+        51,
+        32
+       ],
+       [
+        55,
+        35
+       ],
+       [
+        61,
+        39
+       ],
+       [
+        65,
+        43
+       ],
+       [
+        77,
+        46
+       ],
+       [
+        82,
+        50
+       ],
+       [
+        87,
+        53
+       ],
+       [
+        98,
+        55
+       ],
+       [
+        102,
+        56
+       ],
+       [
+        107,
+        57
+       ],
+       [
+        112,
+        58
+       ],
+       [
+        117,
+        59
+       ],
+       [
+        122,
+        60
+       ],
+       [
+        127,
+        61
+       ],
+       [
+        132,
+        62
+       ],
+       [
+        137,
+        63
+       ],
+       [
+        148,
+        70
+       ],
+       [
+        153,
+        73
+       ],
+       [
+        159,
+        76
+       ],
+       [
+        164,
+        79
+       ],
+       [
+        170,
+        84
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        43,
+        0
+       ],
+       [
+        43,
+        84,
+        77
+       ]
+      ],
+      "doneAt": 176
+     },
+     "cues": [
+      {
+       "do": "door_shut",
+       "at": 489
+      },
+      {
+       "do": "push",
+       "at": 515
+      },
+      {
+       "do": "wo_tag",
+       "at": 537
+      }
+     ],
+     "ja": {
+      "from": 558,
+      "to": 602
+     }
+    },
+    {
+     "id": "tip",
+     "from": 640,
+     "to": 747,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mẹo nè: thấy が thì chọn ",
+        "hl": false
+       },
+       {
+        "t": "tự động từ",
+        "hl": true
+       },
+       {
+        "t": ", thấy を thì chọn tha động từ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        22,
+        18
+       ],
+       [
+        28,
+        23
+       ],
+       [
+        34,
+        26
+       ],
+       [
+        40,
+        31
+       ],
+       [
+        45,
+        35
+       ],
+       [
+        51,
+        40
+       ],
+       [
+        66,
+        42
+       ],
+       [
+        71,
+        46
+       ],
+       [
+        79,
+        51
+       ],
+       [
+        84,
+        55
+       ],
+       [
+        90,
+        60
+       ],
+       [
+        96,
+        64
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        35,
+        0
+       ],
+       [
+        35,
+        64,
+        51
+       ]
+      ],
+      "doneAt": 103
+     },
+     "cues": [
+      {
+       "do": "tip_card",
+       "at": 641
+      }
+     ]
+    }
+   ],
+   "to": 747
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "jl03_door",
+    "phase": "outro",
+    "noSceneSfx": true,
+    "teaser": "TẬP SAU ▸ あげる hay くれる?"
+   },
+   "start": [],
+   "from": 747,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 747,
+     "to": 912,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Dạng câu này có trong đề N4, cậu vào ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ", mục Luyện thi, làm thêm vài câu nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        20,
+        15
+       ],
+       [
+        26,
+        21
+       ],
+       [
+        32,
+        24
+       ],
+       [
+        37,
+        28
+       ],
+       [
+        51,
+        32
+       ],
+       [
+        56,
+        36
+       ],
+       [
+        62,
+        48
+       ],
+       [
+        97,
+        52
+       ],
+       [
+        109,
+        58
+       ],
+       [
+        114,
+        63
+       ],
+       [
+        120,
+        67
+       ],
+       [
+        133,
+        72
+       ],
+       [
+        138,
+        76
+       ],
+       [
+        143,
+        80
+       ],
+       [
+        150,
+        85
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        48,
+        0
+       ],
+       [
+        48,
+        85,
+        97
+       ]
+      ],
+      "doneAt": 157
+     },
+     "cues": [
+      {
+       "do": "sum",
+       "at": 747
+      },
+      {
+       "do": "langoo_ping",
+       "at": 809
+      }
+     ]
+    }
+   ],
+   "to": 912
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "po_quiz_tick"
+ }
+}

@@ -1,0 +1,295 @@
+{
+  "id": "hn02-nghe-that",
+  "day": 5,
+  "title": "Tiếng Nhật trong sách vs ngoài đời: cậu nghe được cấp mấy? 3 cuộn băng nuốt chữ",
+  "format": "hoc-nhanh-cung-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sakura_cafe",
+  "word": {
+    "jp": "あざっす · おつかれっす · わかんない",
+    "kana": "あざっす・おつかれっす・わかんない",
+    "romaji": "azassu · otsukaressu · wakannai",
+    "meaning": "3 câu tiếng Nhật ngoài đời nuốt chữ"
+  },
+  "creative": {
+    "idea": "Cả tập là mặt quầy của một tiệm băng cassette thời Showa nhìn thẳng từ trên xuống (flat-lay 2D): tấm lót quầy kẻ ô màu kem, chiếc máy cassette to với hai trục băng quay, đồng hồ VU có kim, và ba cuộn băng dán nhãn viết tay CẤP 1, CẤP 2, CẤP 3. Mỗi câu là một cuộn băng được nhét vào máy: lúc phát câu ngoài đời thì dải băng chạy nhanh và chữ trên nhãn bị nuốt dần vào trục băng, lúc lật đáp án thì Pô tua ngược, dải băng nhả ra đủ câu trong sách nằm ngay phía trên câu rút gọn để người xem tự so hai dòng chữ. Chỉ có một mình Pô, hoàn toàn 2D.",
+    "moments": [
+      "hook: nút PLAY sập xuống, hai trục băng quay tít, kim VU giật vọt sang vùng đỏ đúng lúc Pô nói nuốt hết chữ, chữ bìa in như nhãn băng dán lên hộp cassette, ba cuộn băng Cấp 1, Cấp 2, Cấp 3 xếp sẵn bên cạnh",
+      "giữa: từng cuộn băng trượt vào khay; khi phát thì kim VU nhảy theo giọng Nhật và các chữ bị nuốt chui vào trục băng, khi lật đáp án thì băng tua ngược nhả ra câu đầy đủ trong sách, phần bị nuốt tô cam; tới cấp ba băng rối tung thành một mớ dây quanh Pô rồi được cuốn gọn lại bằng cây bút chì; sau đó một mẩu giấy ghi chú viết tay được dán băng keo lên máy để nhắc chỗ nào nên dùng",
+      "kết: ba hộp băng đã nghe xong xếp thành chồng có đánh dấu, Pô bấm tua lại và nút PLAY sập xuống lần nữa, đúng khung hình mở đầu để video lặp liền mạch"
+    ],
+    "different": "Khác hn04-cap-chu-cua (bức tường biển sắt men sứ dựng đứng, dạy bằng mắt qua hình vẽ mực tàu đè lên chữ Hán, nhịp hài hốt hoảng quanh sự cố kẹp sếp): tập này là mặt quầy nhìn từ trên xuống với chất liệu nhựa băng, nhãn giấy viết tay và kim đồng hồ VU, dạy bằng tai theo kiểu thử thách nghe ba cấp độ, mỗi cấp có một nhịp đoán rồi một nhịp tua ngược lật đáp án, và trò chính là chữ bị nuốt vào trục băng rồi nhả ra chứ không phải biển đóng lên tường."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn02_cassette",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "TIẾNG NHẬT NGOÀI ĐỜI:" },
+          { "t": "CẬU NGHE ĐƯỢC CẤP MẤY?", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.16,
+          "speed": 1.07,
+          "gap": 0.14,
+          "say": "Tiếng Nhật ngoài đời *nuốt hết chữ*, thử xem cậu nghe được cấp mấy nha!",
+          "cues": [
+            { "do": "play_press", "atSec": 0.02, "sfx": "flip", "vol": 0.8 },
+            { "do": "vu_red", "on": "nuốt hết chữ", "sfx": "v5_sub_boom", "vol": 0.85 },
+            { "do": "tapes_pop", "on": "cấp mấy", "sfx": "st_arcade_select", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn02_cassette",
+        "phase": "lv1",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lv1_play",
+          "po": "think",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "hold": 0.35,
+          "say": "Băng cấp một bắt đầu nè, nghe thật kỹ câu này xem là gì nha!",
+          "ja": {
+            "text": "あざっす",
+            "kanji": "あざっす",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv1_insert", "atSec": 0.0, "sfx": "slap", "vol": 0.82 },
+            { "do": "lv1_spin", "on": "nghe thật kỹ", "sfx": "whoosh", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "lv1_ans",
+          "po": "eureka",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Đó chính là *cảm ơn nhiều*, viết đủ trong sách là {ja} nhưng ngoài đời nuốt gọn thành a dát sự!",
+          "ja": {
+            "text": "ありがとうございます",
+            "kanji": "ありがとうございます",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv1_reveal", "atSec": 0.0, "sfx": "jingle_reveal", "vol": 0.8 },
+            { "do": "lv1_rewind", "on": "viết đủ", "sfx": "v5_whip_pan", "vol": 0.75 },
+            { "do": "lv1_swallow", "on": "nuốt gọn", "sfx": "pop", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn02_cassette",
+        "phase": "lv2",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lv2_play",
+          "po": "point",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "hold": 0.35,
+          "say": "Lên băng cấp hai khó hơn xíu, đồng nghiệp tan làm hay nói câu này!",
+          "ja": {
+            "text": "おつかれっす",
+            "kanji": "おつかれっす",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv2_insert", "atSec": 0.0, "sfx": "slap", "vol": 0.82 },
+            { "do": "lv2_spin", "on": "đồng nghiệp", "sfx": "st_arcade_select", "vol": 0.75 }
+          ]
+        },
+        {
+          "id": "lv2_ans",
+          "po": "cheer",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Là câu *hôm nay vất vả rồi*, bản gốc là {ja} bị rút gọn phần đuôi lại đó!",
+          "ja": {
+            "text": "おつかれさまです",
+            "kanji": "お疲れ様です",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv2_reveal", "atSec": 0.0, "sfx": "v5_debate_ding", "vol": 0.8 },
+            { "do": "lv2_rewind", "on": "bản gốc", "sfx": "v5_whip_pan", "vol": 0.75 },
+            { "do": "lv2_cut", "on": "rút gọn", "sfx": "flip", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn02_cassette",
+        "phase": "lv3",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lv3_play",
+          "po": "panic",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "hold": 0.35,
+          "say": "Còn băng cấp ba này nghe quen mà dễ lú lắm nè, nghe kỹ nha!",
+          "ja": {
+            "text": "わかんない",
+            "kanji": "わかんない",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv3_insert", "atSec": 0.0, "sfx": "slap", "vol": 0.82 },
+            { "do": "lv3_tangle", "on": "dễ lú", "sfx": "tick", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "lv3_ans",
+          "po": "proud",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "ytSubNudge": "lv3_swap",
+          "say": "Chính là *không biết*, trong sách dạy {ja} còn ngoài đời đổi chữ ri thành âm mũi cực gọn!",
+          "ja": {
+            "text": "わかりません",
+            "kanji": "わかりません",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv3_reveal", "atSec": 0.0, "sfx": "jingle_reveal", "vol": 0.8 },
+            { "do": "lv3_swap", "on": "đổi chữ ri", "sfx": "pop", "vol": 0.8 },
+            { "do": "lv3_done", "on": "cực gọn", "sfx": "st_mission_clear", "vol": 0.82 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn02_cassette",
+        "phase": "note",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "note",
+          "po": "stare",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Nhớ nha, ba câu rút gọn này để *nghe hiểu* và nói với bạn thân, còn gặp sếp cứ nói đủ câu cho chắc!",
+          "cues": [
+            { "do": "note_stick", "atSec": 0.0, "sfx": "slap", "vol": 0.82 },
+            { "do": "note_friend", "on": "bạn thân", "sfx": "pop", "vol": 0.78 },
+            { "do": "note_boss", "on": "gặp sếp", "sfx": "v5_debate_ding", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "bgm": "po_sakura_cafe",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "hn02_cassette",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ HẸN 7 GIỜ, MẤY GIỜ TỚI?!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "cheer",
+          "pan": -0.16,
+          "speed": 1.06,
+          "gap": 0.06,
+          "say": "Cậu nghe đúng mấy trên ba câu, khoe điểm dưới bình luận đi!",
+          "cues": [
+            { "do": "score_pop", "on": "khoe điểm", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "wave",
+          "pan": -0.16,
+          "speed": 1.06,
+          "pace": "tight",
+          "say": "Luyện nghe tiếng Nhật đời thật miễn phí trên *langoo.org* nha!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 },
+            { "do": "loop_play", "on": "nha", "sfx": "flip", "vol": 0.7 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "TIẾNG NHẬT NGOÀI ĐỜI: CẬU NGHE ĐƯỢC CẤP MẤY?",
+    "caption": "Tiếng Nhật ngoài đời nuốt hết chữ, cậu nghe được cấp mấy? Bảng đối chiếu trong sách và ngoài đời:\n\nCấp 1: ありがとうございます (arigatou gozaimasu) → あざっす (azassu) = Cảm ơn nhiều\nCấp 2: お疲れ様です (otsukaresama desu) → おつかれっす (otsukaressu) = Hôm nay vất vả rồi\nCấp 3: わかりません (wakarimasen) → わかんない (wakannai) = Không biết\n\nBa câu rút gọn này để nghe hiểu và nói với bạn thân, còn gặp sếp cứ nói đủ câu cho chắc.\nCậu nghe đúng mấy trên ba câu? Khoe điểm dưới bình luận nha!\nLuyện nghe tiếng Nhật đời thật miễn phí trên langoo.org.",
+    "hashtags": [
+      "#hocnhanhcungpo",
+      "#luyennghetiengnhat",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu nghe đúng mấy trên ba câu? Khoe điểm đi nha!\n(Góc chuẩn Nhật: あざっす là dạng nói nhanh của ありがとうございます, phần giữa bị nuốt gần hết, chỉ còn đầu あ và đuôi っす; rất suồng sã, hay nghe ở nam giới trẻ, câu lạc bộ thể thao, chỗ làm thêm. おつかれっす là おつかれさまです bỏ さま và rút です thành っす, đồng nghiệp ngang hàng hoặc đàn em thân chào nhau lúc tan làm. わかんない đi qua hai bước: わかりません là thể lịch sự, thể thường là わからない, rồi âm ら bị đọc lướt thành ん nên ra わかんない; trong tập tớ nói gọn là đổi chữ ri thành âm mũi để dễ so với câu trong sách. Cả ba đều là cách nói thân mật: nghe hiểu thì rất cần, nhưng với sếp, khách hàng hay người mới gặp thì cứ dùng đủ ありがとうございます, お疲れ様です, わかりません. Luyện nghe thêm miễn phí trên langoo.org!)"
+  }
+}

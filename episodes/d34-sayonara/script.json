@@ -1,0 +1,260 @@
+{
+  "id": "d34-sayonara",
+  "day": 34,
+  "title": "Đừng nói Sayonara với sếp!",
+  "format": "noi-nhu-nguoi-nhat",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sneaky_cat",
+  "word": {
+    "jp": "お先に失礼します",
+    "kana": "おさきにしつれいします",
+    "romaji": "osaki ni shitsurei shimasu",
+    "meaning": "em xin phép về trước"
+  },
+  "creative": {
+    "idea": "Cả tập là một trang manga công sở đen trắng thuần 2D: Pô chào sếp bằng さようなら lúc tan làm, cả văn phòng hiểu thành lời từ biệt nên dúi vào tay Pô một bó hoa chia tay. Bó hoa là đạo cụ xuyên suốt: xuất hiện ở khung đầu, bị gạch cùng chữ さようなら ở giữa, và được Pô mang đi trả ở khung cuối.",
+    "moments": [
+      "hook: khung manga nổ tung ngay frame 0, Pô ôm bó hoa chia tay to hơn người, đồng nghiệp khóc ròng phía sau, tiếng đĩa xước làm cả trang giấy đứng hình đúng chữ nghỉ việc",
+      "giữa: đồng hồ lật về 18:00, bong bóng thoại さようなら bay ra và cả phòng đóng băng thành nét mực xanh (nhạc ngắt); chữ さようなら bị gạch chéo và đóng dấu đỏ; rồi trang giấy lật sang khung sáng, Pô cúi chào đúng kiểu công sở và câu お先に失礼します bung ra từng cụm",
+      "kết: đồng nghiệp vẫy đáp お疲れ様でした, Pô vẫy またね với bạn thân, rồi ôm bó hoa chạy ngược về phía bàn sếp, nối thẳng lại khung hình mở đầu để video lặp liền mạch"
+    ],
+    "different": "Khác hn03 (cây giấy kirigami trên bàn học, dạy chữ bằng thao tác tay): tập này kể bằng các khung truyện manga đen trắng có nét tốc độ và bong bóng thoại, cao trào là cú hiểu lầm xã hội (cả phòng đóng băng) chứ không phải biến hình chữ, và đạo cụ nối vòng lặp là bó hoa chia tay."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_sneaky_cat",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "d34_manga",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "ĐỪNG NÓI SAYONARA VỚI SẾP," },
+          { "t": "TƯỞNG TỚ NGHỈ VIỆC!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.16,
+          "speed": 1.06,
+          "gap": 0.14,
+          "say": "Đừng nói Sayonara với sếp, tớ vừa chào một câu mà cả công ty tưởng tớ *nghỉ việc*!",
+          "tts": "Đừng nói xa dô na ra với sếp, tớ vừa chào một câu mà cả công ty tưởng tớ nghỉ việc!",
+          "cues": [
+            { "do": "boom", "atSec": 0.02, "sfx": "v5_sub_boom", "vol": 0.88 },
+            { "do": "rip", "on": "chào một câu", "sfx": "v5_paper_rip", "vol": 0.8 },
+            { "do": "freeze", "on": "nghỉ việc", "sfx": "v5_record_scratch", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_sneaky_cat",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "d34_manga",
+        "phase": "flashback",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "flashback",
+          "po": "panic",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Lúc sáu giờ chiều tớ cười tươi chào sếp {ja}, tưởng lịch sự ai dè cả phòng đóng băng!",
+          "ja": {
+            "text": "さようなら",
+            "kanji": "さようなら",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "clock_six", "atSec": 0.0, "sfx": "page_turn", "vol": 0.82 },
+            { "do": "room_freeze", "on": "đóng băng", "sfx": "freeze", "vol": 0.88, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "bgm": "po_sneaky_cat",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "d34_manga",
+        "phase": "why",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "why",
+          "po": "think",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Thực ra {ja} mang cảm giác *chia tay rất lâu* mới gặp lại, nên người đi làm gần như không nói mỗi ngày!",
+          "ja": {
+            "text": "さようなら",
+            "kanji": "さようなら",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "strike_sayonara", "on": "chia tay", "sfx": "v5_debate_buzzer", "vol": 0.82 },
+            { "do": "stamp_no", "on": "không nói", "sfx": "slap", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "d34_manga",
+        "phase": "osakini",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "osakini",
+          "po": "bow",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.14,
+          "ytSubNudge": "osakini_reveal",
+          "say": "Muốn về trước ở công ty Nhật, cậu phải nói {ja}, nghĩa là *em xin phép về trước*!",
+          "ja": {
+            "text": "おさきにしつれいします",
+            "kanji": "お先に失礼します",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "osakini_reveal", "on": "phải nói", "sfx": "jingle_reveal", "vol": 0.85 },
+            { "do": "meaning_pop", "on": "em xin phép", "sfx": "v5_debate_ding", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "d34_manga",
+        "phase": "reply",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reply1",
+          "po": "point",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đồng nghiệp ở lại sẽ đáp {ja}, nghĩa là *hôm nay vất vả rồi*.",
+          "ja": {
+            "text": "おつかれさまでした",
+            "kanji": "お疲れ様でした",
+            "speakers": [13],
+            "pan": 0.08
+          },
+          "cues": [
+            { "do": "otsukare_pop", "on": "sẽ đáp", "sfx": "pop", "vol": 0.8 },
+            { "do": "otsukare_ok", "on": "hôm nay", "sfx": "v5_debate_ding", "vol": 0.78 }
+          ]
+        },
+        {
+          "id": "reply2",
+          "po": "wave",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn chào bạn thân mỗi ngày thì cứ nói ngắn gọn {ja} cho tự nhiên nha!",
+          "ja": {
+            "text": "またね",
+            "kanji": "またね",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "matane_swipe", "on": "bạn thân", "sfx": "v5_whip_pan", "vol": 0.8 },
+            { "do": "matane_done", "on": "tự nhiên", "sfx": "st_mission_clear", "vol": 0.82 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "peach",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "d34_manga",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ TẤT THỦNG Ở NHÀ BẠN NHẬT: CHỌN A, B HAY C?"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "stare",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.06,
+          "say": "Cậu cũng từng tưởng sayonara dùng hằng ngày đúng không, bình luận thú nhận đi!",
+          "tts": "Cậu cũng từng tưởng xa dô na ra dùng hằng ngày đúng không, bình luận thú nhận đi!",
+          "cues": [
+            { "do": "comment_pop", "on": "bình luận", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "proud",
+          "pan": -0.16,
+          "speed": 1.05,
+          "pace": "tight",
+          "say": "Ôn câu công sở miễn phí trên *langoo.org* nha, tớ đi trả bó hoa cho sếp đây!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 },
+            { "do": "loop_bouquet", "on": "bó hoa", "sfx": "whoosh", "vol": 0.75 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐỪNG NÓI SAYONARA VỚI SẾP, TƯỞNG TỚ NGHỈ VIỆC!",
+    "caption": "Đừng nói Sayonara với sếp lúc tan làm, kẻo cả công ty tưởng cậu nghỉ việc!\n\nSai: さようなら (sayōnara) — nghe như chia tay rất lâu mới gặp lại\nĐúng: お先に失礼します (osaki ni shitsurei shimasu) — em xin phép về trước\nNgười ở lại đáp: お疲れ様でした (otsukaresama deshita) — hôm nay vất vả rồi\nVới bạn thân: またね (mata ne) — hẹn gặp lại nha\n\nHồi mới học cậu có tưởng sayonara dùng hằng ngày không? Bình luận thú nhận nha!\nÔn trọn câu giao tiếp công sở miễn phí trên langoo.org.",
+    "hashtags": [
+      "#noinhunguoinhat",
+      "#tiengnhatcongso",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Hồi mới học cậu cũng tưởng さようなら là câu chào tạm biệt hằng ngày đúng không? Bình luận thú nhận nha!\n(Góc chuẩn Nhật: さようなら không sai ngữ pháp, nhưng mang sắc thái trang trọng và có cảm giác xa nhau lâu, nên người lớn ít dùng hằng ngày và gần như không nói với sếp, đồng nghiệp lúc tan làm; học sinh tiểu học vẫn chào thầy cô bằng câu này khi tan học. Khi về trước người khác ở công ty, nói お先に失礼します (おさきにしつれいします), nghĩa đen là “tôi thất lễ vì về trước”. Người ở lại đáp お疲れ様でした (おつかれさまでした), “anh chị đã vất vả rồi”. Với bạn bè thì またね hoặc じゃあね là tự nhiên nhất. Ôn bộ câu công sở miễn phí trên langoo.org!)"
+  }
+}

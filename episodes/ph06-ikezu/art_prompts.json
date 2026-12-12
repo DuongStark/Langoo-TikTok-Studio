@@ -1,0 +1,11 @@
+{
+  "style": "Style: hand-painted 2D gouache illustration, warm indie picture-book feel, visible brush and paper texture, soft slightly wobbly dark-brown ink outlines, flat soft lighting. No 3D render, no photorealism. Never draw any text, letters, numbers, kana, kanji, brand names or logos. Never draw any person, hand, animal or character.",
+  "refs": [
+    "public/episodes/ph01-neko-kaburu/art/bg_noh_stage.png"
+  ],
+  "items": {
+    "bg_kyoto_street": "Vertical portrait 9:16 background (1024x1536). A quiet Kyoto street of old wooden machiya townhouses at dusk: dark lattice wooden facades, an indigo noren curtain hanging at a doorway, a small stone lantern, paper lantern glow, a narrow stone path, distant pagoda silhouette in an orange sky. Calm open area in the middle.",
+    "prop_red_lens": "Square image (1024x1024). Single isolated object: a big brass magnifying glass with a transparent RED tinted lens and a wooden handle, front view. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient.",
+    "prop_card": "Landscape image (1536x1024). Single isolated object: a blank cream washi paper greeting card with a delicate painted border of autumn maple leaves and a small gold fan motif in the corner, completely blank in the middle, seen flat from above. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient."
+  }
+}

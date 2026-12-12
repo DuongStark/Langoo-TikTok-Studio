@@ -1,0 +1,261 @@
+{
+  "id": "tn01-konbini",
+  "day": 1,
+  "title": "Pô Trả Nợ ¥6.500 #1 — Mới đi làm 5 phút Pô làm nổ lò vi sóng",
+  "format": "po-tra-no-6500",
+  "voice": "po-f5",
+  "bgm": "po_comedy_bounce",
+  "creative": {
+    "idea": "Máy quay đặt ngay bên trong lò vi sóng 1500W của cửa hàng tiện lợi nhìn qua tấm kính lưới ra ngoài mặt Pô: đĩa xoay quay vù vù, hộp cơm phồng như bóng bay rồi nổ tung khói đen tràn ống kính làm chuyển cảnh; quầy thu ngân tiền cảnh cắt từ tranh tạo chiều sâu 3D, bảng thẻ thử việc trừ thẳng 1 cơ hội và trừ nửa ngày lương",
+    "moments": [
+      "hook: nhìn từ trong lò vi sóng ra mặt Pô trợn tròn, LED nhảy 00:01 -> 00:00, hộp cơm nổ khói đen bít kính",
+      "giữa: hóa đơn nợ ¥6.500 từ bữa thịt nướng đập vào mặt, giới thiệu rõ 3 tim thử việc -> chuông cửa hàng -> Cún Lu đeo kính râm đặt hộp cơm gọi 温めてください (hâm nóng giúp anh) -> giải thích rõ 500W ở nhà vs 1500W ở cửa hàng -> đếm ngược trong lò hộp cơm phồng tung thành cục than",
+      "kết: sếp chỉ bảng 温め (hâm nóng 30–40 giây), mất 1 tim thử việc ♥♥♡, phát 1.100 yên trừ ngay 680 yên còn 420 yên, Pô ngồi gặm cục than còn Lu cười"
+    ],
+    "different": "Mùa 2 nối thẳng món nợ ¥6.500 từ sy06-ogori; lần đầu máy quay đặt bên trong lò vi sóng nhìn ra ngoài qua kính lưới, kết hợp thanh nợ ¥0 -> ¥420 / ¥6.500 và luật 3 cơ hội thử việc"
+  },
+  "word": {
+    "jp": "温め",
+    "kana": "あたため",
+    "romaji": "atatame",
+    "meaning": "hâm nóng (lò cửa hàng chỉ 30–40 giây)"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "tn01_mw_hook",
+        "note": "温め",
+        "lines": [
+          { "t": "PÔ LÀM NỔ LÒ VI SÓNG", "accent": true },
+          { "t": "MỚI ĐI LÀM 5 PHÚT" }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pace": "dramatic",
+          "say": "Pô làm *nổ lò vi sóng* khi mới đi làm năm phút!",
+          "tts": "Mình làm nổ lò vi sóng khi mới đi làm năm phút!",
+          "cues": [
+            { "do": "hum", "sfx": "tn01_mw_hum", "vol": 0.7 },
+            { "do": "ping", "on": "nổ lò", "sfx": "tn01_mw_ping", "vol": 0.85 },
+            { "do": "boom", "on": "vi sóng", "sfx": "tn01_boom", "vol": 0.9, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "tn01_debt_shift",
+        "debtGoal": 6500,
+        "earned": 0,
+        "hearts": 3
+      },
+      "beats": [
+        {
+          "id": "no1",
+          "po": "nervous",
+          "pace": "normal",
+          "say": "Hôm qua ăn thịt nướng bị bạn đòi trả *sáu nghìn rưỡi yên*, nên Pô phải đi làm thêm.",
+          "tts": "Hôm qua ăn thịt nướng bị bạn đòi trả sáu nghìn rưỡi yên, nên mình phải đi làm thêm.",
+          "cues": [
+            { "do": "receipt", "sfx": "slap", "vol": 0.85 },
+            { "do": "chime", "on": "đi làm thêm", "sfx": "tn01_chime", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "no2",
+          "po": "proud",
+          "pace": "dramatic",
+          "say": "Sếp cho đúng ba tim thử việc, sai ba lần là đuổi!",
+          "cues": [
+            { "do": "apron", "on": "ba tim", "sfx": "pop", "vol": 0.75 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "tn01_lu_vip",
+        "debtGoal": 6500,
+        "earned": 0,
+        "hearts": 3
+      },
+      "beats": [
+        {
+          "id": "khach",
+          "po": "cheer",
+          "pace": "normal",
+          "say": "Khách đầu tiên đặt hộp cơm lên quầy rồi nhờ: {ja}, nghĩa là *hâm nóng giúp anh*.",
+          "ja": { "text": "あたためてください", "kanji": "温めてください", "speakers": [2] },
+          "cues": [
+            { "do": "lu_in", "sfx": "whoosh", "vol": 0.75 },
+            { "do": "drop_bento", "on": "đặt hộp cơm", "sfx": "impact", "vol": 0.7 },
+            { "do": "steam", "on": "hâm nóng", "sfx": "pop", "vol": 0.65 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "tn01_label_trap",
+        "debtGoal": 6500,
+        "earned": 0,
+        "hearts": 3
+      },
+      "beats": [
+        {
+          "id": "bannhap1",
+          "po": "smug",
+          "pace": "normal",
+          "say": "Thấy nắp hộp ghi *hai phút*, mình tự tin bấm luôn hai phút.",
+          "cues": [
+            { "do": "zoom_500", "on": "hai phút", "sfx": "pop", "vol": 0.7 },
+            { "do": "press_2", "on": "bấm luôn", "sfx": "sn01_beep", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "bannhap2",
+          "po": "shock",
+          "pace": "dramatic",
+          "say": "Ai dè đó là lò ở nhà, còn lò tiệm Nhật mạnh gấp ba, chỉ quay bốn mươi giây!",
+          "cues": [
+            { "do": "reveal_1500", "on": "mạnh gấp ba", "sfx": "record_scratch", "vol": 0.85, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "tn01_countdown_boom",
+        "debtGoal": 6500,
+        "earned": 0,
+        "hearts": 3
+      },
+      "beats": [
+        {
+          "id": "nolo1",
+          "po": "wave",
+          "pace": "normal",
+          "say": "Hộp cơm phồng căng như bóng bay mà mình vẫn đứng vẫy tay đợi.",
+          "cues": [
+            { "do": "puff", "on": "phồng căng", "sfx": "clock_fast", "vol": 0.75 }
+          ]
+        },
+        {
+          "id": "nolo2",
+          "po": "shock",
+          "pace": "dramatic",
+          "say": "Tới lúc lò kêu tinh, mở ra thì hóa *cục than đen thui*!",
+          "cues": [
+            { "do": "ping2", "on": "kêu tinh", "sfx": "tn01_mw_ping", "vol": 0.9 },
+            { "do": "charcoal", "on": "cục than", "sfx": "tn01_boom", "vol": 0.9, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "tn01_boss_scold",
+        "debtGoal": 6500,
+        "earned": 0,
+        "hearts": 2
+      },
+      "beats": [
+        {
+          "id": "sepmang1",
+          "po": "bow",
+          "pace": "normal",
+          "say": "Sếp mặt lạnh tanh chỉ lên chữ {ja} tức là *hâm nóng*, dặn lần sau chỉ quay bốn mươi giây.",
+          "ja": { "text": "あたため", "kanji": "温め", "speakers": [2] },
+          "cues": [
+            { "do": "slap_rule", "on": "chỉ lên chữ", "sfx": "slap", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "sepmang2",
+          "po": "cry",
+          "pace": "dramatic",
+          "say": "Thế là Pô mất luôn *một tim thử việc*!",
+          "tts": "Thế là mình mất luôn một tim thử việc!",
+          "cues": [
+            { "do": "break_heart", "on": "một tim", "sfx": "tn01_heart_break", "vol": 0.9 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "tn01_payday_twist",
+        "debtGoal": 6500,
+        "earned": 420,
+        "hearts": 2
+      },
+      "beats": [
+        {
+          "id": "truluong1",
+          "po": "cheer",
+          "pace": "normal",
+          "say": "Hết ca nhận được một nghìn một trăm yên, sếp trừ luôn sáu trăm tám mươi yên tiền cơm cháy.",
+          "cues": [
+            { "do": "salary", "on": "một nghìn", "sfx": "level_up", "vol": 0.75 },
+            { "do": "deduct", "on": "trừ luôn", "sfx": "slap", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "truluong2",
+          "po": "cry",
+          "pace": "dramatic",
+          "say": "Cầm đúng *bốn trăm hai mươi yên*, đành ngồi gặm cục than luôn!",
+          "cues": [
+            { "do": "crunch", "on": "gặm cục than", "sfx": "crunch_bite", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "props": {
+        "set": "tn01_outro",
+        "teaser": "TẬP 2 ▸ Khách trả tiền bằng một chữ lạ",
+        "wallet": { "from": 0, "to": 420 }
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "nervous",
+          "pace": "tight",
+          "say": "Lưu *langoo.org* rồi! Theo dõi xem tập sau — bình luận *1* trả nổi hay *2* bị đuổi nha!",
+          "tts": "Lưu lên langoo.org rồi! Theo dõi xem tập sau — bình luận một trả nổi, hay hai bị đuổi nha!",
+          "cues": [
+            { "do": "stamp", "sfx": "jingle_langoo", "vol": 0.7 },
+            { "do": "vote1", "on": "trả nổi", "sfx": "pop", "vol": 0.55 },
+            { "do": "vote2", "on": "bị đuổi", "sfx": "pop", "vol": 0.55 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "PÔ LÀM NỔ LÒ VI SÓNG MỚI ĐI LÀM 5 PHÚT",
+    "caption": "Nối tiếp món nợ bữa thịt nướng ¥6.500: ngày đầu Pô đi làm thêm cửa hàng tiện lợi Nhật với đúng 3 tim thử việc, ai dè bấm nhầm 2 phút trên lò vi sóng công nghiệp 1500W làm nổ tung hộp cơm khách 💥 Mất luôn 1 tim và hơn nửa ngày lương! Cậu đoán Pô có trả nổi ¥6.500 không — bình luận 1 (trả nổi) hay 2 (bị đuổi) nhé!",
+    "hashtags": ["tiengnhat", "duhocnhatban", "konbini", "potrano6500", "meopo", "langoo"],
+    "pinnedComment": "Bình luận chọn phe ngay: 1 = Pô trả nổi ¥6.500 · 2 = Bị đuổi thẳng cổ! Quỹ hiện tại: ¥420 / ¥6.500 · ♥♥♡. Sự thật ở Nhật: lò vi sóng tại konbini là loại 1500W–1800W mạnh gấp 3 lần lò 500W ở nhà nên chỉ quay 30–40 giây! Nhờ hâm nóng nói: 温めてください (あたためてください — atatamete kudasai). Tập 2 lên sóng lúc 11:30 nhé!"
+  }
+}

@@ -1,0 +1,23 @@
+{
+ "ja_s2_05bc576d5d.wav|large-v3-turbo|p": "誰 が 来 まし た か?",
+ "ja_s2_05bc576d5d.wav|large-v3-turbo|-": "誰が来ましたか",
+ "ja_s13_a4eb9d75ce.wav|large-v3-turbo|p": "どれが おいしい ですか?",
+ "ja_s13_a4eb9d75ce.wav|large-v3-turbo|-": "どれがおいしいですか",
+ "ja_s2_2c6f67bed4.wav|large-v3-turbo|p": "田中 さん が 来 まし た。",
+ "ja_s2_2c6f67bed4.wav|large-v3-turbo|-": "田中さんが来ました",
+ "ja_s13_d4dc1f8f5f.wav|large-v3-turbo|p": "たなか さん は き まし た か?",
+ "ja_s13_d4dc1f8f5f.wav|large-v3-turbo|-": "田中さんは来ましたか",
+ "vi_hook_bc12faae.wav|large-v3-turbo|-": "Điền O vào chỗ này là mất điểm đó Cậu chọn O hay ga",
+ "vi_ask_3172b8f9.wav|large-v3-turbo|-": "Để hỏi ai đã đến Cho cậu ba giây dừng video lại mà chọn nha",
+ "vi_reveal_0cd6ca9c.wav|large-v3-turbo|-": "Đáp án là ga.",
+ "vi_reveal-2_9e8c71f8.wav|large-v3-turbo|-": "Ai chọn oa là dính bẫy rồi",
+ "vi_rule_1545c54f.wav|large-v3-turbo|-": "Mẹo nhớ nè Ga như cái đèn bàn Rọi vào thứ mình chưa biết Đare là ai thì mình đâu biết Nên luôn đi với Ga",
+ "vi_doreg_5709f9d5.wav|large-v3-turbo|-": "Nani hay Dore làm chủ ngữ cũng vậy Ví dụ",
+ "vi_doreg-2_da583143.wav|large-v3-turbo|-": "Nghĩa là món nào ngon",
+ "vi_answer_36275440.wav|large-v3-turbo|-": "Lúc trả lời, đèn rọi sang người vừa đến nên vẫn dùng ga",
+ "vi_answer-2_327ad5b8.wav|large-v3-turbo|-": "Nghĩa là Tanaka đến rồi",
+ "vi_contrast_f66877c5.wav|large-v3-turbo|-": "Còn đã biết là Tanaka Chỉ hỏi bạn ấy có đến không Thì Tanaka thành chủ đề Dùng A",
+ "vi_contrast-2_f179d953.wav|large-v3-turbo|-": "Nghĩa là Tanaka có đến không?",
+ "vi_cta1_47e75cf3.wav|large-v3-turbo|-": "Cậu chọn đúng không? Comment cho mình biết nha!",
+ "vi_cta2_495c0086.wav|large-v3-turbo|-": "Dạng câu này có trong đề N5 Cậu vào langu.org Một luyện thi, làm thêm vài câu nha"
+}

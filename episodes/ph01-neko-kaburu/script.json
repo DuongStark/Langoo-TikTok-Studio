@@ -1,0 +1,197 @@
+{
+  "id": "ph01-neko-kaburu",
+  "day": 2,
+  "title": "Chuyện Của Pô — 猫をかぶる: bị bảo đội lốt mèo, mà Pô là mèo thật",
+  "format": "chuyen-cua-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sneaky_cat",
+  "word": {
+    "jp": "猫をかぶる",
+    "kana": "ねこをかぶる",
+    "romaji": "neko o kaburu",
+    "meaning": "giả vờ hiền lành, giấu tính thật"
+  },
+  "creative": {
+    "idea": "Cả buổi phỏng vấn diễn ra trên một sân khấu kịch Noh: Pô đeo chiếc mặt nạ mèo Noh trắng ngà, cười hiền, trùm lên đúng cái mặt mèo thật của mình. Mỗi lần bản tính tham ăn trồi lên, mặt nạ lại tuột ra; chị quản lý chỉ xuất hiện bằng chiếc quạt vàng phe phẩy từ cánh gà.",
+    "moments": [
+      "hook: mặt nạ mèo trắng tuột lệch nửa mặt, lộ con mắt thật của Pô; quạt vàng quét ngang từ cánh gà; dòng chữ dọc 猫をかぶる treo trên cột sân khấu",
+      "giữa: khay bánh trượt vào, mặt nạ rơi bịch xuống sàn gỗ; Pô chụp lại thì bụng kêu ọc ọc, sóng âm rung cả mặt nạ; quạt bung to hết cỡ khi chị quản lý nói ねこをかぶってるね",
+      "kết: Pô được nhận vào chân nếm thử bánh, mặt nạ treo lên móc như đạo cụ đã diễn xong; cuộn giấy tổng kết + langoo.org"
+    ],
+    "different": "Thành ngữ về mèo do chính một con mèo diễn: mặt nạ mèo trùm lên mặt mèo. Lần đầu dùng sân khấu kịch Noh và một nhân vật chỉ hiện bằng đạo cụ (cây quạt)."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "ph01_noh",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [{ "t": "BẢO PÔ" }, { "t": "ĐỘI LỐT MÈO?!", "accent": true }]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Chị quản lý bảo Pô *đội lốt mèo*, mà Pô là mèo thật mà!",
+          "tts": "Chị quản lý bảo mình đội lốt mèo, mà mình là mèo thật mà!",
+          "cues": [
+            { "do": "fan_sweep", "atSec": 0.0, "sfx": "swish_fast", "vol": 0.8 },
+            { "do": "mask_slip", "on": "đội lốt mèo", "sfx": "boing", "vol": 0.7 },
+            { "do": "real_cat", "on": "mèo thật", "sfx": "vine_boom", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": { "set": "ph01_noh", "phase": "story", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "setup",
+          "po": "bow",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chuyện là Pô đi phỏng vấn làm thêm ở tiệm bánh, nên đeo một cái *mặt nạ mèo ngoan*, cúi chào thật lễ phép: {ja}",
+          "tts": "Chuyện là mình đi phỏng vấn làm thêm ở tiệm bánh, nên đeo một cái mặt nạ mèo ngoan, cúi chào thật lễ phép: {ja}",
+          "ja": { "text": "よろしくおねがいします", "kanji": "よろしくお願いします", "speakers": [13], "pan": -0.1 },
+          "cues": [
+            { "do": "mask_on", "on": "mặt nạ mèo ngoan", "sfx": "tick_wood", "vol": 0.75 },
+            { "do": "bow_down", "on": "cúi chào", "sfx": "whoosh", "vol": 0.5 }
+          ]
+        },
+        {
+          "id": "slip1",
+          "po": "eat",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ai dè chị ấy vừa bưng khay bánh ra, mặt nạ tuột cái rụp, lộ nguyên cái mặt mèo *tham ăn*.",
+          "tts": "Ai dè chị ấy vừa bưng khay bánh ra, mặt nạ tuột cái rụp, lộ nguyên cái mặt mèo tham ăn.",
+          "cues": [
+            { "do": "tray_in", "on": "khay bánh", "sfx": "swish_fast", "vol": 0.7 },
+            { "do": "mask_drop", "on": "tuột cái rụp", "sfx": "tick_wood", "vol": 0.9 },
+            { "do": "greedy", "on": "tham ăn", "sfx": "slurp", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "slip2",
+          "po": "nervous",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Pô vội đeo lại, ngồi thẳng lưng, thì cái bụng kêu *ọc ọc* một tràng dài.",
+          "tts": "Mình vội đeo lại, ngồi thẳng lưng, thì cái bụng kêu ọc ọc một tràng dài.",
+          "cues": [
+            { "do": "mask_back", "on": "đeo lại", "sfx": "pop", "vol": 0.7 },
+            { "do": "growl", "on": "ọc ọc", "sfx": "stomach_growl", "vol": 0.9 }
+          ]
+        },
+        {
+          "id": "manager",
+          "po": "cry",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chị quản lý phe phẩy quạt rồi bật cười: {ja}",
+          "ja": { "text": "ねこをかぶってるね", "kanji": "猫をかぶってるね", "speakers": [2], "pan": 0.25 },
+          "cues": [
+            { "do": "fan_open", "on": "phe phẩy quạt", "sfx": "swish_fast", "vol": 0.8 },
+            { "do": "laugh", "on": "bật cười", "sfx": "pop", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": { "set": "ph01_noh", "phase": "lesson", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "meaning",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.04,
+          "gap": 0.12,
+          "say": "{ja} dịch sát là *trùm lên mình một con mèo*. Mèo trông hiền, nên câu này nghĩa là giả vờ hiền lành, giấu tính thật.",
+          "ja": { "text": "ねこをかぶる", "kanji": "猫をかぶる", "speakers": [2], "pan": 0.0 },
+          "cues": [
+            { "do": "scroll_open", "atSec": 0.0, "sfx": "page_turn", "vol": 0.75 },
+            { "do": "literal", "on": "trùm lên mình", "sfx": "pop", "vol": 0.6 },
+            { "do": "meaning_stamp", "on": "giả vờ hiền lành", "sfx": "slap", "vol": 0.75 }
+          ]
+        },
+        {
+          "id": "example",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.04,
+          "gap": 0.12,
+          "say": "Người Nhật hay nói {ja}, nghĩa là *trước mặt sếp, cậu ấy giả hiền lắm*.",
+          "ja": { "text": "じょうしのまえではねこをかぶっている", "kanji": "上司の前では猫をかぶっている", "speakers": [13], "pan": 0.0 },
+          "cues": [
+            { "do": "ex_in", "on": "Người Nhật", "sfx": "flip", "vol": 0.7 },
+            { "do": "ex_mean", "on": "trước mặt sếp", "sfx": "pop", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": { "set": "ph01_noh", "phase": "payoff", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "payoff",
+          "po": "eat",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Kết quả chị ấy vẫn nhận Pô, nhưng là vào chân *nếm thử bánh*!",
+          "tts": "Kết quả chị ấy vẫn nhận mình, nhưng là vào chân nếm thử bánh!",
+          "cues": [
+            { "do": "hired", "on": "vẫn nhận", "sfx": "level_up", "vol": 0.7 },
+            { "do": "taster", "on": "nếm thử bánh", "sfx": "slap", "vol": 0.75 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": { "set": "ph01_noh", "phase": "outro", "noSceneSfx": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "say": "Pô lưu câu này vào sổ tay trên *langoo.org* rồi, cậu gõ chữ mèo vào ô tra xem còn bao nhiêu từ có mèo nha!",
+          "tts": "Mình lưu câu này vào sổ tay trên langoo.org rồi, cậu gõ chữ mèo vào ô tra xem còn bao nhiêu từ có mèo nha!",
+          "cues": [
+            { "do": "scroll_roll", "atSec": 0.0, "sfx": "page_turn", "vol": 0.7 },
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.75 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "BẢO PÔ ĐỘI LỐT MÈO?! 猫をかぶる",
+    "caption": "Đi phỏng vấn mà bị bảo 猫をかぶってるね… trong khi Pô là mèo thật!\n\n猫をかぶる (ねこをかぶる · neko o kaburu)\nDịch sát: trùm lên mình một con mèo\nNghĩa: giả vờ hiền lành, giấu tính thật\n\nVí dụ: 上司の前では猫をかぶっている = Trước mặt sếp, cậu ấy giả hiền lắm.\n\nCậu có hay \"đội lốt mèo\" lúc đi phỏng vấn không? Tag đứa bạn chuyên giả hiền vào đây!\nGõ chữ 猫 trên langoo.org xem còn bao nhiêu từ có mèo nha.",
+    "hashtags": ["#chuyencuapo", "#thanhngutiengnhat", "#hoctiengnhat", "#meopo", "#langoo"],
+    "pinnedComment": "Cậu có hay đội lốt mèo lúc phỏng vấn không? Tag đứa bạn chuyên giả hiền vào đây!\n(Nói đủ hơn: 猫をかぶる thường hơi chê nhẹ, kiểu \"giả vờ ngoan, che bản tính\". Hay gặp dạng 猫をかぶっている (đang giả hiền) hoặc 猫かぶり (người hay giả hiền). Không nên dùng để tả sếp hay khách trước mặt họ nha. Chữ 猫 trên langoo.org còn có 猫舌 (sợ đồ nóng), 猫背 (gù lưng), 猫の手も借りたい (bận tối mắt).)"
+  }
+}

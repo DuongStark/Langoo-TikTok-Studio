@@ -1,0 +1,243 @@
+{
+  "id": "sn03-onsen",
+  "day": 3,
+  "title": "Đi suối nước nóng Nhật không mặc gì?! 3 luật sống còn ở Onsen",
+  "format": "po-thu-song-nhat",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_ramen_lofi",
+  "word": {
+    "jp": "温泉 · かけ湯 · タオル",
+    "kana": "おんせん・かけゆ・たおる",
+    "romaji": "onsen · kakeyu · taoru",
+    "meaning": "suối nước nóng · dội nước trước khi tắm · khăn nhỏ"
+  },
+  "creative": {
+    "idea": "Cả tập diễn ra trong một nhà tắm gỗ Hinoki vẽ màu nước 2D: vân gỗ vàng mật ong, mặt nước xanh ngọc loang màu, và hơi nước là nhân vật thứ hai. Khói vừa là cái rèm che cho tớ (tớ chỉ có đúng một chiếc khăn trắng bé xíu), vừa là công cụ chuyển cảnh: mỗi luật mới hiện ra khi một cuộn khói trôi ngang rồi tan đi. Ba chữ tiếng Nhật đều nằm đúng chỗ người xem sẽ gặp ngoài đời: 温泉 khắc trên bảng gỗ treo cửa, かけ湯 ghi trên cái gáo gỗ cạnh bồn, タオル in trên mép chiếc khăn. Nhịp chậm rãi kiểu lofi, ngược với cú hoảng ở câu đầu, để cái hài nằm ở chỗ tớ cuống cuồng giữa một nơi yên tĩnh tuyệt đối. Chỉ có một mình tớ, hoàn toàn 2D.",
+    "moments": [
+      "hook: khung hình mở bằng một màn khói trắng đặc, khói cuộn lên từ mặt nước rồi rẽ ra đúng lúc đọc cụm xung đột, lộ ra tớ đứng cứng đờ ôm chiếc khăn trắng bé xíu, bảng gỗ 温泉 đung đưa phía trên, chữ bìa đóng xuống hai bên",
+      "giữa: gáo nước かけ湯 dội thẳng từ trên đầu xuống làm màu nước loang khắp khung hình (luật một); chiếc khăn suýt rơi xuống bồn, mặt nước đỏ lên báo động, tớ chộp lại, gấp vuông rồi đội lên đầu như một cái mũ đầu bếp tí hon (luật hai); tấm bảng quy định bằng gỗ trượt xuống cạnh thẻ 温泉 · おんせん, một ô gạch chéo và một ô sáng xanh chữ cho phép (luật ba)",
+      "kết: ra sảnh gỗ, tớ chống nạnh uống một hơi cạn chai sữa thủy tinh, mộc SANG CHẤN #03 đập xuống với mức 4/10 thấp nhất series vì lần này tớ không phạm luật nào; ở cảnh cuối khói từ chai sữa và từ bồn tắm cuộn lên phủ kín khung hình, trở về đúng màn khói của khung mở đầu để video lặp liền mạch, chiếc khăn vẫn nằm trên đầu tớ"
+    ],
+    "different": "Khác sn02-capsule (một khối kiến trúc đối xứng nhìn theo mặt cắt, kể bằng đèn bật tắt của 40 ô, màu đêm lạnh, cao trào là tiếng báo thức và mức sang chấn 7/10): tập này không có sự cố ồn ào nào, không gian mềm và ấm, kể bằng hơi nước và màu nước loang, mỗi luật là một lần khói rẽ ra, và mộc sang chấn cố tình thấp để tạo cú ngược: nơi tưởng đáng sợ nhất hóa ra dễ chịu nhất. Khác sn01-conbini (cửa hàng tiện lợi sáng choang, nhịp nhanh đều, sự cố ở quầy thu ngân): ở đây nhịp chậm, bố cục đếm ba luật rõ ràng, và phần thưởng cuối là chai sữa lạnh chứ không phải lời xin lỗi."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_ramen_lofi",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "sn03_onsen",
+        "phase": "hook",
+        "noEndHold": true,
+        "sign": "温泉",
+        "gloss": "おんせん · onsen",
+        "lines": [
+          { "t": "ĐI SUỐI NƯỚC NÓNG NHẬT" },
+          { "t": "KHÔNG MẶC GÌ?!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "pan": -0.16,
+          "speed": 1.07,
+          "gap": 0.14,
+          "say": "Đi suối nước nóng Nhật mà *không mặc gì*, tớ xém nữa phạm liền ba luật sống còn!",
+          "cues": [
+            { "do": "steam_rise", "atSec": 0.02, "sfx": "whoosh", "vol": 0.8 },
+            { "do": "towel_reveal", "on": "không mặc gì", "sfx": "v5_sub_boom", "vol": 0.85 },
+            { "do": "three_rules", "on": "ba luật", "sfx": "pop", "vol": 0.75 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "bgm": "po_ramen_lofi",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "sn03_onsen",
+        "phase": "rule1",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule1",
+          "po": "shock",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Luật một cực gắt: không mặc đồ bơi và phải làm {ja}, nghĩa là *dội nước rửa sạch* trước khi xuống bồn!",
+          "ja": {
+            "text": "かけゆ",
+            "kanji": "かけ湯",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "rule_one", "atSec": 0.0, "sfx": "bell_shop", "vol": 0.8 },
+            { "do": "no_swimsuit", "on": "không mặc đồ bơi", "sfx": "sy02_thunk", "vol": 0.82 },
+            { "do": "kakeyu_pour", "on": "dội nước rửa sạch", "sfx": "sn01_water_jet", "vol": 0.88 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_ramen_lofi",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "sn03_onsen",
+        "phase": "rule2",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule2",
+          "po": "cry",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "ytSubNudge": "towel_head",
+          "say": "Luật hai dễ quên nhất: chiếc khăn nhỏ {ja} tuyệt đối *không nhúng xuống bồn*, phải gấp gọn đội lên đầu giống tớ nè!",
+          "ja": {
+            "text": "たおる",
+            "kanji": "タオル",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "rule_two", "atSec": 0.0, "sfx": "flip", "vol": 0.8 },
+            { "do": "towel_alarm", "on": "không nhúng xuống bồn", "sfx": "slap", "vol": 0.85 },
+            { "do": "towel_head", "on": "đội lên đầu", "sfx": "pop", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "bgm": "po_ramen_lofi",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "sn03_onsen",
+        "phase": "rule3",
+        "noSceneSfx": true,
+        "noEndHold": true,
+        "sign": "温泉",
+        "gloss": "おんせん"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule3",
+          "po": "think",
+          "pan": -0.16,
+          "speed": 1.06,
+          "gap": 0.14,
+          "say": "Luật ba cho ai có hình xăm: nhiều quán truyền thống vẫn cấm lộ xăm, nên nhớ hỏi trước hoặc tìm quán dán biển *cho phép* nha!",
+          "cues": [
+            { "do": "rule_three", "atSec": 0.0, "sfx": "jingle_reveal", "vol": 0.72 },
+            { "do": "rule_board", "on": "cấm lộ xăm", "sfx": "sy02_thunk", "vol": 0.85 },
+            { "do": "allow_sign", "on": "cho phép", "sfx": "v5_debate_ding", "vol": 0.82 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_ramen_lofi",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "sn03_onsen",
+        "phase": "milk",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "milk",
+          "po": "eat",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Tắm xong ra mua chai *sữa lạnh* uống một hơi ở sảnh gỗ, lúc đó mới hiểu sao người Nhật nghiện {ja} tới vậy!",
+          "ja": {
+            "text": "おんせん",
+            "kanji": "温泉",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "stamp": { "text": "SANG CHẤN #03 · 4/10", "tone": "red" },
+          "cues": [
+            { "do": "milk_bottle", "atSec": 0.0, "sfx": "bell_shop", "vol": 0.78 },
+            { "do": "milk_gulp", "on": "uống một hơi", "sfx": "gulp_milk", "vol": 0.88 },
+            { "do": "onsen_glow", "on": "người Nhật nghiện", "sfx": "jingle_reveal", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "bgm": "po_ramen_lofi",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "sn03_onsen",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ VÀO QUÁN NHẬT KHÔNG CÓ MENU ẢNH!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "stare",
+          "pan": -0.16,
+          "speed": 1.06,
+          "gap": 0.06,
+          "say": "Cậu có dám đi tắm suối nước nóng kiểu Nhật không, bình luận nha!",
+          "cues": [
+            { "do": "vote_pop", "on": "bình luận", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "wave",
+          "pan": -0.16,
+          "speed": 1.06,
+          "pace": "tight",
+          "say": "Lưu mẹo văn hóa Nhật miễn phí trên *langoo.org* và theo dõi tớ nha!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 },
+            { "do": "loop_steam", "on": "theo dõi", "sfx": "st_mission_clear", "vol": 0.7 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐI SUỐI NƯỚC NÓNG NHẬT KHÔNG MẶC GÌ?!",
+    "caption": "Đi suối nước nóng Nhật mà không mặc gì?! Tớ xém nữa phạm liền 3 luật sống còn ở onsen...\n\n3 chữ phải biết trước khi bước vào nhà tắm:\n1. 温泉 (おんせん · onsen) = suối nước nóng\n2. かけ湯 (かけゆ · kakeyu) = dội nước rửa người trước khi xuống bồn\n3. タオル (たおる · taoru) = khăn, chiếc khăn nhỏ mang vào khu tắm\n\n3 luật sống còn:\n- Không mặc đồ bơi, tắm tráng thật sạch rồi mới xuống bồn chung\n- Khăn nhỏ không nhúng xuống nước, gấp gọn đội lên đầu\n- Có hình xăm thì hỏi trước hoặc tìm quán dán biển cho phép\n\nTắm xong nhớ thử chai sữa lạnh ở sảnh nha!\n\nCậu có dám đi tắm suối nước nóng kiểu Nhật không? Bình luận nha!\nLưu mẹo văn hóa Nhật miễn phí trên langoo.org.",
+    "hashtags": [
+      "#pothusongnhat",
+      "#onsen",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu có dám đi tắm suối nước nóng kiểu Nhật không? Kể tớ nghe nha!\n(Góc chuẩn Nhật: 温泉 (おんせん) là suối nước nóng tự nhiên; khu tắm chia riêng nam 男湯 (おとこゆ) và nữ 女湯 (おんなゆ), và mọi người tắm không mặc gì, đồ bơi thường bị cấm vì bồn là nước dùng chung. Quần áo cởi và cất trong giỏ hoặc tủ ở phòng thay đồ 脱衣所 (だついじょ). Trước khi xuống bồn phải làm かけ湯 (かけゆ): dùng gáo múc nước ấm dội lên người từ chân lên vai, vừa để rửa sạch vừa để cơ thể quen với nước nóng; lịch sự nhất là ngồi ghế ở khu vòi rửa 洗い場 (あらいば) tắm xà phòng kỹ rồi mới ngâm. Chiếc khăn nhỏ タオル (たおる) dùng để kỳ người và che khi đi lại, nhưng không được nhúng xuống bồn vì bị coi là làm bẩn nước chung, nên người Nhật gấp gọn đội lên đầu hoặc để trên thành bồn; tóc dài cũng buộc cao để không chạm nước. Về hình xăm 入れ墨 (いれずみ) hay タトゥー (たとぅー): nhiều nhà tắm truyền thống vẫn từ chối khách lộ hình xăm, một số nơi cho dán miếng che với hình nhỏ, một số nơi ghi rõ là cho phép, còn bồn riêng 貸切風呂 (かしきりぶろ) thì thoải mái, nên cứ hỏi hoặc xem biển trước khi vào. Tắm xong, thói quen kinh điển là mua một chai sữa thủy tinh lạnh ở sảnh: コーヒー牛乳 (こーひーぎゅうにゅう, sữa cà phê) hoặc フルーツ牛乳 (ふるーつぎゅうにゅう, sữa trái cây), chống tay lên hông và uống một hơi. Lưu mẹo văn hóa Nhật miễn phí trên langoo.org!)"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": "hn04-cap-chu-cua",
+  "day": 4,
+  "title": "Bấm nhầm nút này, kẹp luôn sếp! 4 cặp chữ Hán trên cửa Nhật không biết là toang",
+  "format": "hoc-nhanh-cung-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "開/閉 · 押/引 · 入口/出口 · 空/満",
+    "kana": "ひら・しめ / おす・ひく / いりぐち・でぐち / くう・まん",
+    "romaji": "hiraku/shimeru · osu/hiku · iriguchi/deguchi · kuu/man",
+    "meaning": "4 cặp chữ Hán trên cửa Nhật"
+  },
+  "creative": {
+    "idea": "Cả tập là một bức tường biển men sứ thời Showa: nền ván gỗ cũ, cửa thang máy văn phòng Nhật cổ điển, và các tấm biển sắt tráng men đỏ son, trắng kem, xanh cô ban có mép gỉ với đinh tán bốn góc. Mỗi cặp chữ là một tấm biển đôi được đóng đinh lên tường, còn mẹo nhớ thì Pô vẽ bằng nét mực tàu đè thẳng lên mặt men (hai bàn tay nhấc then, cái chốt cài, cây cung, mũi tên vào ra), nên người xem nhớ chữ bằng hình vẽ ngay trên tấm biển thật chứ không bằng bảng liệt kê. Chỉ có một mình Pô, hoàn toàn 2D.",
+    "moments": [
+      "hook: chuông thang máy kêu, Pô hoảng loạn đập nhầm nút men đỏ, hai cánh cửa thang máy sập lại kẹp cà vạt của sếp ngay trong 2 giây đầu, chữ bìa đóng xuống như một tấm biển men",
+      "giữa: biển đôi 開/閉 sáng lên trên bảng nút thang máy, nét mực tàu vẽ hai bàn tay nhấc then rồi cái chốt cài ngang; sang cửa kính, nét mực kéo căng dây cây cung trong chữ 引 làm cả tấm biển bị kéo lệch khỏi đinh tán; biển 入口/出口 được mực vẽ mũi tên đi vào và đi ra; cuối cùng đèn taxi 空車 lật thành biển 満 đỏ son",
+      "kết: bốn tấm biển đôi đóng đủ lên tường gỗ, Pô chạy ngược về cửa thang máy đang kẹp sếp, đúng khung hình mở đầu để video lặp liền mạch"
+    ],
+    "different": "Khác hn03-kanji-moc (cây giấy kirigami mọc trên bàn học, nhịp êm, vòng tròn ngủ rồi học rồi ngủ lại): tập này là tường biển sắt men sứ Showa phẳng 2D với chất liệu gỉ sét, đinh tán và mực tàu, nhịp hài hốt hoảng xoay quanh một sự cố công sở (kẹp sếp), dạy theo cặp trái nghĩa trên biển thật ngoài đường chứ không ghép chữ từ một bộ thủ, và cao trào nằm ở cú sập cửa thang máy thay vì ánh sáng tối lại."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn04_enamel",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "BẤM NHẦM NÚT THANG MÁY," },
+          { "t": "KẸP LUÔN SẾP!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "pan": -0.16,
+          "speed": 1.07,
+          "gap": 0.14,
+          "say": "Tớ bấm nhầm nút thang máy, *kẹp luôn sếp* — nhớ bốn cặp chữ trên cửa Nhật này kẻo toang!",
+          "cues": [
+            { "do": "elev_ding", "atSec": 0.02, "sfx": "bell_shop", "vol": 0.8 },
+            { "do": "door_slam", "on": "kẹp luôn", "sfx": "v5_door_slam", "vol": 0.9 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn04_enamel",
+        "phase": "pair1",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "p1a",
+          "po": "point",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Cặp một ngay thang máy: chữ {ja} bên trong có hai tay nhấc then là *mở cửa*.",
+          "ja": {
+            "text": "あける",
+            "kanji": "開ける",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "p1_sign", "atSec": 0.0, "sfx": "slap", "vol": 0.82 },
+            { "do": "p1_hands", "on": "hai tay", "sfx": "pop", "vol": 0.78 }
+          ]
+        },
+        {
+          "id": "p1b",
+          "po": "shock",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Còn ngay bên cạnh, chữ {ja} có cái chốt cài ngang là *đóng cửa*, bấm nhầm là kẹp sếp đó!",
+          "ja": {
+            "text": "しめる",
+            "kanji": "閉める",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "p1_latch", "on": "cái chốt", "sfx": "flip", "vol": 0.8 },
+            { "do": "p1_slam", "on": "kẹp sếp", "sfx": "v5_door_slam", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn04_enamel",
+        "phase": "pair2",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "p2a",
+          "po": "eureka",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "ytSubNudge": "p2_bow",
+          "say": "Cặp hai trên cửa kính: chữ {ja} có hình cây cung bên trái, kéo dây cung là *kéo*!",
+          "ja": {
+            "text": "ひく",
+            "kanji": "引く",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "p2_sign", "atSec": 0.0, "sfx": "slap", "vol": 0.82 },
+            { "do": "p2_bow", "on": "cây cung", "sfx": "v5_paper_rip", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "p2b",
+          "po": "point",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Còn chữ đối diện {ja} là *đẩy*, nhớ mỗi chữ kéo là tự suy ra luôn!",
+          "ja": {
+            "text": "おす",
+            "kanji": "押す",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "p2_push", "atSec": 0.0, "sfx": "pop", "vol": 0.8 },
+            { "do": "p2_ok", "on": "tự suy ra", "sfx": "v5_debate_ding", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn04_enamel",
+        "phase": "pair3",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "p3",
+          "po": "cheer",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Cặp ba dễ ợt: chữ nhập {ja} là *lối vào*, còn xuất khẩu là *lối ra*!",
+          "ja": {
+            "text": "いりぐち",
+            "kanji": "入口",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "p3_in", "atSec": 0.0, "sfx": "slap", "vol": 0.82 },
+            { "do": "p3_out", "on": "xuất khẩu", "sfx": "flip", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn04_enamel",
+        "phase": "pair4",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "p4",
+          "po": "proud",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Cặp bốn ở taxi và bãi xe: chữ không {ja} là *còn trống*, còn chữ mãn là *hết chỗ* rồi!",
+          "ja": {
+            "text": "くうしゃ",
+            "kanji": "空車",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "p4_empty", "atSec": 0.0, "sfx": "jingle_reveal", "vol": 0.8 },
+            { "do": "p4_full", "on": "chữ mãn", "sfx": "v5_sub_boom", "vol": 0.85 },
+            { "do": "p4_done", "on": "rồi", "sfx": "st_mission_clear", "vol": 0.82 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "hn04_enamel",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ NGỦ TRONG CÁI HỘP 2 MÉT Ở TOKYO!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "cheer",
+          "pan": -0.16,
+          "speed": 1.06,
+          "gap": 0.06,
+          "say": "Cậu từng đẩy nhầm cửa kéo chưa, thú nhận dưới bình luận nha!",
+          "cues": [
+            { "do": "gallery_pop", "on": "thú nhận", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "panic",
+          "pan": -0.16,
+          "speed": 1.06,
+          "pace": "tight",
+          "say": "Lưu trọn bộ biển chữ trên *langoo.org* nha, tớ chạy ra gỡ cửa cho sếp đây!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 },
+            { "do": "loop_ding", "on": "gỡ cửa", "sfx": "bell_shop", "vol": 0.7 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "BẤM NHẦM NÚT THANG MÁY, KẸP LUÔN SẾP!",
+    "caption": "Bấm nhầm nút thang máy, kẹp luôn sếp! Nhớ 4 cặp chữ Hán trên cửa Nhật này là hết toang:\n\n1. 開 (ひらく · hiraku) = Mở / 閉 (しめる · shimeru) = Đóng — nút thang máy\n2. 押 (おす · osu) = Đẩy / 引 (ひく · hiku) = Kéo — cửa kính\n3. 入口 (いりぐち · iriguchi) = Lối vào / 出口 (でぐち · deguchi) = Lối ra\n4. 空 (くう · kuu) = Còn trống / 満 (まん · man) = Hết chỗ — taxi và bãi xe\n\nCậu từng đẩy nhầm cửa kéo hay bấm nhầm nút chưa? Thú nhận dưới bình luận nha!\nLưu trọn bộ biển chữ Nhật miễn phí trên langoo.org.",
+    "hashtags": [
+      "#hocnhanhcungpo",
+      "#kanji",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu từng đẩy nhầm cửa kéo hay bấm nhầm nút thang máy chưa? Thú nhận đi nha!\n(Góc chuẩn Nhật: trên nút thang máy thường chỉ ghi 開 và 閉, hoặc ひらく và しまる; trong tập tớ đọc hai động từ hay dùng nhất là 開ける (あける, mở) và 閉める (しめる, đóng). Bên trong 開 là hình hai bàn tay nhấc thanh then cửa. 引 có bộ cung 弓 bên trái nên nghĩa là kéo, động từ 引く (ひく); 押 có bộ tay 扌, động từ 押す (おす) là đẩy. 入口 (いりぐち) âm Hán Việt là nhập khẩu, 出口 (でぐち) là xuất khẩu, nghĩa là lối vào và lối ra. 空車 (くうしゃ) trên đèn taxi nghĩa là xe trống, còn chỗ, vẫy được; ở bãi xe 空 là còn chỗ, 満 hay 満車 (まんしゃ) là hết chỗ. Lưu bộ biển chữ miễn phí ở mục Từ điển trên langoo.org!)"
+  }
+}

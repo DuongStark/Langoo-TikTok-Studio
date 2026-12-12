@@ -1,0 +1,10 @@
+{
+  "style": "Style: hand-painted 2D gouache illustration, warm indie picture-book feel, visible brush and paper texture, soft slightly wobbly dark-brown ink outlines, flat soft lighting. No 3D render, no photorealism. Never draw any text, letters, numbers, kana, kanji, brand names or logos. Never draw any person, hand, animal or character.",
+  "refs": [
+    "public/episodes/ph01-neko-kaburu/art/bg_noh_stage.png"
+  ],
+  "items": {
+    "bg_observatory": "Vertical portrait 9:16 background (1024x1536). Inside a small old wooden observatory dome at night: a brass telescope on a tripod pointing up through the open slit of the dome toward a starry purple sky with a few twinkling stars, a cosy cushion and a mug on the floor, lantern light. Open space in the middle-left for a character.",
+    "prop_phone": "Vertical image (1024x1536). Single isolated object: a modern smartphone seen from the front with a completely blank pale screen (no interface), rounded corners, a cute orange case. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient."
+  }
+}

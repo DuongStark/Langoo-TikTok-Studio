@@ -1,0 +1,1704 @@
+{
+ "id": "tn01-konbini",
+ "day": 1,
+ "fps": 30,
+ "durationInFrames": 1537,
+ "audioSrc": "episodes/tn01-konbini/audio.m4a",
+ "tag": "PÔ TRẢ NỢ ¥6.500",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "温め",
+  "kana": "あたため",
+  "romaji": "atatame",
+  "meaning": "hâm nóng (lò cửa hàng chỉ 30–40 giây)"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "tn01_mw_hook",
+    "note": "温め",
+    "lines": [
+     {
+      "t": "PÔ LÀM NỔ LÒ VI SÓNG",
+      "accent": true
+     },
+     {
+      "t": "MỚI ĐI LÀM 5 PHÚT"
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 84,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Pô làm ",
+        "hl": false
+       },
+       {
+        "t": "nổ lò vi sóng",
+        "hl": true
+       },
+       {
+        "t": " khi mới đi làm năm phút!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        15,
+        12
+       ],
+       [
+        20,
+        15
+       ],
+       [
+        25,
+        20
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        37,
+        28
+       ],
+       [
+        42,
+        31
+       ],
+       [
+        47,
+        35
+       ],
+       [
+        52,
+        39
+       ],
+       [
+        56,
+        45
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        45,
+        0
+       ]
+      ],
+      "doneAt": 65
+     },
+     "cues": [
+      {
+       "do": "hum",
+       "at": 0
+      },
+      {
+       "do": "ping",
+       "at": 10
+      },
+      {
+       "do": "boom",
+       "at": 20
+      }
+     ]
+    }
+   ],
+   "to": 84
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "tn01_debt_shift",
+    "debtGoal": 6500,
+    "earned": 0,
+    "hearts": 3
+   },
+   "start": [],
+   "from": 84,
+   "beats": [
+    {
+     "id": "no1",
+     "from": 84,
+     "to": 211,
+     "po": "nervous",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Hôm qua ăn thịt nướng bị bạn đòi trả ",
+        "hl": false
+       },
+       {
+        "t": "sáu nghìn rưỡi yên",
+        "hl": true
+       },
+       {
+        "t": ", nên Pô phải đi làm thêm.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        18,
+        15
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        30,
+        24
+       ],
+       [
+        35,
+        28
+       ],
+       [
+        41,
+        32
+       ],
+       [
+        47,
+        36
+       ],
+       [
+        54,
+        40
+       ],
+       [
+        59,
+        46
+       ],
+       [
+        64,
+        51
+       ],
+       [
+        70,
+        56
+       ],
+       [
+        75,
+        60
+       ],
+       [
+        88,
+        63
+       ],
+       [
+        93,
+        68
+       ],
+       [
+        100,
+        71
+       ],
+       [
+        106,
+        75
+       ],
+       [
+        112,
+        81
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        56,
+        0
+       ],
+       [
+        56,
+        81,
+        75
+       ]
+      ],
+      "doneAt": 119
+     },
+     "cues": [
+      {
+       "do": "receipt",
+       "at": 84
+      },
+      {
+       "do": "chime",
+       "at": 184
+      }
+     ]
+    },
+    {
+     "id": "no2",
+     "from": 211,
+     "to": 302,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Sếp cho đúng ba tim thử việc, sai ba lần là đuổi!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        4,
+        3
+       ],
+       [
+        10,
+        7
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        19,
+        15
+       ],
+       [
+        25,
+        19
+       ],
+       [
+        30,
+        23
+       ],
+       [
+        34,
+        29
+       ],
+       [
+        49,
+        33
+       ],
+       [
+        53,
+        36
+       ],
+       [
+        58,
+        40
+       ],
+       [
+        62,
+        43
+       ],
+       [
+        66,
+        49
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        49,
+        0
+       ]
+      ],
+      "doneAt": 71
+     },
+     "cues": [
+      {
+       "do": "apron",
+       "at": 230
+      }
+     ]
+    }
+   ],
+   "to": 302
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "tn01_lu_vip",
+    "debtGoal": 6500,
+    "earned": 0,
+    "hearts": 3
+   },
+   "start": [],
+   "from": 302,
+   "beats": [
+    {
+     "id": "khach",
+     "from": 302,
+     "to": 451,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Khách đầu tiên đặt hộp cơm lên quầy rồi nhờ: ",
+        "hl": false
+       },
+       {
+        "t": "温めてください",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "hâm nóng giúp anh",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        5
+       ],
+       [
+        9,
+        9
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        20,
+        18
+       ],
+       [
+        29,
+        22
+       ],
+       [
+        34,
+        26
+       ],
+       [
+        38,
+        30
+       ],
+       [
+        43,
+        35
+       ],
+       [
+        48,
+        39
+       ],
+       [
+        52,
+        44
+       ],
+       [
+        63,
+        46
+       ],
+       [
+        69,
+        47
+       ],
+       [
+        74,
+        48
+       ],
+       [
+        79,
+        49
+       ],
+       [
+        84,
+        50
+       ],
+       [
+        90,
+        51
+       ],
+       [
+        95,
+        52
+       ],
+       [
+        106,
+        59
+       ],
+       [
+        110,
+        62
+       ],
+       [
+        115,
+        66
+       ],
+       [
+        120,
+        71
+       ],
+       [
+        124,
+        76
+       ],
+       [
+        130,
+        81
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        44,
+        0
+       ],
+       [
+        44,
+        81,
+        63
+       ]
+      ],
+      "doneAt": 136
+     },
+     "cues": [
+      {
+       "do": "lu_in",
+       "at": 302
+      },
+      {
+       "do": "drop_bento",
+       "at": 322
+      },
+      {
+       "do": "steam",
+       "at": 417
+      }
+     ],
+     "ja": {
+      "from": 365,
+      "to": 402
+     }
+    }
+   ],
+   "to": 451
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "tn01_label_trap",
+    "debtGoal": 6500,
+    "earned": 0,
+    "hearts": 3
+   },
+   "start": [],
+   "from": 451,
+   "beats": [
+    {
+     "id": "bannhap1",
+     "from": 451,
+     "to": 536,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Thấy nắp hộp ghi ",
+        "hl": false
+       },
+       {
+        "t": "hai phút",
+        "hl": true
+       },
+       {
+        "t": ", mình tự tin bấm luôn hai phút.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        25,
+        20
+       ],
+       [
+        31,
+        26
+       ],
+       [
+        42,
+        31
+       ],
+       [
+        47,
+        34
+       ],
+       [
+        53,
+        38
+       ],
+       [
+        57,
+        42
+       ],
+       [
+        62,
+        47
+       ],
+       [
+        66,
+        51
+       ],
+       [
+        70,
+        57
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        26,
+        0
+       ],
+       [
+        26,
+        57,
+        42
+       ]
+      ],
+      "doneAt": 77
+     },
+     "cues": [
+      {
+       "do": "zoom_500",
+       "at": 476
+      },
+      {
+       "do": "press_2",
+       "at": 508
+      }
+     ]
+    },
+    {
+     "id": "bannhap2",
+     "from": 536,
+     "to": 680,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ai dè đó là lò ở nhà, còn lò tiệm Nhật mạnh gấp ba, chỉ quay bốn mươi giây!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        10,
+        8
+       ],
+       [
+        15,
+        11
+       ],
+       [
+        20,
+        14
+       ],
+       [
+        25,
+        16
+       ],
+       [
+        30,
+        21
+       ],
+       [
+        35,
+        25
+       ],
+       [
+        49,
+        28
+       ],
+       [
+        53,
+        33
+       ],
+       [
+        61,
+        38
+       ],
+       [
+        67,
+        43
+       ],
+       [
+        72,
+        47
+       ],
+       [
+        80,
+        51
+       ],
+       [
+        85,
+        55
+       ],
+       [
+        102,
+        60
+       ],
+       [
+        107,
+        64
+       ],
+       [
+        112,
+        69
+       ],
+       [
+        117,
+        75
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        51,
+        0
+       ],
+       [
+        51,
+        75,
+        85
+       ]
+      ],
+      "doneAt": 124
+     },
+     "cues": [
+      {
+       "do": "reveal_1500",
+       "at": 603
+      }
+     ]
+    }
+   ],
+   "to": 680
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "tn01_countdown_boom",
+    "debtGoal": 6500,
+    "earned": 0,
+    "hearts": 3
+   },
+   "start": [],
+   "from": 680,
+   "beats": [
+    {
+     "id": "nolo1",
+     "from": 680,
+     "to": 774,
+     "po": "wave",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Hộp cơm phồng căng như bóng bay mà mình vẫn đứng vẫy tay đợi.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        11,
+        7
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        24,
+        18
+       ],
+       [
+        29,
+        22
+       ],
+       [
+        35,
+        27
+       ],
+       [
+        40,
+        31
+       ],
+       [
+        46,
+        34
+       ],
+       [
+        50,
+        39
+       ],
+       [
+        56,
+        43
+       ],
+       [
+        62,
+        48
+       ],
+       [
+        67,
+        52
+       ],
+       [
+        74,
+        56
+       ],
+       [
+        79,
+        61
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        31,
+        0
+       ],
+       [
+        31,
+        61,
+        46
+       ]
+      ],
+      "doneAt": 86
+     },
+     "cues": [
+      {
+       "do": "puff",
+       "at": 697
+      }
+     ]
+    },
+    {
+     "id": "nolo2",
+     "from": 774,
+     "to": 875,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tới lúc lò kêu tinh, mở ra thì hóa ",
+        "hl": false
+       },
+       {
+        "t": "cục than đen thui",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        12,
+        10
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        25,
+        20
+       ],
+       [
+        37,
+        23
+       ],
+       [
+        41,
+        26
+       ],
+       [
+        46,
+        30
+       ],
+       [
+        52,
+        34
+       ],
+       [
+        61,
+        38
+       ],
+       [
+        66,
+        43
+       ],
+       [
+        70,
+        47
+       ],
+       [
+        76,
+        53
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        53,
+        0
+       ]
+      ],
+      "doneAt": 82
+     },
+     "cues": [
+      {
+       "do": "ping2",
+       "at": 793
+      },
+      {
+       "do": "charcoal",
+       "at": 835
+      }
+     ]
+    }
+   ],
+   "to": 875
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "tn01_boss_scold",
+    "debtGoal": 6500,
+    "earned": 0,
+    "hearts": 2
+   },
+   "start": [],
+   "from": 875,
+   "beats": [
+    {
+     "id": "sepmang1",
+     "from": 875,
+     "to": 1036,
+     "po": "bow",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Sếp mặt lạnh tanh chỉ lên chữ ",
+        "hl": false
+       },
+       {
+        "t": "温め",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": " tức là ",
+        "hl": false
+       },
+       {
+        "t": "hâm nóng",
+        "hl": true
+       },
+       {
+        "t": ", dặn lần sau chỉ quay bốn mươi giây.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        4,
+        3
+       ],
+       [
+        10,
+        7
+       ],
+       [
+        16,
+        12
+       ],
+       [
+        21,
+        17
+       ],
+       [
+        27,
+        21
+       ],
+       [
+        31,
+        25
+       ],
+       [
+        37,
+        29
+       ],
+       [
+        47,
+        31
+       ],
+       [
+        57,
+        32
+       ],
+       [
+        72,
+        36
+       ],
+       [
+        79,
+        39
+       ],
+       [
+        84,
+        43
+       ],
+       [
+        89,
+        49
+       ],
+       [
+        106,
+        53
+       ],
+       [
+        110,
+        57
+       ],
+       [
+        116,
+        61
+       ],
+       [
+        124,
+        65
+       ],
+       [
+        131,
+        70
+       ],
+       [
+        136,
+        74
+       ],
+       [
+        141,
+        79
+       ],
+       [
+        146,
+        85
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        49,
+        0
+       ],
+       [
+        49,
+        85,
+        106
+       ]
+      ],
+      "doneAt": 153
+     },
+     "cues": [
+      {
+       "do": "slap_rule",
+       "at": 902
+      }
+     ],
+     "ja": {
+      "from": 922,
+      "to": 941
+     }
+    },
+    {
+     "id": "sepmang2",
+     "from": 1036,
+     "to": 1106,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Thế là Pô mất luôn ",
+        "hl": false
+       },
+       {
+        "t": "một tim thử việc",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        15,
+        13
+       ],
+       [
+        22,
+        18
+       ],
+       [
+        26,
+        22
+       ],
+       [
+        34,
+        26
+       ],
+       [
+        39,
+        30
+       ],
+       [
+        44,
+        36
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        36,
+        0
+       ]
+      ],
+      "doneAt": 50
+     },
+     "cues": [
+      {
+       "do": "break_heart",
+       "at": 1062
+      }
+     ]
+    }
+   ],
+   "to": 1106
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "tn01_payday_twist",
+    "debtGoal": 6500,
+    "earned": 420,
+    "hearts": 2
+   },
+   "start": [],
+   "from": 1106,
+   "beats": [
+    {
+     "id": "truluong1",
+     "from": 1106,
+     "to": 1262,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Hết ca nhận được một nghìn một trăm yên, sếp trừ luôn sáu trăm tám mươi yên tiền cơm cháy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        11,
+        6
+       ],
+       [
+        16,
+        11
+       ],
+       [
+        22,
+        16
+       ],
+       [
+        29,
+        20
+       ],
+       [
+        35,
+        26
+       ],
+       [
+        43,
+        30
+       ],
+       [
+        49,
+        35
+       ],
+       [
+        66,
+        40
+       ],
+       [
+        76,
+        44
+       ],
+       [
+        82,
+        48
+       ],
+       [
+        87,
+        53
+       ],
+       [
+        93,
+        57
+       ],
+       [
+        100,
+        62
+       ],
+       [
+        107,
+        66
+       ],
+       [
+        113,
+        71
+       ],
+       [
+        119,
+        75
+       ],
+       [
+        125,
+        80
+       ],
+       [
+        133,
+        84
+       ],
+       [
+        140,
+        90
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        40,
+        0
+       ],
+       [
+        40,
+        90,
+        76
+       ]
+      ],
+      "doneAt": 148
+     },
+     "cues": [
+      {
+       "do": "salary",
+       "at": 1135
+      },
+      {
+       "do": "deduct",
+       "at": 1188
+      }
+     ]
+    },
+    {
+     "id": "truluong2",
+     "from": 1262,
+     "to": 1368,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cầm đúng ",
+        "hl": false
+       },
+       {
+        "t": "bốn trăm hai mươi yên",
+        "hl": true
+       },
+       {
+        "t": ", đành ngồi gặm cục than luôn!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        17,
+        17
+       ],
+       [
+        24,
+        21
+       ],
+       [
+        29,
+        26
+       ],
+       [
+        35,
+        31
+       ],
+       [
+        40,
+        36
+       ],
+       [
+        54,
+        41
+       ],
+       [
+        59,
+        45
+       ],
+       [
+        65,
+        49
+       ],
+       [
+        74,
+        54
+       ],
+       [
+        79,
+        60
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        31,
+        0
+       ],
+       [
+        31,
+        60,
+        40
+       ]
+      ],
+      "doneAt": 86
+     },
+     "cues": [
+      {
+       "do": "crunch",
+       "at": 1321
+      }
+     ]
+    }
+   ],
+   "to": 1368
+  },
+  {
+   "stage": "langoo",
+   "tint": "midnight",
+   "props": {
+    "set": "tn01_outro",
+    "teaser": "TẬP 2 ▸ Khách trả tiền bằng một chữ lạ",
+    "wallet": {
+     "from": 0,
+     "to": 420
+    }
+   },
+   "start": [],
+   "from": 1368,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 1368,
+     "to": 1537,
+     "po": "nervous",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Lưu ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi! Theo dõi xem tập sau — bình luận ",
+        "hl": false
+       },
+       {
+        "t": "1",
+        "hl": true
+       },
+       {
+        "t": " trả nổi hay ",
+        "hl": false
+       },
+       {
+        "t": "2",
+        "hl": true
+       },
+       {
+        "t": " bị đuổi nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        14
+       ],
+       [
+        40,
+        19
+       ],
+       [
+        45,
+        24
+       ],
+       [
+        50,
+        28
+       ],
+       [
+        65,
+        32
+       ],
+       [
+        70,
+        36
+       ],
+       [
+        76,
+        40
+       ],
+       [
+        82,
+        42
+       ],
+       [
+        89,
+        47
+       ],
+       [
+        103,
+        52
+       ],
+       [
+        109,
+        54
+       ],
+       [
+        116,
+        58
+       ],
+       [
+        122,
+        62
+       ],
+       [
+        127,
+        66
+       ],
+       [
+        142,
+        68
+       ],
+       [
+        148,
+        71
+       ],
+       [
+        153,
+        76
+       ],
+       [
+        158,
+        81
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        40,
+        0
+       ],
+       [
+        40,
+        81,
+        82
+       ]
+      ],
+      "doneAt": 165
+     },
+     "cues": [
+      {
+       "do": "stamp",
+       "at": 1368
+      },
+      {
+       "do": "vote1",
+       "at": 1484
+      },
+      {
+       "do": "vote2",
+       "at": 1516
+      }
+     ]
+    }
+   ],
+   "to": 1537
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.5,
+  "bgm": "po_comedy_bounce"
+ }
+}

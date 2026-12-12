@@ -1,0 +1,484 @@
+{
+  "id": "hd03-dango",
+  "day": 3,
+  "title": "Hỏi Đáp Cùng Pô #03 — Đi khám bệnh mà bị cắt tóc: ba câu nghe bẫy một phách",
+  "format": "hoi-dap-cung-po",
+  "voice": "po-f5",
+  "bgm": "po_quiz_tick",
+  "creative": {
+    "idea": "Mỗi phách tiếng Nhật là một viên dango vẽ tay trên xiên tre: giọng Nhật đọc tới đâu viên dango sáng tới đó, dư một viên là bệnh viện hóa tiệm làm tóc",
+    "moments": [
+      "hook: tiệm tóc vẽ tay, cây kéo khổng lồ lao vào đầu Pô, cắt チョキン!! có khung chớp + lông bay tung",
+      "giữa: bảng gỗ lủng lẳng 病院 4 viên vs 美容院 5 viên; quầy dango đêm, đếm ngược là ba viên dango bay mất; lật đáp án thì từng viên sáng theo giọng bản xứ, viên thừa đỏ, viên あ dài, viên っ thủy tinh, rồi phát luôn từ đối chiếu",
+      "kết: trước cửa phòng khám, biển lật 美容院 → 病院, ba viên dango 1-2-3 hỏi cậu đúng mấy câu, Pô ngồi ăn"
+    ],
+    "different": "Quiz nghe đầu tiên của kênh; lần đầu cho người xem đếm được phách tiếng Nhật; lần đầu dựng toàn tập bằng tranh gouache vẽ tay tách lớp (Pô đứng sau quầy cắt từ chính tranh nền)"
+  },
+  "word": {
+    "jp": "美容院",
+    "kana": "びよういん",
+    "romaji": "biyōin",
+    "meaning": "tiệm làm tóc"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "salon_mixup",
+        "lines": [
+          {
+            "t": "ĐI KHÁM BỆNH"
+          },
+          {
+            "t": "MÀ BỊ CẮT TÓC",
+            "accent": true
+          }
+        ],
+        "sign": "美容院",
+        "pair": [
+          {
+            "jp": "病院",
+            "kana": [
+              "びょ",
+              "う",
+              "い",
+              "ん"
+            ],
+            "vi": "bệnh viện"
+          },
+          {
+            "jp": "美容院",
+            "kana": [
+              "び",
+              "よ",
+              "う",
+              "い",
+              "ん"
+            ],
+            "vi": "tiệm làm tóc",
+            "extra": 1
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "cry",
+          "say": "Đi khám bệnh mà Pô *bị cắt tóc*!",
+          "tts": "Đi khám bệnh mà Pô bị cắt tóc.",
+          "cues": [
+            {
+              "do": "pole",
+              "sfx": "whoosh",
+              "vol": 0.6
+            },
+            {
+              "do": "snip",
+              "on": "cắt tóc",
+              "sfx": "scissor_snip",
+              "vol": 0.9
+            }
+          ]
+        },
+        {
+          "id": "motphach",
+          "po": "panic",
+          "say": "Mình nói dư *một phách*, thế là bệnh viện thành tiệm làm tóc. Cậu nghe thử ba câu này nha.",
+          "cues": [
+            {
+              "do": "flip",
+              "on": "nói dư",
+              "sfx": "flip",
+              "vol": 0.8
+            },
+            {
+              "do": "extra",
+              "on": "một phách",
+              "sfx": "boing",
+              "vol": 0.8
+            },
+            {
+              "do": "cut",
+              "on": "ba câu",
+              "sfx": "scissor_snip",
+              "vol": 0.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "dango_quiz",
+        "label": "CÂU 1/3 · NGHE",
+        "lantern": "#FF8A3D",
+        "orbit": -1,
+        "options": [
+          {
+            "jp": "病院",
+            "kana": [
+              "びょ",
+              "う",
+              "い",
+              "ん"
+            ],
+            "vi": "bệnh viện"
+          },
+          {
+            "jp": "美容院",
+            "kana": [
+              "び",
+              "よ",
+              "う",
+              "い",
+              "ん"
+            ],
+            "vi": "tiệm làm tóc",
+            "mark": {
+              "i": 1,
+              "kind": "extra",
+              "text": "+1 PHÁCH"
+            }
+          }
+        ],
+        "answer": 1,
+        "gag": "snip"
+      },
+      "beats": [
+        {
+          "id": "q1",
+          "po": "think",
+          "show": [
+            "options"
+          ],
+          "countdown": 3,
+          "say": "Câu một, nghe kỹ nè: {ja}. Bệnh viện, hay tiệm làm tóc?",
+          "ja": {
+            "text": "びよういん",
+            "kanji": "美容院",
+            "show": "びよういん",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "listen",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "a1",
+          "po": "eureka",
+          "show": [
+            "answer"
+          ],
+          "say": "Là *tiệm làm tóc*, vì có đủ năm phách luôn: {ja}.",
+          "ja": {
+            "text": "びよういん",
+            "kanji": "美容院",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "count",
+              "on": "năm phách"
+            }
+          ]
+        },
+        {
+          "id": "a1b",
+          "po": "point",
+          "say": "Còn bệnh viện thì chỉ có *bốn phách* thôi: {ja}.",
+          "ja": {
+            "text": "びょういん",
+            "kanji": "病院",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "compare",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": {
+        "set": "dango_quiz",
+        "label": "CÂU 2/3 · NGHE",
+        "lantern": "#FF5C8A",
+        "orbit": 1,
+        "options": [
+          {
+            "jp": "おばさん",
+            "kana": [
+              "お",
+              "ば",
+              "さ",
+              "ん"
+            ],
+            "vi": "Cô"
+          },
+          {
+            "jp": "おばあさん",
+            "kana": [
+              "お",
+              "ば",
+              "あ",
+              "さ",
+              "ん"
+            ],
+            "vi": "Bà",
+            "mark": {
+              "i": 2,
+              "kind": "long",
+              "text": "KÉO DÀI"
+            }
+          }
+        ],
+        "answer": 1,
+        "gag": "steam"
+      },
+      "beats": [
+        {
+          "id": "q2",
+          "po": "nervous",
+          "show": [
+            "options"
+          ],
+          "countdown": 3,
+          "say": "Câu hai, Pô chào chị chủ nhà trọ: {ja}. Pô gọi chị ấy là cô, hay là bà?",
+          "ja": {
+            "text": "おばあさん",
+            "kanji": "おばあさん",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "listen",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "po": "bow",
+          "show": [
+            "answer"
+          ],
+          "say": "Là *bà*, vì âm a bị kéo dài thêm một phách nữa: {ja}, nên chị ấy giận mình cả tuần.",
+          "cues": [
+            {
+              "do": "count",
+              "on": "kéo dài"
+            },
+            {
+              "do": "gag",
+              "on": "giận mình",
+              "sfx": "anger_steam",
+              "vol": 0.75
+            }
+          ],
+          "ja": {
+            "text": "おばあさん",
+            "kanji": "おばあさん",
+            "speakers": [
+              2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "dango_quiz",
+        "label": "CÂU 3/3 · NGHE",
+        "lantern": "#4FD1A5",
+        "orbit": -1,
+        "options": [
+          {
+            "jp": "切手",
+            "kana": [
+              "き",
+              "っ",
+              "て"
+            ],
+            "vi": "Mua tem",
+            "mark": {
+              "i": 1,
+              "kind": "silent",
+              "text": "PHÁCH NGẮT"
+            }
+          },
+          {
+            "jp": "来て",
+            "kana": [
+              "き",
+              "て"
+            ],
+            "vi": "Gọi nhân viên lại đây"
+          }
+        ],
+        "answer": 1,
+        "gag": "run"
+      },
+      "beats": [
+        {
+          "id": "q3",
+          "po": "think",
+          "show": [
+            "options"
+          ],
+          "countdown": 3,
+          "say": "Câu cuối, ra bưu điện mua tem, mình nói: {ja}. Pô đang mua tem, hay gọi nhân viên lại đây?",
+          "ja": {
+            "text": "きてください",
+            "kanji": "来てください",
+            "show": "きてください",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "listen",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "a3",
+          "po": "panic",
+          "show": [
+            "answer"
+          ],
+          "say": "Là *gọi nhân viên lại đây*, vì mình quên phách ngắt hơi, đúng ra phải nói: {ja}.",
+          "ja": {
+            "text": "きってください",
+            "kanji": "切手ください",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "gag",
+              "on": "quên phách",
+              "sfx": "footsteps_away",
+              "vol": 0.7
+            },
+            {
+              "do": "count",
+              "on": "đúng ra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "dango_score",
+        "sign": [
+          "美容院",
+          "病院"
+        ]
+      },
+      "beats": [
+        {
+          "id": "diem",
+          "po": "eat",
+          "say": "Ba câu trên cậu nghe đúng được *mấy câu*? Ghi số vào bình luận cho Pô biết nha!",
+          "tts": "Ba câu trên cậu nghe đúng được mấy câu? Ghi số vào bình luận cho Pô biết nha.",
+          "cues": [
+            {
+              "do": "score",
+              "on": "mấy câu",
+              "sfx": "drumroll_hit",
+              "vol": 0.8
+            },
+            {
+              "do": "flipback",
+              "on": "bình luận",
+              "sfx": "flip",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Pô gọi món mà bếp mang nhầm món khác",
+        "bgArt": "episodes/hd03-dango/art/bg-hospital.png",
+        "words": [
+          {
+            "jp": "美容院 / 病院",
+            "kana": "びよういん / びょういん",
+            "meaning": "tiệm tóc / bệnh viện"
+          },
+          {
+            "jp": "おばあさん / おばさん",
+            "kana": "",
+            "meaning": "bà / cô"
+          },
+          {
+            "jp": "切手 / 来て",
+            "kana": "きって / きて",
+            "meaning": "tem / lại đây"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Mình lưu cả ba cặp từ này vào thẻ ôn trên *langoo.org* rồi, cậu ghé ôn cùng mình nha.",
+          "tts": "Mình lưu cả ba cặp từ này vào thẻ ôn trên langoo.org rồi, cậu ghé ôn cùng mình nha.",
+          "cues": [
+            {
+              "do": "stamp",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐI KHÁM BỆNH MÀ BỊ CẮT TÓC",
+    "caption": "Pô đau bụng hỏi đường tới びょういん (bệnh viện), mà lỡ nói dư một phách thành びよういん (tiệm làm tóc) 💇 Tiếng Nhật đếm theo phách, dư hay thiếu một phách là đổi nghĩa luôn. Cậu nghe đúng mấy câu? Ghi số vào bình luận nha!",
+    "hashtags": [
+      "hoctiengnhat",
+      "tiengnhat",
+      "phatamtiengnhat",
+      "nhatkypo",
+      "langoo"
+    ],
+    "pinnedComment": "Nói thêm cho đủ: 美容院 là tiệm làm tóc/làm đẹp, tiệm cắt tóc nam kiểu cũ thì hay gọi là 床屋. おばさん là cô/dì (phụ nữ trung niên), おばあさん mới là bà, nhưng gọi người lạ thì nên dùng tên + さん cho lịch sự. Chữ っ nhỏ không đọc thành tiếng mà là một nhịp nín hơi, vẫn tính là một phách: きって (tem) có ba phách, きて (đến đây) chỉ có hai."
+  }
+}

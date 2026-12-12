@@ -1,0 +1,450 @@
+{
+  "id": "hv01-biet-san",
+  "day": 5,
+  "title": "Người Việt biết sẵn hàng trăm từ tiếng Nhật mà không hay — bảo bối Hán Việt",
+  "format": "giai-ma-han-tu",
+  "voice": "po-f5",
+  "bgm": "po_comedy_bounce",
+  "creative": {
+    "idea": "Hàng trăm ô chữ Hán đổ mưa xuống đầu Pô, mỗi ô kèm âm Hán Việt; rồi Pô đi dọc một con phố Nhật cuộn ngang, biển hiệu nào bật sáng thì phiên âm romaji biến hình từng chữ thành âm Hán Việt, bộ đếm TỪ ĐÃ BIẾT nhảy vọt — cho tới khi màn TV ở tiệm điện máy hiện 愛人",
+    "moments": [
+      "hook: mưa ô chữ Hán rơi chồng đầy khung, ô 注意 bay ra giữa, chữ chūi biến hình thành CHÚ Ý",
+      "giữa: phố Nhật cuộn ngang, biển 準備中 / 簡単 / 結婚 / 経済 bật sáng, romaji biến hình thành Hán Việt, bộ đếm TỪ ĐÃ BIẾT nhảy lên hàng trăm",
+      "lật: 4 màn TV tiệm điện máy hiện 愛人 tim hồng, ngắt nhạc, ImpactFrame, NGƯỜI YÊU bị gạch thành BỒ NHÍ, Lu thò đầu cười",
+      "kết: ba biển 自由 · 運命 · 感動 dưới đèn đường cho người xem tự đoán, Pô dán tờ 注意 lên trán (nối lại chữ đầu tiên)"
+    ],
+    "different": "Lần đầu máy quay lia ngang suốt một con phố dài, lần đầu chữ biến hình theo âm (romaji → Hán Việt), lần đầu có bộ đếm từ nhảy theo từng biển"
+  },
+  "word": {
+    "jp": "注意",
+    "kana": "ちゅうい",
+    "romaji": "chūi",
+    "meaning": "chú ý"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "hv_rain",
+        "lines": [
+          {
+            "t": "NGƯỜI VIỆT"
+          },
+          {
+            "t": "BIẾT SẴN"
+          },
+          {
+            "t": "HÀNG TRĂM TỪ",
+            "accent": true
+          },
+          {
+            "t": "TIẾNG NHẬT"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Người Việt biết sẵn *hàng trăm từ tiếng Nhật* mà không hề hay biết!",
+          "tts": "Người Việt biết sẵn hàng trăm từ tiếng Nhật mà không hề hay biết.",
+          "cues": [
+            {
+              "do": "rain",
+              "sfx": "whoosh",
+              "vol": 0.7
+            },
+            {
+              "do": "pile",
+              "on": "hàng trăm",
+              "sfx": "impact",
+              "vol": 0.8
+            }
+          ]
+        },
+        {
+          "id": "chuy",
+          "po": "point",
+          "say": "Cậu nghe thử từ này nè: {ja}, nghe có giống *chú ý* không?",
+          "tts": "Cậu nghe thử từ này nè: {ja}, nghe có giống chú ý không?",
+          "ja": {
+            "text": "ちゅうい",
+            "kanji": "注意",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "pick",
+              "sfx": "swish_fast",
+              "vol": 0.75
+            },
+            {
+              "do": "morph",
+              "on": "chú ý",
+              "sfx": "ding_idea",
+              "vol": 0.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "hv_secret",
+        "transition": "dots",
+        "transitionColor": "#FFD666"
+      },
+      "beats": [
+        {
+          "id": "bimat",
+          "po": "eureka",
+          "say": "Bí mật là tiếng Nhật với tiếng Việt cùng mượn chữ Hán, nên *gần một nửa* từ vựng đọc lên na ná âm Hán Việt.",
+          "cues": [
+            {
+              "do": "brush",
+              "sfx": "jingle_reveal",
+              "vol": 0.75
+            },
+            {
+              "do": "split",
+              "on": "cùng mượn",
+              "sfx": "whoosh",
+              "vol": 0.7
+            },
+            {
+              "do": "half",
+              "on": "gần một nửa",
+              "sfx": "level_up",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "hv_street",
+        "transition": "slash",
+        "transitionColor": "#D9480F"
+      },
+      "beats": [
+        {
+          "id": "junbi",
+          "po": "eat",
+          "say": "Tiệm ra men treo biển {ja}, là *chuẩn bị*, tức là chưa mở cửa nha.",
+          "tts": "Tiệm ra men treo biển {ja}, là chuẩn bị, tức là chưa mở cửa nha.",
+          "ja": {
+            "text": "じゅんびちゅう",
+            "kanji": "準備中",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "s0",
+              "sfx": "curtain_slide",
+              "vol": 0.7
+            },
+            {
+              "do": "m0",
+              "on": "chuẩn bị",
+              "sfx": "pop",
+              "vol": 0.8
+            },
+            {
+              "do": "growl",
+              "on": "chưa mở cửa",
+              "sfx": "stomach_growl",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "kantan",
+          "po": "smug",
+          "say": "Còn gói mì thì ghi {ja}, giản đơn, nghĩa là *nấu dễ ợt*.",
+          "tts": "Còn gói mì thì ghi {ja}, giản đơn, nghĩa là nấu dễ ợt.",
+          "ja": {
+            "text": "かんたん",
+            "kanji": "簡単",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "s1",
+              "sfx": "boing",
+              "vol": 0.75
+            },
+            {
+              "do": "m1",
+              "on": "giản đơn",
+              "sfx": "pop",
+              "vol": 0.8
+            }
+          ]
+        },
+        {
+          "id": "kekkon",
+          "po": "cheer",
+          "pace": "tight",
+          "say": "Rồi cứ thế Pô đọc vèo vèo: {ja}, là *kết hôn*!",
+          "tts": "Rồi cứ thế mình đọc vèo vèo: {ja}, là kết hôn đó.",
+          "ja": {
+            "text": "けっこん",
+            "kanji": "結婚",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "s2",
+              "sfx": "swish_fast",
+              "vol": 0.8
+            },
+            {
+              "do": "m2",
+              "on": "kết hôn",
+              "sfx": "pop",
+              "vol": 0.8
+            }
+          ]
+        },
+        {
+          "id": "keizai",
+          "po": "proud",
+          "say": "Sạp báo ghi {ja}, *kinh tế*, Pô thấy mình thành người Nhật luôn rồi!",
+          "tts": "Sạp báo ghi {ja}, kinh tế, mình thấy mình thành người Nhật luôn rồi.",
+          "ja": {
+            "text": "けいざい",
+            "kanji": "経済",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "s3",
+              "sfx": "swish_fast",
+              "vol": 0.8
+            },
+            {
+              "do": "m3",
+              "on": "kinh tế",
+              "sfx": "pop",
+              "vol": 0.8
+            },
+            {
+              "do": "max",
+              "on": "người Nhật",
+              "sfx": "level_up",
+              "vol": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "hv_trap",
+        "transition": "blinds",
+        "transitionColor": "#1E1B3A"
+      },
+      "beats": [
+        {
+          "id": "aijin",
+          "po": "smug",
+          "say": "Cho tới khi Pô thấy chữ này trên TV: {ja}",
+          "tts": "Cho tới khi mình thấy chữ này trên ti vi: {ja}",
+          "ja": {
+            "text": "あいじん",
+            "kanji": "愛人",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "tv",
+              "sfx": "glitch_zap",
+              "vol": 0.7
+            },
+            {
+              "do": "heart",
+              "on": "chữ này",
+              "sfx": "sparkle",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "latnghia",
+          "po": "panic",
+          "say": "Ái nhân thì Pô đọc ra là người yêu, ai dè ở Nhật nó lại là *bồ nhí* đó cậu!",
+          "tts": "Ái nhân thì mình đọc ra là người yêu, ai dè ở Nhật nó lại là bồ nhí đó cậu.",
+          "cues": [
+            {
+              "do": "lover",
+              "on": "người yêu",
+              "sfx": "pop",
+              "vol": 0.7
+            },
+            {
+              "do": "flip",
+              "on": "ai dè",
+              "sfx": "record_scratch",
+              "vol": 0.85,
+              "musicBreak": true
+            },
+            {
+              "do": "boinhi",
+              "on": "bồ nhí",
+              "sfx": "vine_boom",
+              "vol": 0.85
+            }
+          ]
+        },
+        {
+          "id": "benkyou",
+          "po": "study",
+          "say": "Giống như chữ Hán này {ja}, miễn cưỡng, mà lại là *học bài*, nên đoán xong nhớ tra lại nha.",
+          "tts": "Giống như chữ Hán này {ja}, miễn cưỡng, mà lại là học bài, nên đoán xong nhớ tra lại nha.",
+          "ja": {
+            "text": "べんきょう",
+            "kanji": "勉強",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "bk",
+              "sfx": "flip",
+              "vol": 0.7
+            },
+            {
+              "do": "wrong",
+              "on": "miễn cưỡng",
+              "sfx": "buzzer_wrong",
+              "vol": 0.7
+            },
+            {
+              "do": "right",
+              "on": "học bài",
+              "sfx": "correct",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "hv_challenge",
+        "transition": "iris",
+        "transitionColor": "#FFD666"
+      },
+      "beats": [
+        {
+          "id": "thuthach",
+          "po": "point",
+          "say": "Giờ tới lượt cậu đoán nè: {ja}, ba từ này đọc Hán Việt ra là gì, *comment* cho Pô coi nha!",
+          "tts": "Giờ tới lượt cậu đoán nè: {ja}, ba từ này đọc Hán Việt ra là gì, com men cho mình coi nha.",
+          "ja": {
+            "text": "じゆう、うんめい、かんどう",
+            "kanji": "自由、運命、感動",
+            "speakers": [
+              2
+            ]
+          },
+          "cues": [
+            {
+              "do": "lamps",
+              "sfx": "light_switch",
+              "vol": 0.75
+            },
+            {
+              "do": "ask",
+              "on": "ba từ này",
+              "sfx": "pop",
+              "vol": 0.75
+            },
+            {
+              "do": "note",
+              "on": "comment",
+              "sfx": "slap",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Thêm 5 từ “biết sẵn” nữa",
+        "badge": "✓ Pô biết sẵn mấy từ này",
+        "words": [
+          {
+            "jp": "注意",
+            "kana": "ちゅうい",
+            "meaning": "chú ý"
+          },
+          {
+            "jp": "準備",
+            "kana": "じゅんび",
+            "meaning": "chuẩn bị"
+          },
+          {
+            "jp": "簡単",
+            "kana": "かんたん",
+            "meaning": "dễ"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Chữ nào chưa chắc thì cậu tra Hán Việt miễn phí ở *langoo.org* nha, tập sau mình khoe thêm năm từ nữa!",
+          "tts": "Chữ nào chưa chắc thì cậu tra Hán Việt miễn phí ở langoo.org nha, tập sau mình khoe thêm năm từ nữa.",
+          "cues": [
+            {
+              "do": "stamp",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NGƯỜI VIỆT BIẾT SẴN HÀNG TRĂM TỪ TIẾNG NHẬT",
+    "caption": "Tiếng Nhật và tiếng Việt cùng mượn chữ Hán, nên gần một nửa từ vựng tiếng Nhật đọc lên nghe na ná âm Hán Việt: 注意 chūi (chú ý), 準備 junbi (chuẩn bị), 簡単 kantan (giản đơn), 結婚 kekkon (kết hôn)… Nhưng cẩn thận cú lừa 愛人 nha 😳 Tag đứa bạn đang học tiếng Nhật vào đoán 3 từ cuối video xem nó đúng mấy từ!",
+    "hashtags": [
+      "tiengnhat",
+      "hoctiengnhat",
+      "hanviet",
+      "kanji",
+      "nhatkypo",
+      "langoo"
+    ],
+    "pinnedComment": "Đáp án 3 từ cuối (đừng đọc trước khi đoán nha 👀): 自由 じゆう = tự do · 運命 うんめい = vận mệnh · 感動 かんどう = cảm động. Lưu ý nhỏ: gần một nửa từ vựng tiếng Nhật là từ gốc Hán, nhưng có những từ giống âm mà lệch nghĩa như 愛人 (bồ nhí, không phải người yêu) hay 勉強 (học bài, không phải miễn cưỡng). Chữ nào chưa chắc cậu cứ vào langoo.org tra âm Hán Việt miễn phí nha!"
+  }
+}

@@ -1,0 +1,477 @@
+{
+  "id": "da03-au",
+  "day": 13,
+  "title": "Một Âm Nhiều Chữ #2 — あう: 会う, 合う hay 遭う?",
+  "format": "mot-am-nhieu-chu",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sakura_cafe",
+  "word": {
+    "jp": "会う・合う・遭う",
+    "kana": "あう",
+    "romaji": "au",
+    "meaning": "gặp người · vừa, hợp · gặp chuyện xui"
+  },
+  "creative": {
+    "idea": "Lăng kính của series tách tiếng あう thành ba tia: hai tách cà phê gặp nhau, hai mảnh ghép khớp nhau, và một đám mây giông trút xuống cây dù. Mỗi chữ được nhớ bằng âm Hán Việt quen tai: hội, hợp, tao (tao ngộ).",
+    "moments": [
+      "hook: tia sáng rọi nhầm, hai tách cà phê đang gặp nhau bị đám mây giông chụp lên khi Pô nói gặp bạn thành gặp nạn",
+      "giữa: ba nhãn chữ xáo trộn đếm ngược; mỗi lần lật, chữ Hán hiện kèm âm Hán Việt hội / hợp / tao",
+      "kết: ba tia gom lại thành thẻ tổng kết, langoo.org"
+    ],
+    "different": "Một Âm Nhiều Chữ #2 dùng lại lăng kính của series nhưng dạy bằng âm Hán Việt (hội, hợp, tao) thay cho bộ thủ."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "da_prism",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          {
+            "t": "GẶP BẠN THÀNH"
+          },
+          {
+            "t": "GẶP NẠN?!",
+            "accent": true
+          }
+        ],
+        "items": [
+          {
+            "key": "r1",
+            "img": "episodes/da03-au/art/t/icon_meet.png",
+            "kanji": "会う",
+            "rad": "会",
+            "rest": "hội",
+            "color": "#F2A23A",
+            "vi": "GẶP NGƯỜI",
+            "ex": "友だちに会う",
+            "exKana": "ともだちに あう",
+            "mean": "GẶP BẠN"
+          },
+          {
+            "key": "r2",
+            "img": "episodes/da03-au/art/t/icon_fit.png",
+            "kanji": "合う",
+            "rad": "合",
+            "rest": "hợp",
+            "color": "#3FB2A8",
+            "vi": "VỪA, HỢP",
+            "ex": "サイズが合う",
+            "exKana": "サイズが あう",
+            "mean": "VỪA SIZE"
+          },
+          {
+            "key": "r3",
+            "img": "episodes/da03-au/art/t/icon_storm.png",
+            "kanji": "遭う",
+            "rad": "遭",
+            "rest": "tao",
+            "color": "#8C7BD6",
+            "vi": "GẶP CHUYỆN XUI",
+            "ex": "事故に遭う",
+            "exKana": "じこに あう",
+            "mean": "GẶP TAI NẠN"
+          }
+        ],
+        "swapFrom": 0,
+        "swapTo": 2
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Viết sai một chữ, *gặp bạn thành gặp nạn* luôn!",
+          "cues": [
+            {
+              "do": "beam_in",
+              "sfx": "whoosh",
+              "vol": 0.7,
+              "atSec": 0.0
+            },
+            {
+              "do": "swap",
+              "sfx": "glitch_zap",
+              "vol": 0.7,
+              "on": "gặp nạn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "da_prism",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "items": [
+          {
+            "key": "r1",
+            "img": "episodes/da03-au/art/t/icon_meet.png",
+            "kanji": "会う",
+            "rad": "会",
+            "rest": "hội",
+            "color": "#F2A23A",
+            "vi": "GẶP NGƯỜI",
+            "ex": "友だちに会う",
+            "exKana": "ともだちに あう",
+            "mean": "GẶP BẠN"
+          },
+          {
+            "key": "r2",
+            "img": "episodes/da03-au/art/t/icon_fit.png",
+            "kanji": "合う",
+            "rad": "合",
+            "rest": "hợp",
+            "color": "#3FB2A8",
+            "vi": "VỪA, HỢP",
+            "ex": "サイズが合う",
+            "exKana": "サイズが あう",
+            "mean": "VỪA SIZE"
+          },
+          {
+            "key": "r3",
+            "img": "episodes/da03-au/art/t/icon_storm.png",
+            "kanji": "遭う",
+            "rad": "遭",
+            "rest": "tao",
+            "color": "#8C7BD6",
+            "vi": "GẶP CHUYỆN XUI",
+            "ex": "事故に遭う",
+            "exKana": "じこに あう",
+            "mean": "GẶP TAI NẠN"
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cả ba đều đọc là {ja}: gặp bạn, vừa size, gặp tai nạn, cậu đoán chữ nào đi với cái nào?",
+          "ja": {
+            "text": "あう",
+            "kanji": "あう",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "chips_in",
+              "sfx": "pop",
+              "vol": 0.7,
+              "on": "gặp bạn"
+            }
+          ],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "da_prism",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "items": [
+          {
+            "key": "r1",
+            "img": "episodes/da03-au/art/t/icon_meet.png",
+            "kanji": "会う",
+            "rad": "会",
+            "rest": "hội",
+            "color": "#F2A23A",
+            "vi": "GẶP NGƯỜI",
+            "ex": "友だちに会う",
+            "exKana": "ともだちに あう",
+            "mean": "GẶP BẠN"
+          },
+          {
+            "key": "r2",
+            "img": "episodes/da03-au/art/t/icon_fit.png",
+            "kanji": "合う",
+            "rad": "合",
+            "rest": "hợp",
+            "color": "#3FB2A8",
+            "vi": "VỪA, HỢP",
+            "ex": "サイズが合う",
+            "exKana": "サイズが あう",
+            "mean": "VỪA SIZE"
+          },
+          {
+            "key": "r3",
+            "img": "episodes/da03-au/art/t/icon_storm.png",
+            "kanji": "遭う",
+            "rad": "遭",
+            "rest": "tao",
+            "color": "#8C7BD6",
+            "vi": "GẶP CHUYỆN XUI",
+            "ex": "事故に遭う",
+            "exKana": "じこに あう",
+            "mean": "GẶP TAI NẠN"
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "r1",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Gặp người là chữ 会, Hán Việt là *hội* như hội họp: {ja}, nghĩa là gặp bạn.",
+          "tts": "Gặp người là chữ hội như hội họp: {ja}, nghĩa là gặp bạn.",
+          "ja": {
+            "text": "ともだちにあう",
+            "kanji": "友だちに会う",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "r1",
+              "sfx": "jingle_reveal",
+              "vol": 0.6,
+              "atSec": 0.0
+            },
+            {
+              "do": "r1_rad",
+              "sfx": "sparkle",
+              "vol": 0.6,
+              "on": "hội"
+            },
+            {
+              "do": "r1_mean",
+              "sfx": "pop",
+              "vol": 0.6,
+              "on": "gặp bạn"
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Vừa vặn là chữ 合, Hán Việt là *hợp*: {ja}, nghĩa là vừa size.",
+          "tts": "Vừa vặn là chữ hợp: {ja}, nghĩa là vừa size.",
+          "ja": {
+            "text": "サイズがあう",
+            "kanji": "サイズが合う",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "r2",
+              "sfx": "correct",
+              "vol": 0.6,
+              "atSec": 0.0
+            },
+            {
+              "do": "r2_rad",
+              "sfx": "sparkle",
+              "vol": 0.6,
+              "on": "hợp"
+            },
+            {
+              "do": "r2_mean",
+              "sfx": "pop",
+              "vol": 0.6,
+              "on": "vừa size"
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "po": "panic",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Gặp chuyện xui là chữ 遭, Hán Việt là *tao* trong tao ngộ: {ja}, nghĩa là gặp tai nạn.",
+          "tts": "Gặp chuyện xui là chữ tao trong tao ngộ: {ja}, nghĩa là gặp tai nạn.",
+          "ja": {
+            "text": "じこにあう",
+            "kanji": "事故に遭う",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "r3",
+              "sfx": "v5_sub_boom",
+              "vol": 0.55,
+              "atSec": 0.0
+            },
+            {
+              "do": "r3_rad",
+              "sfx": "sparkle",
+              "vol": 0.6,
+              "on": "tao"
+            },
+            {
+              "do": "r3_mean",
+              "sfx": "pop",
+              "vol": 0.6,
+              "on": "gặp tai nạn"
+            }
+          ]
+        },
+        {
+          "id": "recap",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Tóm lại nè: *hội* là gặp người, hợp là vừa vặn, tao là gặp chuyện xui.",
+          "cues": [
+            {
+              "do": "recap_all",
+              "sfx": "ding_idea",
+              "vol": 0.7,
+              "atSec": 0.0
+            },
+            {
+              "do": "rc1",
+              "sfx": "pop",
+              "vol": 0.55,
+              "on": "hội là"
+            },
+            {
+              "do": "rc2",
+              "sfx": "pop",
+              "vol": 0.55,
+              "on": "hợp là"
+            },
+            {
+              "do": "rc3",
+              "sfx": "pop",
+              "vol": 0.55,
+              "on": "tao là"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "props": {
+        "set": "da_prism",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "items": [
+          {
+            "key": "r1",
+            "img": "episodes/da03-au/art/t/icon_meet.png",
+            "kanji": "会う",
+            "rad": "会",
+            "rest": "hội",
+            "color": "#F2A23A",
+            "vi": "GẶP NGƯỜI",
+            "ex": "友だちに会う",
+            "exKana": "ともだちに あう",
+            "mean": "GẶP BẠN"
+          },
+          {
+            "key": "r2",
+            "img": "episodes/da03-au/art/t/icon_fit.png",
+            "kanji": "合う",
+            "rad": "合",
+            "rest": "hợp",
+            "color": "#3FB2A8",
+            "vi": "VỪA, HỢP",
+            "ex": "サイズが合う",
+            "exKana": "サイズが あう",
+            "mean": "VỪA SIZE"
+          },
+          {
+            "key": "r3",
+            "img": "episodes/da03-au/art/t/icon_storm.png",
+            "kanji": "遭う",
+            "rad": "遭",
+            "rest": "tao",
+            "color": "#8C7BD6",
+            "vi": "GẶP CHUYỆN XUI",
+            "ex": "事故に遭う",
+            "exKana": "じこに あう",
+            "mean": "GẶP TAI NẠN"
+          }
+        ],
+        "title": "あう = 3 CHỮ",
+        "teaser": "TẬP SAU ▸ きく: 聞く, 聴く hay 効く?"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Cậu gõ {ja} vào ô tra trên *langoo.org* là ra đủ ba chữ, có cả âm Hán Việt luôn nha!",
+          "ja": {
+            "text": "あう",
+            "kanji": "あう",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "sum",
+              "atSec": 0.0,
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "GẶP BẠN THÀNH GẶP NẠN?! あう = 会う・合う・遭う",
+    "caption": "Một Âm Nhiều Chữ #2: cùng đọc あう mà 3 chữ!\n\n• 会う (Hán Việt: hội) = gặp người → 友だちに会う = gặp bạn\n• 合う (Hán Việt: hợp) = vừa, hợp → サイズが合う = vừa size\n• 遭う (Hán Việt: tao, như tao ngộ) = gặp chuyện xui → 事故に遭う = gặp tai nạn\n\nGõ あう vào ô tra trên langoo.org là ra đủ 3 chữ kèm âm Hán Việt.",
+    "hashtags": [
+      "#motamnhieuchu",
+      "#kanji",
+      "#hanviet",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu đoán đúng mấy/3? Comment cho Pô nha!\n(Nói đủ hơn: 遭う là chữ nâng cao, hay viết bằng hiragana あう trong văn thường; dùng cho chuyện không mong muốn như 事故に遭う, 雨に遭う. Âm Hán Việt chỉ là mẹo nhớ nghĩa, không phải cách đọc tiếng Nhật.)"
+  }
+}

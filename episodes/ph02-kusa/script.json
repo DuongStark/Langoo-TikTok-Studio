@@ -1,0 +1,286 @@
+{
+  "id": "ph02-kusa",
+  "day": 12,
+  "title": "Chuyện Của Pô — 草: gõ www cho bạn Nhật, cỏ mọc kín màn hình",
+  "format": "chuyen-cua-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "草・草生える",
+    "kana": "くさ・くさはえる",
+    "romaji": "kusa · kusa haeru",
+    "meaning": "cười (tiếng lóng mạng)"
+  },
+  "creative": {
+    "idea": "Một bàn phím laptop khổng lồ nhìn từ trên xuống: Pô gõ www thì cỏ mọc lên giữa các phím, cười càng nhiều cỏ càng dày, tới lúc phải đẩy máy cắt cỏ đi dọn.",
+    "moments": [
+      "hook: Pô dập phím, chữ w bật lên và hóa thành những túm cỏ mọc kín bàn phím",
+      "giữa: wwww xếp hàng thành bãi cỏ, chữ 草 hiện ra; 草生える làm cỏ mọc vọt lên cao",
+      "kết: Pô đẩy máy cắt cỏ, cỏ bay lả tả; thẻ tổng kết + langoo.org"
+    ],
+    "different": "Tiếng lóng mạng Nhật được diễn bằng đúng hình dạng chữ: www thành bãi cỏ. Lần đầu dùng bàn phím làm cả sân khấu."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "ph02_keyboard",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          {
+            "t": "GÕ WWW,"
+          },
+          {
+            "t": "CỎ MỌC ĐẦY!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "sing",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "*Cỏ mọc đầy màn hình* vì Pô gõ www cho bạn Nhật!",
+          "tts": "Cỏ mọc đầy màn hình vì mình gõ ba chữ đắp bờ liu cho bạn Nhật!",
+          "cues": [
+            {
+              "do": "typing",
+              "sfx": "type_key",
+              "vol": 0.7,
+              "atSec": 0.0
+            },
+            {
+              "do": "sprout",
+              "sfx": "sparkle",
+              "vol": 0.8,
+              "on": "mọc đầy màn hình"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "ph02_keyboard",
+        "phase": "story",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "w",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ở Nhật, chữ w là viết tắt của {ja}, nghĩa là *cười*.",
+          "tts": "Ở Nhật, chữ đắp bờ liu là viết tắt của {ja}, nghĩa là cười.",
+          "ja": {
+            "text": "わらう",
+            "kanji": "笑う",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "w_card",
+              "sfx": "flip",
+              "vol": 0.7,
+              "on": "viết tắt"
+            }
+          ]
+        },
+        {
+          "id": "grass",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Gõ nhiều chữ w liền nhau trông như *một bãi cỏ*, nên dân mạng gọi luôn là {ja}, tức là cỏ.",
+          "tts": "Gõ nhiều chữ đắp bờ liu liền nhau trông như một bãi cỏ, nên dân mạng gọi luôn là {ja}, tức là cỏ.",
+          "ja": {
+            "text": "くさ",
+            "kanji": "草",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "lawn",
+              "sfx": "sparkle",
+              "vol": 0.7,
+              "on": "một bãi cỏ"
+            },
+            {
+              "do": "kusa_card",
+              "sfx": "flip",
+              "vol": 0.7,
+              "on": "dân mạng"
+            }
+          ]
+        },
+        {
+          "id": "haeru",
+          "po": "smug",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Buồn cười quá thì gõ {ja}, nghĩa là *cỏ mọc rồi*, ý là cười muốn xỉu.",
+          "ja": {
+            "text": "くさはえる",
+            "kanji": "草生える",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "grow",
+              "sfx": "boing",
+              "vol": 0.8,
+              "on": "cỏ mọc rồi"
+            }
+          ]
+        },
+        {
+          "id": "ex",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Bạn Nhật hay nhắn {ja}, nghĩa là *buồn cười thật sự luôn*.",
+          "ja": {
+            "text": "まじでくさ",
+            "kanji": "マジで草",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "ex_card",
+              "on": "hay nhắn",
+              "sfx": "msg_pop",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "mower",
+          "po": "panic",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Pô cười nhiều quá, cỏ mọc kín bàn phím, phải *đẩy máy cắt cỏ* đi dọn.",
+          "tts": "Mình cười nhiều quá, cỏ mọc kín bàn phím, phải đẩy máy cắt cỏ đi dọn.",
+          "cues": [
+            {
+              "do": "mow",
+              "sfx": "v5_calc_burst",
+              "vol": 0.6,
+              "on": "máy cắt cỏ"
+            }
+          ]
+        },
+        {
+          "id": "lesson",
+          "po": "smug",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cuối cùng Pô rút ra bài học: cười ít thôi, cho *đỡ phải cắt cỏ*.",
+          "tts": "Cuối cùng mình rút ra bài học: cười ít thôi, cho đỡ phải cắt cỏ.",
+          "cues": [
+            {
+              "do": "lesson_note",
+              "on": "đỡ phải cắt cỏ",
+              "sfx": "jingle_que",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "polite",
+          "po": "bow",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nhớ nha, đây là tiếng lóng trên mạng, *không dùng* khi nhắn với sếp.",
+          "cues": [
+            {
+              "do": "warn",
+              "sfx": "tick_wood",
+              "vol": 0.7,
+              "on": "không dùng"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "ph02_keyboard",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Pô lưu chữ 草 trên *langoo.org* rồi, cậu tra thử xem nghĩa gốc của nó nha!",
+          "tts": "Mình lưu chữ cỏ trên langoo.org rồi, cậu tra thử xem nghĩa gốc của nó nha!",
+          "cues": [
+            {
+              "do": "sum",
+              "atSec": 0.0,
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "GÕ WWW, CỎ MỌC ĐẦY! 草",
+    "caption": "Dân mạng Nhật cười kiểu gì?\n\n• w = viết tắt của 笑う (わらう · cười)\n• www trông như bãi cỏ → 草 (くさ · cỏ) = cười\n• 草生える (くさはえる) = cỏ mọc rồi = buồn cười quá\n\nTiếng lóng trên mạng thôi nha, đừng nhắn cho sếp! Tra chữ 草 trên langoo.org xem nghĩa gốc.",
+    "hashtags": [
+      "#chuyencuapo",
+      "#tulongtiengnhat",
+      "#草",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu hay cười bằng gì: haha, kkk hay www? Comment cho Pô biết nha!\n(Nói đủ hơn: w đến từ chữ cái đầu của 笑 (warai). Gõ 草 hay 草生える là kiểu nói đùa của giới trẻ trên mạng, nói chuyện trực tiếp ít dùng. Với người lớn, sếp hay khách thì không dùng.)"
+  }
+}

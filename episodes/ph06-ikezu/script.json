@@ -1,0 +1,249 @@
+{
+  "id": "ph06-ikezu",
+  "day": 18,
+  "title": "Chuyện Của Pô — いけず: hàng xóm Kyoto khen hát hay, hóa ra chê ồn",
+  "format": "chuyen-cua-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sakura_cafe",
+  "word": {
+    "jp": "いけず",
+    "kana": "いけず",
+    "romaji": "ikezu",
+    "meaning": "nói khéo mà ý chê (kiểu Kyoto)"
+  },
+  "creative": {
+    "idea": "Phố nhà gỗ Kyoto lúc chạng vạng. Mỗi câu khen của cô hàng xóm hiện trên một tấm thiệp washi, chữ in màu xanh; Pô đưa chiếc kính lúp tròng đỏ qua là chữ xanh biến mất, lộ ra nghĩa thật in màu đỏ.",
+    "moments": [
+      "hook: Pô ôm micro hát, tấm thiệp khen hát hay ghê bay tới, kính đỏ quét qua lộ chữ ỒN QUÁ",
+      "giữa: câu ぶぶ漬けでもどうどす trên thiệp, kính đỏ lộ VỀ ĐI THÔI; một dải băng nhắc đây chỉ là kiểu nói đùa nổi tiếng",
+      "kết: Pô cúi chào そろそろ失礼します, thẻ tổng kết + langoo.org"
+    ],
+    "different": "Lần đầu dùng hiệu ứng kính giải mã lọc màu: cùng một tấm thiệp, hai lớp nghĩa."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "ph06_kyoto",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          {
+            "t": "KHEN HÁT HAY,"
+          },
+          {
+            "t": "HÓA RA CHÊ ỒN!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "sing",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "*Khen hát hay mà hóa ra chê ồn*, cô hàng xóm Kyoto đó!",
+          "tts": "Khen hát hay mà hóa ra chê ồn, cô hàng xóm Kyoto đó!",
+          "cues": [
+            {
+              "do": "song",
+              "sfx": "v5_pop_vote",
+              "vol": 0.6,
+              "atSec": 0.0
+            },
+            {
+              "do": "decode",
+              "sfx": "glitch_zap",
+              "vol": 0.7,
+              "on": "chê ồn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "ph06_kyoto",
+        "phase": "story",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "praise",
+          "po": "sing",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Pô ở trọ Kyoto, tối nào cũng hát, thì cô hàng xóm cười tươi: {ja}",
+          "tts": "Mình ở trọ Kyoto, tối nào cũng hát, thì cô hàng xóm cười tươi: {ja}",
+          "ja": {
+            "text": "おじょうずにならはったなあ",
+            "kanji": "お上手にならはったなあ",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "card1",
+              "sfx": "page_turn",
+              "vol": 0.7,
+              "on": "cười tươi"
+            }
+          ]
+        },
+        {
+          "id": "lens1",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Dịch sát là *cậu giỏi lên nhiều ghê*, nhưng soi kính đỏ thì nghĩa thật là: ồn quá đó.",
+          "cues": [
+            {
+              "do": "lens_go",
+              "sfx": "scan_beep",
+              "vol": 0.7,
+              "on": "soi kính đỏ"
+            },
+            {
+              "do": "real1",
+              "sfx": "slap",
+              "vol": 0.8,
+              "on": "ồn quá"
+            }
+          ]
+        },
+        {
+          "id": "bubu",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nổi tiếng nhất là câu {ja}, mời ăn cơm chan trà, mà ý là *về đi thôi*.",
+          "ja": {
+            "text": "ぶぶづけでもどうどす",
+            "kanji": "ぶぶ漬けでもどうどす",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "card2",
+              "sfx": "page_turn",
+              "vol": 0.7,
+              "on": "Nổi tiếng nhất"
+            },
+            {
+              "do": "real2",
+              "sfx": "slap",
+              "vol": 0.8,
+              "on": "về đi thôi"
+            }
+          ]
+        },
+        {
+          "id": "caveat",
+          "po": "bow",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nhưng đây là *kiểu nói đùa nổi tiếng* thôi, không phải người Kyoto nào cũng vậy nha.",
+          "cues": [
+            {
+              "do": "ribbon",
+              "sfx": "tick_wood",
+              "vol": 0.7,
+              "on": "kiểu nói đùa"
+            }
+          ]
+        },
+        {
+          "id": "answer",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Hiểu ý rồi thì cứ lễ phép đáp {ja}, nghĩa là *tớ xin phép về đây*.",
+          "ja": {
+            "text": "そろそろしつれいします",
+            "kanji": "そろそろ失礼します",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "answer_card",
+              "sfx": "correct",
+              "vol": 0.7,
+              "on": "lễ phép"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "ph06_kyoto",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Pô lưu mấy câu này trên *langoo.org* rồi, cậu lưu theo để đi Kyoto đỡ bị quê nha!",
+          "tts": "Mình lưu mấy câu này trên langoo.org rồi, cậu lưu theo để đi Kyoto đỡ bị quê nha!",
+          "cues": [
+            {
+              "do": "sum",
+              "atSec": 0.0,
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "KHEN HÁT HAY, HÓA RA CHÊ ỒN! いけず",
+    "caption": "Kiểu khen mà chê nổi tiếng ở Kyoto (いけず):\n\n• お上手にならはったなあ = Cậu giỏi lên nhiều ghê → ý: ồn quá đó\n• ぶぶ漬けでもどうどす = Ăn chút cơm chan trà nhé → ý: về đi thôi\n• Hiểu ý thì đáp: そろそろ失礼します = Tớ xin phép về đây\n\nĐây là kiểu nói đùa nổi tiếng, không phải người Kyoto nào cũng vậy nha! Lưu mấy câu này trên langoo.org.",
+    "hashtags": [
+      "#chuyencuapo",
+      "#kyoto",
+      "#ikezu",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Quê cậu có kiểu khen mà chê không? Kể Pô nghe!\n(Nói đủ hơn: いけず là khuôn mẫu nổi tiếng hay được đem ra đùa về người Kyoto. Câu ぶぶ漬けでもどうどす nhiều người coi là truyền thuyết, ngoài đời gần như không ai nói. ならはった, どうどす là giọng Kyoto; tiếng Nhật chuẩn là お上手になりましたね, ぶぶ漬けでもいかがですか.)"
+  }
+}

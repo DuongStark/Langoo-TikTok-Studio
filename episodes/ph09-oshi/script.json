@@ -1,0 +1,259 @@
+{
+  "id": "ph09-oshi",
+  "day": 20,
+  "title": "Chuyện Của Pô — 推し: Pô đu idol, mà idol là… cái bánh cá",
+  "format": "chuyen-cua-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "推し・推し活・尊い",
+    "kana": "おし・おしかつ・とうとい",
+    "romaji": "oshi · oshikatsu · tōtoi",
+    "meaning": "người mình mê nhất · đu idol · quá đỉnh"
+  },
+  "creative": {
+    "idea": "Một khán đài concert rực đèn: hàng nghìn que đèn sáng trong bóng tối, Pô giơ quạt cổ vũ uchiwa. Đèn sân khấu bật lên, và ngôi sao đứng giữa sân khấu là… một cái bánh cá taiyaki vàng ruộm.",
+    "moments": [
+      "hook: đèn sân khấu quét chéo, Pô vung quạt cổ vũ, màn mở ra là chiếc taiyaki tỏa sáng giữa sân khấu",
+      "giữa: chữ 推し, 推し活 hiện trên màn hình lớn; mỗi lần Pô cắn bánh là pháo giấy nổ và chữ 尊い đập xuống",
+      "kết: ví tiền rỗng nhưng Pô vẫn giơ quạt; thẻ tổng kết + langoo.org"
+    ],
+    "different": "Lần đầu dựng sân khấu concert; nhân vật thần tượng là đồ ăn, đúng chất Pô ham ăn."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "ph09_concert",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          {
+            "t": "PÔ ĐU IDOL"
+          },
+          {
+            "t": "LÀ CÁI BÁNH CÁ!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Idol của Pô là *cái bánh cá*, mà Pô đu tới hết tiền!",
+          "tts": "Idol của mình là cái bánh cá, mà mình đu tới hết tiền!",
+          "cues": [
+            {
+              "do": "spot",
+              "sfx": "drumroll_hit",
+              "vol": 0.6,
+              "atSec": 0.0
+            },
+            {
+              "do": "reveal_star",
+              "sfx": "vine_boom",
+              "vol": 0.6,
+              "on": "cái bánh cá"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "ph09_concert",
+        "phase": "story",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "oshi",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Người mình mê nhất, muốn ủng hộ hết mình, tiếng Nhật gọi là {ja}.",
+          "ja": {
+            "text": "おし",
+            "kanji": "推し",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "oshi_card",
+              "sfx": "sparkle",
+              "vol": 0.7,
+              "on": "mê nhất"
+            }
+          ]
+        },
+        {
+          "id": "katsu",
+          "po": "sing",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đi xem, mua đồ, cổ vũ cho người đó thì gọi là {ja}, kiểu *đu idol*.",
+          "ja": {
+            "text": "おしかつ",
+            "kanji": "推し活",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "wave_fans",
+              "sfx": "v5_pop_vote",
+              "vol": 0.7,
+              "on": "cổ vũ"
+            }
+          ]
+        },
+        {
+          "id": "taiyaki",
+          "po": "eat",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn 推し của Pô là cái bánh cá nướng {ja} ở tiệm đầu ngõ.",
+          "tts": "Còn ô shi của mình là cái bánh cá nướng {ja} ở tiệm đầu ngõ.",
+          "ja": {
+            "text": "たいやき",
+            "kanji": "たい焼き",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "star_close",
+              "sfx": "sparkle",
+              "vol": 0.7,
+              "on": "bánh cá nướng"
+            }
+          ]
+        },
+        {
+          "id": "toutoi",
+          "po": "cry",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Mỗi lần cắn một miếng, Pô lại thốt lên {ja}, nghĩa là *quá đỉnh, xúc động muốn khóc*.",
+          "tts": "Mỗi lần cắn một miếng, mình lại thốt lên {ja}, nghĩa là quá đỉnh, xúc động muốn khóc.",
+          "ja": {
+            "text": "とうとい",
+            "kanji": "尊い",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "bite",
+              "sfx": "crunch_bite",
+              "vol": 0.7,
+              "on": "cắn một miếng"
+            },
+            {
+              "do": "toutoi_stamp",
+              "sfx": "confetti_pop",
+              "vol": 0.7,
+              "on": "quá đỉnh"
+            }
+          ]
+        },
+        {
+          "id": "payoff",
+          "po": "smug",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Hết tiền thì hết tiền, Pô vẫn giơ quạt cổ vũ *bánh cá* tới cùng.",
+          "tts": "Hết tiền thì hết tiền, mình vẫn giơ quạt cổ vũ bánh cá tới cùng.",
+          "cues": [
+            {
+              "do": "wallet",
+              "sfx": "sad_trombone",
+              "vol": 0.5,
+              "on": "Hết tiền"
+            },
+            {
+              "do": "fan_up",
+              "sfx": "v5_pop_vote",
+              "vol": 0.7,
+              "on": "giơ quạt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "props": {
+        "set": "ph09_concert",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Cậu vào *langoo.org* lưu ba từ này, rồi comment 推し của cậu là ai nha!",
+          "tts": "Cậu vào langoo.org lưu ba từ này, rồi comment ô shi của cậu là ai nha!",
+          "cues": [
+            {
+              "do": "sum",
+              "atSec": 0.0,
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "PÔ ĐU IDOL LÀ CÁI BÁNH CÁ! 推し",
+    "caption": "Pô cũng có 推し… là một cái bánh cá nướng!\n\n• 推し (おし) = người/thứ mình mê nhất, muốn ủng hộ hết mình\n• 推し活 (おしかつ) = đu idol: đi xem, mua đồ, cổ vũ\n• 尊い (とうとい) = quá đỉnh, xúc động muốn khóc (khi nói về 推し)\n• たい焼き = bánh cá nướng nhân đậu đỏ\n\n推し của cậu là ai? Comment đi! Lưu ba từ này trên langoo.org nha.",
+    "hashtags": [
+      "#chuyencuapo",
+      "#oshi",
+      "#tulongtiengnhat",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "推し của cậu là ai? Comment liền cho Pô biết!\n(Nói đủ hơn: 推し đến từ động từ 推す (đề cử, ủng hộ). 尊い nghĩa gốc là cao quý, đáng kính; giới hâm mộ dùng như tiếng lóng khi quá xúc động vì thần tượng. Trong văn trang trọng 尊い vẫn giữ nghĩa gốc nha.)"
+  }
+}

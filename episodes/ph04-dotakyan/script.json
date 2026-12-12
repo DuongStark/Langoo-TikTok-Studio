@@ -1,0 +1,191 @@
+{
+  "id": "ph04-dotakyan",
+  "day": 10,
+  "title": "Chuyện Của Pô — ドタキャン: đặt gà Noel cho hai người, bị hủy kèo phút chót",
+  "format": "chuyen-cua-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sakura_cafe",
+  "word": {
+    "jp": "ドタキャン・クリぼっち",
+    "kana": "ドタキャン・クリぼっち",
+    "romaji": "dotakyan · kuribocchi",
+    "meaning": "hủy kèo phút chót · Noel lẻ bóng"
+  },
+  "creative": {
+    "idea": "Cả câu chuyện nằm trong một quả cầu tuyết đặt giữa con phố đèn Noel: bên trong là bàn hai ghế, xô gà rán và bánh kem dâu. Tin nhắn hủy kèo bay tới thì quả cầu bị lắc mạnh, tuyết cuộn tung, chiếc ghế đối diện trống trơn.",
+    "moments": [
+      "hook: quả cầu tuyết lắc mạnh, tuyết cuộn kín, Pô ngồi một mình trước xô gà hai phần, ghế bên kia trống, bong bóng tin nhắn hủy kèo đập vào mặt kính",
+      "giữa: con phố đèn vàng rực đầy hơi ấm phía sau, chữ ドタキャン tách ra thành 土壇場 + キャンセル; chiếc ghế trống mờ dần khi Pô đọc クリぼっち",
+      "kết: tuyết lắng xuống, Pô ôm cả hai phần gà ăn ngon lành; thẻ tổng kết + langoo.org"
+    ],
+    "different": "Lần đầu đặt cả tập bên trong một quả cầu tuyết; cú lắc quả cầu là hiệu ứng cảm xúc chính. Từ lóng ghép rút gọn được tách ra ngay trên hình."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "ph04_globe",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [{ "t": "ĐẶT GÀ CHO HAI," }, { "t": "BỊ HỦY PHÚT CHÓT!", "accent": true }]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "cry",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Bị *hủy kèo phút chót*, dù đặt gà cho hai người!",
+          "cues": [
+            { "do": "shake_globe", "atSec": 0.0, "sfx": "v5_whip_pan", "vol": 0.6 },
+            { "do": "cancel_hit", "on": "hủy kèo phút chót", "sfx": "sad_trombone", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": { "set": "ph04_globe", "phase": "story", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "eve",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ở Nhật, đêm Noel 24 tháng 12 là đêm của các *cặp đôi*, không phải tiệc gia đình.",
+          "tts": "Ở Nhật, đêm Noel hai mươi bốn tháng mười hai là đêm của các cặp đôi, không phải tiệc gia đình.",
+          "cues": [
+            { "do": "lights", "on": "đêm của các", "sfx": "sparkle", "vol": 0.6 },
+            { "do": "hearts", "on": "cặp đôi", "sfx": "pop", "vol": 0.6 }
+          ]
+        },
+        {
+          "id": "kfc",
+          "po": "eat",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Món Noel quen thuộc là gà rán, người Nhật còn gọi tắt tiệm gà quen là {ja}, và phải *đặt trước* cả tháng.",
+          "tts": "Món Noel quen thuộc là gà rán, người Nhật còn gọi tắt tiệm gà quen là {ja}, và phải đặt trước cả tháng.",
+          "ja": { "text": "ケンタッキー", "kanji": "ケンタッキー", "speakers": [2], "pan": 0.0 },
+          "cues": [
+            { "do": "bucket", "on": "gà rán", "sfx": "pop", "vol": 0.7 },
+            { "do": "reserve", "on": "đặt trước", "sfx": "tick_wood", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "cancel",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đúng tối 24, bạn ấy nhắn {ja}, nghĩa là *xin lỗi, hôm nay không đi được*.",
+          "tts": "Đúng tối hai mươi bốn, bạn ấy nhắn {ja}, nghĩa là xin lỗi, hôm nay không đi được.",
+          "ja": { "text": "ごめん、きょういけなくなった", "kanji": "ごめん、今日行けなくなった", "speakers": [2], "pan": 0.25 },
+          "cues": [
+            { "do": "msg", "on": "bạn ấy nhắn", "sfx": "msg_pop", "vol": 0.8 },
+            { "do": "big_shake", "on": "không đi được", "sfx": "v5_sub_boom", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": { "set": "ph04_globe", "phase": "words", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "dota",
+          "po": "cry",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Hủy kèo vào phút chót kiểu này, người Nhật gọi là {ja}.",
+          "ja": { "text": "ドタキャン", "kanji": "ドタキャン", "speakers": [13], "pan": 0.0 },
+          "cues": [{ "do": "dota_card", "on": "người Nhật gọi", "sfx": "slap", "vol": 0.8 }]
+        },
+        {
+          "id": "split",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chữ này rút gọn từ {ja}, nghĩa là *hủy vào giây cuối cùng*.",
+          "ja": { "text": "どたんばキャンセル", "kanji": "土壇場キャンセル", "speakers": [13], "pan": 0.0 },
+          "cues": [
+            { "do": "split_go", "on": "rút gọn", "sfx": "rip", "vol": 0.7 },
+            { "do": "split_mean", "on": "hủy vào giây cuối", "sfx": "pop", "vol": 0.6 }
+          ]
+        },
+        {
+          "id": "bocchi",
+          "po": "blanket",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn đón Noel một mình thì gọi là {ja}, nghĩa là *Noel lẻ bóng*.",
+          "ja": { "text": "クリぼっち", "kanji": "クリぼっち", "speakers": [2], "pan": 0.0 },
+          "cues": [
+            { "do": "chair_fade", "on": "một mình", "sfx": "night_wind", "vol": 0.6 },
+            { "do": "bocchi_mean", "on": "Noel lẻ bóng", "sfx": "jingle_que", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": { "set": "ph04_globe", "phase": "payoff", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "payoff",
+          "po": "eat",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nhưng Pô thấy cũng vui, vì được ăn *cả hai phần gà* một mình.",
+          "tts": "Nhưng mình thấy cũng vui, vì được ăn cả hai phần gà một mình.",
+          "cues": [
+            { "do": "settle", "atSec": 0.0, "sfx": "sparkle", "vol": 0.5 },
+            { "do": "double", "on": "cả hai phần gà", "sfx": "crunch_bite", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "props": { "set": "ph04_globe", "phase": "outro", "noSceneSfx": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.06,
+          "say": "Pô lưu hai từ này trên *langoo.org* rồi, cậu vào lưu theo, và đừng hủy kèo ai đêm Noel nha!",
+          "tts": "Mình lưu hai từ này trên langoo.org rồi, cậu vào lưu theo, và đừng hủy kèo ai đêm Noel nha!",
+          "cues": [
+            { "do": "sum", "atSec": 0.0, "sfx": "page_turn", "vol": 0.7 },
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.75 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐẶT GÀ CHO HAI, BỊ HỦY PHÚT CHÓT! ドタキャン",
+    "caption": "Noel ở Nhật mà bị ドタキャン thì buồn lắm…\n\n• ドタキャン = hủy kèo phút chót (rút gọn từ 土壇場キャンセル)\n• クリぼっち = Noel lẻ bóng, đón Noel một mình\n• ごめん、今日行けなくなった = Xin lỗi, hôm nay không đi được\n• ケンタッキー = cách người Nhật gọi tiệm gà rán quen, món Noel phải đặt trước\n\nỞ Nhật, đêm 24/12 là đêm của các cặp đôi. Cậu từng bị hủy kèo đêm Noel chưa? Kể Pô nghe!\nLưu hai từ này trên langoo.org nha.",
+    "hashtags": ["#chuyencuapo", "#noelonhat", "#tulongtiengnhat", "#hoctiengnhat", "#meopo", "#langoo"],
+    "pinnedComment": "Cậu từng bị ドタキャン chưa? Kể Pô nghe với!\n(Nói đủ hơn: ドタキャン là văn nói thân mật; 土壇場 (どたんば) gốc là nơi xử tội ngày xưa, nay nghĩa là giây phút cuối cùng. クリぼっち là từ lóng trên mạng, ghép クリスマス với ぼっち (một mình). Năm nay chuỗi gà rán quen ở Nhật nhận đặt từ 11/11 và giao gà từ 19 đến 25/12. Còn 25/12 ở Nhật vẫn là ngày đi làm bình thường.)"
+  }
+}

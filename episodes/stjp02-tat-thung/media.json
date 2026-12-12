@@ -1,0 +1,17 @@
+[
+  {
+    "file": "public/episodes/stjp02-tat-thung/art/bg_genkan_ukiyoe.png",
+    "source": "Generated custom 2D ukiyo-e illustration for Langoo studio",
+    "license": "own"
+  },
+  {
+    "file": "public/episodes/stjp02-tat-thung/art/bg_sugoroku_board.png",
+    "source": "Generated custom 2D ukiyo-e sugoroku board for Langoo studio",
+    "license": "own"
+  },
+  {
+    "file": "public/episodes/stjp02-tat-thung/art/prop_slippers_shoes.png",
+    "source": "Generated custom 2D ukiyo-e slippers and sneakers prop for Langoo studio",
+    "license": "own"
+  }
+]

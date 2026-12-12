@@ -1,0 +1,250 @@
+{
+  "id": "ph03-kidoku-suru",
+  "day": 16,
+  "title": "Chuyện Của Pô — 既読スルー: đã xem rồi im luôn",
+  "format": "chuyen-cua-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sneaky_cat",
+  "word": {
+    "jp": "既読スルー",
+    "kana": "きどくスルー",
+    "romaji": "kidoku surū",
+    "meaning": "đã đọc rồi bơ"
+  },
+  "creative": {
+    "idea": "Một đài quan sát thiên văn nhỏ ban đêm: Pô ngồi bên kính viễn vọng ngóng tin nhắn như ngóng sao. Mỗi ngôi sao lóe lên là một chữ 既読, rồi tắt ngấm vì không ai trả lời.",
+    "moments": [
+      "hook: điện thoại hiện tin nhắn của Pô kèm chữ 既読 nhỏ xíu, rồi lịch đếm ngày lật 1, 2, 3 trong khi Pô ôm kính viễn vọng",
+      "giữa: chữ 既読 bay lên trời thành ngôi sao rồi tắt; 未読スルー là ngôi sao còn chưa kịp sáng",
+      "kết: bình minh, điện thoại rung ごめん、寝てた; thẻ tổng kết + langoo.org"
+    ],
+    "different": "Lần đầu dùng đài thiên văn: tin nhắn chờ đợi được vẽ thành sao lóe rồi tắt, không phải khung chat quen thuộc."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "ph03_observatory",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          {
+            "t": "ĐÃ XEM RỒI"
+          },
+          {
+            "t": "IM LUÔN!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "phone",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Bạn Nhật *đã xem rồi im luôn*, ba hôm chưa trả lời!",
+          "cues": [
+            {
+              "do": "seen",
+              "sfx": "msg_pop",
+              "vol": 0.7,
+              "atSec": 0.0
+            },
+            {
+              "do": "days",
+              "sfx": "clock_fast",
+              "vol": 0.6,
+              "on": "im luôn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "ph03_observatory",
+        "phase": "story",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "kidoku",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Trên LINE, chữ nhỏ hiện cạnh tin nhắn là {ja}, nghĩa là *đã đọc*.",
+          "ja": {
+            "text": "きどく",
+            "kanji": "既読",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "star1",
+              "sfx": "sparkle",
+              "vol": 0.7,
+              "on": "chữ nhỏ"
+            }
+          ]
+        },
+        {
+          "id": "suru",
+          "po": "cry",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đọc rồi mà không trả lời thì gọi là {ja}, nghĩa là *đã đọc rồi bơ*.",
+          "ja": {
+            "text": "きどくスルー",
+            "kanji": "既読スルー",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "star_out",
+              "sfx": "jingle_que",
+              "vol": 0.6,
+              "on": "không trả lời"
+            }
+          ]
+        },
+        {
+          "id": "midoku",
+          "po": "angry",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Tệ hơn nữa là {ja}, *chưa thèm đọc* đã lờ luôn.",
+          "ja": {
+            "text": "みどくスルー",
+            "kanji": "未読スルー",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "dark_star",
+              "sfx": "buzzer_wrong",
+              "vol": 0.5,
+              "on": "chưa thèm đọc"
+            }
+          ]
+        },
+        {
+          "id": "watch",
+          "po": "sleepy",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Pô ngồi canh kính viễn vọng cả đêm, sao nào lóe lên cũng tưởng là *tin nhắn tới*.",
+          "tts": "Mình ngồi canh kính viễn vọng cả đêm, sao nào lóe lên cũng tưởng là tin nhắn tới.",
+          "cues": [
+            {
+              "do": "shoot",
+              "sfx": "sparkle",
+              "vol": 0.7,
+              "on": "lóe lên"
+            }
+          ]
+        },
+        {
+          "id": "reply",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Sáng ra bạn ấy nhắn: {ja}, nghĩa là *xin lỗi, tớ ngủ quên*.",
+          "ja": {
+            "text": "ごめん、ねてた",
+            "kanji": "ごめん、寝てた",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "dawn",
+              "sfx": "msg_pop",
+              "vol": 0.7,
+              "on": "Sáng ra"
+            },
+            {
+              "do": "reply_mean",
+              "sfx": "pop",
+              "vol": 0.6,
+              "on": "xin lỗi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "props": {
+        "set": "ph03_observatory",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Pô lưu ba từ này trên *langoo.org* rồi, cậu vào lưu theo, và đừng bơ tin nhắn ai nha!",
+          "tts": "Mình lưu ba từ này trên langoo.org rồi, cậu vào lưu theo, và đừng bơ tin nhắn ai nha!",
+          "cues": [
+            {
+              "do": "sum",
+              "atSec": 0.0,
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐÃ XEM RỒI IM LUÔN! 既読スルー",
+    "caption": "Nhắn bạn Nhật, hiện chữ 既読… rồi im lặng.\n\n• 既読 (きどく) = đã đọc (chữ hiện cạnh tin nhắn LINE)\n• 既読スルー = đã đọc rồi bơ\n• 未読スルー (みどくスルー) = chưa đọc đã lờ\n• ごめん、寝てた = Xin lỗi, tớ ngủ quên\n\nCậu từng bị 既読スルー chưa? Lưu ba từ này trên langoo.org nha.",
+    "hashtags": [
+      "#chuyencuapo",
+      "#tulongtiengnhat",
+      "#line",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu từng bị 既読スルー bao lâu? Kể Pô nghe!\n(Nói đủ hơn: スルー mượn từ through trong tiếng Anh, nghĩa là lờ đi. Hai từ này là văn nói, hay viết tắt là 既スル. Ở Nhật nhiều người không trả lời ngay cũng là chuyện bình thường, đừng buồn quá nha.)"
+  }
+}

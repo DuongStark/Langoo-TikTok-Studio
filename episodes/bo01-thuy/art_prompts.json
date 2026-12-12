@@ -1,0 +1,12 @@
+{
+  "style": "Style: hand-painted 2D gouache illustration, warm indie picture-book feel, visible brush and paper texture, soft slightly wobbly dark-brown ink outlines, flat soft lighting. No 3D render, no photorealism. Never draw any text, letters, numbers, kana, kanji or logos. Never draw any person, hand, animal or character.",
+  "refs": ["public/episodes/da01-atsui/art/bg_prism_night.png"],
+  "items": {
+    "bg_rain_window": "Vertical portrait 9:16 background (1024x1536). A big old wooden-framed window on a rainy afternoon seen from inside a cosy Japanese room: the glass fills most of the frame and is covered with rain streaks and droplets, behind it soft blurred blue-green rooftops and a hydrangea bush; a wide wooden windowsill across the lower quarter with a small potted fern at the far left edge. Cool blue-grey palette with a warm lamp glow from the right. The middle of the glass is calm so big text can sit on it.",
+    "icon_sea": "Square image (1024x1024). Single isolated object: a round porthole-like circular vignette showing a small blue sea with white curling waves and a tiny distant sailboat, painted in gouache. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient.",
+    "icon_pond": "Square image (1024x1024). Single isolated object: a small round garden pond seen from slightly above with lily pads, a pink lotus flower and a few stones around the edge, painted in gouache. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient.",
+    "icon_swim": "Square image (1024x1024). Single isolated object: a red-and-white striped swim ring floating on a small round splash of blue water with ripples and splashes, painted in gouache. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient.",
+    "icon_wash": "Square image (1024x1024). Single isolated object: a small wooden wash basin overflowing with soap foam and floating iridescent soap bubbles, a bar of soap on its rim, painted in gouache. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient.",
+    "icon_sake": "Square image (1024x1024). Single isolated object: a white ceramic Japanese sake flask (tokkuri) with a small matching cup, blank with no writing, painted in gouache. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient."
+  }
+}

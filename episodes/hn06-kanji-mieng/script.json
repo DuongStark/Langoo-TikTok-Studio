@@ -1,0 +1,272 @@
+{
+  "id": "hn06-kanji-mieng",
+  "day": 1,
+  "title": "Chỉ từ 1 ô vuông 口, hack thuộc 5 chữ Kanji 3D trong 30 giây!",
+  "format": "hoc-nhanh-cung-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_ramen_lofi",
+  "word": {
+    "jp": "口・回・品・言・古",
+    "kana": "くち・かい・しな・こと・ふるい",
+    "romaji": "kuchi / kai / shina / koto / furui",
+    "meaning": "5 chữ Kanji từ ô 口"
+  },
+  "creative": {
+    "idea": "Tập Pilot Blender Cycles 3D đầu tiên của studio: toàn bộ 5 chữ Kanji 口・回・品・言・古 được điêu khắc bằng khối gỗ/acrylic 3D thật dưới ánh sáng studio ray-tracing (render trên NVIDIA L4), biến hình liên hoàn khớp đúng từng nhịp thoại Pô & Cún Lu.",
+    "moments": [
+      "hook: Khối lập phương gỗ/cam phát sáng 口 xoay 3D giữa studio cùng 4 khối vệ tinh quay quỹ đạo tốc độ cao ngay 0–2s",
+      "giữa: Khối xanh lồng vào 口 xoay thành 回 → 3 khối rơi xếp tháp vật lý thành 品 → 4 thanh sóng âm thủy tinh phát sáng bật trên 口 thành 言 → chữ 十 đồng cổ rơi khớp đỉnh 口 thành 古",
+      "kết: Máy quay lùi toàn cảnh 3D trưng bày cả 5 tác phẩm điêu khắc Kanji trong bảo tàng ánh sáng + câu đố chữ thưởng & langoo.org"
+    ],
+    "different": "Lần đầu tiên dựng toàn bộ sân khấu 3D ray-tracing thật bằng Blender Cycles GPU (OptiX) trên Colab L4 đồng bộ frame-by-frame với Remotion và Audio Engine v5."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_quiz_tick",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn06_3d",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "CHỈ TỪ 1 Ô VUÔNG 口," },
+          { "t": "HACK THUỘC 5 KANJI!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "point",
+          "pan": -0.18,
+          "speed": 1.06,
+          "gap": 0.14,
+          "say": "Chỉ từ một ô vuông *cái miệng* này, cậu hack thuộc luôn năm chữ Kanji trong ba mươi giây!",
+          "tts": "Chỉ từ một ô vuông cái miệng này, cậu hách thuộc luôn năm chữ Kanji trong ba mươi giây!",
+          "cues": [
+            { "do": "boom", "atSec": 0.02, "sfx": "v5_sub_boom", "vol": 0.88 },
+            { "do": "pop5", "on": "năm chữ", "sfx": "st_arcade_select", "vol": 0.82 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_ramen_lofi",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn06_3d",
+        "phase": "kuchi",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "kuchi",
+          "po": "eat",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.14,
+          "say": "Chữ một là {ja}, vẽ y chang hình cái hộp mở ra, nghĩa là *cái miệng* hoặc lối vào.",
+          "ja": {
+            "text": "くち",
+            "kanji": "口",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "kuchi_hit", "atSec": 0.0, "sfx": "v5_debate_ding", "vol": 0.78 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "bgm": "po_ramen_lofi",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn06_3d",
+        "phase": "kai",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "kai",
+          "po": "eureka",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.14,
+          "say": "Chữ hai: nhét một ô nhỏ lồng vào trong ô lớn là {ja}, giống vòng xoáy, nghĩa là *số lần* hoặc vòng quay!",
+          "ja": {
+            "text": "かい",
+            "kanji": "回",
+            "speakers": [2],
+            "pan": 0.12
+          },
+          "cues": [
+            { "do": "kai_spin", "atSec": 0.0, "sfx": "v5_whip_pan", "vol": 0.85, "pan": -0.7, "panTo": 0.7 },
+            { "do": "kai_lock", "on": "vòng xoáy", "sfx": "st_arcade_select", "vol": 0.82 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn06_3d",
+        "phase": "shina",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "shina",
+          "po": "cheer",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "ytSubNudge": "shina_stack",
+          "say": "Chữ ba: xếp chồng ba ô vuông thành hình tháp là {ja}, giống đống hộp hàng, nghĩa là *hàng hóa, sản phẩm*!",
+          "ja": {
+            "text": "しな",
+            "kanji": "品",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "shina_stack", "on": "xếp chồng", "sfx": "v5_plates_stack", "vol": 0.9 },
+            { "do": "shina_ok", "on": "sản phẩm", "sfx": "v5_debate_ding", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "hn06_3d",
+        "phase": "koto",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "koto",
+          "po": "sing",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.14,
+          "say": "Chữ bốn: thêm bốn vạch sóng âm phát ra phía trên cái miệng là {ja}, nghĩa là *lời nói, ngôn từ*!",
+          "ja": {
+            "text": "こと",
+            "kanji": "言",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "koto_wave", "on": "sóng âm", "sfx": "jingle_reveal", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.8,
+      "props": {
+        "set": "hn06_3d",
+        "phase": "furui",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "furui",
+          "po": "proud",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.14,
+          "say": "Chữ năm cực dễ nhớ: đặt số mười lên trên cái miệng là {ja} — truyền qua mười đời kể lại, nghĩa là *cổ xưa, cũ kỹ*!",
+          "ja": {
+            "text": "ふるい",
+            "kanji": "古",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "furui_drop", "on": "số mười", "sfx": "v5_sub_boom", "vol": 0.82 },
+            { "do": "furui_done", "on": "cổ xưa", "sfx": "st_mission_clear", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "bgm": "po_ramen_lofi",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "hn06_3d",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ 1 CHỮ 木 HACK THUỘC 5 KANJI!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "cheer",
+          "voice": "lu",
+          "pan": 0.20,
+          "speed": 1.05,
+          "gap": 0.06,
+          "say": "Trong năm chữ vừa rồi cậu nhớ ngay chữ nào nhất, bình luận đi!",
+          "cues": [
+            { "do": "gallery_pop", "on": "năm chữ", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "point",
+          "pan": -0.18,
+          "speed": 1.05,
+          "pace": "tight",
+          "say": "Tập viết đủ năm chữ miễn phí trên *langoo.org* nha, tập sau hack chữ *cây Mộc*!",
+          "tts": "Tập viết đủ năm chữ miễn phí trên langoo.org nha, tập sau hách chữ cây Mộc!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "CHỈ TỪ 1 Ô VUÔNG 口, HACK THUỘC 5 KANJI!",
+    "caption": "Chỉ từ đúng 1 ô vuông 口 (cái miệng), hack thuộc ngay 5 chữ Kanji siêu quen trong 30 giây! 🧩🇯🇵\n\n1️⃣ 口 (くち · kuchi) — Cái miệng / Lối vào\n2️⃣ 回 (かい · kai) — Vòng xoáy / Số lần\n3️⃣ 品 (しな · shina) — 3 hộp xếp chồng = Hàng hóa, sản phẩm\n4️⃣ 言 (こと · koto) — Miệng phát sóng âm = Lời nói, ngôn từ\n5️⃣ 古 (ふるい · furui) — Truyền qua 10 (十) cái miệng = Cổ xưa, cũ kỹ\n\nCậu thấy chữ nào dễ nhớ nhất trong 5 chữ này? Bình luận bên dưới nha! 👇\nTập viết nét & ôn toàn bộ bộ thẻ miễn phí ngay trên langoo.org.",
+    "hashtags": [
+      "#hocnhanhcungpo",
+      "#kanji",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Trong 5 chữ 口・回・品・言・古, cậu thuộc liền chữ nào nhất? Bình luận nha! 👇\n(Góc chuẩn Nhật: cách nhớ “10 cái miệng” cho chữ 古 là mẹo trực quan siêu dễ thuộc mặt chữ cho người mới; còn gốc giáp cốt văn là hình chiếc khiên cổ cứng theo năm tháng đó nha. Tập viết nét Kanji miễn phí ngay mục Từ điển trên langoo.org!)"
+  }
+}

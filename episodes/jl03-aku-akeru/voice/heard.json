@@ -1,0 +1,15 @@
+{
+ "ja_s2_34a2870186.wav|large-v3-turbo|p": "ドアが開いています。",
+ "ja_s2_34a2870186.wav|large-v3-turbo|-": "ドアが開いています",
+ "ja_s13_e38557ff09.wav|large-v3-turbo|p": "わたしが ドアを 開け ます。",
+ "ja_s13_e38557ff09.wav|large-v3-turbo|-": "私がドアを開けます。",
+ "vi_hook_9bf75969.wav|large-v3-turbo|-": "Chọn sai là mất điểm cửa tự mở hay bị mở",
+ "vi_ask_eb13afb0.wav|large-v3-turbo|-": "Để cho Doaga chỗ trống chọn AIT hay AKT 3 giây nha",
+ "vi_reveal_c92a323b.wav|large-v3-turbo|-": "Đáp là!",
+ "vi_reveal-2_03e822be.wav|large-v3-turbo|-": "Vì đứng trước là ga",
+ "vi_aku_0ee3bf79.wav|large-v3-turbo|-": "Aku là tự động từ cánh cửa tự ở trạng thái mở nên đi với ga",
+ "vi_akeru_091b6da2.wav|large-v3-turbo|-": "Còn Akeru là tha động từ Có người ra tay mở Đi với ô",
+ "vi_akeru-2_53dd56ab.wav|large-v3-turbo|-": "Nghĩa là tớ mở cửa?",
+ "vi_tip_746d2670.wav|large-v3-turbo|-": "Mẹo này thấy ga thì chọn tự động từ Thấy ô thì chọn tha động từ",
+ "vi_cta_e544f172.wav|large-v3-turbo|-": "Dạng câu này có trong đề N4 Cậu vào langu.org Một luyện thi Làm thêm vài câu nha"
+}

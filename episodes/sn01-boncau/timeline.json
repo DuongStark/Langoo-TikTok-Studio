@@ -1,0 +1,1669 @@
+{
+ "id": "sn01-boncau",
+ "day": 1,
+ "fps": 30,
+ "durationInFrames": 1652,
+ "audioSrc": "episodes/sn01-boncau/audio.m4a",
+ "tag": "PÔ THỬ SỐNG NHẬT",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "流す",
+  "kana": "ながす",
+  "romaji": "nagasu",
+  "meaning": "xả nước (và 止 là dừng lại!)"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "sn01_jet_hook",
+    "note": "流す",
+    "lines": [
+     {
+      "t": "NƯỚC BẮN LÊN TRẦN",
+      "accent": true
+     },
+     {
+      "t": "VÌ BỒN CẦU NHẬT"
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 89,
+     "po": "panic",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nước ",
+        "hl": false
+       },
+       {
+        "t": "bắn lên trần",
+        "hl": true
+       },
+       {
+        "t": " vì Pô bấm nhầm bồn cầu Nhật!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        19,
+        17
+       ],
+       [
+        27,
+        20
+       ],
+       [
+        32,
+        23
+       ],
+       [
+        38,
+        27
+       ],
+       [
+        43,
+        32
+       ],
+       [
+        49,
+        36
+       ],
+       [
+        55,
+        40
+       ],
+       [
+        62,
+        46
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        46,
+        0
+       ]
+      ],
+      "doneAt": 69
+     },
+     "cues": [
+      {
+       "do": "press",
+       "at": 0
+      },
+      {
+       "do": "jet",
+       "at": 8
+      }
+     ]
+    }
+   ],
+   "to": 89
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "sn01_luxury_welcome"
+   },
+   "start": [],
+   "from": 89,
+   "beats": [
+    {
+     "id": "chao1",
+     "from": 89,
+     "to": 228,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Vừa mở cửa nhà vệ sinh ở Nhật, nắp bồn cầu ",
+        "hl": false
+       },
+       {
+        "t": "tự bật lên chào",
+        "hl": true
+       },
+       {
+        "t": ", ghế ngồi còn ấm rực.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        18,
+        14
+       ],
+       [
+        23,
+        17
+       ],
+       [
+        28,
+        22
+       ],
+       [
+        34,
+        24
+       ],
+       [
+        39,
+        30
+       ],
+       [
+        44,
+        34
+       ],
+       [
+        59,
+        38
+       ],
+       [
+        65,
+        42
+       ],
+       [
+        71,
+        45
+       ],
+       [
+        76,
+        49
+       ],
+       [
+        83,
+        53
+       ],
+       [
+        89,
+        59
+       ],
+       [
+        103,
+        63
+       ],
+       [
+        108,
+        68
+       ],
+       [
+        113,
+        72
+       ],
+       [
+        119,
+        75
+       ],
+       [
+        124,
+        80
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        30,
+        0
+       ],
+       [
+        30,
+        80,
+        44
+       ]
+      ],
+      "doneAt": 131
+     },
+     "cues": [
+      {
+       "do": "lid_open",
+       "at": 160
+      },
+      {
+       "do": "warm",
+       "at": 208
+      }
+     ]
+    },
+    {
+     "id": "chao2",
+     "from": 228,
+     "to": 326,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đang khen xịn thì đứng dậy tìm nút xả mới tá hỏa!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        9
+       ],
+       [
+        14,
+        13
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        29,
+        22
+       ],
+       [
+        34,
+        26
+       ],
+       [
+        40,
+        30
+       ],
+       [
+        46,
+        34
+       ],
+       [
+        52,
+        37
+       ],
+       [
+        60,
+        41
+       ],
+       [
+        66,
+        44
+       ],
+       [
+        71,
+        49
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        49,
+        0
+       ]
+      ],
+      "doneAt": 79
+     },
+     "cues": [
+      {
+       "do": "freeze",
+       "at": 268
+      }
+     ]
+    }
+   ],
+   "to": 326
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "sn01_cockpit"
+   },
+   "start": [],
+   "from": 326,
+   "beats": [
+    {
+     "id": "phithuyen",
+     "from": 326,
+     "to": 485,
+     "po": "nervous",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Trên tường là bảng mười mấy nút chữ Nhật, nhìn hệt ",
+        "hl": false
+       },
+       {
+        "t": "buồng lái tàu vũ trụ",
+        "hl": true
+       },
+       {
+        "t": ", không biết nút nào để xả!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        10
+       ],
+       [
+        12,
+        13
+       ],
+       [
+        17,
+        18
+       ],
+       [
+        23,
+        23
+       ],
+       [
+        28,
+        27
+       ],
+       [
+        33,
+        31
+       ],
+       [
+        38,
+        35
+       ],
+       [
+        47,
+        41
+       ],
+       [
+        60,
+        46
+       ],
+       [
+        65,
+        50
+       ],
+       [
+        73,
+        56
+       ],
+       [
+        78,
+        60
+       ],
+       [
+        83,
+        64
+       ],
+       [
+        89,
+        67
+       ],
+       [
+        96,
+        72
+       ],
+       [
+        101,
+        78
+       ],
+       [
+        115,
+        83
+       ],
+       [
+        120,
+        87
+       ],
+       [
+        128,
+        91
+       ],
+       [
+        133,
+        94
+       ],
+       [
+        139,
+        98
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        41,
+        0
+       ],
+       [
+        41,
+        98,
+        60
+       ]
+      ],
+      "doneAt": 146
+     },
+     "cues": [
+      {
+       "do": "panel_in",
+       "at": 326
+      },
+      {
+       "do": "pulse",
+       "at": 409
+      }
+     ]
+    }
+   ],
+   "to": 485
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "sn01_wrong_buttons"
+   },
+   "start": [],
+   "from": 485,
+   "beats": [
+    {
+     "id": "nham1",
+     "from": 485,
+     "to": 663,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Bấm thử nút nốt nhạc thì vang tiếng ",
+        "hl": false
+       },
+       {
+        "t": "thác nước ào ào",
+        "hl": true
+       },
+       {
+        "t": " — hóa ra người Nhật bật tiếng suối che tiếng cho đỡ ngại!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        18,
+        15
+       ],
+       [
+        23,
+        20
+       ],
+       [
+        30,
+        24
+       ],
+       [
+        44,
+        29
+       ],
+       [
+        49,
+        35
+       ],
+       [
+        55,
+        40
+       ],
+       [
+        61,
+        45
+       ],
+       [
+        68,
+        48
+       ],
+       [
+        73,
+        51
+       ],
+       [
+        77,
+        53
+       ],
+       [
+        91,
+        57
+       ],
+       [
+        96,
+        60
+       ],
+       [
+        101,
+        66
+       ],
+       [
+        106,
+        71
+       ],
+       [
+        113,
+        75
+       ],
+       [
+        122,
+        81
+       ],
+       [
+        128,
+        86
+       ],
+       [
+        135,
+        90
+       ],
+       [
+        142,
+        96
+       ],
+       [
+        147,
+        100
+       ],
+       [
+        152,
+        103
+       ],
+       [
+        157,
+        109
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        53,
+        0
+       ],
+       [
+        53,
+        109,
+        91
+       ]
+      ],
+      "doneAt": 163
+     },
+     "cues": [
+      {
+       "do": "press_music",
+       "at": 486
+      },
+      {
+       "do": "waterfall",
+       "at": 540
+      }
+     ]
+    },
+    {
+     "id": "nham2",
+     "from": 663,
+     "to": 866,
+     "po": "panic",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đang cúi người bấm nút xanh kế bên thì phụt, vòi rửa bắn ướt mặt! Mình vội đập nút đỏ ",
+        "hl": false
+       },
+       {
+        "t": "止",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": " là ",
+        "hl": false
+       },
+       {
+        "t": "dừng lại",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        19,
+        18
+       ],
+       [
+        25,
+        22
+       ],
+       [
+        32,
+        27
+       ],
+       [
+        38,
+        30
+       ],
+       [
+        44,
+        34
+       ],
+       [
+        50,
+        38
+       ],
+       [
+        58,
+        44
+       ],
+       [
+        71,
+        48
+       ],
+       [
+        77,
+        52
+       ],
+       [
+        82,
+        56
+       ],
+       [
+        87,
+        60
+       ],
+       [
+        97,
+        65
+       ],
+       [
+        110,
+        70
+       ],
+       [
+        116,
+        74
+       ],
+       [
+        121,
+        78
+       ],
+       [
+        128,
+        82
+       ],
+       [
+        136,
+        85
+       ],
+       [
+        147,
+        87
+       ],
+       [
+        166,
+        90
+       ],
+       [
+        172,
+        95
+       ],
+       [
+        177,
+        100
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        44,
+        0
+       ],
+       [
+        44,
+        100,
+        71
+       ]
+      ],
+      "doneAt": 184
+     },
+     "cues": [
+      {
+       "do": "spray",
+       "at": 713
+      },
+      {
+       "do": "slam_stop",
+       "at": 779
+      }
+     ],
+     "ja": {
+      "from": 810,
+      "to": 823
+     }
+    }
+   ],
+   "to": 866
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "sn01_alarm_miss"
+   },
+   "start": [],
+   "from": 866,
+   "beats": [
+    {
+     "id": "baove",
+     "from": 866,
+     "to": 1057,
+     "po": "dizzy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nguy nhất là tay mình suýt ấn nút đỏ góc cuối, nút đó là ",
+        "hl": false
+       },
+       {
+        "t": "gọi bảo vệ cứu hộ",
+        "hl": true
+       },
+       {
+        "t": " chạy thẳng vào phòng luôn đó!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        9
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        24,
+        16
+       ],
+       [
+        31,
+        21
+       ],
+       [
+        37,
+        26
+       ],
+       [
+        44,
+        29
+       ],
+       [
+        53,
+        33
+       ],
+       [
+        59,
+        36
+       ],
+       [
+        65,
+        40
+       ],
+       [
+        74,
+        46
+       ],
+       [
+        88,
+        50
+       ],
+       [
+        95,
+        53
+       ],
+       [
+        101,
+        56
+       ],
+       [
+        106,
+        60
+       ],
+       [
+        111,
+        64
+       ],
+       [
+        116,
+        67
+       ],
+       [
+        122,
+        71
+       ],
+       [
+        128,
+        74
+       ],
+       [
+        134,
+        79
+       ],
+       [
+        141,
+        85
+       ],
+       [
+        147,
+        89
+       ],
+       [
+        152,
+        95
+       ],
+       [
+        158,
+        100
+       ],
+       [
+        164,
+        104
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        50,
+        0
+       ],
+       [
+        50,
+        104,
+        95
+       ]
+      ],
+      "doneAt": 171
+     },
+     "cues": [
+      {
+       "do": "hover_red",
+       "at": 931
+      },
+      {
+       "do": "pull_back",
+       "at": 1000
+      }
+     ]
+    }
+   ],
+   "to": 1057
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "sn01_flush_hero"
+   },
+   "start": [],
+   "from": 1057,
+   "beats": [
+    {
+     "id": "xanuoc1",
+     "from": 1057,
+     "to": 1198,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "May sao thấy góc trên ghi chữ ",
+        "hl": false
+       },
+       {
+        "t": "流す",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": " là ",
+        "hl": false
+       },
+       {
+        "t": "xả nước",
+        "hl": true
+       },
+       {
+        "t": ", ngay cạnh nút xả mạnh xả nhẹ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        9,
+        12
+       ],
+       [
+        14,
+        16
+       ],
+       [
+        22,
+        21
+       ],
+       [
+        26,
+        25
+       ],
+       [
+        32,
+        29
+       ],
+       [
+        43,
+        31
+       ],
+       [
+        51,
+        32
+       ],
+       [
+        65,
+        35
+       ],
+       [
+        73,
+        38
+       ],
+       [
+        78,
+        44
+       ],
+       [
+        92,
+        49
+       ],
+       [
+        97,
+        54
+       ],
+       [
+        104,
+        58
+       ],
+       [
+        111,
+        61
+       ],
+       [
+        116,
+        66
+       ],
+       [
+        122,
+        69
+       ],
+       [
+        127,
+        74
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        44,
+        0
+       ],
+       [
+        44,
+        74,
+        92
+       ]
+      ],
+      "doneAt": 133
+     },
+     "cues": [
+      {
+       "do": "spotlight",
+       "at": 1071
+      }
+     ],
+     "ja": {
+      "from": 1100,
+      "to": 1116
+     }
+    },
+    {
+     "id": "xanuoc2",
+     "from": 1198,
+     "to": 1272,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Bấm nhẹ một cái là nước xả êm ru liền!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        19,
+        15
+       ],
+       [
+        25,
+        18
+       ],
+       [
+        34,
+        23
+       ],
+       [
+        39,
+        26
+       ],
+       [
+        44,
+        29
+       ],
+       [
+        49,
+        32
+       ],
+       [
+        54,
+        38
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        38,
+        0
+       ]
+      ],
+      "doneAt": 61
+     },
+     "cues": [
+      {
+       "do": "press_flush",
+       "at": 1199
+      },
+      {
+       "do": "flush_sound",
+       "at": 1237
+      }
+     ]
+    }
+   ],
+   "to": 1272
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "sn01_hallway_twist"
+   },
+   "start": [],
+   "from": 1272,
+   "beats": [
+    {
+     "id": "uotnhep1",
+     "from": 1272,
+     "to": 1333,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mở cửa bước ra ướt từ đầu tới chân.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        23,
+        18
+       ],
+       [
+        31,
+        21
+       ],
+       [
+        35,
+        25
+       ],
+       [
+        41,
+        29
+       ],
+       [
+        47,
+        35
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        35,
+        0
+       ]
+      ],
+      "doneAt": 53
+     },
+     "cues": [
+      {
+       "do": "door_open",
+       "at": 1272
+      }
+     ]
+    },
+    {
+     "id": "uotnhep2",
+     "from": 1333,
+     "to": 1462,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cún Lu đứng chờ bên ngoài trợn mắt hỏi: ủa đi vệ sinh hay ",
+        "hl": false
+       },
+       {
+        "t": "đi tắm",
+        "hl": true
+       },
+       {
+        "t": " vậy?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        18,
+        15
+       ],
+       [
+        25,
+        19
+       ],
+       [
+        31,
+        25
+       ],
+       [
+        38,
+        30
+       ],
+       [
+        44,
+        34
+       ],
+       [
+        55,
+        39
+       ],
+       [
+        60,
+        42
+       ],
+       [
+        66,
+        45
+       ],
+       [
+        72,
+        48
+       ],
+       [
+        77,
+        53
+       ],
+       [
+        83,
+        57
+       ],
+       [
+        89,
+        60
+       ],
+       [
+        96,
+        64
+       ],
+       [
+        102,
+        69
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        39,
+        0
+       ],
+       [
+        39,
+        69,
+        60
+       ]
+      ],
+      "doneAt": 110
+     },
+     "cues": [
+      {
+       "do": "lu_laugh",
+       "at": 1346
+      },
+      {
+       "do": "stamp_score",
+       "at": 1422
+      }
+     ]
+    }
+   ],
+   "to": 1462
+  },
+  {
+   "stage": "langoo",
+   "tint": "midnight",
+   "props": {
+    "set": "sn01_outro",
+    "teaser": "TẬP 2 ▸ Ngủ khách sạn con nhộng siêu bé"
+   },
+   "start": [],
+   "from": 1462,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 1462,
+     "to": 1652,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Lưu ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi! Chấm độ sang chấn mấy trên mười — theo dõi xem tập sau ngủ ",
+        "hl": false
+       },
+       {
+        "t": "khách sạn con nhộng",
+        "hl": true
+       },
+       {
+        "t": " nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        14
+       ],
+       [
+        41,
+        19
+       ],
+       [
+        47,
+        24
+       ],
+       [
+        53,
+        27
+       ],
+       [
+        67,
+        32
+       ],
+       [
+        72,
+        37
+       ],
+       [
+        79,
+        41
+       ],
+       [
+        85,
+        46
+       ],
+       [
+        90,
+        51
+       ],
+       [
+        97,
+        53
+       ],
+       [
+        103,
+        58
+       ],
+       [
+        117,
+        62
+       ],
+       [
+        123,
+        66
+       ],
+       [
+        128,
+        70
+       ],
+       [
+        134,
+        74
+       ],
+       [
+        146,
+        78
+       ],
+       [
+        152,
+        84
+       ],
+       [
+        160,
+        88
+       ],
+       [
+        167,
+        92
+       ],
+       [
+        172,
+        98
+       ],
+       [
+        178,
+        103
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        51,
+        0
+       ],
+       [
+        51,
+        103,
+        97
+       ]
+      ],
+      "doneAt": 186
+     },
+     "cues": [
+      {
+       "do": "stamp",
+       "at": 1462
+      },
+      {
+       "do": "vote_score",
+       "at": 1541
+      }
+     ]
+    }
+   ],
+   "to": 1652
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.5,
+  "bgm": "po_sneaky_cat"
+ }
+}

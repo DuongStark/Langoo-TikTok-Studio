@@ -1,0 +1,338 @@
+{
+  "id": "ph05-kotatsumuri",
+  "day": 8,
+  "title": "Chuyện Của Pô — こたつむり: chui vào kotatsu, Pô hóa ốc sên",
+  "format": "chuyen-cua-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sakura_cafe",
+  "word": {
+    "jp": "こたつむり",
+    "kana": "こたつむり",
+    "romaji": "kotatsumuri",
+    "meaning": "người chui kotatsu không chịu ra"
+  },
+  "creative": {
+    "idea": "Đêm tuyết, căn phòng chiếu tatami tối lạnh, chỉ có cái kotatsu tỏa ánh đỏ cam ấm. Pô chui vào rồi không ra nữa: tấm chăn kotatsu cuộn lại thành cái vỏ ốc trên lưng, Pô bò đi lấy quýt mà vẫn cõng nguyên cái vỏ.",
+    "moments": [
+      "hook: Pô chui tọt vào chăn, tấm chăn cuộn xoáy thành vỏ ốc trên lưng, hai cái râu ốc mọc trên mũ Pô; ánh đèn sưởi đỏ cam phụt ra từ mép chăn",
+      "giữa: Pô bò về phía rổ quýt, vỏ ốc lê theo để lại vệt sáng như vệt ốc bò; chữ こたつ + かたつむり ghép lại thành こたつむり",
+      "kết: tuyết rơi dày bên cửa sổ, Pô rụt hẳn vào vỏ, chỉ còn tai thò ra; thẻ tổng kết + langoo.org"
+    ],
+    "different": "Lần đầu Pô biến hình (đội vỏ ốc bằng chăn kotatsu). Chữ ghép được dựng thành phép cộng hai từ tiếng Nhật ngay trên hình."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "ph05_kotatsu",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          {
+            "t": "PÔ BIẾN THÀNH"
+          },
+          {
+            "t": "ỐC SÊN!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Chui vào kotatsu, Pô *biến thành ốc sên* luôn!",
+          "tts": "Chui vào bàn sưởi, mình biến thành ốc sên luôn!",
+          "cues": [
+            {
+              "do": "dive",
+              "atSec": 0.0,
+              "sfx": "whoosh",
+              "vol": 0.7
+            },
+            {
+              "do": "shell",
+              "on": "biến thành ốc sên",
+              "sfx": "boing",
+              "vol": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "ph05_kotatsu",
+        "phase": "story",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "kotatsu",
+          "po": "eat",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "{ja} là cái bàn sưởi có chăn trùm, chân đặt bên dưới là *ấm sực*.",
+          "ja": {
+            "text": "こたつ",
+            "kanji": "こたつ",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "glow",
+              "on": "bàn sưởi",
+              "sfx": "hot_sizzle",
+              "vol": 0.5
+            },
+            {
+              "do": "warm",
+              "on": "ấm sực",
+              "sfx": "sparkle",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "crawl",
+          "po": "panic",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Pô định đứng dậy lấy quýt, ai dè kéo theo cả cái chăn như *cái vỏ ốc*.",
+          "tts": "Mình định đứng dậy lấy quýt, ai dè kéo theo cả cái chăn như cái vỏ ốc.",
+          "cues": [
+            {
+              "do": "crawl_go",
+              "on": "đứng dậy",
+              "sfx": "footsteps_away",
+              "vol": 0.5
+            },
+            {
+              "do": "shell_drag",
+              "on": "cái vỏ ốc",
+              "sfx": "boing",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "word",
+          "po": "smug",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Người Nhật gọi kiểu này là {ja}, nghĩa là *người chui kotatsu không chịu ra*.",
+          "tts": "Người Nhật gọi kiểu này là {ja}, nghĩa là người chui bàn sưởi không chịu ra.",
+          "ja": {
+            "text": "こたつむり",
+            "kanji": "こたつむり",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "word_card",
+              "on": "Người Nhật gọi",
+              "sfx": "flip",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "snail",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Vì nó ghép từ こたつ với {ja}, nghĩa là *con ốc sên*.",
+          "tts": "Vì nó ghép từ cô ta xư với {ja}, nghĩa là con ốc sên.",
+          "ja": {
+            "text": "かたつむり",
+            "kanji": "かたつむり",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "plus",
+              "on": "ghép từ",
+              "sfx": "pop",
+              "vol": 0.7
+            },
+            {
+              "do": "snail_mean",
+              "on": "con ốc sên",
+              "sfx": "ding_idea",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "ph05_kotatsu",
+        "phase": "mikan",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "mikan",
+          "po": "eat",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Trên bàn kotatsu kiểu gì cũng có một rổ {ja}, là *quýt của Nhật*.",
+          "tts": "Trên bàn sưởi kiểu gì cũng có một rổ {ja}, là quýt của Nhật.",
+          "ja": {
+            "text": "みかん",
+            "kanji": "みかん",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "basket",
+              "on": "một rổ",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "tease",
+          "po": "nervous",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Bạn Nhật thấy là trêu ngay: {ja}, nghĩa là *lại thành ốc sên kotatsu rồi*.",
+          "tts": "Bạn Nhật thấy là trêu ngay: {ja}, nghĩa là lại thành ốc sên bàn sưởi rồi.",
+          "ja": {
+            "text": "またこたつむりになってる",
+            "kanji": "またこたつむりになってる",
+            "speakers": [
+              13
+            ],
+            "pan": 0.2
+          },
+          "cues": [
+            {
+              "do": "tease_bubble",
+              "on": "trêu ngay",
+              "sfx": "msg_pop",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "ph05_kotatsu",
+        "phase": "payoff",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "payoff",
+          "po": "sleepy",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn Pô thì quyết định ở luôn trong vỏ *tới hết mùa đông*.",
+          "tts": "Còn mình thì quyết định ở luôn trong vỏ tới hết mùa đông.",
+          "cues": [
+            {
+              "do": "snow_heavy",
+              "atSec": 0.0,
+              "sfx": "night_wind",
+              "vol": 0.6
+            },
+            {
+              "do": "retreat",
+              "on": "tới hết mùa đông",
+              "sfx": "snore_zzz",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "ph05_kotatsu",
+        "phase": "outro",
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "say": "Pô lưu ba từ mùa đông này trên *langoo.org* rồi, cậu vào lưu theo để ôn nha!",
+          "tts": "Mình lưu ba từ mùa đông này trên langoo.org rồi, cậu vào lưu theo để ôn nha!",
+          "cues": [
+            {
+              "do": "sum",
+              "atSec": 0.0,
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "PÔ BIẾN THÀNH ỐC SÊN! こたつむり",
+    "caption": "Mùa đông ở Nhật: chui vào kotatsu là không ra nổi nữa!\n\n• こたつ = bàn sưởi có chăn trùm\n• かたつむり = con ốc sên\n• こたつむり = こたつ + かたつむり: người chui kotatsu không chịu ra\n• みかん = quýt Nhật, món không thể thiếu trên bàn kotatsu\n\nまたこたつむりになってる = Lại thành ốc sên kotatsu rồi.\nTag đứa bạn mùa đông chỉ thích nằm một chỗ vào đây! Lưu ba từ này trên langoo.org nha.",
+    "hashtags": [
+      "#chuyencuapo",
+      "#kotatsu",
+      "#muadongnhat",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Tag đứa bạn mùa đông chỉ thích nằm một chỗ vào đây!\n(Nói đủ hơn: こたつむり là từ lóng vui, không có trong văn viết trang trọng. Chữ Hán của こたつ là 炬燵 nhưng gần như ai cũng viết bằng hiragana. Ngồi kotatsu lâu dễ ngủ quên, người Nhật hay dặn đừng ngủ trong kotatsu vì dễ mất nước và cảm lạnh khi chui ra nha.)"
+  }
+}

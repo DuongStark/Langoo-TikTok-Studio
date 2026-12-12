@@ -1,0 +1,263 @@
+{
+  "id": "hn07-xin-loi-5-cap",
+  "day": 7,
+  "title": "5 cấp độ xin lỗi ở Nhật: cúi sai góc là toang!",
+  "format": "hoc-nhanh-cung-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "ごめん → すみません → ごめんなさい → 申し訳ありません → 土下座",
+    "kana": "ごめん・すみません・ごめんなさい・もうしわけありません・どげざ",
+    "romaji": "gomen · sumimasen · gomennasai · mōshiwake arimasen · dogeza",
+    "meaning": "5 cấp độ xin lỗi và góc cúi đầu ở Nhật"
+  },
+  "creative": {
+    "idea": "Cả tập là một bàn vẽ kỹ thuật của kiến trúc sư: giấy can kẻ ô li màu kem, nét chì xanh, đường gióng kích thước, khung tên bản vẽ ở góc, và một cây thước đo góc bằng gỗ Nhật có vân gỗ, khắc vạch mực đen. Pô là hình chiếu đứng trên bản vẽ: mỗi cấp xin lỗi là một lần cây thước gỗ xoay tới đúng vạch 0, 15, 30, 45, 90 độ, nét chì vẽ cung góc và ghi kích thước ngay trên lưng Pô, câu tiếng Nhật được đóng lên như dòng ghi chú kỹ thuật. Người xem nhớ từng câu xin lỗi bằng một con số góc đo được trên thước chứ không bằng bảng liệt kê. Chỉ có một mình Pô, hoàn toàn 2D.",
+    "moments": [
+      "hook: cây thước đo góc gỗ đập xuống bản vẽ, kim thước quét vèo từ 0 đến 90 độ kéo theo cả thân Pô gập rạp xuống trong 2 giây đầu, chữ bìa hiện như tiêu đề khung tên bản vẽ và con dấu đỏ đóng đúng lúc Pô nói cúi sai góc là toang",
+      "giữa: thước dừng lần lượt ở từng vạch, nét chì xanh vẽ cung góc và con số độ bên cạnh Pô; cấp một chỉ có bàn tay giơ lên ở vạch 0, cấp hai nghiêng 15 độ, cấp ba 30 độ kèm giọt nước mắt vẽ chì, cấp bốn 45 độ thì cung góc tô đỏ và bản vẽ rung, cấp năm kim thước gãy vạch chạm 90 độ, Pô quỳ rạp trán chạm đường gióng mặt đất",
+      "kết: năm hình chiếu Pô ở năm góc xếp thành một dãy quạt trên cùng bản vẽ như bảng tổng hợp, kim thước bật ngược về vạch 0, đúng khung hình mở đầu để video lặp liền mạch"
+    ],
+    "different": "Khác hn04-cap-chu-cua (tường biển sắt men sứ Showa, gỉ sét, đinh tán, mực tàu, sự cố kẹp sếp ở thang máy, dạy theo cặp chữ trái nghĩa): tập này là bàn vẽ kỹ thuật kiến trúc với giấy kẻ ô, nét chì xanh và thước đo góc gỗ, dạy theo thang tăng dần năm bậc gắn với một con số góc đo được, chuyển động chính là kim thước xoay và thân Pô gập theo đúng góc, cao trào là cú quỳ rạp 90 độ thay vì cú sập cửa."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn07_bow_angle",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "5 CẤP XIN LỖI Ở NHẬT:" },
+          { "t": "CÚI SAI GÓC LÀ TOANG!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.16,
+          "speed": 1.07,
+          "gap": 0.14,
+          "say": "Cúi *sai góc là toang*! Năm cấp xin lỗi ở Nhật tới quỳ rạp chín mươi độ!",
+          "tts": "Cúi sai góc là toang! Năm cấp xin lỗi ở Nhật tới quỳ rạp chín mươi độ!",
+          "cues": [
+            { "do": "ruler_drop", "atSec": 0.02, "sfx": "tick_wood", "vol": 0.82 },
+            { "do": "wrong_angle", "on": "sai góc", "sfx": "slap", "vol": 0.88 },
+            { "do": "sweep_90", "on": "quỳ rạp", "sfx": "whoosh", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn07_bow_angle",
+        "phase": "lv12",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lv1",
+          "po": "wave",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Cấp một với bạn thân chỉ cần giơ tay nói {ja}, nghĩa là *xin lỗi nha*, không cần cúi luôn!",
+          "ja": {
+            "text": "ごめん",
+            "kanji": "ごめん",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv1_angle", "atSec": 0.0, "sfx": "tick_wood", "vol": 0.8 },
+            { "do": "lv1_hand", "on": "giơ tay", "sfx": "pop", "vol": 0.78 }
+          ]
+        },
+        {
+          "id": "lv2",
+          "po": "point",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Cấp hai va nhẹ ngoài đường thì cúi mười lăm độ nói {ja}, vừa *xin lỗi* vừa *cảm ơn* cực tiện!",
+          "ja": {
+            "text": "すみません",
+            "kanji": "すみません",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv2_bump", "on": "va nhẹ", "sfx": "pop", "vol": 0.78 },
+            { "do": "lv2_angle", "on": "mười lăm độ", "sfx": "tick_wood", "vol": 0.82 },
+            { "do": "lv2_double", "on": "cảm ơn", "sfx": "v5_debate_ding", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn07_bow_angle",
+        "phase": "lv3",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lv3",
+          "po": "cry",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Cấp ba khi lỡ làm sai rõ ràng hơn thì cúi ba mươi độ nói {ja}, nghĩa là *tớ thật lòng xin lỗi*.",
+          "ja": {
+            "text": "ごめんなさい",
+            "kanji": "ごめんなさい",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv3_mistake", "atSec": 0.0, "sfx": "flip", "vol": 0.8 },
+            { "do": "lv3_angle", "on": "ba mươi độ", "sfx": "tick_wood", "vol": 0.82 },
+            { "do": "lv3_tear", "on": "thật lòng", "sfx": "jingle_reveal", "vol": 0.76 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn07_bow_angle",
+        "phase": "lv4",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lv4",
+          "po": "bow",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "ytSubNudge": "lv4_angle",
+          "say": "Cấp bốn lỡ làm hỏng việc lớn với sếp phải cúi sâu bốn lăm độ nói {ja}, là *vô cùng xin lỗi*!",
+          "ja": {
+            "text": "もうしわけありません",
+            "kanji": "申し訳ありません",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv4_boss", "on": "làm hỏng", "sfx": "v5_door_slam", "vol": 0.85 },
+            { "do": "lv4_angle", "on": "bốn lăm độ", "sfx": "tick_wood", "vol": 0.84 },
+            { "do": "lv4_stamp", "on": "vô cùng", "sfx": "slap", "vol": 0.84 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn07_bow_angle",
+        "phase": "lv5",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lv5",
+          "po": "panic",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Còn cấp năm kịch khung trên phim là {ja}, quỳ rạp chạm trán xuống đất chín mươi độ, ngoài đời cực kỳ hiếm dùng!",
+          "ja": {
+            "text": "どげざ",
+            "kanji": "土下座",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv5_wind", "atSec": 0.0, "sfx": "clock_fast", "vol": 0.74 },
+            { "do": "lv5_angle", "on": "quỳ rạp", "sfx": "v5_sub_boom", "vol": 0.88 },
+            { "do": "lv5_rare", "on": "cực kỳ hiếm", "sfx": "st_mission_clear", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "hn07_bow_angle",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ ĐI NHÀ HÀNG NHẬT GỌI MÓN KHÔNG CẦN SỢ!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "cheer",
+          "pan": -0.16,
+          "speed": 1.06,
+          "gap": 0.06,
+          "say": "Cậu hay dùng cấp mấy nhất, bình luận cho tớ biết với nha!",
+          "cues": [
+            { "do": "fan_pop", "on": "bình luận", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "proud",
+          "pan": -0.16,
+          "speed": 1.06,
+          "pace": "tight",
+          "say": "Lưu trọn bộ năm cấp xin lỗi miễn phí trên *langoo.org* nha!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 },
+            { "do": "loop_tick", "on": "nha", "sfx": "tick_wood", "vol": 0.7 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "5 CẤP ĐỘ XIN LỖI Ở NHẬT: CÚI SAI GÓC LÀ TOANG!",
+    "caption": "5 cấp độ xin lỗi ở Nhật, cúi sai góc là toang! Đo bằng thước cho chắc:\n\n1. ごめん (gomen) = Xin lỗi nha — bạn thân, 0 độ, giơ tay là đủ\n2. すみません (sumimasen) = Xin lỗi, cũng là cảm ơn — va nhẹ ngoài đường, 15 độ\n3. ごめんなさい (gomennasai) = Tớ thật lòng xin lỗi — làm sai rõ ràng, 30 độ\n4. 申し訳ありません (もうしわけありません · mōshiwake arimasen) = Vô cùng xin lỗi — hỏng việc lớn với sếp, 45 độ\n5. 土下座 (どげざ · dogeza) = Quỳ rạp chạm trán xuống đất — 90 độ, gần như chỉ thấy trên phim\n\nCậu hay dùng cấp mấy nhất? Bình luận cho tớ biết với nha!\nLưu trọn bộ năm cấp xin lỗi miễn phí trên langoo.org.",
+    "hashtags": [
+      "#hocnhanhcungpo",
+      "#xinloitiengnhat",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu hay dùng cấp mấy nhất? Bình luận cho tớ biết với nha!\n(Góc chuẩn Nhật: phép cúi chào truyền thống お辞儀 (おじぎ) thường chia ba mức. 会釈 (えしゃく) khoảng 15 độ là cái gật người nhẹ khi chào hỏi, đi ngang qua hoặc va nhẹ vào ai đó. 敬礼 (けいれい) khoảng 30 độ là mức lịch sự chuẩn với khách hàng, cấp trên, hoặc khi xin lỗi nghiêm túc. 最敬礼 (さいけいれい) khoảng 45 độ trở lên là mức kính trọng cao nhất, dùng khi xin lỗi lỗi lớn hoặc cảm ơn sâu sắc, đi cùng câu 申し訳ありません (もうしわけありません), lịch sự hơn nữa là 申し訳ございません. 土下座 (どげざ) là quỳ gối, hai tay và trán chạm đất; ngày nay gần như chỉ còn trên phim và truyện, ngoài đời rất hiếm và bắt người khác làm vậy bị coi là quá đáng. Con số góc chỉ là mốc dễ nhớ, người Nhật không đo bằng thước đâu nha. ごめん chỉ dùng với người thân, đừng nói với sếp! Lưu bộ năm cấp miễn phí ở mục Từ điển trên langoo.org.)"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "style": "Style: hand-painted 2D gouache illustration, warm indie picture-book feel, visible brush and paper texture, soft slightly wobbly dark-brown ink outlines, flat soft lighting. No 3D render, no photorealism. Never draw any text, letters, numbers, kana, kanji, brand names or logos. Never draw any person, hand, animal or character.",
+  "refs": [
+    "public/episodes/ph01-neko-kaburu/art/bg_noh_stage.png"
+  ],
+  "items": {
+    "bg_keyboard": "Vertical portrait 9:16 background (1024x1536). Straight top-down view of a giant chunky laptop keyboard filling the whole frame, rows of big cream keys with completely blank faces, dark grey aluminium frame, a soft lamp light from the top left, a few crumbs. Absolutely no letters on any key.",
+    "prop_grass": "Square image (1024x1024). Single isolated object: a lush tuft of bright green grass blades with a few tiny white clover flowers, growing out of a small clump of soil, front view. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient.",
+    "prop_mower": "Square image (1024x1024). Single isolated object: a red vintage push lawn mower with a cylinder blade and wooden handle, three-quarter view. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient."
+  }
+}

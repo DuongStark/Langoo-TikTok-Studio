@@ -1,0 +1,150 @@
+{
+  "id": "d30-naruhodo",
+  "day": 30,
+  "title": "なるほど — Pô khen sếp “ra là vậy” mà cả phòng họp đóng băng!",
+  "format": "noi-nhu-nguoi-nhat",
+  "voice": "po-f5",
+  "bgm": "po_sneaky_cat",
+  "creative": {
+    "idea": "Phòng họp công ty Nhật tầng cao lúc hoàng hôn Tokyo (tranh gouache xanh thép – cam chiều): còi báo động lễ phép xoay nháy ngay frame 0 cùng bảng trắng văn phòng; Cún Lu cameo trượt từ mép phải kéo áo nhắc Pô đổi なるほど sang 勉強になります trong sổ tay",
+    "moments": [
+      "hook: còi báo động đỏ quay nháy trên bàn họp nhìn ra Tokyo lúc hoàng hôn, lớp băng giá lan viền màn hình đúng lúc nghe 'đóng băng' kèm rung mạnh và Pô sốc",
+      "giữa: bảng trắng văn phòng bật chữ なるほど phóng lớn, ngắt nhạc chuyển màn băng lạnh kèm chữ manga シーン… và Cún Lu thò vào từ mép phải cảnh báo; sổ tay mở gạch đỏ なるほど ở mục VỚI SẾP và bút máy vẽ sáng 勉強になります",
+      "kết: Pô cúi đầu ghi chép cực chăm trên nền thẻ langoo.org, nhá hàng tập bạn Nhật khen món Pô nấu 'vi diệu' (微妙)"
+    ],
+    "different": "Lần đầu có bối cảnh phòng họp cao ốc Tokyo lúc hoàng hôn với còi đèn cảnh báo lễ phép chuyển xanh sang đỏ và màn cameo của Cún Lu trong series Nói Như Người Nhật"
+  },
+  "word": {
+    "jp": "なるほど",
+    "kana": "なるほど",
+    "romaji": "naruhodo",
+    "meaning": "ra là vậy"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": {
+        "set": "d30_freeze_hook",
+        "lines": [
+          { "t": "CẢ PHÒNG HỌP" },
+          { "t": "ĐÓNG BĂNG", "accent": true },
+          { "t": "VÌ PÔ KHEN SẾP" },
+          { "t": "CÂU NÀY" }
+        ],
+        "note": "なるほど"
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Cả phòng họp *đóng băng* vì Pô khen sếp câu này!",
+          "tts": "Cả phòng họp đóng băng vì mình khen sếp câu này!",
+          "cues": [
+            { "do": "ice", "on": "đóng băng", "sfx": "freeze", "vol": 0.9, "musicBreak": true },
+            { "do": "siren", "on": "khen sếp", "sfx": "buzzer_wrong", "vol": 0.65 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "d30_meeting",
+        "note": "なるほど",
+        "meaning": "ra là vậy",
+        "transition": "blinds",
+        "transitionColor": "#1C3A8C"
+      },
+      "beats": [
+        {
+          "id": "meeting",
+          "po": "smug",
+          "say": "Buổi đầu thực tập, sếp vừa giải thích xong thì mình gật gù rất tâm đắc rồi đáp liền: {ja}, nghĩa là *ra là vậy*.",
+          "ja": { "text": "なるほど", "kanji": "なるほど", "speakers": [2] },
+          "cues": [
+            { "do": "boss", "on": "giải thích", "sfx": "pop", "vol": 0.7 },
+            { "do": "showword", "on": "ra là vậy", "sfx": "sparkle", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "d30_lu_warn",
+        "note": "なるほど",
+        "transition": "slash",
+        "transitionColor": "#D62828"
+      },
+      "beats": [
+        {
+          "id": "warn",
+          "po": "nervous",
+          "say": "Ai dè cả phòng im phăng phắc, Cún Lu lén kéo áo nhắc nhỏ: từ này nghe như người trên gật đầu *đánh giá* người dưới, cấm nói với sếp đó nha!",
+          "cues": [
+            { "do": "silence", "on": "im phăng phắc", "sfx": "record_scratch", "vol": 0.8, "musicBreak": true },
+            { "do": "lu_in", "on": "Cún Lu", "sfx": "whoosh", "vol": 0.75 },
+            { "do": "alarm", "on": "đánh giá", "sfx": "jingle_que", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "d30_swap",
+        "transition": "iris",
+        "transitionColor": "#FFD666"
+      },
+      "beats": [
+        {
+          "id": "banbe",
+          "po": "point",
+          "say": "Nói {ja} với bạn bè đồng trang lứa thì nghe cực kỳ tự nhiên luôn á.",
+          "ja": { "text": "なるほど", "kanji": "なるほど", "speakers": [2] },
+          "cues": [
+            { "do": "ok_friend", "on": "tự nhiên", "sfx": "pop", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "thaysep",
+          "po": "bow",
+          "say": "Còn muốn khen sếp hay thầy cô cho chuẩn lễ phép, cậu đổi sang câu này nè: {ja}, nghĩa là *học hỏi được nhiều quá*.",
+          "ja": { "text": "べんきょうになります", "kanji": "勉強になります", "speakers": [2] },
+          "cues": [
+            { "do": "cross", "on": "chuẩn lễ phép", "sfx": "rip", "vol": 0.7 },
+            { "do": "reveal_polite", "on": "học hỏi được nhiều quá", "sfx": "jingle_reveal", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "teaser": "TẬP SAU ▸ Bạn Nhật khen món Pô nấu “vi diệu”!"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Mình lưu vào *langoo.org* rồi nha. Theo dõi Pô đi, tập sau bạn Nhật khen món mình nấu vi diệu luôn á.",
+          "tts": "Mình lưu vào langoo.org rồi nha. Theo dõi mình đi, tập sau bạn Nhật khen món mình nấu vi diệu luôn á.",
+          "cues": [
+            { "do": "stamp", "sfx": "jingle_langoo", "vol": 0.75 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "CẢ PHÒNG HỌP ĐÓNG BĂNG VÌ PÔ KHEN SẾP CÂU NÀY",
+    "caption": "Thực tập công ty Nhật, nghe sếp giảng xong mà lỡ đáp なるほど (naruhodo) là dễ quê xệ lắm đó nha 🥶 Nói với bạn bè thì siêu tự nhiên, còn với sếp hay thầy cô thì đổi ngay sang 勉強になります (học hỏi được nhiều quá) cho chuẩn lễ phép! Theo dõi Pô xem tập sau bạn Nhật khen món Pô nấu “vi diệu” là sao nha!",
+    "hashtags": ["hoctiengnhat", "tiengnhat", "noinhunguoinhat", "nhatkypo", "langoo"],
+    "pinnedComment": "なるほど (ra là vậy / đúng thật) vốn mang sắc thái người nghe đang “xác nhận, chấm điểm” lời người nói, nên người Nhật tránh dùng với cấp trên, khách hàng hay thầy cô (kể cả thêm です thành なるほどですね vẫn dễ bị đánh giá thiếu lịch sự trong môi trường công sở chuẩn). Thay bằng 勉強になります (べんきょうになります — tôi học hỏi được nhiều) hoặc おっしゃる通りです (đúng như anh/chị nói) là an toàn tuyệt đối. Cậu lưu ngay vào bộ thẻ Nhật ký Pô trên langoo.org nhé!"
+  }
+}

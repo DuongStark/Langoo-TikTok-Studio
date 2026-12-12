@@ -1,0 +1,1447 @@
+{
+ "id": "vnjp01-warikan",
+ "day": 1,
+ "fps": 30,
+ "durationInFrames": 1163,
+ "audioSrc": "episodes/vnjp01-warikan/audio.m4a",
+ "tag": "VN VS NHẬT",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "割り勘",
+  "kana": "わりかん",
+  "romaji": "warikan",
+  "meaning": "chia đều tiền"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "vnjp01_hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "HẸN HÒ ĐẦU MÀ"
+     },
+     {
+      "t": "CHIA ĐÔI TỪNG ĐỒNG?!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 102,
+     "po": "angry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đi hẹn hò đầu mà ",
+        "hl": false
+       },
+       {
+        "t": "chia đôi từng đồng",
+        "hl": true
+       },
+       {
+        "t": " kiểu Nhật, cậu có bỏ về luôn không?!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        14,
+        13
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        24,
+        21
+       ],
+       [
+        31,
+        25
+       ],
+       [
+        35,
+        30
+       ],
+       [
+        41,
+        35
+       ],
+       [
+        46,
+        40
+       ],
+       [
+        52,
+        46
+       ],
+       [
+        66,
+        50
+       ],
+       [
+        71,
+        53
+       ],
+       [
+        77,
+        56
+       ],
+       [
+        83,
+        59
+       ],
+       [
+        87,
+        64
+       ],
+       [
+        92,
+        72
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        46,
+        0
+       ],
+       [
+        46,
+        72,
+        66
+       ]
+      ],
+      "doneAt": 99
+     },
+     "cues": [
+      {
+       "do": "rip",
+       "at": 1
+      },
+      {
+       "do": "calc",
+       "at": 24
+      },
+      {
+       "do": "boom",
+       "at": 77
+      }
+     ]
+    }
+   ],
+   "to": 102
+  },
+  {
+   "stage": "hook",
+   "tint": "blue",
+   "props": {
+    "set": "vnjp01_warikan",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 102,
+   "beats": [
+    {
+     "id": "warikan",
+     "from": 102,
+     "to": 238,
+     "po": "stare",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ủa sao lại bỏ về? Bên Nhật gọi đó là ",
+        "hl": false
+       },
+       {
+        "t": "割り勘",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", chia đều tới từng yên để ",
+        "hl": false
+       },
+       {
+        "t": "chẳng ai mang ơn ai",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        14,
+        13
+       ],
+       [
+        19,
+        17
+       ],
+       [
+        23,
+        21
+       ],
+       [
+        31,
+        26
+       ],
+       [
+        39,
+        30
+       ],
+       [
+        44,
+        33
+       ],
+       [
+        48,
+        36
+       ],
+       [
+        59,
+        38
+       ],
+       [
+        65,
+        39
+       ],
+       [
+        70,
+        40
+       ],
+       [
+        82,
+        46
+       ],
+       [
+        86,
+        50
+       ],
+       [
+        90,
+        54
+       ],
+       [
+        96,
+        59
+       ],
+       [
+        101,
+        63
+       ],
+       [
+        105,
+        66
+       ],
+       [
+        110,
+        72
+       ],
+       [
+        115,
+        75
+       ],
+       [
+        119,
+        80
+       ],
+       [
+        123,
+        83
+       ],
+       [
+        128,
+        87
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        41,
+        0
+       ],
+       [
+        41,
+        87,
+        82
+       ]
+      ],
+      "doneAt": 134
+     },
+     "voice": "lu",
+     "cues": [
+      {
+       "do": "whip_jp",
+       "at": 102
+      },
+      {
+       "do": "cash",
+       "at": 184
+      },
+      {
+       "do": "point_jp",
+       "at": 212
+      }
+     ],
+     "ja": {
+      "from": 161,
+      "to": 177
+     }
+    }
+   ],
+   "to": 238
+  },
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "vnjp01_vnbao",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 238,
+   "beats": [
+    {
+     "id": "vnbao",
+     "from": 238,
+     "to": 439,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nghe lạnh lùng muốn xỉu luôn á! Ở Việt Nam đi với bạn thân là phải ",
+        "hl": false
+       },
+       {
+        "t": "giành trả hóa đơn",
+        "hl": true
+       },
+       {
+        "t": ", hôm nay mình bao mai cậu trả mới ấm áp chứ!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        9
+       ],
+       [
+        11,
+        14
+       ],
+       [
+        16,
+        19
+       ],
+       [
+        21,
+        23
+       ],
+       [
+        26,
+        28
+       ],
+       [
+        32,
+        31
+       ],
+       [
+        37,
+        33
+       ],
+       [
+        50,
+        38
+       ],
+       [
+        58,
+        42
+       ],
+       [
+        62,
+        45
+       ],
+       [
+        68,
+        49
+       ],
+       [
+        73,
+        53
+       ],
+       [
+        79,
+        58
+       ],
+       [
+        84,
+        61
+       ],
+       [
+        97,
+        66
+       ],
+       [
+        102,
+        72
+       ],
+       [
+        108,
+        76
+       ],
+       [
+        113,
+        80
+       ],
+       [
+        118,
+        85
+       ],
+       [
+        124,
+        89
+       ],
+       [
+        138,
+        93
+       ],
+       [
+        143,
+        98
+       ],
+       [
+        148,
+        102
+       ],
+       [
+        154,
+        106
+       ],
+       [
+        159,
+        110
+       ],
+       [
+        166,
+        114
+       ],
+       [
+        172,
+        118
+       ],
+       [
+        177,
+        121
+       ],
+       [
+        183,
+        124
+       ],
+       [
+        188,
+        129
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        31,
+        0
+       ],
+       [
+        31,
+        85,
+        37
+       ],
+       [
+        85,
+        129,
+        124
+       ]
+      ],
+      "doneAt": 198
+     },
+     "cues": [
+      {
+       "do": "whip_vn",
+       "at": 238
+      },
+      {
+       "do": "tug",
+       "at": 340
+      },
+      {
+       "do": "point_vn",
+       "at": 415
+      }
+     ]
+    }
+   ],
+   "to": 439
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "vnjp01_wc",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 439,
+   "beats": [
+    {
+     "id": "wc1",
+     "from": 439,
+     "to": 581,
+     "po": "nervous",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ờ, rồi cái câu mai tao bao lại đó… gặp đúng đứa chuyên ",
+        "hl": false
+       },
+       {
+        "t": "giả vờ đi vệ sinh",
+        "hl": true
+       },
+       {
+        "t": " lúc tính tiền thì tính sao đây?!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        15,
+        14
+       ],
+       [
+        22,
+        18
+       ],
+       [
+        26,
+        22
+       ],
+       [
+        32,
+        26
+       ],
+       [
+        37,
+        30
+       ],
+       [
+        41,
+        34
+       ],
+       [
+        46,
+        38
+       ],
+       [
+        59,
+        43
+       ],
+       [
+        64,
+        47
+       ],
+       [
+        68,
+        54
+       ],
+       [
+        74,
+        58
+       ],
+       [
+        79,
+        61
+       ],
+       [
+        83,
+        64
+       ],
+       [
+        88,
+        67
+       ],
+       [
+        93,
+        72
+       ],
+       [
+        97,
+        76
+       ],
+       [
+        105,
+        81
+       ],
+       [
+        111,
+        86
+       ],
+       [
+        116,
+        90
+       ],
+       [
+        120,
+        95
+       ],
+       [
+        126,
+        99
+       ],
+       [
+        131,
+        105
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        54,
+        0
+       ],
+       [
+        54,
+        105,
+        74
+       ]
+      ],
+      "doneAt": 137
+     },
+     "voice": "lu",
+     "cues": [
+      {
+       "do": "whip_wc",
+       "at": 439
+      },
+      {
+       "do": "scratch",
+       "at": 513
+      },
+      {
+       "do": "wc_slam",
+       "at": 527
+      },
+      {
+       "do": "wc_boom",
+       "at": 544
+      }
+     ],
+     "ytSubNudge": 539
+    }
+   ],
+   "to": 581
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "vnjp01_meat",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 581,
+   "beats": [
+    {
+     "id": "meat1",
+     "from": 581,
+     "to": 796,
+     "po": "angry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Khoan đã! Thế kiểu Nhật đi ăn nhóm, mình ăn đúng một bát cơm còn thằng kia gọi ",
+        "hl": false
+       },
+       {
+        "t": "ba đĩa thịt nướng",
+        "hl": true
+       },
+       {
+        "t": " mà vẫn chia đều đầu người thì ai chịu nổi?!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        6,
+        9
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        25,
+        18
+       ],
+       [
+        32,
+        23
+       ],
+       [
+        39,
+        26
+       ],
+       [
+        44,
+        29
+       ],
+       [
+        49,
+        35
+       ],
+       [
+        64,
+        40
+       ],
+       [
+        70,
+        43
+       ],
+       [
+        76,
+        48
+       ],
+       [
+        80,
+        52
+       ],
+       [
+        87,
+        56
+       ],
+       [
+        95,
+        60
+       ],
+       [
+        101,
+        64
+       ],
+       [
+        109,
+        70
+       ],
+       [
+        115,
+        74
+       ],
+       [
+        120,
+        78
+       ],
+       [
+        125,
+        81
+       ],
+       [
+        130,
+        85
+       ],
+       [
+        139,
+        90
+       ],
+       [
+        144,
+        96
+       ],
+       [
+        154,
+        99
+       ],
+       [
+        160,
+        103
+       ],
+       [
+        169,
+        108
+       ],
+       [
+        173,
+        112
+       ],
+       [
+        179,
+        116
+       ],
+       [
+        184,
+        122
+       ],
+       [
+        188,
+        126
+       ],
+       [
+        194,
+        129
+       ],
+       [
+        200,
+        134
+       ],
+       [
+        205,
+        140
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        35,
+        0
+       ],
+       [
+        35,
+        85,
+        64
+       ],
+       [
+        85,
+        140,
+        139
+       ]
+      ],
+      "doneAt": 212
+     },
+     "cues": [
+      {
+       "do": "objection",
+       "at": 581
+      },
+      {
+       "do": "plates",
+       "at": 706
+      },
+      {
+       "do": "split_hit",
+       "at": 750
+      }
+     ]
+    }
+   ],
+   "to": 796
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "vnjp01_deadlock",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 796,
+   "beats": [
+    {
+     "id": "deadlock",
+     "from": 796,
+     "to": 950,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ừ thì ăn ít mà bị chia đều cũng cay thật… nhưng mà ít nhất ăn xong ",
+        "hl": false
+       },
+       {
+        "t": "không ai phải khó xử",
+        "hl": true
+       },
+       {
+        "t": " vì nợ ân tình nhau hết!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        1
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        9,
+        8
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        21,
+        14
+       ],
+       [
+        25,
+        17
+       ],
+       [
+        31,
+        22
+       ],
+       [
+        35,
+        26
+       ],
+       [
+        40,
+        31
+       ],
+       [
+        46,
+        35
+       ],
+       [
+        49,
+        41
+       ],
+       [
+        62,
+        47
+       ],
+       [
+        67,
+        50
+       ],
+       [
+        71,
+        53
+       ],
+       [
+        85,
+        58
+       ],
+       [
+        89,
+        61
+       ],
+       [
+        94,
+        66
+       ],
+       [
+        100,
+        72
+       ],
+       [
+        104,
+        75
+       ],
+       [
+        109,
+        80
+       ],
+       [
+        115,
+        84
+       ],
+       [
+        119,
+        87
+       ],
+       [
+        123,
+        90
+       ],
+       [
+        127,
+        93
+       ],
+       [
+        131,
+        96
+       ],
+       [
+        136,
+        101
+       ],
+       [
+        140,
+        106
+       ],
+       [
+        145,
+        111
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        41,
+        0
+       ],
+       [
+        41,
+        87,
+        62
+       ],
+       [
+        87,
+        111,
+        123
+       ]
+      ],
+      "doneAt": 150
+     },
+     "voice": "lu",
+     "cues": [
+      {
+       "do": "tick50",
+       "at": 796
+      },
+      {
+       "do": "muffle",
+       "at": 842
+      },
+      {
+       "do": "balance",
+       "at": 896
+      }
+     ]
+    }
+   ],
+   "to": 950
+  },
+  {
+   "stage": "langoo",
+   "tint": "midnight",
+   "props": {
+    "set": "vnjp01_outro",
+    "noSceneSfx": true,
+    "teaser": "TẬP SAU ▸ HẸN BẠN PHẢI ĐẶT LỊCH TRƯỚC CẢ TUẦN?!"
+   },
+   "start": [],
+   "from": 950,
+   "beats": [
+    {
+     "id": "cta1",
+     "from": 950,
+     "to": 1062,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chọn số một ",
+        "hl": false
+       },
+       {
+        "t": "chia đều kiểu Nhật",
+        "hl": true
+       },
+       {
+        "t": " hay số hai ",
+        "hl": false
+       },
+       {
+        "t": "bao nhau kiểu Việt",
+        "hl": true
+       },
+       {
+        "t": ", bình luận đi!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        24,
+        20
+       ],
+       [
+        31,
+        25
+       ],
+       [
+        35,
+        30
+       ],
+       [
+        49,
+        34
+       ],
+       [
+        53,
+        37
+       ],
+       [
+        59,
+        41
+       ],
+       [
+        64,
+        45
+       ],
+       [
+        68,
+        50
+       ],
+       [
+        75,
+        55
+       ],
+       [
+        80,
+        61
+       ],
+       [
+        93,
+        66
+       ],
+       [
+        98,
+        71
+       ],
+       [
+        103,
+        75
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        30,
+        0
+       ],
+       [
+        30,
+        75,
+        49
+       ]
+      ],
+      "doneAt": 109
+     },
+     "cues": [
+      {
+       "do": "vote_pop",
+       "at": 956
+      }
+     ]
+    },
+    {
+     "id": "cta2",
+     "from": 1062,
+     "to": 1163,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Lưu từ trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " nha, tập sau cãi vụ ",
+        "hl": false
+       },
+       {
+        "t": "hẹn trước cả tuần",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        14,
+        22
+       ],
+       [
+        40,
+        27
+       ],
+       [
+        44,
+        31
+       ],
+       [
+        59,
+        35
+       ],
+       [
+        65,
+        39
+       ],
+       [
+        70,
+        42
+       ],
+       [
+        74,
+        46
+       ],
+       [
+        79,
+        52
+       ],
+       [
+        84,
+        55
+       ],
+       [
+        91,
+        61
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        27,
+        0
+       ],
+       [
+        27,
+        61,
+        44
+       ]
+      ],
+      "doneAt": 97
+     },
+     "voice": "lu",
+     "cues": [
+      {
+       "do": "langoo_ping",
+       "at": 1076
+      }
+     ]
+    }
+   ],
+   "to": 1163
+  }
+ ],
+ "audio": {
+  "lufs": -14.2,
+  "truePeakDb": -2.3,
+  "bgm": "po_comedy_bounce"
+ }
+}

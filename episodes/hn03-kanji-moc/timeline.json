@@ -1,0 +1,1280 @@
+{
+ "id": "hn03-kanji-moc",
+ "day": 2,
+ "fps": 30,
+ "durationInFrames": 1025,
+ "audioSrc": "episodes/hn03-kanji-moc/audio.m4a",
+ "tag": "HỌC NHANH CÙNG PÔ",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "木・林・森・本・休",
+  "kana": "き・はやし・もり・ほん・やすむ",
+  "romaji": "ki / hayashi / mori / hon / yasumu",
+  "meaning": "5 chữ Kanji từ chữ 木"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "sage",
+   "props": {
+    "set": "hn03_moc",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "NGỦ GỤC DƯỚI GỐC CÂY,"
+     },
+     {
+      "t": "THÀNH MỘT CHỮ KANJI?!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 90,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tớ ",
+        "hl": false
+       },
+       {
+        "t": "ngủ gục",
+        "hl": true
+       },
+       {
+        "t": " dưới gốc cây, và biến luôn thành một chữ Kanji?!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        18,
+        15
+       ],
+       [
+        26,
+        19
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        46,
+        27
+       ],
+       [
+        50,
+        32
+       ],
+       [
+        56,
+        37
+       ],
+       [
+        61,
+        43
+       ],
+       [
+        65,
+        47
+       ],
+       [
+        74,
+        51
+       ],
+       [
+        79,
+        59
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        24,
+        0
+       ],
+       [
+        24,
+        59,
+        46
+       ]
+      ],
+      "doneAt": 86
+     },
+     "cues": [
+      {
+       "do": "snore",
+       "at": 1
+      },
+      {
+       "do": "morph",
+       "at": 50
+      }
+     ]
+    }
+   ],
+   "to": 90
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "hn03_moc",
+    "phase": "ki",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 90,
+   "beats": [
+    {
+     "id": "ki",
+     "from": 90,
+     "to": 230,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chữ một là ",
+        "hl": false
+       },
+       {
+        "t": "木",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ": một thân, hai cành xòe ngang, rễ bám xuống đất, nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "cái cây",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        8,
+        10
+       ],
+       [
+        18,
+        12
+       ],
+       [
+        32,
+        17
+       ],
+       [
+        37,
+        23
+       ],
+       [
+        45,
+        27
+       ],
+       [
+        51,
+        32
+       ],
+       [
+        63,
+        36
+       ],
+       [
+        68,
+        43
+       ],
+       [
+        73,
+        46
+       ],
+       [
+        79,
+        50
+       ],
+       [
+        90,
+        56
+       ],
+       [
+        95,
+        61
+       ],
+       [
+        100,
+        67
+       ],
+       [
+        106,
+        70
+       ],
+       [
+        120,
+        74
+       ],
+       [
+        129,
+        79
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        43,
+        0
+       ],
+       [
+        43,
+        79,
+        73
+       ]
+      ],
+      "doneAt": 136
+     },
+     "cues": [
+      {
+       "do": "ki_grow",
+       "at": 90
+      },
+      {
+       "do": "ki_root",
+       "at": 163
+      }
+     ],
+     "ja": {
+      "from": 108,
+      "to": 116
+     }
+    }
+   ],
+   "to": 230
+  },
+  {
+   "stage": "hook",
+   "tint": "sage",
+   "props": {
+    "set": "hn03_moc",
+    "phase": "hayashi",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 230,
+   "beats": [
+    {
+     "id": "hayashi",
+     "from": 230,
+     "to": 382,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chữ hai: trồng thêm một cây ngay bên cạnh là ",
+        "hl": false
+       },
+       {
+        "t": "林",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", hai cây đứng thưa thưa, nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "rừng thưa",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        11,
+        14
+       ],
+       [
+        17,
+        19
+       ],
+       [
+        22,
+        23
+       ],
+       [
+        30,
+        27
+       ],
+       [
+        35,
+        32
+       ],
+       [
+        40,
+        36
+       ],
+       [
+        46,
+        41
+       ],
+       [
+        51,
+        44
+       ],
+       [
+        63,
+        46
+       ],
+       [
+        88,
+        51
+       ],
+       [
+        94,
+        55
+       ],
+       [
+        100,
+        60
+       ],
+       [
+        105,
+        65
+       ],
+       [
+        111,
+        71
+       ],
+       [
+        124,
+        77
+       ],
+       [
+        129,
+        80
+       ],
+       [
+        135,
+        85
+       ],
+       [
+        141,
+        91
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        47,
+        0
+       ],
+       [
+        47,
+        91,
+        88
+       ]
+      ],
+      "doneAt": 147
+     },
+     "cues": [
+      {
+       "do": "hayashi_pop",
+       "at": 241
+      },
+      {
+       "do": "hayashi_ok",
+       "at": 365
+      }
+     ],
+     "ja": {
+      "from": 293,
+      "to": 310
+     }
+    }
+   ],
+   "to": 382
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "hn03_moc",
+    "phase": "mori",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 382,
+   "beats": [
+    {
+     "id": "mori",
+     "from": 382,
+     "to": 520,
+     "po": "nervous",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chữ ba: chồng thêm cây thứ ba lên đầu là ",
+        "hl": false
+       },
+       {
+        "t": "森",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", cây che kín hết nắng, nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "rừng rậm",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        13
+       ],
+       [
+        16,
+        18
+       ],
+       [
+        21,
+        22
+       ],
+       [
+        27,
+        26
+       ],
+       [
+        31,
+        29
+       ],
+       [
+        36,
+        33
+       ],
+       [
+        41,
+        37
+       ],
+       [
+        46,
+        40
+       ],
+       [
+        57,
+        42
+       ],
+       [
+        76,
+        47
+       ],
+       [
+        82,
+        51
+       ],
+       [
+        88,
+        55
+       ],
+       [
+        93,
+        59
+       ],
+       [
+        99,
+        65
+       ],
+       [
+        114,
+        71
+       ],
+       [
+        118,
+        74
+       ],
+       [
+        123,
+        79
+       ],
+       [
+        127,
+        84
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        43,
+        0
+       ],
+       [
+        43,
+        84,
+        76
+       ]
+      ],
+      "doneAt": 133
+     },
+     "cues": [
+      {
+       "do": "mori_stack",
+       "at": 392
+      },
+      {
+       "do": "mori_dark",
+       "at": 464
+      }
+     ],
+     "ytSubNudge": 404,
+     "ja": {
+      "from": 439,
+      "to": 451
+     }
+    }
+   ],
+   "to": 520
+  },
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "hn03_moc",
+    "phase": "hon",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 520,
+   "beats": [
+    {
+     "id": "hon",
+     "from": 520,
+     "to": 662,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chữ bốn: dán một vạch ngang vào gốc cây là ",
+        "hl": false
+       },
+       {
+        "t": "本",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "gốc rễ",
+        "hl": true
+       },
+       {
+        "t": ", và cũng là ",
+        "hl": false
+       },
+       {
+        "t": "quyển sách",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        21,
+        21
+       ],
+       [
+        28,
+        27
+       ],
+       [
+        34,
+        31
+       ],
+       [
+        40,
+        35
+       ],
+       [
+        47,
+        39
+       ],
+       [
+        52,
+        42
+       ],
+       [
+        64,
+        44
+       ],
+       [
+        80,
+        51
+       ],
+       [
+        85,
+        54
+       ],
+       [
+        90,
+        58
+       ],
+       [
+        97,
+        62
+       ],
+       [
+        101,
+        65
+       ],
+       [
+        115,
+        70
+       ],
+       [
+        122,
+        73
+       ],
+       [
+        127,
+        79
+       ],
+       [
+        132,
+        85
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        45,
+        0
+       ],
+       [
+        45,
+        85,
+        80
+       ]
+      ],
+      "doneAt": 138
+     },
+     "cues": [
+      {
+       "do": "hon_mark",
+       "at": 536
+      },
+      {
+       "do": "hon_fold",
+       "at": 647
+      }
+     ],
+     "ja": {
+      "from": 584,
+      "to": 594
+     }
+    }
+   ],
+   "to": 662
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "hn03_moc",
+    "phase": "yasumu",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 662,
+   "beats": [
+    {
+     "id": "yasumu",
+     "from": 662,
+     "to": 808,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chữ năm: một người đứng dựa vào gốc cây là ",
+        "hl": false
+       },
+       {
+        "t": "休む",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "nghỉ ngơi",
+        "hl": true
+       },
+       {
+        "t": ", y chang tớ lúc nãy!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        19,
+        18
+       ],
+       [
+        24,
+        23
+       ],
+       [
+        29,
+        27
+       ],
+       [
+        35,
+        31
+       ],
+       [
+        40,
+        35
+       ],
+       [
+        45,
+        39
+       ],
+       [
+        53,
+        42
+       ],
+       [
+        64,
+        44
+       ],
+       [
+        72,
+        45
+       ],
+       [
+        86,
+        52
+       ],
+       [
+        91,
+        55
+       ],
+       [
+        96,
+        60
+       ],
+       [
+        101,
+        66
+       ],
+       [
+        106,
+        68
+       ],
+       [
+        117,
+        74
+       ],
+       [
+        123,
+        77
+       ],
+       [
+        128,
+        81
+       ],
+       [
+        134,
+        86
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        46,
+        0
+       ],
+       [
+        46,
+        86,
+        86
+       ]
+      ],
+      "doneAt": 141
+     },
+     "cues": [
+      {
+       "do": "yasumu_lean",
+       "at": 691
+      },
+      {
+       "do": "yasumu_done",
+       "at": 758
+      }
+     ],
+     "ja": {
+      "from": 726,
+      "to": 742
+     }
+    }
+   ],
+   "to": 808
+  },
+  {
+   "stage": "langoo",
+   "tint": "sage",
+   "props": {
+    "set": "hn03_moc",
+    "phase": "outro",
+    "noSceneSfx": true,
+    "teaser": "TẬP SAU ▸ 1 CHỮ 日 HACK THUỘC 5 KANJI!"
+   },
+   "start": [],
+   "from": 808,
+   "beats": [
+    {
+     "id": "cta1",
+     "from": 808,
+     "to": 891,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Hôm nay cậu đã được nghỉ ngơi chưa, bình luận chữ cậu nhớ nhất đi!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        20,
+        19
+       ],
+       [
+        26,
+        24
+       ],
+       [
+        30,
+        29
+       ],
+       [
+        35,
+        35
+       ],
+       [
+        45,
+        40
+       ],
+       [
+        49,
+        45
+       ],
+       [
+        53,
+        49
+       ],
+       [
+        60,
+        53
+       ],
+       [
+        65,
+        57
+       ],
+       [
+        69,
+        62
+       ],
+       [
+        75,
+        66
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        35,
+        0
+       ],
+       [
+        35,
+        66,
+        45
+       ]
+      ],
+      "doneAt": 81
+     },
+     "voice": "lu",
+     "cues": [
+      {
+       "do": "gallery_pop",
+       "at": 853
+      }
+     ]
+    },
+    {
+     "id": "cta2",
+     "from": 891,
+     "to": 1025,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tập viết miễn phí trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " nha, còn tớ lại ",
+        "hl": false
+       },
+       {
+        "t": "ngủ gục",
+        "hl": true
+       },
+       {
+        "t": " dưới gốc cây đây!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        10,
+        8
+       ],
+       [
+        18,
+        13
+       ],
+       [
+        23,
+        17
+       ],
+       [
+        30,
+        22
+       ],
+       [
+        35,
+        33
+       ],
+       [
+        67,
+        38
+       ],
+       [
+        71,
+        42
+       ],
+       [
+        85,
+        45
+       ],
+       [
+        90,
+        49
+       ],
+       [
+        95,
+        53
+       ],
+       [
+        100,
+        57
+       ],
+       [
+        104,
+        62
+       ],
+       [
+        113,
+        66
+       ],
+       [
+        119,
+        70
+       ],
+       [
+        124,
+        75
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        38,
+        0
+       ],
+       [
+        38,
+        75,
+        71
+       ]
+      ],
+      "doneAt": 130
+     },
+     "cues": [
+      {
+       "do": "langoo_ping",
+       "at": 926
+      },
+      {
+       "do": "loop_snore",
+       "at": 986
+      }
+     ]
+    }
+   ],
+   "to": 1025
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "po_sakura_cafe"
+ }
+}

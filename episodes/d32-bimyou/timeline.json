@@ -1,0 +1,1131 @@
+{
+ "id": "d32-bimyou",
+ "day": 32,
+ "fps": 30,
+ "durationInFrames": 1109,
+ "audioSrc": "episodes/d32-bimyou/audio.m4a",
+ "tag": "NÓI NHƯ NGƯỜI NHẬT",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "微妙",
+  "kana": "びみょう",
+  "romaji": "bimyō",
+  "meaning": "hơi khó nói, không ổn lắm"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "d32_pot_hook",
+    "lines": [
+     {
+      "t": "MÌNH TƯỞNG ĐƯỢC"
+     },
+     {
+      "t": "KHEN VI DIỆU",
+      "accent": true
+     },
+     {
+      "t": "AI DÈ BỊ"
+     },
+     {
+      "t": "CHÊ KHÉO"
+     }
+    ],
+    "note": "微妙"
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 75,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mình tưởng được khen ",
+        "hl": false
+       },
+       {
+        "t": "vi diệu",
+        "hl": true
+       },
+       {
+        "t": " ai dè bị chê khéo!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        11,
+        15
+       ],
+       [
+        19,
+        20
+       ],
+       [
+        25,
+        23
+       ],
+       [
+        29,
+        28
+       ],
+       [
+        34,
+        31
+       ],
+       [
+        39,
+        34
+       ],
+       [
+        44,
+        37
+       ],
+       [
+        51,
+        41
+       ],
+       [
+        58,
+        47
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        47,
+        0
+       ]
+      ],
+      "doneAt": 65
+     },
+     "cues": [
+      {
+       "do": "lid_pop",
+       "at": 19
+      },
+      {
+       "do": "sizzle",
+       "at": 25
+      }
+     ]
+    }
+   ],
+   "to": 75
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "d32_taste",
+    "note": "微妙",
+    "transition": "iris",
+    "transitionColor": "#7B5EA7"
+   },
+   "start": [],
+   "from": 75,
+   "beats": [
+    {
+     "id": "taste",
+     "from": 75,
+     "to": 286,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Hôm qua mình đứng bếp hai tiếng nấu nồi cà ri mời bạn Nhật, bạn nếm một thìa rồi cười nhẹ bảo: ",
+        "hl": false
+       },
+       {
+        "t": "うーん、微妙",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        28,
+        21
+       ],
+       [
+        35,
+        25
+       ],
+       [
+        41,
+        31
+       ],
+       [
+        47,
+        35
+       ],
+       [
+        53,
+        39
+       ],
+       [
+        66,
+        42
+       ],
+       [
+        72,
+        45
+       ],
+       [
+        77,
+        49
+       ],
+       [
+        83,
+        53
+       ],
+       [
+        89,
+        59
+       ],
+       [
+        104,
+        63
+       ],
+       [
+        109,
+        67
+       ],
+       [
+        119,
+        71
+       ],
+       [
+        124,
+        76
+       ],
+       [
+        134,
+        80
+       ],
+       [
+        140,
+        85
+       ],
+       [
+        146,
+        89
+       ],
+       [
+        151,
+        94
+       ],
+       [
+        163,
+        96
+       ],
+       [
+        169,
+        97
+       ],
+       [
+        176,
+        98
+       ],
+       [
+        182,
+        100
+       ],
+       [
+        189,
+        101
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        53,
+        0
+       ],
+       [
+        53,
+        102,
+        89
+       ]
+      ],
+      "doneAt": 201
+     },
+     "cues": [
+      {
+       "do": "spoon",
+       "at": 184
+      },
+      {
+       "do": "five_stars",
+       "at": 215
+      }
+     ],
+     "ja": {
+      "from": 238,
+      "to": 270
+     }
+    }
+   ],
+   "to": 286
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "d32_stars_drop",
+    "note": "微妙",
+    "meaning": "hơi khó nói, không ổn lắm",
+    "transition": "slash",
+    "transitionColor": "#5E4B7A"
+   },
+   "start": [],
+   "from": 286,
+   "beats": [
+    {
+     "id": "drop",
+     "from": 286,
+     "to": 521,
+     "po": "dizzy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mình đọc âm Hán Việt là vi diệu nên tưởng ngon xuất sắc, ai dè tiếng Nhật ",
+        "hl": false
+       },
+       {
+        "t": "微妙",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": " là chê khéo, nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "hơi khó nói, không ổn lắm",
+        "hl": true
+       },
+       {
+        "t": " đó nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        19,
+        15
+       ],
+       [
+        24,
+        20
+       ],
+       [
+        30,
+        23
+       ],
+       [
+        35,
+        26
+       ],
+       [
+        41,
+        31
+       ],
+       [
+        46,
+        35
+       ],
+       [
+        56,
+        41
+       ],
+       [
+        63,
+        46
+       ],
+       [
+        68,
+        51
+       ],
+       [
+        73,
+        56
+       ],
+       [
+        89,
+        59
+       ],
+       [
+        94,
+        62
+       ],
+       [
+        99,
+        68
+       ],
+       [
+        106,
+        73
+       ],
+       [
+        117,
+        75
+       ],
+       [
+        124,
+        76
+       ],
+       [
+        138,
+        79
+       ],
+       [
+        146,
+        83
+       ],
+       [
+        153,
+        89
+       ],
+       [
+        158,
+        95
+       ],
+       [
+        168,
+        98
+       ],
+       [
+        173,
+        102
+       ],
+       [
+        179,
+        106
+       ],
+       [
+        184,
+        111
+       ],
+       [
+        189,
+        117
+       ],
+       [
+        203,
+        120
+       ],
+       [
+        208,
+        124
+       ],
+       [
+        213,
+        127
+       ],
+       [
+        217,
+        132
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        56,
+        0
+       ],
+       [
+        56,
+        89,
+        89
+       ],
+       [
+        89,
+        132,
+        158
+       ]
+      ],
+      "doneAt": 225
+     },
+     "cues": [
+      {
+       "do": "hv",
+       "at": 321
+      },
+      {
+       "do": "crack",
+       "at": 459
+      }
+     ],
+     "ja": {
+      "from": 403,
+      "to": 418
+     }
+    }
+   ],
+   "to": 521
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "d32_weather",
+    "transition": "curtain",
+    "transitionColor": "#6C7A89"
+   },
+   "start": [],
+   "from": 521,
+   "beats": [
+    {
+     "id": "thoitiet",
+     "from": 521,
+     "to": 771,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chữ này dùng được cả lúc thời tiết dở ương, kiểu trời âm u sắp mưa thì nói: ",
+        "hl": false
+       },
+       {
+        "t": "今日の天気は微妙",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "thời tiết hôm nay hơi dở ương",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        21,
+        17
+       ],
+       [
+        26,
+        20
+       ],
+       [
+        34,
+        24
+       ],
+       [
+        41,
+        29
+       ],
+       [
+        50,
+        34
+       ],
+       [
+        55,
+        37
+       ],
+       [
+        61,
+        43
+       ],
+       [
+        76,
+        48
+       ],
+       [
+        82,
+        53
+       ],
+       [
+        88,
+        56
+       ],
+       [
+        92,
+        58
+       ],
+       [
+        100,
+        62
+       ],
+       [
+        107,
+        66
+       ],
+       [
+        113,
+        70
+       ],
+       [
+        119,
+        75
+       ],
+       [
+        135,
+        77
+       ],
+       [
+        141,
+        78
+       ],
+       [
+        148,
+        79
+       ],
+       [
+        154,
+        80
+       ],
+       [
+        160,
+        81
+       ],
+       [
+        167,
+        82
+       ],
+       [
+        173,
+        83
+       ],
+       [
+        179,
+        84
+       ],
+       [
+        192,
+        91
+       ],
+       [
+        197,
+        94
+       ],
+       [
+        204,
+        99
+       ],
+       [
+        211,
+        104
+       ],
+       [
+        217,
+        108
+       ],
+       [
+        222,
+        112
+       ],
+       [
+        227,
+        116
+       ],
+       [
+        232,
+        119
+       ],
+       [
+        237,
+        125
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        43,
+        0
+       ],
+       [
+        43,
+        85,
+        76
+       ],
+       [
+        85,
+        125,
+        192
+       ]
+      ],
+      "doneAt": 244
+     },
+     "cues": [
+      {
+       "do": "clouds",
+       "at": 609
+      },
+      {
+       "do": "vi_weather",
+       "at": 725
+      }
+     ],
+     "ja": {
+      "from": 656,
+      "to": 707
+     }
+    },
+    {
+     "id": "canhbao",
+     "from": 771,
+     "to": 919,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Lần sau ai khen món cậu nấu mà nghe ra chữ này, đừng hí hửng múc thêm tô nữa giống Pô nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        19,
+        15
+       ],
+       [
+        26,
+        19
+       ],
+       [
+        31,
+        23
+       ],
+       [
+        37,
+        27
+       ],
+       [
+        43,
+        30
+       ],
+       [
+        49,
+        35
+       ],
+       [
+        53,
+        38
+       ],
+       [
+        59,
+        42
+       ],
+       [
+        66,
+        47
+       ],
+       [
+        79,
+        52
+       ],
+       [
+        85,
+        55
+       ],
+       [
+        89,
+        60
+       ],
+       [
+        95,
+        64
+       ],
+       [
+        100,
+        69
+       ],
+       [
+        109,
+        72
+       ],
+       [
+        115,
+        76
+       ],
+       [
+        120,
+        82
+       ],
+       [
+        125,
+        85
+       ],
+       [
+        131,
+        90
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        47,
+        0
+       ],
+       [
+        47,
+        90,
+        79
+       ]
+      ],
+      "doneAt": 138
+     },
+     "cues": [
+      {
+       "do": "bowl",
+       "at": 866
+      }
+     ]
+    }
+   ],
+   "to": 919
+  },
+  {
+   "stage": "langoo",
+   "tint": "peach",
+   "props": {
+    "teaser": "TẬP SAU ▸ Pô đi thử việc cửa hàng tiện lợi Nhật!"
+   },
+   "start": [],
+   "from": 919,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 919,
+     "to": 1109,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mình lưu vào ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi nha. Theo dõi Pô đi, tập sau mình đi thử việc cửa hàng tiện lợi Nhật luôn á.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        16,
+        23
+       ],
+       [
+        50,
+        27
+       ],
+       [
+        55,
+        32
+       ],
+       [
+        60,
+        37
+       ],
+       [
+        65,
+        41
+       ],
+       [
+        79,
+        44
+       ],
+       [
+        85,
+        48
+       ],
+       [
+        89,
+        52
+       ],
+       [
+        95,
+        56
+       ],
+       [
+        114,
+        61
+       ],
+       [
+        119,
+        64
+       ],
+       [
+        124,
+        68
+       ],
+       [
+        131,
+        73
+       ],
+       [
+        136,
+        77
+       ],
+       [
+        145,
+        82
+       ],
+       [
+        150,
+        87
+       ],
+       [
+        157,
+        91
+       ],
+       [
+        162,
+        96
+       ],
+       [
+        167,
+        101
+       ],
+       [
+        175,
+        104
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        48,
+        0
+       ],
+       [
+        48,
+        104,
+        89
+       ]
+      ],
+      "doneAt": 181
+     },
+     "cues": [
+      {
+       "do": "stamp",
+       "at": 919
+      }
+     ]
+    }
+   ],
+   "to": 1109
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.5,
+  "bgm": "po_comedy_bounce"
+ }
+}

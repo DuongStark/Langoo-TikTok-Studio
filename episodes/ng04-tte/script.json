@@ -1,0 +1,475 @@
+{
+  "id": "ng04-tte",
+  "day": 17,
+  "title": "Nghe Ra Không? #3 — 明日休みだって: って là “nghe nói”",
+  "format": "nghe-ra-khong",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "〜って（〜と言っていた）",
+    "kana": "って",
+    "romaji": "tte = to itte ita",
+    "meaning": "nghe nói"
+  },
+  "creative": {
+    "idea": "Đàn xếp của series nén と言っていた thành って; chi tiết riêng là cái điện thoại lon nối dây: lời đồn chạy dọc sợi dây, tới đầu bên kia chỉ còn tiếng って.",
+    "moments": [
+      "hook: câu 明日、休みだって phát nhanh, sợi dây điện thoại lon rung, Pô khóc vì đi học một mình",
+      "giữa: と言っていた giãn ra trên đàn xếp rồi co lại thành って; ví dụ 田中さん、風邪だって",
+      "kết: thẻ ghi nhớ って = nghe nói, với sếp dùng そうです, langoo.org"
+    ],
+    "different": "Nghe Ra Không? #3: lần đầu dạy dạng truyền đạt lời người khác, thêm điện thoại lon để thấy lời được chuyền đi rồi bị rút gọn."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "ng_series",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          {
+            "t": "PÔ ĐI HỌC"
+          },
+          {
+            "t": "MỘT MÌNH!",
+            "accent": true
+          }
+        ],
+        "extra": {
+          "img": "episodes/ng04-tte/art/t/prop_cup_phone.png",
+          "x": 420,
+          "y": 1250,
+          "w": 560,
+          "motion": "swing"
+        },
+        "rows": {
+          "hook": {
+            "t": "明日、休みだって",
+            "hl": [
+              6,
+              8
+            ]
+          }
+        }
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "cry",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Không nghe ra câu này, Pô *đi học một mình*: {ja}",
+          "tts": "Không nghe ra câu này, mình đi học một mình: {ja}",
+          "ja": {
+            "text": "あした、やすみだって",
+            "kanji": "明日、休みだって",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0,
+            "tempo": 1.15
+          },
+          "cues": [
+            {
+              "do": "squeeze",
+              "atSec": 0.0,
+              "sfx": "boing",
+              "vol": 0.6
+            },
+            {
+              "do": "alone",
+              "on": "đi học một mình",
+              "sfx": "jingle_que",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "ng_series",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "extra": {
+          "img": "episodes/ng04-tte/art/t/prop_cup_phone.png",
+          "x": 420,
+          "y": 1250,
+          "w": 560,
+          "motion": "swing"
+        },
+        "rows": {
+          "ask": {
+            "t": "って",
+            "hl": [
+              0,
+              2
+            ],
+            "open": 0.25
+          }
+        }
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chữ って ở cuối câu là nói tắt từ cái gì? Cho cậu ba giây nha!",
+          "tts": "Chữ tê ở cuối câu là nói tắt từ cái gì? Cho cậu ba giây nha!",
+          "cues": [
+            {
+              "do": "ask_mark",
+              "on": "nói tắt",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "ng_series",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "extra": {
+          "img": "episodes/ng04-tte/art/t/prop_cup_phone.png",
+          "x": 420,
+          "y": 1250,
+          "w": 560,
+          "motion": "swing"
+        },
+        "rows": {
+          "reveal": {
+            "t": "と言っていた",
+            "hl": [
+              0,
+              6
+            ],
+            "stretchCue": "stretch",
+            "notes": [
+              {
+                "text": "って = と言っていた",
+                "cue": "stretch",
+                "x": 360,
+                "y": 1030,
+                "bg": "#FBF6EA",
+                "size": 52
+              },
+              {
+                "text": "= NGHE NÓI",
+                "cue": "hearsay",
+                "x": 520,
+                "y": 1140
+              }
+            ]
+          },
+          "slow": {
+            "t": "明日、休みだって",
+            "hl": [
+              6,
+              8
+            ],
+            "kana": "あした、やすみだって",
+            "open": 0.95,
+            "notes": [
+              {
+                "text": "NGHE NÓI MAI ĐƯỢC NGHỈ",
+                "cue": "slow_mean",
+                "x": 300,
+                "y": 1030
+              }
+            ]
+          },
+          "oops": {
+            "t": "明日、休みだって",
+            "hl": [
+              6,
+              8
+            ],
+            "open": 0.6,
+            "notes": [
+              {
+                "text": "TRƯỜNG VẮNG TANH…",
+                "cue": "empty",
+                "x": 360,
+                "y": 1040,
+                "bg": "#FBF6EA"
+              }
+            ]
+          },
+          "full": {
+            "t": "休みだと言っていました",
+            "hl": [
+              3,
+              9
+            ],
+            "open": 1.0,
+            "notes": [
+              {
+                "text": "ĐẦY ĐỦ · LỊCH SỰ",
+                "cue": "full_in",
+                "x": 420,
+                "y": 1030,
+                "bg": "#FBF6EA"
+              }
+            ]
+          },
+          "ex2": {
+            "t": "田中さん、風邪だって",
+            "hl": [
+              8,
+              10
+            ],
+            "open": 0.5,
+            "notes": [
+              {
+                "text": "NGHE NÓI TANAKA BỊ CẢM",
+                "cue": "ex_mean",
+                "x": 300,
+                "y": 1030
+              }
+            ]
+          },
+          "polite": {
+            "table": [
+              [
+                "BẠN BÈ",
+                "休みだって",
+                "#1F6F68"
+              ],
+              [
+                "SẾP",
+                "休みだそうです",
+                "#C8372D"
+              ]
+            ]
+          }
+        }
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án: って là nói tắt của {ja}, nghĩa là *nghe nói*.",
+          "tts": "Đáp án: tê là nói tắt của {ja}, nghĩa là nghe nói.",
+          "ja": {
+            "text": "といっていた",
+            "kanji": "と言っていた",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0,
+            "tempo": 0.8
+          },
+          "cues": [
+            {
+              "do": "stretch",
+              "atSec": 0.0,
+              "sfx": "jingle_reveal",
+              "vol": 0.6,
+              "musicBreak": true
+            },
+            {
+              "do": "hearsay",
+              "on": "nghe nói",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "slow",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nghe chậm nè: {ja}, nghĩa là *nghe nói mai được nghỉ*.",
+          "ja": {
+            "text": "あした、やすみだって",
+            "kanji": "明日、休みだって",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0,
+            "tempo": 0.75
+          },
+          "cues": [
+            {
+              "do": "slow_mean",
+              "on": "nghe nói mai",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "oops",
+          "po": "cry",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn Pô thì không nghe ra, nên sáng hôm sau ôm cặp tới trường *một mình*.",
+          "tts": "Còn mình thì không nghe ra, nên sáng hôm sau ôm cặp tới trường một mình.",
+          "cues": [
+            {
+              "do": "empty",
+              "on": "một mình",
+              "sfx": "night_wind",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "po": "study",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Dạng đầy đủ là {ja}, nghĩa y hệt.",
+          "ja": {
+            "text": "あしたはやすみだといっていました",
+            "kanji": "明日は休みだと言っていました",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0,
+            "tempo": 0.85
+          },
+          "cues": [
+            {
+              "do": "full_in",
+              "on": "Dạng đầy đủ",
+              "sfx": "flip",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "po": "nervous",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Thêm ví dụ nè: {ja}, nghĩa là *nghe nói Tanaka bị cảm*.",
+          "ja": {
+            "text": "たなかさん、かぜだって",
+            "kanji": "田中さん、風邪だって",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0,
+            "tempo": 1.0
+          },
+          "cues": [
+            {
+              "do": "ex_mean",
+              "on": "nghe nói Tanaka",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "polite",
+          "po": "bow",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Với bạn bè thì dùng って, còn với sếp thì nói そうです cho lịch sự.",
+          "tts": "Với bạn bè thì dùng tê, còn với sếp thì nói xô đề xư cho lịch sự.",
+          "cues": [
+            {
+              "do": "boss",
+              "on": "với sếp",
+              "sfx": "tick_wood",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "ng_series",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "って = “NGHE NÓI”",
+          "rows": [
+            [
+              "と言っていた → って",
+              "休みだって"
+            ],
+            [
+              "lịch sự → そうです",
+              "休みだそうです"
+            ]
+          ],
+          "foot": "って chỉ dùng với bạn bè"
+        }
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Kiểu って này gặp hoài trong phần nghe đề JLPT, cậu vào *langoo.org*, mục Luyện thi, nghe thử nha!",
+          "tts": "Kiểu tê này gặp hoài trong phần nghe đề JLPT, cậu vào langoo.org, mục Luyện thi, nghe thử nha!",
+          "cues": [
+            {
+              "do": "sum",
+              "atSec": 0.0,
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "PÔ ĐI HỌC MỘT MÌNH! 明日、休みだって",
+    "caption": "Nghe Ra Không? #3: 明日、休みだって (あした、やすみだって)\n= Nghe nói mai được nghỉ.\n\nって = と言っていた nói tắt → nghe nói\n• 田中さん、風邪だって = Nghe nói Tanaka bị cảm.\n• Đầy đủ: 明日は休みだと言っていました\n• Với sếp: 休みだそうです\n\nPô không nghe ra nên đi học một mình. Luyện tai ở phần nghe đề JLPT, mục Luyện thi trên langoo.org.",
+    "hashtags": [
+      "#ngherakhong",
+      "#nghetiengnhat",
+      "#jlpt",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu từng lỡ mất tin quan trọng vì nghe không ra chưa? Kể Pô nghe!\n(Nói đủ hơn: って còn nhiều cách dùng khác, như trích dẫn hoặc nêu chủ đề (日本語って難しい = tiếng Nhật thì khó). Trong video là cách dùng nghe nói, tương đương 〜そうだ/〜と言っていた. Với cấp trên dùng 〜そうです.)"
+  }
+}

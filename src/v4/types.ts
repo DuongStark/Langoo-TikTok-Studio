@@ -24,6 +24,7 @@ export interface Beat {
   from: number;
   to: number;
   po: string; // mood key in timeline.moods
+  voice?: string; // optional speaker override (e.g. 'lu')
   zoom: boolean;
   show: string[];
   say: { segs: SaySeg[]; marks: [number, number][]; chunks?: [number, number, number][]; doneAt: number }; // chunks: [charStart, charEnd, frame] — phrase shown alone in the dialog box
@@ -33,6 +34,7 @@ export interface Beat {
   countdown?: { from: number; sec: number }; // quiz: clock ticks down after the question
   edits?: PhotoEdit[];
   cues?: { do: string; at: number }[]; // named moments tied to a spoken phrase (absolute frames)
+  ytSubNudge?: number; // optional YouTube Shorts mid-video subscribe toast trigger frame
 }
 
 export interface Scene {
@@ -61,6 +63,7 @@ export interface Timeline {
   url: string;
   host?: 'po' | 'lu';
   lang?: 'ja' | 'en';
+  mode?: 'story';
   ctaHint?: string; // small 2-line note next to the url on the end card (studio.config.json → brand.ctaHint)
   word: { jp: string; kana: string; romaji?: string; meaning: string };
   moods: Record<string, Mood>;

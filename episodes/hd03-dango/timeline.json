@@ -1,0 +1,1747 @@
+{
+ "id": "hd03-dango",
+ "day": 3,
+ "fps": 30,
+ "durationInFrames": 1658,
+ "audioSrc": "episodes/hd03-dango/audio.m4a",
+ "tag": "HỎI ĐÁP CÙNG PÔ",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "美容院",
+  "kana": "びよういん",
+  "romaji": "biyōin",
+  "meaning": "tiệm làm tóc"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "salon_mixup",
+    "lines": [
+     {
+      "t": "ĐI KHÁM BỆNH"
+     },
+     {
+      "t": "MÀ BỊ CẮT TÓC",
+      "accent": true
+     }
+    ],
+    "sign": "美容院",
+    "pair": [
+     {
+      "jp": "病院",
+      "kana": [
+       "びょ",
+       "う",
+       "い",
+       "ん"
+      ],
+      "vi": "bệnh viện"
+     },
+     {
+      "jp": "美容院",
+      "kana": [
+       "び",
+       "よ",
+       "う",
+       "い",
+       "ん"
+      ],
+      "vi": "tiệm làm tóc",
+      "extra": 1
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 49,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đi khám bệnh mà Pô ",
+        "hl": false
+       },
+       {
+        "t": "bị cắt tóc",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        10,
+        12
+       ],
+       [
+        14,
+        15
+       ],
+       [
+        18,
+        18
+       ],
+       [
+        25,
+        21
+       ],
+       [
+        28,
+        25
+       ],
+       [
+        34,
+        30
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        30,
+        0
+       ]
+      ],
+      "doneAt": 43
+     },
+     "cues": [
+      {
+       "do": "pole",
+       "at": 0
+      },
+      {
+       "do": "snip",
+       "at": 28
+      }
+     ]
+    },
+    {
+     "id": "motphach",
+     "from": 49,
+     "to": 177,
+     "po": "panic",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mình nói dư ",
+        "hl": false
+       },
+       {
+        "t": "một phách",
+        "hl": true
+       },
+       {
+        "t": ", thế là bệnh viện thành tiệm làm tóc. Cậu nghe thử ba câu này nha.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        9,
+        11
+       ],
+       [
+        14,
+        15
+       ],
+       [
+        21,
+        22
+       ],
+       [
+        35,
+        26
+       ],
+       [
+        39,
+        29
+       ],
+       [
+        44,
+        34
+       ],
+       [
+        48,
+        39
+       ],
+       [
+        53,
+        45
+       ],
+       [
+        58,
+        50
+       ],
+       [
+        62,
+        54
+       ],
+       [
+        68,
+        59
+       ],
+       [
+        81,
+        63
+       ],
+       [
+        86,
+        68
+       ],
+       [
+        91,
+        72
+       ],
+       [
+        96,
+        75
+       ],
+       [
+        102,
+        79
+       ],
+       [
+        107,
+        83
+       ],
+       [
+        111,
+        88
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        22,
+        0
+       ],
+       [
+        22,
+        59,
+        35
+       ],
+       [
+        59,
+        88,
+        81
+       ]
+      ],
+      "doneAt": 118
+     },
+     "cues": [
+      {
+       "do": "flip",
+       "at": 54
+      },
+      {
+       "do": "extra",
+       "at": 63
+      },
+      {
+       "do": "cut",
+       "at": 145
+      }
+     ]
+    }
+   ],
+   "to": 177
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "dango_quiz",
+    "label": "CÂU 1/3 · NGHE",
+    "lantern": "#FF8A3D",
+    "orbit": -1,
+    "options": [
+     {
+      "jp": "病院",
+      "kana": [
+       "びょ",
+       "う",
+       "い",
+       "ん"
+      ],
+      "vi": "bệnh viện"
+     },
+     {
+      "jp": "美容院",
+      "kana": [
+       "び",
+       "よ",
+       "う",
+       "い",
+       "ん"
+      ],
+      "vi": "tiệm làm tóc",
+      "mark": {
+       "i": 1,
+       "kind": "extra",
+       "text": "+1 PHÁCH"
+      }
+     }
+    ],
+    "answer": 1,
+    "gag": "snip"
+   },
+   "start": [],
+   "from": 177,
+   "beats": [
+    {
+     "id": "q1",
+     "from": 177,
+     "to": 386,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "options"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Câu một, nghe kỹ nè: ",
+        "hl": false
+       },
+       {
+        "t": "びよういん",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ". Bệnh viện, hay tiệm làm tóc?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        13,
+        13
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        24,
+        20
+       ],
+       [
+        34,
+        22
+       ],
+       [
+        39,
+        23
+       ],
+       [
+        43,
+        24
+       ],
+       [
+        47,
+        25
+       ],
+       [
+        51,
+        26
+       ],
+       [
+        62,
+        32
+       ],
+       [
+        67,
+        38
+       ],
+       [
+        72,
+        42
+       ],
+       [
+        87,
+        47
+       ],
+       [
+        94,
+        51
+       ],
+       [
+        99,
+        56
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        27,
+        0
+       ],
+       [
+        27,
+        56,
+        62
+       ]
+      ],
+      "doneAt": 107
+     },
+     "cues": [
+      {
+       "do": "listen",
+       "at": 177
+      }
+     ],
+     "ja": {
+      "from": 211,
+      "to": 232
+     },
+     "countdown": {
+      "from": 291,
+      "sec": 3
+     }
+    },
+    {
+     "id": "a1",
+     "from": 386,
+     "to": 485,
+     "po": "eureka",
+     "zoom": false,
+     "show": [
+      "answer"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Là ",
+        "hl": false
+       },
+       {
+        "t": "tiệm làm tóc",
+        "hl": true
+       },
+       {
+        "t": ", vì có đủ năm phách luôn: ",
+        "hl": false
+       },
+       {
+        "t": "美容院",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        31,
+        19
+       ],
+       [
+        35,
+        22
+       ],
+       [
+        40,
+        25
+       ],
+       [
+        45,
+        29
+       ],
+       [
+        50,
+        35
+       ],
+       [
+        56,
+        41
+       ],
+       [
+        67,
+        43
+       ],
+       [
+        74,
+        44
+       ],
+       [
+        81,
+        45
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        46,
+        0
+       ]
+      ],
+      "doneAt": 93
+     },
+     "cues": [
+      {
+       "do": "count",
+       "at": 431
+      }
+     ],
+     "ja": {
+      "from": 453,
+      "to": 474
+     }
+    },
+    {
+     "id": "a1b",
+     "from": 485,
+     "to": 579,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn bệnh viện thì chỉ có ",
+        "hl": false
+       },
+       {
+        "t": "bốn phách",
+        "hl": true
+       },
+       {
+        "t": " thôi: ",
+        "hl": false
+       },
+       {
+        "t": "病院",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        10,
+        13
+       ],
+       [
+        14,
+        17
+       ],
+       [
+        19,
+        21
+       ],
+       [
+        27,
+        24
+       ],
+       [
+        34,
+        28
+       ],
+       [
+        38,
+        34
+       ],
+       [
+        47,
+        40
+       ],
+       [
+        57,
+        42
+       ],
+       [
+        68,
+        43
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        44,
+        0
+       ]
+      ],
+      "doneAt": 83
+     },
+     "cues": [
+      {
+       "do": "compare",
+       "at": 485
+      }
+     ],
+     "ja": {
+      "from": 542,
+      "to": 563
+     }
+    }
+   ],
+   "to": 579
+  },
+  {
+   "stage": "hook",
+   "tint": "blue",
+   "props": {
+    "set": "dango_quiz",
+    "label": "CÂU 2/3 · NGHE",
+    "lantern": "#FF5C8A",
+    "orbit": 1,
+    "options": [
+     {
+      "jp": "おばさん",
+      "kana": [
+       "お",
+       "ば",
+       "さ",
+       "ん"
+      ],
+      "vi": "Cô"
+     },
+     {
+      "jp": "おばあさん",
+      "kana": [
+       "お",
+       "ば",
+       "あ",
+       "さ",
+       "ん"
+      ],
+      "vi": "Bà",
+      "mark": {
+       "i": 2,
+       "kind": "long",
+       "text": "KÉO DÀI"
+      }
+     }
+    ],
+    "answer": 1,
+    "gag": "steam"
+   },
+   "start": [],
+   "from": 579,
+   "beats": [
+    {
+     "id": "q2",
+     "from": 579,
+     "to": 813,
+     "po": "nervous",
+     "zoom": false,
+     "show": [
+      "options"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Câu hai, Pô chào chị chủ nhà trọ: ",
+        "hl": false
+       },
+       {
+        "t": "おばあさん",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ". Pô gọi chị ấy là cô, hay là bà?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        24,
+        20
+       ],
+       [
+        32,
+        24
+       ],
+       [
+        37,
+        28
+       ],
+       [
+        43,
+        33
+       ],
+       [
+        54,
+        35
+       ],
+       [
+        58,
+        36
+       ],
+       [
+        62,
+        37
+       ],
+       [
+        66,
+        38
+       ],
+       [
+        70,
+        39
+       ],
+       [
+        79,
+        43
+       ],
+       [
+        84,
+        47
+       ],
+       [
+        88,
+        51
+       ],
+       [
+        94,
+        54
+       ],
+       [
+        98,
+        57
+       ],
+       [
+        104,
+        61
+       ],
+       [
+        117,
+        65
+       ],
+       [
+        121,
+        68
+       ],
+       [
+        125,
+        72
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        33,
+        0
+       ],
+       [
+        33,
+        72,
+        54
+       ]
+      ],
+      "doneAt": 131
+     },
+     "cues": [
+      {
+       "do": "listen",
+       "at": 579
+      }
+     ],
+     "ja": {
+      "from": 633,
+      "to": 652
+     },
+     "countdown": {
+      "from": 718,
+      "sec": 3
+     }
+    },
+    {
+     "id": "a2",
+     "from": 813,
+     "to": 966,
+     "po": "bow",
+     "zoom": false,
+     "show": [
+      "answer"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Là ",
+        "hl": false
+       },
+       {
+        "t": "bà",
+        "hl": true
+       },
+       {
+        "t": ", vì âm a bị kéo dài thêm một phách nữa: ",
+        "hl": false
+       },
+       {
+        "t": "おばあさん",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nên chị ấy giận mình cả tuần.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        23,
+        12
+       ],
+       [
+        28,
+        14
+       ],
+       [
+        32,
+        17
+       ],
+       [
+        37,
+        21
+       ],
+       [
+        43,
+        25
+       ],
+       [
+        48,
+        30
+       ],
+       [
+        53,
+        34
+       ],
+       [
+        61,
+        40
+       ],
+       [
+        67,
+        45
+       ],
+       [
+        78,
+        47
+       ],
+       [
+        82,
+        48
+       ],
+       [
+        86,
+        49
+       ],
+       [
+        89,
+        50
+       ],
+       [
+        93,
+        51
+       ],
+       [
+        103,
+        56
+       ],
+       [
+        108,
+        60
+       ],
+       [
+        113,
+        63
+       ],
+       [
+        119,
+        68
+       ],
+       [
+        124,
+        73
+       ],
+       [
+        130,
+        76
+       ],
+       [
+        136,
+        82
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        45,
+        0
+       ],
+       [
+        45,
+        82,
+        78
+       ]
+      ],
+      "doneAt": 143
+     },
+     "cues": [
+      {
+       "do": "count",
+       "at": 850
+      },
+      {
+       "do": "gag",
+       "at": 932
+      }
+     ],
+     "ja": {
+      "from": 891,
+      "to": 910
+     }
+    }
+   ],
+   "to": 966
+  },
+  {
+   "stage": "hook",
+   "tint": "sage",
+   "props": {
+    "set": "dango_quiz",
+    "label": "CÂU 3/3 · NGHE",
+    "lantern": "#4FD1A5",
+    "orbit": -1,
+    "options": [
+     {
+      "jp": "切手",
+      "kana": [
+       "き",
+       "っ",
+       "て"
+      ],
+      "vi": "Mua tem",
+      "mark": {
+       "i": 1,
+       "kind": "silent",
+       "text": "PHÁCH NGẮT"
+      }
+     },
+     {
+      "jp": "来て",
+      "kana": [
+       "き",
+       "て"
+      ],
+      "vi": "Gọi nhân viên lại đây"
+     }
+    ],
+    "answer": 1,
+    "gag": "run"
+   },
+   "start": [],
+   "from": 966,
+   "beats": [
+    {
+     "id": "q3",
+     "from": 966,
+     "to": 1224,
+     "po": "think",
+     "zoom": false,
+     "show": [
+      "options"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Câu cuối, ra bưu điện mua tem, mình nói: ",
+        "hl": false
+       },
+       {
+        "t": "きてください",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ". Pô đang mua tem, hay gọi nhân viên lại đây?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        9
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        22,
+        16
+       ],
+       [
+        26,
+        21
+       ],
+       [
+        32,
+        25
+       ],
+       [
+        37,
+        30
+       ],
+       [
+        44,
+        35
+       ],
+       [
+        50,
+        40
+       ],
+       [
+        61,
+        42
+       ],
+       [
+        66,
+        43
+       ],
+       [
+        70,
+        44
+       ],
+       [
+        74,
+        45
+       ],
+       [
+        78,
+        46
+       ],
+       [
+        82,
+        47
+       ],
+       [
+        96,
+        51
+       ],
+       [
+        100,
+        56
+       ],
+       [
+        105,
+        60
+       ],
+       [
+        112,
+        65
+       ],
+       [
+        116,
+        69
+       ],
+       [
+        130,
+        73
+       ],
+       [
+        134,
+        78
+       ],
+       [
+        139,
+        83
+       ],
+       [
+        144,
+        87
+       ],
+       [
+        149,
+        92
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        48,
+        0
+       ],
+       [
+        48,
+        92,
+        96
+       ]
+      ],
+      "doneAt": 155
+     },
+     "cues": [
+      {
+       "do": "listen",
+       "at": 966
+      }
+     ],
+     "ja": {
+      "from": 1027,
+      "to": 1052
+     },
+     "countdown": {
+      "from": 1129,
+      "sec": 3
+     }
+    },
+    {
+     "id": "a3",
+     "from": 1224,
+     "to": 1377,
+     "po": "panic",
+     "zoom": false,
+     "show": [
+      "answer"
+     ],
+     "say": {
+      "segs": [
+       {
+        "t": "Là ",
+        "hl": false
+       },
+       {
+        "t": "gọi nhân viên lại đây",
+        "hl": true
+       },
+       {
+        "t": ", vì mình quên phách ngắt hơi, đúng ra phải nói: ",
+        "hl": false
+       },
+       {
+        "t": "切手ください",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        15,
+        16
+       ],
+       [
+        20,
+        20
+       ],
+       [
+        25,
+        25
+       ],
+       [
+        30,
+        28
+       ],
+       [
+        43,
+        33
+       ],
+       [
+        49,
+        38
+       ],
+       [
+        55,
+        44
+       ],
+       [
+        62,
+        49
+       ],
+       [
+        69,
+        54
+       ],
+       [
+        82,
+        59
+       ],
+       [
+        87,
+        62
+       ],
+       [
+        94,
+        67
+       ],
+       [
+        98,
+        72
+       ],
+       [
+        109,
+        74
+       ],
+       [
+        114,
+        75
+       ],
+       [
+        119,
+        76
+       ],
+       [
+        123,
+        77
+       ],
+       [
+        128,
+        78
+       ],
+       [
+        132,
+        79
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        54,
+        0
+       ],
+       [
+        54,
+        80,
+        82
+       ]
+      ],
+      "doneAt": 142
+     },
+     "cues": [
+      {
+       "do": "gag",
+       "at": 1273
+      },
+      {
+       "do": "count",
+       "at": 1306
+      }
+     ],
+     "ja": {
+      "from": 1333,
+      "to": 1361
+     }
+    }
+   ],
+   "to": 1377
+  },
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "dango_score",
+    "sign": [
+     "美容院",
+     "病院"
+    ]
+   },
+   "start": [],
+   "from": 1377,
+   "beats": [
+    {
+     "id": "diem",
+     "from": 1377,
+     "to": 1504,
+     "po": "eat",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ba câu trên cậu nghe đúng được ",
+        "hl": false
+       },
+       {
+        "t": "mấy câu",
+        "hl": true
+       },
+       {
+        "t": "? Ghi số vào bình luận cho Pô biết nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        23,
+        15
+       ],
+       [
+        29,
+        20
+       ],
+       [
+        34,
+        25
+       ],
+       [
+        39,
+        30
+       ],
+       [
+        44,
+        34
+       ],
+       [
+        51,
+        39
+       ],
+       [
+        56,
+        43
+       ],
+       [
+        69,
+        46
+       ],
+       [
+        74,
+        50
+       ],
+       [
+        79,
+        55
+       ],
+       [
+        85,
+        60
+       ],
+       [
+        90,
+        64
+       ],
+       [
+        96,
+        67
+       ],
+       [
+        102,
+        72
+       ],
+       [
+        110,
+        77
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        39,
+        0
+       ],
+       [
+        39,
+        77,
+        56
+       ]
+      ],
+      "doneAt": 116
+     },
+     "cues": [
+      {
+       "do": "score",
+       "at": 1421
+      },
+      {
+       "do": "flipback",
+       "at": 1456
+      }
+     ]
+    }
+   ],
+   "to": 1504
+  },
+  {
+   "stage": "langoo",
+   "tint": "blue",
+   "props": {
+    "teaser": "TẬP SAU ▸ Pô gọi món mà bếp mang nhầm món khác",
+    "bgArt": "episodes/hd03-dango/art/bg-hospital.png",
+    "words": [
+     {
+      "jp": "美容院 / 病院",
+      "kana": "びよういん / びょういん",
+      "meaning": "tiệm tóc / bệnh viện"
+     },
+     {
+      "jp": "おばあさん / おばさん",
+      "kana": "",
+      "meaning": "bà / cô"
+     },
+     {
+      "jp": "切手 / 来て",
+      "kana": "きって / きて",
+      "meaning": "tem / lại đây"
+     }
+    ]
+   },
+   "start": [],
+   "from": 1504,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 1504,
+     "to": 1658,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mình lưu cả ba cặp từ này vào thẻ ôn trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi, cậu ghé ôn cùng mình nha.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        29,
+        18
+       ],
+       [
+        35,
+        21
+       ],
+       [
+        40,
+        25
+       ],
+       [
+        46,
+        29
+       ],
+       [
+        52,
+        33
+       ],
+       [
+        57,
+        36
+       ],
+       [
+        62,
+        41
+       ],
+       [
+        67,
+        52
+       ],
+       [
+        99,
+        57
+       ],
+       [
+        113,
+        61
+       ],
+       [
+        118,
+        65
+       ],
+       [
+        123,
+        68
+       ],
+       [
+        128,
+        73
+       ],
+       [
+        134,
+        78
+       ],
+       [
+        139,
+        83
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        41,
+        0
+       ],
+       [
+        41,
+        83,
+        67
+       ]
+      ],
+      "doneAt": 146
+     },
+     "cues": [
+      {
+       "do": "stamp",
+       "at": 1504
+      }
+     ]
+    }
+   ],
+   "to": 1658
+  }
+ ],
+ "audio": {
+  "lufs": -14.0,
+  "truePeakDb": -2.4,
+  "bgm": "po_quiz_tick"
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "style": "Style: hand-painted 2D gouache illustration, warm indie picture-book feel, visible brush and paper texture, soft slightly wobbly dark-brown ink outlines, flat soft lighting. No 3D render, no photorealism. Never draw any text, letters, numbers, kana, kanji, brand names or logos. Never draw any person, hand, animal or character.",
+  "refs": [
+    "public/episodes/ph01-neko-kaburu/art/bg_noh_stage.png"
+  ],
+  "items": {
+    "prop_cup_phone": "Landscape image (1536x1024). Single isolated object: two paper cup telephones connected by a long taut string running horizontally between them, cups painted cream with a red stripe, side view. Background must be one flat solid pure green #00FF00 colour everywhere (chroma key), no shadow, no gradient."
+  }
+}

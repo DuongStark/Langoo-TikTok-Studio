@@ -1,0 +1,1499 @@
+{
+ "id": "st01-tin-nhan-tuong-lai",
+ "day": 1,
+ "fps": 30,
+ "durationInFrames": 2152,
+ "audioSrc": "episodes/st01-tin-nhan-tuong-lai/audio.m4a",
+ "tag": "PÔ & LU",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "ごゆっくりどうぞ",
+  "kana": "ごゆっくりどうぞ",
+  "romaji": "goyukkuri dōzo",
+  "meaning": "cứ từ từ thưởng thức nha"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "fm_hook",
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "s1_sauce",
+     "from": 0,
+     "to": 63,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "phone_ding",
+       "at": 50
+      }
+     ]
+    },
+    {
+     "id": "s1_read",
+     "from": 63,
+     "to": 144,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     }
+    },
+    {
+     "id": "s1_off",
+     "from": 144,
+     "to": 191,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Thằng nào ",
+        "hl": false
+       },
+       {
+        "t": "rảnh chuyện",
+        "hl": true
+       },
+       {
+        "t": " vậy trời?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        7,
+        9
+       ],
+       [
+        13,
+        14
+       ],
+       [
+        21,
+        21
+       ],
+       [
+        27,
+        25
+       ],
+       [
+        35,
+        31
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        31,
+        0
+       ]
+      ],
+      "doneAt": 42
+     }
+    },
+    {
+     "id": "s1_blackout",
+     "from": 191,
+     "to": 232,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     }
+    }
+   ],
+   "to": 232
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "fm_knock",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 232,
+   "beats": [
+    {
+     "id": "s2_msg2",
+     "from": 232,
+     "to": 307,
+     "po": "nervous",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "light_on",
+       "at": 232
+      },
+      {
+       "do": "msg2",
+       "at": 246
+      }
+     ]
+    },
+    {
+     "id": "s2_doubt",
+     "from": 307,
+     "to": 354,
+     "po": "nervous",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Khoan đã, ",
+        "hl": false
+       },
+       {
+        "t": "trùng hợp",
+        "hl": true
+       },
+       {
+        "t": " thôi chứ?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        5
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        14,
+        15
+       ],
+       [
+        22,
+        19
+       ],
+       [
+        27,
+        24
+       ],
+       [
+        35,
+        29
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        29,
+        0
+       ]
+      ],
+      "doneAt": 43
+     }
+    },
+    {
+     "id": "s2_knocksfx",
+     "from": 354,
+     "to": 381,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     }
+    },
+    {
+     "id": "s2_knock",
+     "from": 381,
+     "to": 437,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Này, mở cửa đi, thơm mùi ",
+        "hl": false
+       },
+       {
+        "t": "gà rán",
+        "hl": true
+       },
+       {
+        "t": " quá!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        16,
+        15
+       ],
+       [
+        20,
+        20
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        36,
+        27
+       ],
+       [
+        41,
+        31
+       ],
+       [
+        46,
+        36
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        36,
+        0
+       ]
+      ],
+      "doneAt": 52
+     },
+     "voice": "lu"
+    }
+   ],
+   "to": 437
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "fm_trap",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 437,
+   "beats": [
+    {
+     "id": "s3_key",
+     "from": 437,
+     "to": 500,
+     "po": "nervous",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đợi tao về lấy ",
+        "hl": false
+       },
+       {
+        "t": "chìa khóa dự phòng",
+        "hl": true
+       },
+       {
+        "t": " mày gửi tao nhé!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        19,
+        19
+       ],
+       [
+        24,
+        24
+       ],
+       [
+        29,
+        27
+       ],
+       [
+        33,
+        33
+       ],
+       [
+        38,
+        37
+       ],
+       [
+        43,
+        41
+       ],
+       [
+        49,
+        45
+       ],
+       [
+        53,
+        50
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        50,
+        0
+       ]
+      ],
+      "doneAt": 59
+     },
+     "voice": "lu",
+     "cues": [
+      {
+       "do": "lamp_off",
+       "at": 437
+      }
+     ]
+    },
+    {
+     "id": "s3_msg3",
+     "from": 500,
+     "to": 596,
+     "po": "nervous",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "steps",
+       "at": 500
+      },
+      {
+       "do": "msg3",
+       "at": 526
+      }
+     ]
+    },
+    {
+     "id": "s3_decide",
+     "from": 596,
+     "to": 670,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tin hay không tính sau, ",
+        "hl": false
+       },
+       {
+        "t": "giấu gà",
+        "hl": true
+       },
+       {
+        "t": " trước đã!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        12,
+        13
+       ],
+       [
+        19,
+        18
+       ],
+       [
+        26,
+        23
+       ],
+       [
+        40,
+        28
+       ],
+       [
+        47,
+        31
+       ],
+       [
+        54,
+        37
+       ],
+       [
+        62,
+        41
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        41,
+        0
+       ]
+      ],
+      "doneAt": 70
+     }
+    }
+   ],
+   "to": 670
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "fm_hide",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 670,
+   "beats": [
+    {
+     "id": "s4_wallet",
+     "from": 670,
+     "to": 772,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "push_wallet",
+       "at": 720
+      },
+      {
+       "do": "grab_chicken",
+       "at": 738
+      }
+     ]
+    },
+    {
+     "id": "s4_place",
+     "from": 772,
+     "to": 889,
+     "po": "panic",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "set_down",
+       "at": 812
+      },
+      {
+       "do": "close_curtain",
+       "at": 866
+      }
+     ]
+    }
+   ],
+   "to": 889
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "fm_blanket",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 889,
+   "beats": [
+    {
+     "id": "s5_belly",
+     "from": 889,
+     "to": 955,
+     "po": "blanket",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "growl",
+       "at": 913
+      }
+     ]
+    },
+    {
+     "id": "s5_shush",
+     "from": 955,
+     "to": 1053,
+     "po": "blanket",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Im đi, nó ",
+        "hl": false
+       },
+       {
+        "t": "nghe thấy",
+        "hl": true
+       },
+       {
+        "t": " bây giờ!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        12,
+        9
+       ],
+       [
+        25,
+        14
+       ],
+       [
+        31,
+        19
+       ],
+       [
+        38,
+        23
+       ],
+       [
+        44,
+        28
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        28,
+        0
+       ]
+      ],
+      "doneAt": 52
+     }
+    },
+    {
+     "id": "s5_relief",
+     "from": 1053,
+     "to": 1104,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "May quá, chắc nó ",
+        "hl": false
+       },
+       {
+        "t": "bỏ cuộc",
+        "hl": true
+       },
+       {
+        "t": " rồi!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        22,
+        16
+       ],
+       [
+        28,
+        19
+       ],
+       [
+        34,
+        24
+       ],
+       [
+        41,
+        29
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        29,
+        0
+       ]
+      ],
+      "doneAt": 47
+     }
+    }
+   ],
+   "to": 1104
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "fm_empty",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 1104,
+   "beats": [
+    {
+     "id": "s6_silence",
+     "from": 1104,
+     "to": 1218,
+     "po": "dizzy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "open_curtain",
+       "at": 1104
+      },
+      {
+       "do": "wind",
+       "at": 1120
+      }
+     ]
+    },
+    {
+     "id": "s6_crunch",
+     "from": 1218,
+     "to": 1287,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "crunch",
+       "at": 1226
+      }
+     ]
+    }
+   ],
+   "to": 1287
+  },
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "fm_flashback",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 1287,
+   "beats": [
+    {
+     "id": "s7_lu",
+     "from": 1287,
+     "to": 1322,
+     "po": "dizzy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cảm ơn ",
+        "hl": false
+       },
+       {
+        "t": "mày ở tương lai",
+        "hl": true
+       },
+       {
+        "t": " nhé!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        4,
+        6
+       ],
+       [
+        8,
+        10
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        17,
+        18
+       ],
+       [
+        21,
+        22
+       ],
+       [
+        25,
+        27
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        27,
+        0
+       ]
+      ],
+      "doneAt": 31
+     },
+     "voice": "lu"
+    },
+    {
+     "id": "s7_fb1",
+     "from": 1322,
+     "to": 1397,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "snap1",
+       "at": 1322
+      },
+      {
+       "do": "tap_light",
+       "at": 1362
+      }
+     ]
+    },
+    {
+     "id": "s7_fb2",
+     "from": 1397,
+     "to": 1472,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "snap2",
+       "at": 1397
+      },
+      {
+       "do": "walk_back",
+       "at": 1424
+      }
+     ]
+    },
+    {
+     "id": "s7_fb3",
+     "from": 1472,
+     "to": 1556,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "snap3",
+       "at": 1472
+      },
+      {
+       "do": "grab_over",
+       "at": 1508
+      }
+     ]
+    },
+    {
+     "id": "s7_lastpiece",
+     "from": 1556,
+     "to": 1613,
+     "po": "angry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Miếng to ngon nhất phải ",
+        "hl": false
+       },
+       {
+        "t": "để ăn cuối",
+        "hl": true
+       },
+       {
+        "t": " chứ!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        16,
+        18
+       ],
+       [
+        20,
+        23
+       ],
+       [
+        28,
+        26
+       ],
+       [
+        32,
+        29
+       ],
+       [
+        38,
+        34
+       ],
+       [
+        43,
+        39
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        39,
+        0
+       ]
+      ],
+      "doneAt": 49
+     },
+     "voice": "lu"
+    }
+   ],
+   "to": 1613
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "fm_counter",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 1613,
+   "beats": [
+    {
+     "id": "s8_hesitate",
+     "from": 1613,
+     "to": 1724,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "put_down",
+       "at": 1669
+      },
+      {
+       "do": "po_send",
+       "at": 1699
+      }
+     ]
+    },
+    {
+     "id": "s8_msg_rev",
+     "from": 1724,
+     "to": 1817,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "msg_lu",
+       "at": 1727
+      }
+     ]
+    },
+    {
+     "id": "s8_bite",
+     "from": 1817,
+     "to": 1902,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "À, muốn tao ",
+        "hl": false
+       },
+       {
+        "t": "chừa lại",
+        "hl": true
+       },
+       {
+        "t": " cho mày chứ gì?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        26,
+        20
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        36,
+        28
+       ],
+       [
+        41,
+        32
+       ],
+       [
+        46,
+        36
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        36,
+        0
+       ]
+      ],
+      "doneAt": 53
+     },
+     "voice": "lu",
+     "cues": [
+      {
+       "do": "bite_big",
+       "at": 1873
+      }
+     ]
+    }
+   ],
+   "to": 1902
+  },
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "fm_payoff",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 1902,
+   "beats": [
+    {
+     "id": "s9_spicy",
+     "from": 1902,
+     "to": 1964,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cay quá! ",
+        "hl": false
+       },
+       {
+        "t": "Cứu tao với!",
+        "hl": true
+       },
+       {
+        "t": " Nước đâu rồi!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        11,
+        12
+       ],
+       [
+        24,
+        16
+       ],
+       [
+        30,
+        21
+       ],
+       [
+        35,
+        26
+       ],
+       [
+        47,
+        30
+       ],
+       [
+        52,
+        35
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        35,
+        0
+       ]
+      ],
+      "doneAt": 58
+     },
+     "voice": "lu",
+     "cues": [
+      {
+       "do": "sizzle",
+       "at": 1902
+      }
+     ]
+    },
+    {
+     "id": "s9_bill",
+     "from": 1964,
+     "to": 2012,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tiền gà, ",
+        "hl": false
+       },
+       {
+        "t": "một nghìn hai",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        29,
+        18
+       ],
+       [
+        35,
+        23
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        23,
+        0
+       ]
+      ],
+      "doneAt": 44
+     },
+     "cues": [
+      {
+       "do": "show_bill",
+       "at": 1967
+      }
+     ]
+    },
+    {
+     "id": "s9_transfer",
+     "from": 2012,
+     "to": 2069,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [],
+      "marks": [],
+      "chunks": [],
+      "doneAt": 0
+     },
+     "cues": [
+      {
+       "do": "paid",
+       "at": 2016
+      }
+     ]
+    },
+    {
+     "id": "s9_serve",
+     "from": 2069,
+     "to": 2152,
+     "po": "smug",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "ごゆっくりどうぞ",
+        "hl": false,
+        "jp": true
+       }
+      ],
+      "marks": [
+       [
+        5,
+        1
+       ],
+       [
+        9,
+        2
+       ],
+       [
+        13,
+        3
+       ],
+       [
+        17,
+        4
+       ],
+       [
+        21,
+        5
+       ],
+       [
+        25,
+        6
+       ],
+       [
+        29,
+        7
+       ],
+       [
+        33,
+        8
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        8,
+        0
+       ]
+      ],
+      "doneAt": 37
+     },
+     "cues": [
+      {
+       "do": "slide_milk",
+       "at": 2071
+      }
+     ],
+     "ja": {
+      "from": 2074,
+      "to": 2106
+     }
+    }
+   ],
+   "to": 2152
+  }
+ ],
+ "mode": "story",
+ "audio": {
+  "lufs": -14.4,
+  "truePeakDb": -2.3,
+  "bgm": "po_sneaky_cat"
+ }
+}

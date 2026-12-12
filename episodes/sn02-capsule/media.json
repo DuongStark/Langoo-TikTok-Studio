@@ -1,0 +1,14 @@
+{
+  "assets": [
+    {
+      "file": "public/episodes/sn02-capsule/art/bg_capsule_cutaway.png",
+      "source": "Gemini 2D illustration generated for Langoo Studio",
+      "license": "own"
+    },
+    {
+      "file": "public/episodes/sn02-capsule/art/bg_pod_interior.png",
+      "source": "Gemini 2D illustration generated for Langoo Studio",
+      "license": "own"
+    }
+  ]
+}

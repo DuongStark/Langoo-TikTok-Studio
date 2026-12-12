@@ -1,0 +1,165 @@
+{
+  "id": "ng02-chau",
+  "day": 5,
+  "title": "Nghe Ra Không? #1 — 忘れちゃった: ちゃう là てしまう nói tắt",
+  "format": "nghe-ra-khong",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "〜ちゃう（〜てしまう）",
+    "kana": "ちゃう",
+    "romaji": "chau = te shimau",
+    "meaning": "lỡ… mất rồi"
+  },
+  "creative": {
+    "idea": "Câu nói tắt là một cây đàn xếp (accordion): nói nhanh thì ống gió bị ép lại, chữ て・しま・う chen chúc thành ちゃう; nói chậm thì kéo đàn ra, từng chữ giãn ra hiện nguyên hình. Sóng âm của câu được vẽ ngay trên ống gió.",
+    "moments": [
+      "hook: câu 宿題、忘れちゃった phát tốc độ thật, sóng âm chạy rất nhanh, chữ chen chúc nhòe vào nhau, Pô ôm đầu",
+      "giữa: đồng hồ 3 giây; lật đáp án thì đàn xếp kéo giãn, ちゃった tách ra thành てしまった; câu thứ hai 全部飲んじゃった với でしまう → じゃう",
+      "kết: thẻ ghi nhớ hai dòng て→ちゃう, で→じゃう, đàn xếp thở ra một nhịp cuối, langoo.org"
+    ],
+    "different": "Series mới Nghe Ra Không?: lần đầu cùng một câu Nhật được phát ở hai tốc độ (nhanh như ngoài đời và chậm để tách âm), dùng tùy chọn ja.tempo mới. Hình ảnh đàn xếp nén/giãn chưa tập nào có."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": {
+        "set": "ng02_accordion",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [{ "t": "NGHE MÃI" }, { "t": "KHÔNG RA?", "accent": true }]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Câu này *nghe mãi không ra*: {ja}",
+          "ja": { "text": "しゅくだい、わすれちゃった", "kanji": "宿題、忘れちゃった", "speakers": [13], "pan": 0.0, "tempo": 1.15 },
+          "cues": [
+            { "do": "squeeze", "atSec": 0.0, "sfx": "boing", "vol": 0.7 },
+            { "do": "lost", "on": "không ra", "sfx": "record_scratch", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": { "set": "ng02_accordion", "phase": "ask", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.1,
+          "say": "Cái đuôi ở cuối câu, {ja}, là nói tắt từ cái gì? Cho cậu ba giây đoán nha!",
+          "ja": { "text": "ちゃった", "kanji": "ちゃった", "speakers": [2], "pan": 0.0, "tempo": 0.8 },
+          "countdown": 3,
+          "cues": [{ "do": "ask_mark", "on": "nói tắt", "sfx": "pop", "vol": 0.7 }]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "props": { "set": "ng02_accordion", "phase": "reveal", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là {ja}, bị *ép lại thành ちゃった* cho nhanh.",
+          "tts": "Đáp án là {ja}, bị ép lại thành dạng ngắn cho nhanh.",
+          "ja": { "text": "てしまった", "kanji": "てしまった", "speakers": [2], "pan": 0.0, "tempo": 0.8 },
+          "cues": [
+            { "do": "stretch", "atSec": 0.0, "sfx": "jingle_reveal", "vol": 0.6, "musicBreak": true },
+            { "do": "press", "on": "ép lại", "sfx": "boing", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "slow",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nghe chậm nè: {ja}, nghĩa là *lỡ quên bài tập mất rồi*.",
+          "ja": { "text": "しゅくだい、わすれちゃった", "kanji": "宿題、忘れちゃった", "speakers": [13], "pan": 0.0, "tempo": 0.75 },
+          "cues": [
+            { "do": "slow_in", "on": "Nghe chậm", "sfx": "whoosh", "vol": 0.6 },
+            { "do": "slow_mean", "on": "lỡ quên bài tập", "sfx": "pop", "vol": 0.6 }
+          ]
+        },
+        {
+          "id": "full",
+          "po": "study",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Dạng đầy đủ là {ja}, nghĩa y hệt, chỉ là nghe *trang trọng* hơn.",
+          "ja": { "text": "しゅくだいをわすれてしまった", "kanji": "宿題を忘れてしまった", "speakers": [13], "pan": 0.0, "tempo": 0.85 },
+          "cues": [{ "do": "full_in", "on": "Dạng đầy đủ", "sfx": "flip", "vol": 0.7 }]
+        },
+        {
+          "id": "de",
+          "po": "eat",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn nếu là で thì ép thành じゃう, ví dụ {ja}, nghĩa là *lỡ uống hết rồi*.",
+          "tts": "Còn nếu là đê thì ép thành gia u, ví dụ {ja}, nghĩa là lỡ uống hết rồi.",
+          "ja": { "text": "ぜんぶのんじゃった", "kanji": "全部飲んじゃった", "speakers": [13], "pan": 0.0, "tempo": 1.0 },
+          "cues": [
+            { "do": "de_in", "on": "ép thành", "sfx": "boing", "vol": 0.7 },
+            { "do": "de_mean", "on": "lỡ uống hết", "sfx": "gulp_milk", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "polite",
+          "po": "bow",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cách nói này chỉ dùng với *bạn bè*, nói với sếp thì giữ nguyên てしまいました nha.",
+          "tts": "Cách nói này chỉ dùng với bạn bè, nói với sếp thì giữ nguyên dạng đầy đủ nha.",
+          "cues": [{ "do": "boss_card", "on": "nói với sếp", "sfx": "tick_wood", "vol": 0.7 }]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": { "set": "ng02_accordion", "phase": "outro", "noSceneSfx": true, "teaser": "TẬP SAU ▸ もう行かなきゃ: なきゃ là gì?" },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "say": "Kiểu nói tắt này có trong phần nghe đề JLPT, cậu vào *langoo.org*, mục Luyện thi, nghe thử nha!",
+          "cues": [
+            { "do": "sum", "atSec": 0.0, "sfx": "page_turn", "vol": 0.7 },
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.75 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NGHE MÃI KHÔNG RA? 宿題、忘れちゃった",
+    "caption": "Nghe Ra Không? #1: 宿題、忘れちゃった (しゅくだい、わすれちゃった)\n= Lỡ quên bài tập mất rồi.\n\nちゃう / ちゃった = てしまう / てしまった nói tắt (lỡ… mất rồi)\n• て → ちゃう: 忘れてしまった → 忘れちゃった\n• で → じゃう: 飲んでしまった → 飲んじゃった (全部飲んじゃった = Lỡ uống hết rồi)\n\nChỉ dùng với bạn bè. Với sếp: 忘れてしまいました.\nNghe thêm hội thoại thật trong phần nghe đề JLPT ở mục Luyện thi trên langoo.org.",
+    "hashtags": ["#ngherakhong", "#nghetiengnhat", "#jlpt", "#hoctiengnhat", "#meopo", "#langoo"],
+    "pinnedComment": "Lần đầu nghe cậu bắt được mấy chữ? Comment cho Pô biết nha!\n(Nói đủ hơn: てしまう có hai sắc thái: \"làm xong hết\" và \"lỡ làm mất rồi (tiếc)\". Dạng nói tắt: てしまう→ちゃう, でしまう→じゃう, てしまった→ちゃった, でしまった→じゃった. Đây là văn nói thân mật, viết bài hay nói với cấp trên thì dùng dạng đầy đủ nha.)"
+  }
+}

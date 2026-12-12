@@ -1,0 +1,275 @@
+{
+  "id": "hn01-ngon-5-cap",
+  "day": 3,
+  "title": "5 cấp độ khen “NGON QUÁ!” trong tiếng Nhật: おいしい → ほっぺが落ちそう",
+  "format": "hoc-nhanh-cung-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "おいしい → ほっぺが落ちそう",
+    "kana": "おいしい・うまい・めっちゃうまい・やばい・ほっぺがおちそう",
+    "romaji": "oishii -> hoppe ga ochisou",
+    "meaning": "5 cấp độ khen ngon kiểu Nhật"
+  },
+  "creative": {
+    "idea": "Cả tập diễn ra trên một quầy ramen gỗ óc chó sẫm dựng kiểu Blender 2.5D cắt lớp: mỗi cấp độ khen ngon là một tấm thẻ gỗ kifuda treo trên bảng thực đơn, và mỗi lần Pô (to khoảng 470px, ngồi sát quầy) ăn thêm một món thì một tấm kifuda mới lật ra. Món ăn càng lúc càng đỉnh, phản ứng của Pô càng lúc càng quá đà, nên người xem nhớ thứ tự 5 cấp bằng chính độ “phê” của Pô chứ không bằng bảng liệt kê.",
+    "moments": [
+      "hook: cận bát ramen bốc khói trên mặt quầy gỗ sẫm, Pô húp một đũa mì rồi máy lia ngược lên bảng thực đơn, năm tấm kifuda đập xuống xếp thành bậc thang, tấm thứ năm còn úp kín và rung bần bật",
+      "giữa: mỗi cấp một góc máy và một đạo cụ riêng. Cấp 1 góc ngang quầy, Pô chắp tay lễ phép trước chén trà và bát cơm nhỏ. Cấp 2 góc cận thấp sát miệng bát, Pô ôm bát húp sùm sụp. Cấp 3 máy nghiêng lia nhanh, chồng đĩa gyoza cao dần và Pô giơ đũa hét. Cấp 4 đèn lồng đỏ nháy như còi báo động, Cún Lu thò đầu lên quầy đọc tấm kifuda ghi “NGUY HIỂM”, rồi tấm thẻ lật úp lại thành “NGON ĐIÊN ĐẢO”",
+      "kết: cấp 5 góc từ trên cao nhìn xuống, hai má Pô phồng to rồi rớt bộp xuống mặt quầy như hai cái bánh mochi; ở outro Pô nhặt má gắn lại và gọi thêm bát nữa, nối thẳng về bát ramen ở frame 0 để video lặp liền mạch"
+    ],
+    "different": "Khác hn03 (cây giấy kirigami mọc trên bàn học, cốt truyện ngủ → học → ngủ): tập này là quầy ăn gỗ sẫm tương phản cao với đồ ăn 2.5D, cấu trúc bậc thang leo cấp thay vì biến hình một vật, Pô tương tác trực tiếp với bát đũa ở mọi cảnh, và cao trào là cú lật nghĩa của やばい do Cún Lu đọc chứ không nằm ở ánh sáng."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn01_ngon",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "NĂM CẤP ĐỘ KHEN NGON," },
+          { "t": "CẤP NĂM ÍT SÁCH DẠY!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "eat",
+          "pan": -0.18,
+          "speed": 1.06,
+          "gap": 0.14,
+          "say": "Năm cấp độ khen *ngon quá* trong tiếng Nhật — cấp năm ít sách dạy luôn á!",
+          "cues": [
+            { "do": "hook_slurp", "atSec": 0.02, "sfx": "slurp", "vol": 0.8 },
+            { "do": "hook_ladder", "on": "cấp năm", "sfx": "v5_sub_boom", "vol": 0.88 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn01_ngon",
+        "phase": "lv1",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lv1",
+          "po": "wave",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.28,
+          "say": "Cấp một lịch sự nhất là {ja}, dùng an toàn mọi lúc, nghĩa là *ngon*.",
+          "ja": {
+            "text": "おいしい",
+            "kanji": "おいしい",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv1_flip", "atSec": 0.0, "sfx": "flip", "vol": 0.82 },
+            { "do": "lv1_ok", "on": "an toàn", "sfx": "v5_debate_ding", "vol": 0.78 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn01_ngon",
+        "phase": "lv2",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lv2",
+          "po": "eat",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.28,
+          "say": "Cấp hai, húp một miếng là {ja}: thân mật với bạn bè, nghĩa là *ngon ghê*!",
+          "ja": {
+            "text": "うまい",
+            "kanji": "うまい",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv2_slurp", "on": "húp một miếng", "sfx": "slurp", "vol": 0.85 },
+            { "do": "lv2_flip", "on": "thân mật", "sfx": "flip", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn01_ngon",
+        "phase": "lv3",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lv3",
+          "po": "eureka",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.28,
+          "say": "Cấp ba, giới trẻ Nhật hay hét {ja}, nghĩa là *ngon cực kỳ luôn*!",
+          "ja": {
+            "text": "めっちゃうまい",
+            "kanji": "めっちゃうまい",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv3_pan", "atSec": 0.0, "sfx": "v5_whip_pan", "vol": 0.82 },
+            { "do": "lv3_stack", "on": "hay hét", "sfx": "v5_plates_stack", "vol": 0.88 },
+            { "do": "lv3_up", "on": "ngon cực kỳ luôn", "sfx": "level_up", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_quiz_tick",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "hn01_ngon",
+        "phase": "lv4",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lv4",
+          "po": "eureka",
+          "voice": "lu",
+          "pan": 0.18,
+          "speed": 1.05,
+          "gap": 0.30,
+          "ytSubNudge": "lv4_flip",
+          "say": "Cấp bốn là {ja}! Nghĩa gốc là *nguy hiểm*, nhưng gặp món đỉnh thì thành *ngon điên đảo*!",
+          "ja": {
+            "text": "やばい",
+            "kanji": "やばい",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv4_alarm", "on": "nguy hiểm", "sfx": "v5_sub_boom", "vol": 0.85 },
+            { "do": "lv4_flip", "on": "ngon điên đảo", "sfx": "jingle_reveal", "vol": 0.88 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_quiz_tick",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "hn01_ngon",
+        "phase": "lv5",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lv5",
+          "po": "cheer",
+          "pan": -0.16,
+          "speed": 1.04,
+          "gap": 0.32,
+          "say": "Cấp năm là {ja}, dịch sát là *ngon muốn rớt cả má xuống luôn*!",
+          "ja": {
+            "text": "ほっぺがおちそう",
+            "kanji": "ほっぺが落ちそう",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "lv5_flip", "atSec": 0.0, "sfx": "v5_paper_rip", "vol": 0.82 },
+            { "do": "lv5_cheeks", "on": "dịch sát", "sfx": "boing", "vol": 0.85 },
+            { "do": "lv5_done", "on": "xuống luôn", "sfx": "st_mission_clear", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "hn01_ngon",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ 3 CẶP TỪ NHẬT NGHE Y HỆT NHAU!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "cheer",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.06,
+          "say": "Cậu đang ở cấp mấy, một tới năm, bình luận đi!",
+          "cues": [
+            { "do": "ladder_pop", "on": "bình luận", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "eat",
+          "pan": -0.18,
+          "speed": 1.05,
+          "pace": "tight",
+          "say": "Đủ năm câu miễn phí trên *langoo.org* nha, tớ ăn thêm bát nữa đây!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 },
+            { "do": "loop_slurp", "on": "ăn thêm", "sfx": "slurp", "vol": 0.7 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NĂM CẤP ĐỘ KHEN NGON, CẤP NĂM ÍT SÁCH DẠY!",
+    "caption": "Khen ngon bằng tiếng Nhật mà chỉ biết mỗi おいしい thì mới ở cấp 1 thôi nha! 🍜 5 cấp độ khen “NGON QUÁ!”:\n\n1️⃣ おいしい (oishii) — Ngon (lịch sự, dùng an toàn mọi lúc)\n2️⃣ うまい (umai) — Ngon ghê (thân mật với bạn bè)\n3️⃣ めっちゃうまい (meccha umai) — Ngon cực kỳ luôn (giới trẻ)\n4️⃣ やばい (yabai) — Nghĩa gốc là nguy hiểm, gặp món đỉnh là ngon điên đảo\n5️⃣ ほっぺが落ちそう (hoppe ga ochisou) — Ngon muốn rớt cả má xuống luôn\n\nCậu đang ở cấp mấy? Bình luận bên dưới nha! 👇\nÔn đủ 5 câu miễn phí trên langoo.org.",
+    "hashtags": [
+      "#hocnhanhcungpo",
+      "#tiengnhatgiaotiep",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu đang khen ngon ở cấp mấy, từ 1 tới 5? Bình luận nha! 👇\n(Góc chuẩn Nhật: ăn với sếp hoặc người lớn tuổi thì dùng dạng lịch sự おいしいですね (oishii desu ne), món thật sự xuất sắc thì khen 絶品です (ぜっぴんです · zeppin desu). うまい và やばい là cách nói suồng sã, chỉ dùng với bạn bè, người thân. めっちゃ vốn là tiếng vùng Kansai, giờ giới trẻ cả nước đều dùng. やばい nghĩa gốc là “nguy hiểm, toang rồi”, nghĩa khen là cách dùng của giới trẻ nên phải nhìn ngữ cảnh. ほっぺが落ちそう là thành ngữ có thật, cũng hay gặp dạng ほっぺたが落ちる. Ôn đủ 5 câu miễn phí trên langoo.org!)"
+  }
+}

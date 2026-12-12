@@ -1,0 +1,169 @@
+{
+  "id": "sy05-gaman",
+  "day": 5,
+  "title": "Pô & 3.000 Yên #5 — Bạn thân dán lên trán Pô hai chữ “ngã mạn” (我慢)",
+  "format": "po-va-3000-yen",
+  "voice": "po-f5",
+  "bgm": "po_sakura_cafe",
+  "creative": {
+    "idea": "Băng chuyền sushi chạy ngang khung suốt tập không bao giờ dừng; cơn thèm của Pô là một cái đồng hồ áp suất, mỗi đĩa trôi qua kim nhích lên, tờ giấy 我慢 (viết bút lông đúng thứ tự nét) dán trên trán là cái van xả",
+    "moments": [
+      "hook: hai làn băng chuyền chạy ngược chiều nhau trước và sau lưng Pô, bàn tay bạn đập tờ giấy 我慢 lên trán, máy quay giật đẩy vào; tới “ngã mạn” cả khung đỏ lên, Pô phồng má xì khói",
+      "giữa: bút lông viết 我 rồi 慢 từng nét; trong đầu Pô đội vương miện giấy ngồi trên chồng đĩa rồi chồng đĩa sụp vì cái ví lộn ngược rơi đúng bảy đồng xu; ba đĩa が・ま・ん trôi trên băng chuyền sáng theo giọng Nhật; kim THÈM tụt về xanh; đĩa cá hồi trôi sát ống kính, chữ 我慢 kéo tay Pô lại hai lần",
+      "kết: đếm 12 đĩa tua nhanh, đĩa trứng cuộn thứ 13 trôi chậm, kim vọt đỏ, tờ giấy bay khỏi trán, Pô ăn; ví quay 700 → 580"
+    ],
+    "different": "Lần đầu chữ Hán được viết bằng nét bút lông theo đúng thứ tự nét (dữ liệu nét KanjiVG); lần đầu có một dụng cụ đo (kim áp suất) chạy theo lời suốt thân bài; băng chuyền là chuyển động nền không nghỉ của cả tập"
+  },
+  "word": {
+    "jp": "我慢",
+    "kana": "がまん",
+    "romaji": "gaman",
+    "meaning": "ráng nhịn"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "sy05_slap",
+        "lines": [
+          { "t": "BẠN THÂN DÁN" },
+          { "t": "LÊN TRÁN PÔ" },
+          { "t": "HAI CHỮ" },
+          { "t": "NGÃ MẠN", "accent": true }
+        ],
+        "note": "我慢"
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "angry",
+          "say": "Bạn thân dán lên trán Pô hai chữ *ngã mạn*!",
+          "tts": "Bạn thân dán lên trán mình hai chữ ngã mạn!",
+          "cues": [
+            { "do": "slap", "on": "dán", "sfx": "slap", "vol": 0.85 },
+            { "do": "rage", "on": "ngã mạn", "sfx": "anger_steam", "vol": 0.8, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": { "set": "sy05_brush", "wallet": 700, "note": "我慢" },
+      "beats": [
+        {
+          "id": "vaoquan",
+          "po": "nervous",
+          "say": "Ví còn *bảy trăm yên* mà Pô vẫn theo bạn vào quán sushi băng chuyền, vừa ngồi xuống thì bạn ấy viết hai chữ Hán rồi dán thẳng lên trán mình.",
+          "tts": "Ví còn bảy trăm yên mà Pô vẫn theo bạn vào quán su si băng chuyền, vừa ngồi xuống thì bạn ấy viết hai chữ Hán rồi dán thẳng lên trán mình.",
+          "cues": [
+            { "do": "wallet", "sfx": "pop", "vol": 0.6 },
+            { "do": "write", "on": "vừa ngồi", "sfx": "sy05_brush", "vol": 0.8 },
+            { "do": "stick", "on": "dán thẳng", "sfx": "slap", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": { "set": "sy05_crown", "wallet": 700, "note": "我慢", "hv": ["NGÃ", "MẠN"], "transition": "iris", "transitionColor": "#B8322C" },
+      "beats": [
+        {
+          "id": "ngaman",
+          "po": "smug",
+          "say": "Hai chữ đó đọc âm Hán Việt là ngã mạn, tức là *kiêu căng*, nên Pô giận lắm, mình nghèo chứ có kiêu với ai đâu.",
+          "cues": [
+            { "do": "hv", "on": "ngã mạn", "sfx": "pop", "vol": 0.7 },
+            { "do": "crown", "on": "kiêu căng", "sfx": "boing", "vol": 0.8 },
+            { "do": "angry", "on": "nên Pô giận" },
+            { "do": "collapse", "on": "mình nghèo", "sfx": "sy05_coins", "vol": 0.9 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": { "set": "sy05_gauge", "wallet": 700, "note": "我慢", "kana": ["が", "ま", "ん"], "meaning": "ráng nhịn", "transition": "dots", "transitionColor": "#F2C14E" },
+      "beats": [
+        {
+          "id": "doc",
+          "po": "think",
+          "say": "Bạn ấy cười rồi chỉ vào tờ giấy, đọc chậm cho Pô nghe: {ja}.",
+          "ja": { "text": "がまん", "kanji": "我慢", "speakers": [2] },
+          "cues": [
+            { "do": "point", "on": "chỉ vào", "sfx": "pop", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Thì ra trong tiếng Nhật, hai chữ này nghĩa là *ráng nhịn*, bạn ấy đang nhắc Pô nhịn bớt lại để giữ tiền đó nha.",
+          "tts": "Thì ra trong tiếng Nhật, hai chữ này nghĩa là ráng nhịn, bạn ấy đang nhắc mình nhịn bớt lại để giữ tiền đó nha.",
+          "cues": [
+            { "do": "meaning", "on": "ráng nhịn", "sfx": "jingle_reveal", "vol": 0.75 },
+            { "do": "valve", "on": "nhịn bớt", "sfx": "sy05_hiss", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": { "set": "sy05_resist", "wallet": 700, "walletAfter": 580, "note": "我慢", "meaning": "nhịn nào, nhịn nào", "price": 120 },
+      "beats": [
+        {
+          "id": "cahoi",
+          "po": "nervous",
+          "say": "Mỗi lần đĩa cá hồi chạy ngang mà thấy thèm, cậu cứ tự nhủ như người Nhật: {ja}, nghĩa là *nhịn nào, nhịn nào*.",
+          "ja": { "text": "がまん、がまん。", "kanji": "我慢、我慢。", "speakers": [2] },
+          "cues": [
+            { "do": "salmon", "sfx": "whoosh", "vol": 0.6 },
+            { "do": "reach", "on": "thấy thèm", "sfx": "heartbeat", "vol": 0.6 },
+            { "do": "nghia2", "on": "nhịn nào", "sfx": "pop", "vol": 0.6 }
+          ]
+        },
+        {
+          "id": "trungcuon",
+          "po": "nervous",
+          "say": "Pô nhịn được mười hai đĩa liền, tới đĩa thứ mười ba là trứng cuộn thì mình *chịu thua*, may mà đĩa đó chỉ có một trăm hai mươi yên.",
+          "tts": "Mình nhịn được mười hai đĩa liền, tới đĩa thứ mười ba là trứng cuộn thì mình chịu thua, may mà đĩa đó chỉ có một trăm hai mươi yên.",
+          "cues": [
+            { "do": "count", "on": "nhịn được", "sfx": "clock_fast", "vol": 0.6 },
+            { "do": "tamago", "on": "tới đĩa", "sfx": "ding_idea", "vol": 0.7 },
+            { "do": "lose", "on": "chịu thua", "sfx": "slurp", "vol": 0.8 },
+            { "do": "price", "on": "một trăm hai", "sfx": "sy05_coins", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "peach",
+      "props": {
+        "teaser": "TẬP CUỐI ▸ Hết tiền rồi mà Pô bị rủ đi ăn thịt nướng",
+        "wallet": { "from": 700, "to": 580 }
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Mình lưu hai chữ này vào thẻ ôn trên *langoo.org* rồi. Ví còn năm trăm tám, cậu theo dõi Pô nha, tập sau là biết mình có cháy túi hay không.",
+          "tts": "Mình lưu hai chữ này vào thẻ ôn trên langoo.org rồi. Ví còn năm trăm tám, cậu theo dõi Pô nha, tập sau là biết mình có cháy túi hay không.",
+          "cues": [
+            { "do": "stamp", "sfx": "jingle_langoo", "vol": 0.75 },
+            { "do": "wallet", "on": "năm trăm tám" }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "BẠN THÂN DÁN LÊN TRÁN PÔ HAI CHỮ NGÃ MẠN",
+    "caption": "Ví còn 700 yên mà Pô vẫn theo bạn vào quán sushi băng chuyền 🍣 Bạn viết 我慢 dán lên trán Pô, Pô đọc ra “ngã mạn” nên giận, ai dè tiếng Nhật がまん là ráng nhịn. Cậu nhịn được mấy đĩa? Theo dõi Pô để xem tập cuối ví còn bao nhiêu nha!",
+    "hashtags": ["hoctiengnhat", "tiengnhat", "hantu", "po3000yen", "langoo"],
+    "pinnedComment": "我慢 (がまん) là nhịn, chịu đựng: トイレを我慢する (nhịn đi vệ sinh), 我慢できない (không nhịn nổi). Gốc là từ nhà Phật giống “ngã mạn” của tiếng Việt (tâm kiêu căng vì chấp cái tôi), nhưng tiếng Nhật ngày nay hầu như chỉ còn dùng với nghĩa “nhịn”."
+  }
+}

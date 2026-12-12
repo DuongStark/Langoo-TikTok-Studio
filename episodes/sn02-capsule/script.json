@@ -1,0 +1,248 @@
+{
+  "id": "sn02-capsule",
+  "day": 2,
+  "title": "Ngủ trong cái hộp 2 mét, 39 người lạ sát vách! Tớ ngủ thử khách sạn con nhộng ở Tokyo",
+  "format": "po-thu-song-nhat",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sneaky_cat",
+  "word": {
+    "jp": "カプセルホテル · 消灯 · お静かに",
+    "kana": "かぷせるほてる・しょうとう・おしずかに",
+    "romaji": "kapuseru hoteru · shoutou · oshizukani",
+    "meaning": "khách sạn con nhộng · tắt đèn · giữ yên lặng"
+  },
+  "creative": {
+    "idea": "Cả tập là một mặt cắt nhà búp bê nhìn thẳng: bức tường 40 ô ngủ xếp đối xứng 5 tầng 8 cột, mỗi ô là một hộp đèn nhỏ có rèm kéo và số ô. Máy quay không rời bức tường này, chỉ lao vào hoặc lùi ra, và ánh sáng kể chuyện thay lời: vàng ấm lúc nhận phòng, tắt dần từng hàng lúc tắt đèn, rồi bật lại theo vòng xoắn ốc lấy ô 27 của tớ làm tâm khi báo thức reo. Ba từ tiếng Nhật đều là chữ có thật trong khách sạn (biển quầy lễ tân, bảng điện giờ tắt đèn, tấm biển dán trên tường), nên người xem học chữ đúng ở nơi sẽ gặp nó. Chỉ có một mình tớ, hoàn toàn 2D.",
+    "moments": [
+      "hook: toàn cảnh 40 ô đối xứng rồi máy quay lao thẳng vào ô 27 trong chưa tới 2 giây, cái đuôi của tớ thò ra ngoài rèm ngoe nguẩy, chữ bìa đóng xuống hai bên ô",
+      "giữa: bảng điện 消灯 sáng lên rồi 40 ô tắt đèn lần lượt từng hàng từ trên xuống, nhạc lắng hẳn chỉ còn tiếng thở; đúng lúc im nhất thì báo thức nổ, nhạc bật sang hài, 39 ô bật sáng theo vòng xoắn ốc từ ô 27 lan ra và 39 cặp mắt thò khỏi rèm cùng lúc",
+      "kết: tớ dán tấm biển お静かに lên trán, cúi đầu xin lỗi từng tầng, mộc SANG CHẤN #02 đập xuống; máy quay lùi về đúng toàn cảnh 40 ô của khung hình mở đầu, các ô tắt dần chỉ còn ô 27 sáng để video lặp liền mạch"
+    ],
+    "different": "Khác sn01-conbini (cửa hàng tiện lợi sáng choang, sự cố ở quầy thu ngân, nhịp nhanh đều từ đầu tới cuối): tập này là một khối kiến trúc đối xứng duy nhất nhìn theo mặt cắt, kể bằng ánh sáng bật tắt của 40 ô, và có một khoảng lặng thật sự trước cao trào (nhạc đêm rồi mới bật nhạc hài lúc báo thức). Khác hn04-cap-chu-cua (tường biển men sứ Showa, mẹo nhớ vẽ bằng mực tàu): ở đây không có mẹo nhớ chữ mà chữ Nhật xuất hiện như biển báo trong tình huống sống còn, và cao trào là cú bật đèn xoắn ốc chứ không phải cú sập cửa."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_sneaky_cat",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "sn02_capsule",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "NGỦ TRONG CÁI HỘP 2 MÉT," },
+          { "t": "39 NGƯỜI LẠ SÁT VÁCH!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "pan": -0.16,
+          "speed": 1.07,
+          "gap": 0.14,
+          "say": "Ngủ trong *cái hộp hai mét*, ba mươi chín người lạ nằm ngay sát vách!",
+          "cues": [
+            { "do": "dolly_in", "atSec": 0.02, "sfx": "whoosh", "vol": 0.8 },
+            { "do": "tail_out", "on": "ba mươi chín", "sfx": "v5_sub_boom", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_sneaky_cat",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "sn02_capsule",
+        "phase": "checkin",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "checkin",
+          "po": "point",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Chỗ tớ ngủ đêm nay gọi là {ja}, tức là *khách sạn con nhộng*: ô ngủ chỉ có rèm kéo, đồ đạc khóa hết trong tủ ロッカー.",
+          "tts": "Chỗ tớ ngủ đêm nay gọi là {ja}, tức là khách sạn con nhộng: ô ngủ chỉ có rèm kéo, đồ đạc khóa hết trong tủ rốc ca.",
+          "ja": {
+            "text": "かぷせるほてる",
+            "kanji": "カプセルホテル",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "front_sign", "atSec": 0.0, "sfx": "bell_shop", "vol": 0.8 },
+            { "do": "curtain_pull", "on": "rèm kéo", "sfx": "curtain_slide", "vol": 0.85 },
+            { "do": "locker_shut", "on": "khóa hết", "sfx": "v5_door_slam", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_sneaky_cat",
+      "bgmGainDb": 0.4,
+      "props": {
+        "set": "sn02_capsule",
+        "phase": "lightsout",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "lightsout",
+          "po": "sleepy",
+          "pan": -0.16,
+          "speed": 1.03,
+          "gap": 0.16,
+          "say": "Tối xuống, bảng điện hiện chữ {ja}, nghĩa là *giờ tắt đèn*, cả bốn mươi ô tối om, chỉ còn tiếng thở nhẹ.",
+          "ja": {
+            "text": "しょうとう",
+            "kanji": "消灯",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "shoutou_board", "atSec": 0.0, "sfx": "jingle_reveal", "vol": 0.72 },
+            { "do": "lights_off", "on": "tối om", "sfx": "light_switch", "vol": 0.88, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "sn02_capsule",
+        "phase": "alarm",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "alarm1",
+          "po": "shock",
+          "pan": -0.16,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Năm giờ sáng, báo thức tớ đặt chuông to *reo ầm lên*, tớ quên để chế độ rung!",
+          "cues": [
+            { "do": "alarm_ring", "atSec": 0.0, "sfx": "st_ringtone", "vol": 0.9 },
+            { "do": "phone_shake", "on": "reo ầm lên", "sfx": "impact", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "alarm2",
+          "po": "cry",
+          "pan": -0.16,
+          "speed": 1.06,
+          "gap": 0.14,
+          "say": "Ba mươi chín ô bật đèn sáng trưng theo vòng xoắn ốc, *ba mươi chín cặp mắt* thò ra nhìn tớ chằm chằm!",
+          "cues": [
+            { "do": "spiral_on", "on": "bật đèn", "sfx": "light_switch", "vol": 0.85 },
+            { "do": "eyes_out", "on": "ba mươi chín cặp mắt", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "sn02_capsule",
+        "phase": "quiet",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "quiet",
+          "po": "bow",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Trên tường có tấm biển ghi {ja}, nghĩa là *xin giữ yên lặng*, tớ dán thẳng lên trán, cúi đầu xin lỗi từng tầng!",
+          "ja": {
+            "text": "おしずかに",
+            "kanji": "お静かに",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "stamp": { "text": "SANG CHẤN #02 · 7/10", "tone": "red" },
+          "cues": [
+            { "do": "quiet_sign", "atSec": 0.0, "sfx": "v5_paper_rip", "vol": 0.8 },
+            { "do": "sign_forehead", "on": "dán thẳng", "sfx": "slap", "vol": 0.85 },
+            { "do": "bow_floors", "on": "từng tầng", "sfx": "sy02_thunk", "vol": 0.88 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "sn02_capsule",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ ĐI SUỐI NƯỚC NÓNG KHÔNG MẶC GÌ?!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "think",
+          "pan": -0.16,
+          "speed": 1.06,
+          "gap": 0.06,
+          "say": "Cậu có dám ngủ trong cái hộp hai mét này không, bình luận nha!",
+          "cues": [
+            { "do": "gallery_pop", "on": "bình luận", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "wave",
+          "pan": -0.16,
+          "speed": 1.06,
+          "pace": "tight",
+          "say": "Lưu mẹo sinh tồn ở Nhật trên *langoo.org* và theo dõi tớ nha!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 },
+            { "do": "loop_dim", "on": "theo dõi", "sfx": "st_mission_clear", "vol": 0.7 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NGỦ TRONG CÁI HỘP 2 MÉT, 39 NGƯỜI LẠ SÁT VÁCH!",
+    "caption": "Ngủ trong cái hộp 2 mét, 39 người lạ nằm ngay sát vách! Tớ ngủ thử khách sạn con nhộng ở Tokyo và báo thức reo ầm lúc 5 giờ sáng...\n\n3 chữ phải biết trước khi ngủ khách sạn con nhộng:\n1. カプセルホテル (かぷせるほてる · kapuseru hoteru) = khách sạn con nhộng\n2. 消灯 (しょうとう · shoutou) = tắt đèn, giờ tắt đèn\n3. お静かに (おしずかに · oshizukani) = xin giữ yên lặng\n\nMẹo sinh tồn: ô ngủ chỉ có rèm kéo chứ không có khóa, đồ đạc cất hết vào tủ ロッカー (rokkaa), và nhớ để báo thức ở chế độ rung!\n\nCậu có dám ngủ trong cái hộp 2 mét này một đêm không? Bình luận nha!\nLưu mẹo sinh tồn ở Nhật miễn phí trên langoo.org.",
+    "hashtags": [
+      "#pothusongnhat",
+      "#khachsanconnhong",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu có dám ngủ trong cái hộp 2 mét này một đêm không? Kể tớ nghe nha!\n(Góc chuẩn Nhật: カプセルホテル (かぷせるほてる) là khách sạn con nhộng, ra đời ở Osaka năm 1979, ban đầu dành cho dân văn phòng lỡ chuyến tàu cuối. Mỗi ô thường dài khoảng 2 mét, rộng và cao khoảng 1 mét, vừa đủ để nằm và ngồi dậy. Ô ngủ thường không có khóa mà chỉ có rèm hoặc mành kéo, nên hành lý và đồ quý phải cất vào tủ khóa ロッカー (ろっかー). 消灯 (しょうとう) nghĩa là tắt đèn; 消灯時間 (しょうとうじかん) là giờ tắt đèn, sau giờ này mọi người nói nhỏ và hạn chế đi lại. お静かに (おしずかに) là cách nói lịch sự của xin giữ yên lặng, câu đầy đủ là お静かにお願いします (おしずかにおねがいします). Vách ô rất mỏng nên phép lịch sự quan trọng nhất là: điện thoại để マナーモード (まなーもーど, chế độ im lặng), báo thức để rung, không nghe gọi trong ô và không sột soạt túi ni lông lúc nửa đêm. Lưu mẹo sinh tồn ở Nhật miễn phí trên langoo.org!)"
+  }
+}

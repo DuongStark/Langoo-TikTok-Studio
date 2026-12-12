@@ -1,0 +1,202 @@
+{
+  "id": "jl01-ga-wa",
+  "day": 1,
+  "title": "Bẫy Đề JLPT #1 — だれ（　）来ましたか: điền は là mất điểm",
+  "format": "bay-de-jlpt",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "誰が来ましたか",
+    "kana": "だれがきましたか",
+    "romaji": "dare ga kimashita ka",
+    "meaning": "ai đã đến?"
+  },
+  "creative": {
+    "idea": "Mặt bàn học nhìn từ trên xuống, tờ đề trắc nghiệm nằm giữa, và một cây đèn bàn thật là nhân vật chính: が được dạy như ánh đèn rọi vào thứ mình chưa biết. Đèn quay đầu theo đúng lời Pô, vệt sáng trượt từ だれ sang 田中さん, còn は thì đứng ngoài vùng sáng.",
+    "moments": [
+      "hook: tờ đề rung, ô は bị gạch đỏ và đóng dấu -1 điểm ngay khi Pô nói mất điểm, cây bút chì lơ lửng giữa hai ô tròn",
+      "giữa: đèn bàn bật tách, quay đầu rọi vào だれ; khi Pô trả lời, vệt sáng trượt ngang sang 田中さん; ở lượt hai đèn tắt bớt và chữ 田中さん được kẹp thẻ chủ đề は",
+      "kết: đèn tắt, tờ đề gấp lại thành thẻ ghi nhớ một dòng; bút chì tô kín ô が đúng như khung mở đầu"
+    ],
+    "different": "Chưa tập nào dùng một đồ vật có thật trên bàn học (đèn bàn) làm phép ẩn dụ ngữ pháp: ánh sáng = thông tin mới. Series mới dạy trực diện, giây 0 là câu đề thật sự để người xem tự chọn."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "jl01_lamp",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [{ "t": "ĐIỀN は LÀ" }, { "t": "MẤT ĐIỂM!", "accent": true }]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.12,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Điền *は vào chỗ này là mất điểm* đó! Cậu chọn は hay が?",
+          "tts": "Điền oa vào chỗ này là mất điểm đó! Cậu chọn oa hay ga?",
+          "cues": [
+            { "do": "sheet_slam", "atSec": 0.0, "sfx": "slap", "vol": 0.8 },
+            { "do": "minus_point", "on": "mất điểm", "sfx": "buzzer_wrong", "vol": 0.72 },
+            { "do": "choose", "on": "Cậu chọn", "sfx": "pop", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": { "set": "jl01_lamp", "phase": "ask", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.12,
+          "speed": 1.05,
+          "gap": 0.1,
+          "say": "Đề hỏi *ai đã đến?* Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "countdown": 3,
+          "cues": [
+            { "do": "ask_mean", "on": "ai đã đến", "sfx": "pop", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": { "set": "jl01_lamp", "phase": "reveal", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "point",
+          "pan": -0.12,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *が*: {ja}. Ai chọn は là dính bẫy rồi!",
+          "tts": "Đáp án là ga: {ja}. Ai chọn oa là dính bẫy rồi!",
+          "ja": { "text": "だれがきましたか", "kanji": "誰が来ましたか", "speakers": [2], "pan": 0.0 },
+          "cues": [
+            { "do": "fill_ga", "atSec": 0.0, "sfx": "correct", "vol": 0.75, "musicBreak": true },
+            { "do": "trap", "on": "dính bẫy", "sfx": "slap", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": { "set": "jl01_lamp", "phase": "rule", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.12,
+          "speed": 1.04,
+          "gap": 0.12,
+          "say": "Mẹo nhớ nè: が như cái đèn bàn, rọi vào thứ mình *chưa biết*. だれ là ai thì mình đâu biết, nên luôn đi với が.",
+          "tts": "Mẹo nhớ nè: ga như cái đèn bàn, rọi vào thứ mình chưa biết. Đa rê là ai thì mình đâu biết, nên luôn đi với ga.",
+          "cues": [
+            { "do": "lamp_on", "on": "đèn bàn", "sfx": "light_switch", "vol": 0.8 },
+            { "do": "lamp_dare", "on": "chưa biết", "sfx": "whoosh", "vol": 0.6 },
+            { "do": "dare_ga", "on": "luôn đi", "sfx": "tick_wood", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "doreg",
+          "po": "eat",
+          "pan": -0.12,
+          "speed": 1.04,
+          "gap": 0.12,
+          "say": "なに hay どれ làm chủ ngữ cũng vậy, ví dụ {ja}, nghĩa là *món nào ngon?*",
+          "tts": "Na ni hay đô rê làm chủ ngữ cũng vậy, ví dụ {ja}, nghĩa là món nào ngon?",
+          "ja": { "text": "どれがおいしいですか", "kanji": "どれがおいしいですか", "speakers": [13], "pan": 0.0 },
+          "cues": [
+            { "do": "dore_in", "on": "どれ", "sfx": "pop", "vol": 0.7 },
+            { "do": "dore_mean", "on": "món nào ngon", "sfx": "sparkle", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": { "set": "jl01_lamp", "phase": "answer", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "answer",
+          "po": "proud",
+          "pan": -0.12,
+          "speed": 1.04,
+          "gap": 0.12,
+          "say": "Lúc trả lời, đèn rọi sang người vừa đến nên vẫn dùng が: {ja}, nghĩa là *Tanaka đến rồi*.",
+          "tts": "Lúc trả lời, đèn rọi sang người vừa đến nên vẫn dùng ga: {ja}, nghĩa là Tanaka đến rồi.",
+          "ja": { "text": "たなかさんがきました", "kanji": "田中さんが来ました", "speakers": [2], "pan": 0.0 },
+          "cues": [
+            { "do": "lamp_tanaka", "on": "rọi sang", "sfx": "whoosh", "vol": 0.65 },
+            { "do": "tanaka_mean", "on": "Tanaka đến rồi", "sfx": "pop", "vol": 0.6 }
+          ]
+        },
+        {
+          "id": "contrast",
+          "po": "think",
+          "pan": -0.12,
+          "speed": 1.04,
+          "gap": 0.12,
+          "say": "Còn đã biết là Tanaka, chỉ hỏi bạn ấy có đến không, thì Tanaka thành *chủ đề*, dùng は: {ja}, nghĩa là Tanaka có đến không?",
+          "tts": "Còn đã biết là Tanaka, chỉ hỏi bạn ấy có đến không, thì Tanaka thành chủ đề, dùng oa: {ja}, nghĩa là Tanaka có đến không?",
+          "ja": { "text": "たなかさんはきましたか", "kanji": "田中さんは来ましたか", "speakers": [13], "pan": 0.0 },
+          "cues": [
+            { "do": "lamp_dim", "on": "đã biết", "sfx": "light_switch", "vol": 0.6 },
+            { "do": "topic_tag", "on": "chủ đề", "sfx": "flip", "vol": 0.7 },
+            { "do": "contrast_mean", "on": "Tanaka có đến không", "sfx": "pop", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": { "set": "jl01_lamp", "phase": "outro", "noSceneSfx": true, "teaser": "TẬP SAU ▸ 開いて hay 開けて?" },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "cheer",
+          "pan": -0.12,
+          "speed": 1.06,
+          "gap": 0.06,
+          "say": "Cậu chọn đúng không? Comment cho Pô biết nha!",
+          "tts": "Cậu chọn đúng không? Comment cho mình biết nha!",
+          "cues": [{ "do": "card_fold", "atSec": 0.0, "sfx": "page_turn", "vol": 0.7 }]
+        },
+        {
+          "id": "cta2",
+          "po": "proud",
+          "pan": -0.12,
+          "speed": 1.06,
+          "pace": "tight",
+          "say": "Dạng câu này có trong đề N5, cậu vào *langoo.org*, mục Luyện thi, làm thêm vài câu nha!",
+          "tts": "Dạng câu này có trong đề en năm, cậu vào langoo.org, mục Luyện thi, làm thêm vài câu nha!",
+          "cues": [{ "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.75 }]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐIỀN は LÀ MẤT ĐIỂM! だれ（　）来ましたか",
+    "caption": "Bẫy Đề JLPT #1: だれ（　）来ましたか — điền は hay が?\n\nĐáp án: が → 誰が来ましたか (だれがきましたか) = Ai đã đến?\n\nMẹo nhớ: が như cái đèn bàn, rọi vào thứ mình CHƯA BIẾT. Từ để hỏi (だれ, なに, どれ) làm chủ ngữ thì luôn đi với が.\n• どれがおいしいですか = Món nào ngon?\n• Trả lời: 田中さんが来ました = Tanaka đến rồi.\n• Đã biết là Tanaka, chỉ hỏi có đến không: 田中さんは来ましたか = Tanaka có đến không?\n\nLuyện thêm dạng điền trợ từ trong đề N5 ở mục Luyện thi trên langoo.org.",
+    "hashtags": ["#baydejlpt", "#jlptn5", "#hoctiengnhat", "#meopo", "#langoo"],
+    "pinnedComment": "Cậu chọn は hay が? Comment cho Pô biết nha!\n(Nói đủ hơn: từ để hỏi như 誰・何・どれ・どこ khi làm chủ ngữ thì đi với が, không đi với は (誰は来ましたか là sai). Câu trả lời cũng giữ が vì đó là thông tin mới. Còn khi chủ ngữ đã biết và mình hỏi về nó thì dùng は: 田中さんは来ましたか. Chuyện は/が còn nhiều trường hợp khác nữa, mẹo đèn bàn chỉ là cách nhớ cho dạng câu hỏi này thôi nha. Làm thêm câu điền trợ từ ở mục Luyện thi trên langoo.org.)"
+  }
+}

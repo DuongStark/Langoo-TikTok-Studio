@@ -1,0 +1,244 @@
+{
+  "id": "ph10-yoiotoshi",
+  "day": 14,
+  "title": "Chuyện Của Pô — よいお年を: chúc Tết sớm, cả phòng bật cười",
+  "format": "chuyen-cua-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_ramen_lofi",
+  "word": {
+    "jp": "良いお年を",
+    "kana": "よいおとしを",
+    "romaji": "yoi otoshi o",
+    "meaning": "chúc năm mới tốt lành (nói trước Tết)"
+  },
+  "creative": {
+    "idea": "Văn phòng Nhật ngày làm việc cuối năm, giữa phòng là một đồng hồ cát khổng lồ: cát còn chảy là năm cũ, chảy hết là sang năm mới. Câu chúc nào đúng hay sai tùy hạt cát đang ở nửa nào.",
+    "moments": [
+      "hook: Pô hô to あけましておめでとう, đồng hồ cát còn đầy nửa trên, cả phòng bật cười, đèn văn phòng nháy",
+      "giữa: đồng hồ cát lật ngược để chỉ ranh giới mùng một; câu よいお年を hiện ở nửa trên, あけまして ở nửa dưới",
+      "kết: hạt cát cuối cùng rơi xuống, Pô cúi chào; thẻ tổng kết + langoo.org"
+    ],
+    "different": "Lần đầu dùng đồng hồ cát làm trục thời gian để dạy câu chúc theo mốc ngày."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "ph10_hourglass",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          {
+            "t": "CHÚC TẾT SỚM,"
+          },
+          {
+            "t": "CẢ PHÒNG CƯỜI!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Pô chúc Tết sớm, *cả phòng bật cười*!",
+          "tts": "Mình chúc Tết sớm, cả phòng bật cười!",
+          "cues": [
+            {
+              "do": "cheer",
+              "sfx": "v5_pop_vote",
+              "vol": 0.7,
+              "atSec": 0.0
+            },
+            {
+              "do": "laugh",
+              "sfx": "boing",
+              "vol": 0.8,
+              "on": "cả phòng bật cười"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "ph10_hourglass",
+        "phase": "story",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "setup",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ngày làm việc cuối năm, lúc chào đồng nghiệp ra về, Pô hô thật to: {ja}",
+          "tts": "Ngày làm việc cuối năm, lúc chào đồng nghiệp ra về, mình hô thật to: {ja}",
+          "ja": {
+            "text": "あけましておめでとうございます",
+            "kanji": "あけましておめでとうございます",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "shout",
+              "sfx": "v5_pop_vote",
+              "vol": 0.7,
+              "on": "hô thật to"
+            }
+          ]
+        },
+        {
+          "id": "wrong",
+          "po": "cry",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Ai dè câu này chỉ nói *từ mùng một Tết* trở đi, khi năm mới đã tới rồi.",
+          "cues": [
+            {
+              "do": "flip_glass",
+              "sfx": "flip",
+              "vol": 0.7,
+              "on": "từ mùng một"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Trước Tết, lần cuối gặp nhau thì chúc {ja}, nghĩa là *chúc năm mới tốt lành*.",
+          "ja": {
+            "text": "よいおとしを",
+            "kanji": "良いお年を",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "right_card",
+              "sfx": "correct",
+              "vol": 0.7,
+              "on": "lần cuối gặp"
+            }
+          ]
+        },
+        {
+          "id": "full",
+          "po": "bow",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Dạng đầy đủ là {ja}, nghĩa là *chúc cậu đón năm mới thật tốt lành*.",
+          "ja": {
+            "text": "よいおとしをおむかえください",
+            "kanji": "良いお年をお迎えください",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "full_card",
+              "sfx": "flip",
+              "vol": 0.7,
+              "on": "Dạng đầy đủ"
+            }
+          ]
+        },
+        {
+          "id": "tip",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Mẹo nè: cát *còn chảy* là năm cũ thì chúc よいお年を, chảy hết sang năm mới mới nói あけまして.",
+          "tts": "Mẹo nè: cát còn chảy là năm cũ thì chúc yo i o to shi o, chảy hết sang năm mới mới nói a ke ma shi te.",
+          "cues": [
+            {
+              "do": "sand",
+              "sfx": "sparkle",
+              "vol": 0.7,
+              "on": "còn chảy"
+            },
+            {
+              "do": "newyear",
+              "sfx": "jingle_reveal",
+              "vol": 0.6,
+              "on": "sang năm mới"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "ph10_hourglass",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Pô lưu hai câu chúc này trên *langoo.org* rồi, cậu lưu theo để chúc cho đúng lúc nha!",
+          "tts": "Mình lưu hai câu chúc này trên langoo.org rồi, cậu lưu theo để chúc cho đúng lúc nha!",
+          "cues": [
+            {
+              "do": "sum",
+              "atSec": 0.0,
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "CHÚC TẾT SỚM, CẢ PHÒNG CƯỜI! 良いお年を",
+    "caption": "Chào đồng nghiệp ngày cuối năm, Pô hô あけましておめでとう… và cả phòng bật cười.\n\n• Trước Tết, lần cuối gặp nhau: 良いお年を (よいおとしを) = Chúc năm mới tốt lành\n• Đầy đủ, lịch sự: 良いお年をお迎えください\n• Từ mùng 1 trở đi: あけましておめでとうございます\n\nTuần này nhớ chúc 良いお年を nha! Lưu hai câu này trên langoo.org.",
+    "hashtags": [
+      "#chuyencuapo",
+      "#tetonhat",
+      "#yoiotoshio",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chúc Tết bạn Nhật bằng câu nào? Kể Pô nghe!\n(Nói đủ hơn: 良いお年を là dạng rút gọn của 良いお年をお迎えください, dùng khi chia tay ai đó trước năm mới, thường từ giữa tháng 12. あけましておめでとうございます chỉ nói khi năm mới đã sang, thường trong mấy ngày đầu tháng 1. Nhà có tang thì người Nhật tránh câu chúc mừng năm mới.)"
+  }
+}

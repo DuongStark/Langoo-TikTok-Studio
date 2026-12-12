@@ -1,0 +1,290 @@
+{
+  "id": "hn05-lech-1-phach",
+  "day": 6,
+  "title": "Đọc lệch 1 phách, biến chồng thành tù nhân! 3 cặp tiếng Nhật cực dễ lú",
+  "format": "hoc-nhanh-cung-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "しゅじん vs しゅうじん · おばさん vs おばあさん · きて vs きって",
+    "kana": "しゅじん・しゅうじん / おばさん・おばあさん / きて・きって",
+    "romaji": "shujin/shūjin · obasan/obāsan · kite/kitte",
+    "meaning": "3 cặp lệch 1 phách đổi hẳn nghĩa"
+  },
+  "creative": {
+    "idea": "Cả tập diễn ra trên một bàn khuông nhạc gỗ cổ vẽ 2D bằng màu nước và mực tàu: năm dòng kẻ là năm thớ gỗ sẫm, bên phải là máy đếm nhịp Metronome hình tháp với kim lắc qua lại. Mỗi chữ kana là một nốt mực tàu rơi xuống khuông đúng một nhịp kim lắc, nên người xem đếm được phách bằng mắt và bằng tai. Khi chữ bị kéo dài hay khựng lại, khuông nhạc giãn thêm đúng một ô, kim lắc thêm một nhịp, và bức tranh màu nước phía trên loang mực đổi sang nghĩa mới (chồng thành tù nhân, cô thành bà, lời gọi đến thành con tem). Chỉ có một mình Pô, hoàn toàn 2D, không dùng emoji.",
+    "moments": [
+      "hook: kim máy đếm nhịp lắc gắt trên bàn khuông nhạc gỗ, bức chân dung màu nước của anh chồng lật một phát thành áo sọc tù nhân sau song sắt mực tàu ngay trong 2 giây đầu, chữ bìa hiện đủ từ frame 0",
+      "giữa: cặp một, ba nốt mực しゅ・じ・ん rơi theo ba nhịp kim, rồi nốt う chen vào làm khuông giãn thành bốn ô và song sắt sập xuống; cặp hai, chữ あ kéo dài nhỏ mực thành nốt thứ năm, tranh cô trẻ loang mực thành bà cụ đang liếc; cặp ba, kim đứng khựng một nhịp ở ô trống của っ rồi con tem thư dán bộp lên khuông; mẹo nhớ, kim lắc đều và cả ba cặp sáng lần lượt theo từng phách",
+      "kết: ba cặp nốt nằm đủ trên khuông gỗ, kim máy đếm nhịp lắc gắt trở lại và bức chân dung quay về hình anh chồng, đúng khung hình mở đầu để video lặp liền mạch"
+    ],
+    "different": "Khác hn04-cap-chu-cua (tường biển sắt men sứ Showa, gỉ sét và đinh tán, sự cố thang máy kẹp sếp, dạy chữ Hán theo cặp trái nghĩa): tập này dạy phát âm chứ không dạy mặt chữ, chất liệu là gỗ cổ, màu nước và mực tàu loang, trò chính là nhịp thời gian nhìn thấy được qua kim máy đếm nhịp và ô phách trên khuông nhạc, cú hài nằm ở bức tranh loang mực đổi nghĩa khi thừa đúng một phách thay vì cú sập cửa."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn05_metronome",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "ĐỌC LỆCH 1 PHÁCH," },
+          { "t": "BIẾN CHỒNG THÀNH TÙ NHÂN!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.16,
+          "speed": 1.07,
+          "gap": 0.14,
+          "say": "Đọc lệch một phách, biến *chồng thành tù nhân* — ba cặp tiếng Nhật cực dễ lú!",
+          "cues": [
+            { "do": "metro_swing", "atSec": 0.02, "sfx": "tick_wood", "vol": 0.8 },
+            { "do": "portrait_flip", "on": "chồng thành", "sfx": "flip", "vol": 0.85 },
+            { "do": "bars_slam", "on": "tù nhân", "sfx": "v5_door_slam", "vol": 0.9 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn05_metronome",
+        "phase": "pair1",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "p1a",
+          "po": "point",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Cặp một siêu nguy hiểm: đọc ngắn gọn ba phách {ja} là *chồng của mình*.",
+          "ja": {
+            "text": "しゅじん",
+            "kanji": "主人",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "p1_staff", "atSec": 0.0, "sfx": "slap", "vol": 0.82 },
+            { "do": "p1_three", "on": "ba phách", "sfx": "tick_wood", "vol": 0.8 },
+            { "do": "p1_husband", "on": "chồng của mình", "sfx": "pop", "vol": 0.78 }
+          ]
+        },
+        {
+          "id": "p1b",
+          "po": "panic",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Kéo dài thêm đúng một phách thành {ja} là biến ngay thành *tù nhân* luôn đó!",
+          "ja": {
+            "text": "しゅうじん",
+            "kanji": "囚人",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "p1_stretch", "on": "Kéo dài", "sfx": "whoosh", "vol": 0.78 },
+            { "do": "p1_prisoner", "on": "tù nhân", "sfx": "v5_door_slam", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn05_metronome",
+        "phase": "pair2",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "p2a",
+          "po": "cheer",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Cặp hai dễ ăn đòn nhất: bốn phách gọn {ja} là gọi *cô hoặc dì*.",
+          "ja": {
+            "text": "おばさん",
+            "kanji": "おばさん",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "p2_staff", "atSec": 0.0, "sfx": "slap", "vol": 0.82 },
+            { "do": "p2_aunt", "on": "cô hoặc dì", "sfx": "v5_debate_ding", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "p2b",
+          "po": "cry",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "ytSubNudge": "p2_grandma",
+          "say": "Kéo dài chữ a thành {ja} là gọi thẳng *bà ngoại*, cẩn thận kẻo bị liếc nha!",
+          "ja": {
+            "text": "おばあさん",
+            "kanji": "おばあさん",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "p2_stretch", "on": "Kéo dài", "sfx": "whoosh", "vol": 0.78 },
+            { "do": "p2_grandma", "on": "bà ngoại", "sfx": "v5_debate_buzzer", "vol": 0.8 },
+            { "do": "p2_glare", "on": "bị liếc", "sfx": "v5_sub_boom", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "hn05_metronome",
+        "phase": "pair3",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "p3a",
+          "po": "wave",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Cặp ba dính âm ngắt: đọc liền mạch {ja} nghĩa là *hãy đến đây*.",
+          "ja": {
+            "text": "きて",
+            "kanji": "来て",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "p3_staff", "atSec": 0.0, "sfx": "slap", "vol": 0.82 },
+            { "do": "p3_come", "on": "hãy đến đây", "sfx": "pop", "vol": 0.78 }
+          ]
+        },
+        {
+          "id": "p3b",
+          "po": "eureka",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Khựng nhẹ một phách ở giữa thành {ja} lại hóa thành *con tem thư*!",
+          "ja": {
+            "text": "きって",
+            "kanji": "切手",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "p3_stop", "on": "Khựng nhẹ", "sfx": "tick", "vol": 0.8 },
+            { "do": "p3_stamp", "on": "con tem thư", "sfx": "jingle_reveal", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "hn05_metronome",
+        "phase": "tip",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "tip",
+          "po": "proud",
+          "pan": -0.16,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Mẹo nhớ cực nhanh: tiếng Nhật đếm đều từng phách như *máy đếm nhịp*, kéo dài hay khựng một nhịp là đổi nghĩa liền!",
+          "cues": [
+            { "do": "tip_metro", "atSec": 0.0, "sfx": "clock_fast", "vol": 0.7 },
+            { "do": "tip_beat", "on": "máy đếm nhịp", "sfx": "tick_wood", "vol": 0.8 },
+            { "do": "tip_done", "on": "đổi nghĩa", "sfx": "st_mission_clear", "vol": 0.82 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "hn05_metronome",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ 5 CẤP ĐỘ XIN LỖI: CÚI SAI GÓC LÀ TOANG!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "think",
+          "pan": -0.16,
+          "speed": 1.06,
+          "gap": 0.06,
+          "say": "Cậu từng đọc nhầm cô thành bà bao giờ chưa, bình luận thú nhận đi!",
+          "cues": [
+            { "do": "gallery_pop", "on": "thú nhận", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "wave",
+          "pan": -0.16,
+          "speed": 1.06,
+          "pace": "tight",
+          "say": "Luyện phát âm chuẩn từng phách miễn phí trên *langoo.org* nha!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "ĐỌC LỆCH 1 PHÁCH, BIẾN CHỒNG THÀNH TÙ NHÂN!",
+    "caption": "Đọc lệch một phách, biến chồng thành tù nhân! Ba cặp tiếng Nhật chỉ hơn kém nhau đúng một phách mà đổi hẳn nghĩa:\n\n1. しゅじん (shujin · 主人) = chồng của mình / しゅうじん (shūjin · 囚人) = tù nhân\n2. おばさん (obasan) = cô, dì / おばあさん (obāsan) = bà\n3. きて (kite · 来て) = hãy đến đây / きって (kitte · 切手) = con tem thư\n\nMẹo: tiếng Nhật đếm đều từng phách như máy đếm nhịp, kéo dài hay khựng một nhịp là đổi nghĩa liền.\n\nCậu từng đọc nhầm cô thành bà bao giờ chưa? Bình luận thú nhận đi!\nLuyện phát âm chuẩn từng phách miễn phí trên langoo.org.",
+    "hashtags": [
+      "#hocnhanhcungpo",
+      "#phatamtiengnhat",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu từng đọc nhầm cô thành bà, hay chồng thành tù nhân bao giờ chưa? Thú nhận đi nha!\n(Góc chuẩn Nhật: tiếng Nhật không đếm theo âm tiết mà đếm theo phách, gọi là mora (拍, はく); mỗi chữ kana thường là một phách và các phách dài gần bằng nhau, riêng âm ghép như しゅ chỉ tính một phách, còn ん tự nó là một phách. しゅじん (主人) có ba phách しゅ・じ・ん, nghĩa là chồng của mình, cũng có nghĩa là người chủ; ngày nay nhiều người dùng 夫 (おっと) cho trung tính hơn. しゅうじん (囚人) có bốn phách しゅ・う・じ・ん, nghĩa là tù nhân. Phách kéo dài đó gọi là trường âm 長音 (ちょうおん): nguyên âm được giữ thêm đúng một phách. おばさん bốn phách là cô, dì, bác gái hoặc cách gọi phụ nữ trung niên; おばあさん năm phách là bà, cả bà nội lẫn bà ngoại, hoặc cách gọi cụ bà. きて (来て) hai phách là thể て của 来る, dùng để gọi ai đó đến; きって (切手) ba phách là con tem. Chữ っ nhỏ là âm ngắt 促音 (そくおん): miệng khựng lại im lặng đúng một phách trước phụ âm kế tiếp, và khoảng lặng đó vẫn được đếm là một phách. Luyện nghe và nhại từng phách miễn phí trên langoo.org!)"
+  }
+}

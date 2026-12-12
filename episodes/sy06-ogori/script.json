@@ -1,0 +1,244 @@
+{
+  "id": "sy06-ogori",
+  "day": 6,
+  "title": "Pô & 3.000 yên #6 — Hết tiền rồi mà bị rủ đi ăn thịt nướng (tập cuối)",
+  "format": "po-va-3000-yen",
+  "voice": "po-f5",
+  "bgm": "po_comedy_bounce",
+  "creative": {
+    "idea": "Máy quay nằm ngay mép vỉ nướng nhìn qua khói: khói che rồi kéo ra như rèm để lộ câu Nhật, thịt đập xuống là che ống kính, lửa than bùng lên đốt sáng chữ おごり, cái ví ¥580 đứng im giữa cơn bão đồ ăn",
+    "moments": [
+      "hook: khói cuộn kín khung đang tan, ví Pô dốc ngược rơi đúng một đồng xu keng lên vỉ, miếng thịt to đập sát ống kính làm cả khung ửng cam",
+      "giữa: mặt Pô méo sau ly nước lọc và thực đơn bị gạch hết giá; khói dạt hai bên như kéo rèm để lộ 今日は私のおごり; lửa bùng, chữ おごり cháy trên than, hóa đơn bay sang phía bạn; ba đĩa thịt, hai bát cơm, một cây kem ập vào quanh cái ví đứng im",
+      "kết: bàn tay vỗ vai làm Pô đông cứng, hóa đơn bữa nay xổ dài chạm đất, dấu SỐNG SÓT ✓ ¥580 đóng xuống"
+    ],
+    "different": "Lần đầu máy quay đặt ở mặt vỉ nướng và khói là vật chuyển cảnh; lần đầu chữ Nhật cháy sáng trên than hồng; tập kết của loạt ví tiền, con số không đổi mới là cú lật"
+  },
+  "word": {
+    "jp": "奢り",
+    "kana": "おごり",
+    "romaji": "ogori",
+    "meaning": "tớ bao"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sy06_hook",
+        "lines": [
+          { "t": "HẾT TIỀN RỒI MÀ PÔ" },
+          { "t": "BỊ RỦ ĐI ĂN", "accent": true },
+          { "t": "THỊT NƯỚNG", "accent": true }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "say": "Hết tiền rồi mà Pô bị *rủ đi ăn thịt nướng*!",
+          "tts": "Hết tiền rồi mà mình bị rủ đi ăn thịt nướng!",
+          "cues": [
+            { "do": "coin", "on": "rồi", "sfx": "sy06_coin", "vol": 0.8 },
+            { "do": "flare", "on": "rủ đi", "sfx": "hot_sizzle", "vol": 0.55 },
+            { "do": "meat", "on": "thịt nướng", "sfx": "impact", "vol": 0.6, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sy06_water",
+        "wallet": 580,
+        "menu": [
+          { "jp": "カルビ", "vi": "sườn bò", "yen": 980 },
+          { "jp": "ロース", "vi": "thăn bò", "yen": 880 },
+          { "jp": "タン塩", "vi": "lưỡi bò", "yen": 1200 },
+          { "jp": "ハラミ", "vi": "thịt hoành", "yen": 780 },
+          { "jp": "お水", "vi": "nước lọc", "yen": 0 }
+        ]
+      },
+      "beats": [
+        {
+          "id": "nuoc",
+          "po": "nervous",
+          "say": "Trong ví chỉ còn *580 yên*, nên cả buổi Pô chỉ dám gọi đúng một ly nước lọc miễn phí, ngồi nhìn thịt của người ta xèo xèo trên vỉ.",
+          "tts": "Trong ví chỉ còn năm trăm tám mươi yên, nên cả buổi Pô chỉ dám gọi đúng một ly nước lọc miễn phí, ngồi nhìn thịt của người ta xèo xèo trên vỉ.",
+          "cues": [
+            { "do": "menu", "on": "chỉ còn", "sfx": "whoosh", "vol": 0.55 },
+            { "do": "strike", "on": "nên cả buổi", "sfx": "swish_fast", "vol": 0.6 },
+            { "do": "glass", "on": "một ly", "sfx": "pop", "vol": 0.7 },
+            { "do": "grill", "on": "ngồi nhìn", "sfx": "hot_sizzle", "vol": 0.6 },
+            { "do": "growl", "on": "xèo xèo", "sfx": "stomach_growl", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sy06_curtain",
+        "wallet": 580,
+        "parts": ["今日は", "私の", "おごり。"],
+        "kana": ["きょうは", "わたしの", "おごり"]
+      },
+      "beats": [
+        {
+          "id": "caunoi",
+          "po": "think",
+          "say": "Thấy vậy bạn Pô đặt đũa xuống rồi nói một câu mà mình nghe không hiểu gì hết trơn: {ja}",
+          "ja": { "text": "きょうはわたしのおごり", "kanji": "今日は私のおごり。", "speakers": [2] },
+          "cues": [
+            { "do": "sticks", "on": "đặt đũa", "sfx": "sy06_tack", "vol": 0.8 },
+            { "do": "part", "on": "nói một câu", "sfx": "curtain_slide", "vol": 0.6 },
+            { "do": "huh", "on": "không hiểu", "sfx": "boing", "vol": 0.5 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sy06_fire",
+        "wallet": 580,
+        "sentence": "今日は私のおごり。",
+        "meaning": "Hôm nay tớ bao",
+        "word": "おごり",
+        "kanji": "奢り",
+        "gloss": "tớ bao"
+      },
+      "beats": [
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Thì ra câu đó nghĩa là *Hôm nay tớ bao*, người Nhật gói cả chuyện mời bạn một bữa vào đúng một từ ngắn: {ja}",
+          "ja": { "text": "おごり", "kanji": "おごり", "speakers": [2] },
+          "cues": [
+            { "do": "hush", "musicBreak": true },
+            { "do": "meaning", "on": "Hôm nay tớ bao", "sfx": "jingle_reveal", "vol": 0.7 },
+            { "do": "bill", "on": "mời bạn", "sfx": "swish_fast", "vol": 0.6 },
+            { "do": "fire", "on": "đúng một từ", "sfx": "sy06_fire", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sy06_feast",
+        "wallet": 580
+      },
+      "beats": [
+        {
+          "id": "goimon",
+          "po": "eat",
+          "say": "Hiểu ra một cái là Pô gọi liền *ba đĩa thịt*, *hai bát cơm* với *một cây kem*, ví thì vẫn nằm im không mất đồng nào.",
+          "tts": "Hiểu ra một cái là mình gọi liền ba đĩa thịt, hai bát cơm với một cây kem, ví thì vẫn nằm im không mất đồng nào.",
+          "cues": [
+            { "do": "plates", "on": "ba đĩa thịt", "sfx": "hot_sizzle", "vol": 0.7 },
+            { "do": "rice", "on": "hai bát cơm", "sfx": "pop", "vol": 0.7 },
+            { "do": "ice", "on": "một cây kem", "sfx": "pop", "vol": 0.75 },
+            { "do": "still", "on": "nằm im", "sfx": "level_up", "vol": 0.65 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sy06_thanks",
+        "wallet": 580,
+        "parts": ["ごちそうさま", "でした。"],
+        "meaning": "Cảm ơn vì bữa ăn"
+      },
+      "beats": [
+        {
+          "id": "camon",
+          "po": "bow",
+          "say": "Được bao thì ăn xong cậu nhớ cảm ơn cho đàng hoàng bằng câu này nha: {ja}, nghĩa là *Cảm ơn vì bữa ăn*.",
+          "ja": { "text": "ごちそうさまでした", "kanji": "ごちそうさまでした。", "speakers": [2] },
+          "cues": [
+            { "do": "wisp", "on": "bằng câu này", "sfx": "sparkle", "vol": 0.5 },
+            { "do": "meaning", "on": "Cảm ơn vì bữa ăn", "sfx": "pop", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sy06_pat",
+        "wallet": 580,
+        "parts": ["次は", "ポーの", "おごりね。"],
+        "kana": ["つぎは", "ポーの", "おごりね"],
+        "meaning": "Lần sau tới lượt Pô bao nhé",
+        "bill": [
+          { "jp": "カルビ ×3", "yen": 2940 },
+          { "jp": "ライス ×2", "yen": 400 },
+          { "jp": "アイス ×1", "yen": 300 },
+          { "jp": "ロース", "yen": 880 },
+          { "jp": "タン塩", "yen": 1200 },
+          { "jp": "ハラミ", "yen": 780 },
+          { "jp": "お水", "yen": 0 }
+        ],
+        "stamp": "SỐNG SÓT ✓ ¥580"
+      },
+      "beats": [
+        {
+          "id": "vovai",
+          "po": "stare",
+          "say": "Nhưng mà bạn ấy vỗ vai Pô rồi nói thêm: {ja}, nghĩa là *Lần sau tới lượt Pô bao nhé*.",
+          "ja": { "text": "つぎはポーのおごりね", "kanji": "次はポーのおごりね。", "speakers": [2] },
+          "cues": [
+            { "do": "pat", "on": "vỗ vai", "sfx": "sy06_pat", "vol": 0.85 },
+            { "do": "meaning", "on": "Lần sau", "sfx": "vine_boom", "vol": 0.7, "musicBreak": true },
+            { "do": "bill", "on": "tới lượt", "sfx": "sy06_unroll", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "songsot",
+          "po": "cry",
+          "say": "Vậy là Pô sống sót với *580 yên*!",
+          "tts": "Vậy là Pô sống sót với năm trăm tám mươi yên!",
+          "cues": [
+            { "do": "stamp", "on": "580 yên", "sfx": "confetti_pop", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "MÙA SAU ▸ Pô lĩnh lương, và món nợ một bữa thịt nướng",
+        "wallet": { "from": 580, "to": 580 },
+        "bgArt": "episodes/sy06-ogori/art/bg-room.png"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Mình lưu từ này vào thẻ ôn trên *langoo.org* rồi. Cậu theo dõi nha, vì kỳ lương tới mình phải bao lại rồi đó.",
+          "tts": "Mình lưu từ này vào thẻ ôn trên langoo.org rồi. Cậu theo dõi nha, vì kỳ lương tới mình phải bao lại rồi đó.",
+          "cues": [
+            { "do": "stamp", "sfx": "jingle_langoo", "vol": 0.75 },
+            { "do": "wallet", "on": "Cậu theo dõi" }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "HẾT TIỀN RỒI MÀ PÔ BỊ RỦ ĐI ĂN THỊT NƯỚNG",
+    "caption": "Trong ví còn đúng 580 yên mà Pô bị rủ đi ăn thịt nướng 🥩 Cả buổi chỉ dám uống nước lọc, cho tới khi nghe hiểu câu 今日は私のおごり (hôm nay tớ bao). Tập cuối của loạt Pô & 3.000 yên: cậu đoán trúng số tiền Pô còn lại không?",
+    "hashtags": ["hoctiengnhat", "tiengnhat", "tuvungtiengnhat", "nhatkypo", "langoo"],
+    "pinnedComment": "おごり là “bao”, động từ là おごる; người được bao nói ごちそうさまです với người trả tiền. Ở Nhật bạn bè đi ăn chia tiền (割り勘) vẫn là phổ biến nhất. Ai đoán trúng Pô còn 580 yên thì Pô ghim tên ở đây."
+  }
+}

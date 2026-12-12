@@ -1,0 +1,156 @@
+{
+  "id": "jl03-aku-akeru",
+  "day": 9,
+  "title": "Bẫy Đề JLPT #2 — ドアが（　）います: 開いて hay 開けて?",
+  "format": "bay-de-jlpt",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "開く・開ける",
+    "kana": "あく・あける",
+    "romaji": "aku · akeru",
+    "meaning": "(cửa) mở · mở (cửa)"
+  },
+  "creative": {
+    "idea": "Tờ đề N4 nằm trên bàn học, và ngay cạnh tờ đề là một cánh cửa căn hộ thật. Mỗi đáp án được diễn bằng cánh cửa: 開いて thì cửa tự bật mở theo một cơn gió, 開けて thì Pô phải tự tay đẩy cửa. Trợ từ が và を là hai cái thẻ treo trên tay nắm cửa.",
+    "moments": [
+      "hook: cánh cửa bật mở rồi đóng sầm liên tục cạnh tờ đề, hai đáp án 開いて / 開けて nhấp nháy, dấu −1 ĐIỂM đập xuống",
+      "giữa: lật đáp án thì một cơn gió thổi cửa tự mở (が); sang 開ける thì cửa đóng lại và Pô bước tới đẩy cửa (を); thẻ が / を lật trên tay nắm",
+      "kết: thẻ ghi nhớ hai dòng が＋自動詞 / を＋他動詞, cửa khép hờ, langoo.org"
+    ],
+    "different": "Bẫy Đề #2 giữ tờ đề của series nhưng thêm một đồ vật thật (cánh cửa) diễn đúng nghĩa tự động từ / tha động từ: tự mở và bị mở."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "jl03_door",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [{ "t": "CỬA TỰ MỞ" }, { "t": "HAY BỊ MỞ?", "accent": true }]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "*Chọn sai là mất điểm*: cửa tự mở hay bị mở?",
+          "cues": [
+            { "do": "door_bang", "atSec": 0.0, "sfx": "v5_door_slam", "vol": 0.7 },
+            { "do": "minus_point", "on": "mất điểm", "sfx": "buzzer_wrong", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": { "set": "jl03_door", "phase": "ask", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đề cho ドアが, chỗ trống chọn 開いて hay 開けて? Ba giây nha!",
+          "tts": "Đề cho đô a ga, chỗ trống chọn a i tê hay a kê tê? Ba giây nha!",
+          "countdown": 3,
+          "cues": [{ "do": "opts", "on": "chỗ trống", "sfx": "pop", "vol": 0.7 }]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": { "set": "jl03_door", "phase": "reveal", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là {ja}, vì đứng trước là *が*.",
+          "tts": "Đáp án là {ja}, vì đứng trước là ga.",
+          "ja": { "text": "ドアがあいています", "kanji": "ドアが開いています", "speakers": [2], "pan": 0.0 },
+          "cues": [
+            { "do": "fill", "atSec": 0.0, "sfx": "correct", "vol": 0.75, "musicBreak": true },
+            { "do": "ga_tag", "on": "đứng trước", "sfx": "flip", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "aku",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "開く là *tự động từ*: cánh cửa tự ở trạng thái mở, nên đi với が.",
+          "tts": "A ku là tự động từ: cánh cửa tự ở trạng thái mở, nên đi với ga.",
+          "cues": [
+            { "do": "wind", "on": "tự động từ", "sfx": "night_wind", "vol": 0.7 },
+            { "do": "self_open", "on": "trạng thái mở", "sfx": "curtain_slide", "vol": 0.6 }
+          ]
+        },
+        {
+          "id": "akeru",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn 開ける là *tha động từ*, có người ra tay mở, đi với を: {ja}, nghĩa là tớ mở cửa.",
+          "tts": "Còn a kê ru là tha động từ, có người ra tay mở, đi với ô: {ja}, nghĩa là tớ mở cửa.",
+          "ja": { "text": "わたしがドアをあけます", "kanji": "私がドアを開けます", "speakers": [13], "pan": 0.0 },
+          "cues": [
+            { "do": "door_shut", "on": "tha động từ", "sfx": "v5_door_slam", "vol": 0.6 },
+            { "do": "push", "on": "ra tay mở", "sfx": "knock_door", "vol": 0.7 },
+            { "do": "wo_tag", "on": "đi với", "sfx": "flip", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "tip",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Mẹo nè: thấy が thì chọn *tự động từ*, thấy を thì chọn tha động từ.",
+          "tts": "Mẹo nè: thấy ga thì chọn tự động từ, thấy ô thì chọn tha động từ.",
+          "cues": [{ "do": "tip_card", "on": "Mẹo nè", "sfx": "ding_idea", "vol": 0.7 }]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": { "set": "jl03_door", "phase": "outro", "noSceneSfx": true, "teaser": "TẬP SAU ▸ あげる hay くれる?" },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "say": "Dạng câu này có trong đề N4, cậu vào *langoo.org*, mục Luyện thi, làm thêm vài câu nha!",
+          "tts": "Dạng câu này có trong đề en bốn, cậu vào langoo.org, mục Luyện thi, làm thêm vài câu nha!",
+          "cues": [
+            { "do": "sum", "atSec": 0.0, "sfx": "page_turn", "vol": 0.7 },
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.75 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "CỬA TỰ MỞ HAY BỊ MỞ? 開いて・開けて",
+    "caption": "Bẫy Đề JLPT #2: ドアが（　）います — 開いて hay 開けて?\n\nĐáp án: 開いて → ドアが開いています = Cửa đang mở.\n\n• 開く (あく) = tự động từ: cửa tự ở trạng thái mở → đi với が\n• 開ける (あける) = tha động từ: có người mở → đi với を\n  私がドアを開けます = Tớ mở cửa.\n\nMẹo: thấy が → tự động từ, thấy を → tha động từ.\nLàm thêm dạng câu này trong đề N4 ở mục Luyện thi trên langoo.org.",
+    "hashtags": ["#baydejlpt", "#jlptn4", "#tudongtu", "#hoctiengnhat", "#meopo", "#langoo"],
+    "pinnedComment": "Cậu chọn 開いて hay 開けて? Comment cho Pô biết nha!\n(Nói đủ hơn: ドアが開いています là cửa đang ở trạng thái mở, không nói ai mở. Có thêm dạng ドアが開けてあります = cửa đã được (ai đó) mở sẵn, dùng tha động từ + てあります và vẫn đi với が, đây là ngữ pháp N4 khác. Mẹo が/を ở video áp dụng cho dạng ～ています và câu thường nha. Cặp tương tự: 閉まる/閉める, つく/つける, 始まる/始める.)"
+  }
+}

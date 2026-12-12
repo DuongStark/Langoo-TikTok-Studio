@@ -1,0 +1,194 @@
+{
+  "id": "ph07-nengajo",
+  "day": 4,
+  "title": "Chuyện Của Pô — 年賀状: gửi thiệp Tết sớm, thiệp tới ngay hôm sau",
+  "format": "chuyen-cua-po",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_ramen_lofi",
+  "word": {
+    "jp": "年賀状",
+    "kana": "ねんがじょう",
+    "romaji": "nengajō",
+    "meaning": "thiệp chúc Tết"
+  },
+  "creative": {
+    "idea": "Một lá thiệp Tết năm con cừu đi trọn hành trình trong một ngày tuyết: rơi qua khe hòm thư đỏ, được nhìn từ bên trong lòng hòm thư tối, bị đóng dấu giao ngay, rồi tới tay bạn Nhật giữa tháng 12. Một dải lịch 15 → 31 tháng 12 hiện ra để chỉ đúng khoảng ngày được gửi.",
+    "moments": [
+      "hook: tuyết rơi, Pô nhét thiệp vào hòm thư đỏ, tờ lịch 15/12 bay qua, con dấu GIAO NGÀY MAI đập xuống",
+      "giữa: góc nhìn từ trong lòng hòm thư, lá thiệp rơi xuống vệt nắng; dải lịch tô ba màu: trước 20 đỏ GIAO NGAY, 20–27 xanh GIỮ TỚI MÙNG 1, sau 27 cam CÓ THỂ TRỄ",
+      "kết: Pô quấn chăn ngồi canh hòm thư trong tuyết, tờ lịch lật tới 20 thì thiệp mới rơi vào; thẻ tổng kết hai câu chúc + langoo.org"
+    ],
+    "different": "Chưa tập nào dùng góc nhìn từ bên trong một đồ vật (hòm thư) và chưa tập nào dạy một mốc ngày có thật của năm nay (lịch nhận 年賀状 2027 lùi về 20/12)."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": {
+        "set": "ph07_post",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [{ "t": "GỬI THIỆP TẾT SỚM," }, { "t": "TỚI NGAY HÔM SAU!", "accent": true }]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Gửi thiệp Tết sớm, thiệp tới *ngay hôm sau*!",
+          "cues": [
+            { "do": "card_in", "atSec": 0.0, "sfx": "whoosh", "vol": 0.7 },
+            { "do": "next_day", "on": "ngay hôm sau", "sfx": "slap", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": { "set": "ph07_post", "phase": "inside", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "drop",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Lá thiệp rơi vào hòm thư, mà vì chưa tới ngày, bưu điện coi nó là *bưu thiếp thường*, giao luôn.",
+          "cues": [
+            { "do": "fall", "atSec": 0.0, "sfx": "page_turn", "vol": 0.7 },
+            { "do": "normal_stamp", "on": "bưu thiếp thường", "sfx": "slap", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "friend",
+          "po": "cry",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Bạn Nhật nhận thiệp giữa tháng 12, đọc dòng {ja} mà bật cười.",
+          "tts": "Bạn Nhật nhận thiệp giữa tháng mười hai, đọc dòng {ja} mà bật cười.",
+          "ja": { "text": "あけましておめでとうございます", "kanji": "あけましておめでとうございます", "speakers": [2], "pan": 0.2 },
+          "cues": [
+            { "do": "card_big", "on": "nhận thiệp", "sfx": "pop", "vol": 0.7 },
+            { "do": "laugh", "on": "bật cười", "sfx": "boing", "vol": 0.6 }
+          ]
+        },
+        {
+          "id": "reply",
+          "po": "nervous",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Bạn ấy nhắn lại: {ja}, nghĩa là *vẫn còn đang cuối năm mà*.",
+          "ja": { "text": "まだねんまつだよ", "kanji": "まだ年末だよ", "speakers": [2], "pan": 0.2 },
+          "cues": [
+            { "do": "msg", "on": "nhắn lại", "sfx": "msg_pop", "vol": 0.8 },
+            { "do": "reply_mean", "on": "vẫn còn đang cuối năm", "sfx": "pop", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": { "set": "ph07_post", "phase": "rule", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.04,
+          "gap": 0.12,
+          "say": "Thiệp Tết ở Nhật gọi là {ja}, và năm nay bưu điện chỉ nhận từ *20 tháng 12*.",
+          "tts": "Thiệp Tết ở Nhật gọi là {ja}, và năm nay bưu điện chỉ nhận từ ngày hai mươi tháng mười hai.",
+          "ja": { "text": "ねんがじょう", "kanji": "年賀状", "speakers": [13], "pan": 0.0 },
+          "cues": [
+            { "do": "cal_in", "atSec": 0.0, "sfx": "flip", "vol": 0.7 },
+            { "do": "red_zone", "on": "chỉ nhận", "sfx": "buzzer_wrong", "vol": 0.5 },
+            { "do": "day20", "on": "20 tháng 12", "sfx": "tick_wood", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "window",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.04,
+          "gap": 0.12,
+          "say": "Bỏ thùng từ 20 tới 27 thì thiệp được giữ lại, rồi giao đúng *sáng mùng một Tết*.",
+          "tts": "Bỏ thùng từ ngày hai mươi tới hai mươi bảy thì thiệp được giữ lại, rồi giao đúng sáng mùng một Tết.",
+          "cues": [
+            { "do": "green_zone", "on": "tới 27", "sfx": "correct", "vol": 0.7 },
+            { "do": "jan1", "on": "sáng mùng một", "sfx": "sparkle", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "phrase",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.04,
+          "gap": 0.12,
+          "say": "Trên thiệp cậu viết thêm {ja}, nghĩa là *năm nay cũng mong được giúp đỡ nha*.",
+          "ja": { "text": "ことしもよろしくおねがいします", "kanji": "今年もよろしくお願いします", "speakers": [13], "pan": 0.0 },
+          "cues": [
+            { "do": "write", "on": "viết thêm", "sfx": "type_key", "vol": 0.6 },
+            { "do": "phrase_mean", "on": "năm nay cũng mong", "sfx": "pop", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": { "set": "ph07_post", "phase": "payoff", "noSceneSfx": true, "noEndHold": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "payoff",
+          "po": "blanket",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn Pô thì viết lại tấm mới, lần này quấn chăn ngồi canh hòm thư tới đúng *20 tháng 12*.",
+          "tts": "Còn mình thì viết lại tấm mới, lần này quấn chăn ngồi canh hòm thư tới đúng ngày hai mươi.",
+          "cues": [
+            { "do": "wait", "atSec": 0.0, "sfx": "night_wind", "vol": 0.6 },
+            { "do": "flip20", "on": "20 tháng 12", "sfx": "page_turn", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": { "set": "ph07_post", "phase": "outro", "noSceneSfx": true },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.06,
+          "say": "Pô lưu hai câu chúc này trên *langoo.org* rồi, cậu vào tra rồi lưu lại để viết thiệp cho chuẩn nha!",
+          "tts": "Mình lưu hai câu chúc này trên langoo.org rồi, cậu vào tra rồi lưu lại để viết thiệp cho chuẩn nha!",
+          "cues": [
+            { "do": "sum", "atSec": 0.0, "sfx": "page_turn", "vol": 0.7 },
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.75 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "GỬI THIỆP TẾT, TỚI NGAY HÔM SAU! 年賀状",
+    "caption": "Pô gửi 年賀状 (thiệp Tết) từ giữa tháng 12… và bạn Nhật nhận luôn hôm sau!\n\nNăm nay (thiệp Tết 2027) bưu điện Nhật:\n• Nhận thiệp Tết từ 20/12\n• Bỏ thùng 20/12 → 27/12: giao đúng mùng 1 Tết\n• Bỏ trước 20/12: bị coi là bưu thiếp thường, giao luôn trong năm\n\nHai câu viết trên thiệp:\n• あけましておめでとうございます = Chúc mừng năm mới\n• 今年もよろしくお願いします = Năm nay cũng mong được giúp đỡ\n\nLưu hai câu này trên langoo.org để viết thiệp cho chuẩn nha!",
+    "hashtags": ["#chuyencuapo", "#nengajo", "#tetonhat", "#hoctiengnhat", "#meopo", "#langoo"],
+    "pinnedComment": "Cậu đã bao giờ gửi thiệp Tết cho bạn Nhật chưa? Kể Pô nghe với!\n(Nguồn ngày tháng: Japan Post thông báo thiệp Tết 2027 nhận từ 20/12/2026, muốn tới đúng mùng 1 thì bỏ thùng chậm nhất 27/12; lịch này muộn hơn năm ngoái. Bỏ sau 27/12 vẫn được nhận nhưng có thể tới sau mùng 1. 2027 là năm con Mùi (未・ひつじ), nên thiệp hay vẽ con cừu. Nhà ai có tang trong năm thì người Nhật không gửi 年賀状 mà gửi 喪中はがき báo trước.)"
+  }
+}

@@ -1,0 +1,1122 @@
+{
+ "id": "ph10-yoiotoshi",
+ "day": 14,
+ "fps": 30,
+ "durationInFrames": 920,
+ "audioSrc": "episodes/ph10-yoiotoshi/audio.m4a",
+ "tag": "CHUYỆN CỦA PÔ",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "良いお年を",
+  "kana": "よいおとしを",
+  "romaji": "yoi otoshi o",
+  "meaning": "chúc năm mới tốt lành (nói trước Tết)"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "ph10_hourglass",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "CHÚC TẾT SỚM,"
+     },
+     {
+      "t": "CẢ PHÒNG CƯỜI!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 61,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Pô chúc Tết sớm, ",
+        "hl": false
+       },
+       {
+        "t": "cả phòng bật cười",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        15,
+        11
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        25,
+        19
+       ],
+       [
+        37,
+        25
+       ],
+       [
+        43,
+        29
+       ],
+       [
+        51,
+        35
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        35,
+        0
+       ]
+      ],
+      "doneAt": 57
+     },
+     "cues": [
+      {
+       "do": "cheer",
+       "at": 0
+      },
+      {
+       "do": "laugh",
+       "at": 25
+      }
+     ]
+    }
+   ],
+   "to": 61
+  },
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "ph10_hourglass",
+    "phase": "story",
+    "noEndHold": true,
+    "noSceneSfx": true
+   },
+   "start": [],
+   "from": 61,
+   "beats": [
+    {
+     "id": "setup",
+     "from": 61,
+     "to": 230,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ngày làm việc cuối năm, lúc chào đồng nghiệp ra về, Pô hô thật to: ",
+        "hl": false
+       },
+       {
+        "t": "あけましておめでとうございます",
+        "hl": false,
+        "jp": true
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        10,
+        13
+       ],
+       [
+        18,
+        18
+       ],
+       [
+        23,
+        23
+       ],
+       [
+        35,
+        27
+       ],
+       [
+        45,
+        32
+       ],
+       [
+        50,
+        37
+       ],
+       [
+        55,
+        44
+       ],
+       [
+        61,
+        47
+       ],
+       [
+        66,
+        51
+       ],
+       [
+        78,
+        54
+       ],
+       [
+        83,
+        57
+       ],
+       [
+        88,
+        62
+       ],
+       [
+        98,
+        66
+       ],
+       [
+        110,
+        68
+       ],
+       [
+        114,
+        69
+       ],
+       [
+        117,
+        70
+       ],
+       [
+        121,
+        71
+       ],
+       [
+        125,
+        72
+       ],
+       [
+        128,
+        73
+       ],
+       [
+        132,
+        74
+       ],
+       [
+        136,
+        75
+       ],
+       [
+        139,
+        76
+       ],
+       [
+        143,
+        77
+       ],
+       [
+        147,
+        78
+       ],
+       [
+        150,
+        79
+       ],
+       [
+        154,
+        80
+       ],
+       [
+        158,
+        81
+       ],
+       [
+        162,
+        82
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        51,
+        0
+       ],
+       [
+        51,
+        82,
+        78
+       ]
+      ],
+      "doneAt": 165
+     },
+     "cues": [
+      {
+       "do": "shout",
+       "at": 144
+      }
+     ],
+     "ja": {
+      "from": 171,
+      "to": 226
+     }
+    },
+    {
+     "id": "wrong",
+     "from": 230,
+     "to": 339,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ai dè câu này chỉ nói ",
+        "hl": false
+       },
+       {
+        "t": "từ mùng một Tết",
+        "hl": true
+       },
+       {
+        "t": " trở đi, khi năm mới đã tới rồi.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        26,
+        21
+       ],
+       [
+        31,
+        24
+       ],
+       [
+        37,
+        29
+       ],
+       [
+        41,
+        33
+       ],
+       [
+        46,
+        37
+       ],
+       [
+        55,
+        41
+       ],
+       [
+        60,
+        45
+       ],
+       [
+        74,
+        49
+       ],
+       [
+        79,
+        53
+       ],
+       [
+        83,
+        57
+       ],
+       [
+        89,
+        60
+       ],
+       [
+        94,
+        64
+       ],
+       [
+        99,
+        69
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        45,
+        0
+       ],
+       [
+        45,
+        69,
+        74
+       ]
+      ],
+      "doneAt": 105
+     },
+     "cues": [
+      {
+       "do": "flip_glass",
+       "at": 261
+      }
+     ]
+    },
+    {
+     "id": "right",
+     "from": 339,
+     "to": 471,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Trước Tết, lần cuối gặp nhau thì chúc ",
+        "hl": false
+       },
+       {
+        "t": "良いお年を",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "chúc năm mới tốt lành",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        11,
+        14
+       ],
+       [
+        24,
+        19
+       ],
+       [
+        29,
+        23
+       ],
+       [
+        34,
+        28
+       ],
+       [
+        40,
+        32
+       ],
+       [
+        44,
+        37
+       ],
+       [
+        57,
+        39
+       ],
+       [
+        63,
+        40
+       ],
+       [
+        68,
+        41
+       ],
+       [
+        74,
+        42
+       ],
+       [
+        79,
+        43
+       ],
+       [
+        91,
+        50
+       ],
+       [
+        95,
+        53
+       ],
+       [
+        99,
+        58
+       ],
+       [
+        107,
+        62
+       ],
+       [
+        112,
+        66
+       ],
+       [
+        117,
+        70
+       ],
+       [
+        122,
+        76
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        44,
+        0
+       ],
+       [
+        44,
+        76,
+        91
+       ]
+      ],
+      "doneAt": 128
+     },
+     "cues": [
+      {
+       "do": "right_card",
+       "at": 350
+      }
+     ],
+     "ja": {
+      "from": 396,
+      "to": 424
+     }
+    },
+    {
+     "id": "full",
+     "from": 471,
+     "to": 619,
+     "po": "bow",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Dạng đầy đủ là ",
+        "hl": false
+       },
+       {
+        "t": "良いお年をお迎えください",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "chúc cậu đón năm mới thật tốt lành",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        18,
+        14
+       ],
+       [
+        30,
+        16
+       ],
+       [
+        34,
+        17
+       ],
+       [
+        38,
+        18
+       ],
+       [
+        43,
+        19
+       ],
+       [
+        47,
+        20
+       ],
+       [
+        52,
+        21
+       ],
+       [
+        56,
+        22
+       ],
+       [
+        60,
+        23
+       ],
+       [
+        65,
+        24
+       ],
+       [
+        69,
+        25
+       ],
+       [
+        74,
+        26
+       ],
+       [
+        78,
+        27
+       ],
+       [
+        89,
+        34
+       ],
+       [
+        93,
+        37
+       ],
+       [
+        99,
+        42
+       ],
+       [
+        106,
+        46
+       ],
+       [
+        110,
+        50
+       ],
+       [
+        115,
+        54
+       ],
+       [
+        119,
+        58
+       ],
+       [
+        123,
+        63
+       ],
+       [
+        132,
+        67
+       ],
+       [
+        138,
+        73
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        28,
+        0
+       ],
+       [
+        28,
+        73,
+        89
+       ]
+      ],
+      "doneAt": 143
+     },
+     "cues": [
+      {
+       "do": "full_card",
+       "at": 473
+      }
+     ],
+     "ja": {
+      "from": 501,
+      "to": 553
+     }
+    },
+    {
+     "id": "tip",
+     "from": 619,
+     "to": 778,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mẹo nè: cát ",
+        "hl": false
+       },
+       {
+        "t": "còn chảy",
+        "hl": true
+       },
+       {
+        "t": " là năm cũ thì chúc よいお年を, chảy hết sang năm mới mới nói あけまして.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        17,
+        15
+       ],
+       [
+        26,
+        20
+       ],
+       [
+        31,
+        23
+       ],
+       [
+        36,
+        27
+       ],
+       [
+        43,
+        30
+       ],
+       [
+        47,
+        34
+       ],
+       [
+        56,
+        39
+       ],
+       [
+        61,
+        41
+       ],
+       [
+        65,
+        42
+       ],
+       [
+        71,
+        43
+       ],
+       [
+        76,
+        44
+       ],
+       [
+        81,
+        46
+       ],
+       [
+        86,
+        51
+       ],
+       [
+        98,
+        55
+       ],
+       [
+        103,
+        60
+       ],
+       [
+        108,
+        64
+       ],
+       [
+        113,
+        68
+       ],
+       [
+        117,
+        72
+       ],
+       [
+        122,
+        76
+       ],
+       [
+        127,
+        78
+       ],
+       [
+        132,
+        79
+       ],
+       [
+        138,
+        80
+       ],
+       [
+        143,
+        81
+       ],
+       [
+        149,
+        83
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        46,
+        0
+       ],
+       [
+        46,
+        83,
+        86
+       ]
+      ],
+      "doneAt": 155
+     },
+     "cues": [
+      {
+       "do": "sand",
+       "at": 636
+      },
+      {
+       "do": "newyear",
+       "at": 722
+      }
+     ]
+    }
+   ],
+   "to": 778
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "ph10_hourglass",
+    "phase": "outro",
+    "noEndHold": true,
+    "noSceneSfx": true
+   },
+   "start": [],
+   "from": 778,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 778,
+     "to": 920,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Pô lưu hai câu chúc này trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi, cậu lưu theo để chúc cho đúng lúc nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        15,
+        14
+       ],
+       [
+        22,
+        19
+       ],
+       [
+        28,
+        23
+       ],
+       [
+        34,
+        28
+       ],
+       [
+        39,
+        39
+       ],
+       [
+        73,
+        44
+       ],
+       [
+        78,
+        48
+       ],
+       [
+        83,
+        52
+       ],
+       [
+        97,
+        57
+       ],
+       [
+        101,
+        60
+       ],
+       [
+        107,
+        65
+       ],
+       [
+        113,
+        69
+       ],
+       [
+        121,
+        74
+       ],
+       [
+        125,
+        78
+       ],
+       [
+        132,
+        83
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        44,
+        0
+       ],
+       [
+        44,
+        83,
+        78
+       ]
+      ],
+      "doneAt": 138
+     },
+     "cues": [
+      {
+       "do": "sum",
+       "at": 778
+      },
+      {
+       "do": "langoo_ping",
+       "at": 817
+      }
+     ]
+    }
+   ],
+   "to": 920
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "po_ramen_lofi"
+ }
+}

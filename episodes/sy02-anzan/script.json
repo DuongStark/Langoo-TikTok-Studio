@@ -1,0 +1,213 @@
+{
+  "id": "sy02-anzan",
+  "day": 2,
+  "title": "Pô & 3.000 Yên #2 — Treo thưởng cho ai “ám toán” giỏi nhất",
+  "format": "po-va-3000-yen",
+  "voice": "po-f5",
+  "bgm": "po_sneaky_cat",
+  "creative": {
+    "idea": "Tấm áp phích 暗算大会 bị đọc thành “ám toán”: bức tường bảng tin khu chợ lật sang âm bản đen trắng kiểu phim sát thủ có phi tiêu bay, rồi chính mấy cái phi tiêu ấy vỡ ra thành phép tính 3 + 8 và con số nháy trên bảng đèn",
+    "moments": [
+      "hook: máy quay lia dọc bức tường dán kín giấy, áp phích 暗算大会 đập dán vào giữa khung; tới chữ “ám toán” cả khung lật âm bản, ba phi tiêu xoay bay chéo, Pô co rúm",
+      "giữa: đèn pin soi tới đâu đọc được tới đó, bóng người đi chợ hóa bóng ninja; bác bán cá cầm con cá chỉ chữ; phi tiêu vỡ thành 3 + 8, chữ 暗 chui vào đầu Pô, chữ 算 hóa bàn tính; bảng đèn nháy số, dấu chân mèo đếm không kịp; câu Nhật chạy ngang bảng như bảng ga tàu",
+      "kết: Pô đứng dưới đất cạnh bục trao giải, gói khăn giấy rơi trúng đầu; ví quay 2.600 → 2.100 trên nền bức tường áp phích lúc đầu"
+    ],
+    "different": "Lần đầu một tập đổi ba chất liệu nối nhau (giấy dán chồng lớp → âm bản đen trắng → bảng đèn LED), và lần đầu vật của cú hiểu lầm (phi tiêu) tự vỡ ra thành vật của nghĩa đúng (phép tính)"
+  },
+  "word": {
+    "jp": "暗算",
+    "kana": "あんざん",
+    "romaji": "anzan",
+    "meaning": "tính nhẩm"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "sy02_wall",
+        "lines": [
+          { "t": "TREO THƯỞNG CHO AI" },
+          { "t": "ÁM TOÁN", "accent": true },
+          { "t": "GIỎI NHẤT" }
+        ],
+        "poster": { "jp": "暗算大会", "prize": "賞金 5,000円" }
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "stare",
+          "say": "Người ta treo thưởng cho ai *ám toán* giỏi nhất!",
+          "tts": "Người ta treo thưởng cho ai ám toán giỏi nhất!",
+          "cues": [
+            { "do": "slap", "sfx": "slap", "vol": 0.8 },
+            { "do": "dark", "on": "ám toán", "sfx": "swish_fast", "vol": 0.85, "musicBreak": true },
+            { "do": "star2", "on": "toán", "sfx": "swish_fast", "vol": 0.7 },
+            { "do": "star3", "on": "giỏi", "sfx": "swish_fast", "vol": 0.75 },
+            { "do": "thunk", "on": "nhất", "sfx": "sy02_thunk", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sy02_torch",
+        "wallet": 2600,
+        "poster": { "jp": "暗算大会", "prize": "賞金 5,000円", "han": "ÁM TOÁN" }
+      },
+      "beats": [
+        {
+          "id": "apphich",
+          "po": "nervous",
+          "say": "Đang đói tiền thì Pô thấy tấm áp phích này ở khu chợ: thưởng *năm nghìn yên*, kèm hai chữ Hán đọc là ám toán, làm mình tưởng người ta tuyển sát thủ luôn á.",
+          "tts": "Đang đói tiền thì mình thấy tấm áp phích này ở khu chợ: thưởng năm nghìn yên, kèm hai chữ Hán đọc là ám toán, làm mình tưởng người ta tuyển sát thủ luôn á.",
+          "cues": [
+            { "do": "torch", "sfx": "light_switch", "vol": 0.7 },
+            { "do": "prize", "on": "thưởng năm", "sfx": "pop", "vol": 0.6 },
+            { "do": "kanji", "on": "hai chữ Hán", "sfx": "pop", "vol": 0.6 },
+            { "do": "han", "on": "ám toán" },
+            { "do": "ninja", "on": "tuyển sát thủ", "sfx": "heartbeat", "vol": 0.9 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": {
+        "set": "sy02_fish",
+        "wallet": 2600,
+        "jp": "暗算",
+        "kana": ["あ", "ん", "ざ", "ん"]
+      },
+      "beats": [
+        {
+          "id": "bacbanca",
+          "po": "shock",
+          "say": "Bác bán cá chỉ vào áp phích rồi đọc: {ja}.",
+          "tts": "Bác bán cá chỉ vào áp phích rồi đọc: {ja}.",
+          "hold": 0.7,
+          "ja": { "text": "あんざん。", "kanji": "暗算", "speakers": [2] },
+          "cues": [
+            { "do": "point", "on": "chỉ vào", "sfx": "sy02_fishflop", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "sy02_reveal",
+        "wallet": 2600,
+        "jp": "暗算",
+        "meaning": "tính nhẩm",
+        "parts": [
+          { "c": "暗", "vi": "âm thầm" },
+          { "c": "算", "vi": "tính toán" }
+        ]
+      },
+      "beats": [
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Thì ra trong tiếng Nhật, hai chữ này nghĩa là *tính nhẩm*: chữ đầu là âm thầm, chữ sau là tính toán, tức là tính ở trong đầu chứ không ám hại ai hết trơn.",
+          "cues": [
+            { "do": "color", "on": "tính nhẩm", "sfx": "jingle_reveal", "vol": 0.7 },
+            { "do": "an", "on": "chữ đầu", "sfx": "pop", "vol": 0.6 },
+            { "do": "san", "on": "chữ sau", "sfx": "tick_wood", "vol": 0.8 },
+            { "do": "head", "on": "trong đầu", "sfx": "tick_wood", "vol": 0.8 },
+            { "do": "safe", "on": "không ám hại", "sfx": "boing", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sy02_led",
+        "wallet": 2600,
+        "fee": 500,
+        "numbers": [47, 82, 19, 65, 38, 91, 26, 74, 53, 17, 68, 95, 42, 86, 29, 73],
+        "jp": "暗算は苦手です。",
+        "vi": "Tôi tính nhẩm kém lắm"
+      },
+      "beats": [
+        {
+          "id": "nopphi",
+          "po": "dizzy",
+          "say": "Thấy thưởng to nên Pô nộp *năm trăm yên* phí tham gia, nhưng mà các con số cứ nháy nhanh quá trời, mình đếm bằng ngón chân cũng không kịp.",
+          "tts": "Thấy thưởng to nên Pô nộp năm trăm yên phí tham gia, nhưng mà các con số cứ nháy nhanh quá trời, mình đếm bằng ngón chân cũng không kịp.",
+          "cues": [
+            { "do": "coin", "on": "nộp", "sfx": "sy02_coin", "vol": 0.85 },
+            { "do": "flash", "on": "các con số", "sfx": "clock_fast", "vol": 0.55 },
+            { "do": "toes", "on": "đếm bằng", "sfx": "tick_wood", "vol": 0.7 },
+            { "do": "miss", "on": "không kịp", "sfx": "glitch_zap", "vol": 0.4 }
+          ]
+        },
+        {
+          "id": "caunoi",
+          "po": "nervous",
+          "hold": 0.5,
+          "say": "Nếu cậu cũng tính chậm như Pô thì cứ thú thật bằng câu này: {ja}, nghĩa là *Tôi tính nhẩm kém lắm*.",
+          "tts": "Nếu cậu cũng tính chậm như Pô thì cứ thú thật bằng câu này: {ja}, nghĩa là Tôi tính nhẩm kém lắm.",
+          "ja": { "text": "あんざんはにがてです。", "kanji": "暗算は苦手です。", "show": "暗算は苦手です", "speakers": [2] },
+          "cues": [
+            { "do": "marquee", "on": "câu này", "sfx": "sy02_blip", "vol": 0.6 },
+            { "do": "vi", "on": "Tôi tính nhẩm", "sfx": "pop", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "sy02_podium",
+        "wallet": 2100
+      },
+      "beats": [
+        {
+          "id": "vebet",
+          "po": "cry",
+          "say": "Kết quả là Pô *về bét*, giải an ủi là một gói khăn giấy, vừa đủ để lau nước mắt.",
+          "cues": [
+            { "do": "last", "on": "về bét", "sfx": "sad_trombone", "vol": 0.6 },
+            { "do": "tissue", "on": "một gói", "sfx": "whoosh", "vol": 0.5 },
+            { "do": "wipe", "on": "lau nước mắt", "sfx": "sy02_tissue", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Pô rình một hộp cơm suốt hai tiếng đồng hồ",
+        "wallet": { "from": 2600, "to": 2100 },
+        "bgArt": "episodes/sy02-anzan/art/bg-wall.png"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Hai chữ này mình lưu vào thẻ ôn trên *langoo.org* rồi. Ví tụt xuống còn hai nghìn mốt, cậu theo dõi Pô để xem tối nay mình ăn gì nha.",
+          "tts": "Hai chữ này mình lưu vào thẻ ôn trên langoo.org rồi. Ví tụt xuống còn hai nghìn mốt, cậu theo dõi Pô để xem tối nay mình ăn gì nha.",
+          "cues": [
+            { "do": "stamp", "sfx": "jingle_langoo", "vol": 0.75 },
+            { "do": "wallet", "on": "Ví tụt" }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "TREO THƯỞNG CHO AI ÁM TOÁN GIỎI NHẤT",
+    "caption": "Pô còn 2.600 yên thì thấy áp phích 暗算大会 treo thưởng 5.000 yên. Đọc âm Hán Việt ra “ám toán”, Pô tưởng người ta tuyển sát thủ 🥷 Ai dè 暗算 (あんざん) là tính nhẩm. Cậu tính nhẩm 47 + 82 + 19 trong mấy giây? Ghi vào bình luận nha!",
+    "hashtags": ["hoctiengnhat", "tiengnhat", "kanji", "hanviet", "nhatkypo", "langoo"],
+    "pinnedComment": "暗 là tối, thầm; 算 là tính. 暗算 (あんざん) là tính nhẩm trong đầu, ở Nhật có cả môn フラッシュ暗算 (số nháy trên màn hình rồi cộng nhẩm). Nghĩa “ngầm tính kế hại người” của hai chữ này chỉ còn nằm trong từ điển cổ, người Nhật ngày nay không dùng. Cuộc thi trong tập là chuyện Pô kể cho vui."
+  }
+}

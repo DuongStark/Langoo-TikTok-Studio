@@ -1,0 +1,1389 @@
+{
+ "id": "hn07-xin-loi-5-cap",
+ "day": 7,
+ "fps": 30,
+ "durationInFrames": 1123,
+ "audioSrc": "episodes/hn07-xin-loi-5-cap/audio.m4a",
+ "tag": "HỌC NHANH CÙNG PÔ",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "ごめん → すみません → ごめんなさい → 申し訳ありません → 土下座",
+  "kana": "ごめん・すみません・ごめんなさい・もうしわけありません・どげざ",
+  "romaji": "gomen · sumimasen · gomennasai · mōshiwake arimasen · dogeza",
+  "meaning": "5 cấp độ xin lỗi và góc cúi đầu ở Nhật"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "hn07_bow_angle",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "5 CẤP XIN LỖI Ở NHẬT:"
+     },
+     {
+      "t": "CÚI SAI GÓC LÀ TOANG!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 109,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cúi ",
+        "hl": false
+       },
+       {
+        "t": "sai góc là toang",
+        "hl": true
+       },
+       {
+        "t": "! Năm cấp xin lỗi ở Nhật tới quỳ rạp chín mươi độ!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        23,
+        21
+       ],
+       [
+        28,
+        25
+       ],
+       [
+        40,
+        29
+       ],
+       [
+        45,
+        33
+       ],
+       [
+        53,
+        37
+       ],
+       [
+        57,
+        39
+       ],
+       [
+        62,
+        44
+       ],
+       [
+        67,
+        48
+       ],
+       [
+        74,
+        52
+       ],
+       [
+        80,
+        56
+       ],
+       [
+        89,
+        61
+       ],
+       [
+        93,
+        66
+       ],
+       [
+        98,
+        70
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        21,
+        0
+       ],
+       [
+        21,
+        70,
+        28
+       ]
+      ],
+      "doneAt": 104
+     },
+     "cues": [
+      {
+       "do": "ruler_drop",
+       "at": 1
+      },
+      {
+       "do": "wrong_angle",
+       "at": 5
+      },
+      {
+       "do": "sweep_90",
+       "at": 74
+      }
+     ]
+    }
+   ],
+   "to": 109
+  },
+  {
+   "stage": "hook",
+   "tint": "sage",
+   "props": {
+    "set": "hn07_bow_angle",
+    "phase": "lv12",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 109,
+   "beats": [
+    {
+     "id": "lv1",
+     "from": 109,
+     "to": 247,
+     "po": "wave",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cấp một với bạn thân chỉ cần giơ tay nói ",
+        "hl": false
+       },
+       {
+        "t": "ごめん",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "xin lỗi nha",
+        "hl": true
+       },
+       {
+        "t": ", không cần cúi luôn!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        17,
+        15
+       ],
+       [
+        22,
+        20
+       ],
+       [
+        27,
+        24
+       ],
+       [
+        32,
+        28
+       ],
+       [
+        37,
+        32
+       ],
+       [
+        41,
+        36
+       ],
+       [
+        46,
+        40
+       ],
+       [
+        56,
+        42
+       ],
+       [
+        61,
+        43
+       ],
+       [
+        65,
+        44
+       ],
+       [
+        77,
+        51
+       ],
+       [
+        81,
+        54
+       ],
+       [
+        89,
+        58
+       ],
+       [
+        93,
+        62
+       ],
+       [
+        98,
+        67
+       ],
+       [
+        111,
+        73
+       ],
+       [
+        117,
+        77
+       ],
+       [
+        123,
+        81
+       ],
+       [
+        128,
+        87
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        45,
+        0
+       ],
+       [
+        45,
+        87,
+        77
+       ]
+      ],
+      "doneAt": 133
+     },
+     "cues": [
+      {
+       "do": "lv1_angle",
+       "at": 109
+      },
+      {
+       "do": "lv1_hand",
+       "at": 146
+      }
+     ],
+     "ja": {
+      "from": 165,
+      "to": 179
+     }
+    },
+    {
+     "id": "lv2",
+     "from": 247,
+     "to": 405,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cấp hai va nhẹ ngoài đường thì cúi mười lăm độ nói ",
+        "hl": false
+       },
+       {
+        "t": "すみません",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", vừa ",
+        "hl": false
+       },
+       {
+        "t": "xin lỗi",
+        "hl": true
+       },
+       {
+        "t": " vừa ",
+        "hl": false
+       },
+       {
+        "t": "cảm ơn",
+        "hl": true
+       },
+       {
+        "t": " cực tiện!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        25,
+        20
+       ],
+       [
+        29,
+        26
+       ],
+       [
+        35,
+        30
+       ],
+       [
+        44,
+        34
+       ],
+       [
+        50,
+        39
+       ],
+       [
+        55,
+        43
+       ],
+       [
+        60,
+        46
+       ],
+       [
+        65,
+        50
+       ],
+       [
+        77,
+        52
+       ],
+       [
+        82,
+        53
+       ],
+       [
+        87,
+        54
+       ],
+       [
+        92,
+        55
+       ],
+       [
+        96,
+        56
+       ],
+       [
+        108,
+        61
+       ],
+       [
+        113,
+        65
+       ],
+       [
+        118,
+        69
+       ],
+       [
+        122,
+        73
+       ],
+       [
+        128,
+        77
+       ],
+       [
+        134,
+        80
+       ],
+       [
+        139,
+        84
+       ],
+       [
+        146,
+        90
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        46,
+        0
+       ],
+       [
+        46,
+        90,
+        65
+       ]
+      ],
+      "doneAt": 153
+     },
+     "cues": [
+      {
+       "do": "lv2_bump",
+       "at": 261
+      },
+      {
+       "do": "lv2_angle",
+       "at": 297
+      },
+      {
+       "do": "lv2_double",
+       "at": 375
+      }
+     ],
+     "ja": {
+      "from": 324,
+      "to": 348
+     }
+    }
+   ],
+   "to": 405
+  },
+  {
+   "stage": "hook",
+   "tint": "blue",
+   "props": {
+    "set": "hn07_bow_angle",
+    "phase": "lv3",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 405,
+   "beats": [
+    {
+     "id": "lv3",
+     "from": 405,
+     "to": 567,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cấp ba khi lỡ làm sai rõ ràng hơn thì cúi ba mươi độ nói ",
+        "hl": false
+       },
+       {
+        "t": "ごめんなさい",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "tớ thật lòng xin lỗi",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        15,
+        10
+       ],
+       [
+        20,
+        13
+       ],
+       [
+        25,
+        17
+       ],
+       [
+        29,
+        21
+       ],
+       [
+        34,
+        24
+       ],
+       [
+        38,
+        29
+       ],
+       [
+        43,
+        33
+       ],
+       [
+        48,
+        37
+       ],
+       [
+        56,
+        41
+       ],
+       [
+        61,
+        44
+       ],
+       [
+        66,
+        49
+       ],
+       [
+        71,
+        52
+       ],
+       [
+        76,
+        56
+       ],
+       [
+        86,
+        58
+       ],
+       [
+        91,
+        59
+       ],
+       [
+        95,
+        60
+       ],
+       [
+        99,
+        61
+       ],
+       [
+        103,
+        62
+       ],
+       [
+        107,
+        63
+       ],
+       [
+        117,
+        70
+       ],
+       [
+        121,
+        73
+       ],
+       [
+        126,
+        76
+       ],
+       [
+        133,
+        81
+       ],
+       [
+        140,
+        86
+       ],
+       [
+        147,
+        90
+       ],
+       [
+        152,
+        95
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        49,
+        0
+       ],
+       [
+        49,
+        95,
+        71
+       ]
+      ],
+      "doneAt": 158
+     },
+     "cues": [
+      {
+       "do": "lv3_mistake",
+       "at": 405
+      },
+      {
+       "do": "lv3_angle",
+       "at": 466
+      },
+      {
+       "do": "lv3_tear",
+       "at": 538
+      }
+     ],
+     "ja": {
+      "from": 491,
+      "to": 516
+     }
+    }
+   ],
+   "to": 567
+  },
+  {
+   "stage": "hook",
+   "tint": "peach",
+   "props": {
+    "set": "hn07_bow_angle",
+    "phase": "lv4",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 567,
+   "beats": [
+    {
+     "id": "lv4",
+     "from": 567,
+     "to": 752,
+     "po": "bow",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cấp bốn lỡ làm hỏng việc lớn với sếp phải cúi sâu bốn lăm độ nói ",
+        "hl": false
+       },
+       {
+        "t": "申し訳ありません",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", là ",
+        "hl": false
+       },
+       {
+        "t": "vô cùng xin lỗi",
+        "hl": true
+       },
+       {
+        "t": "!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        14,
+        10
+       ],
+       [
+        19,
+        14
+       ],
+       [
+        25,
+        19
+       ],
+       [
+        30,
+        24
+       ],
+       [
+        37,
+        28
+       ],
+       [
+        43,
+        32
+       ],
+       [
+        51,
+        36
+       ],
+       [
+        58,
+        41
+       ],
+       [
+        67,
+        45
+       ],
+       [
+        72,
+        49
+       ],
+       [
+        79,
+        53
+       ],
+       [
+        84,
+        57
+       ],
+       [
+        89,
+        60
+       ],
+       [
+        95,
+        64
+       ],
+       [
+        107,
+        66
+       ],
+       [
+        112,
+        67
+       ],
+       [
+        117,
+        68
+       ],
+       [
+        122,
+        69
+       ],
+       [
+        127,
+        70
+       ],
+       [
+        132,
+        71
+       ],
+       [
+        137,
+        72
+       ],
+       [
+        142,
+        73
+       ],
+       [
+        154,
+        77
+       ],
+       [
+        159,
+        80
+       ],
+       [
+        165,
+        85
+       ],
+       [
+        170,
+        89
+       ],
+       [
+        175,
+        94
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        49,
+        0
+       ],
+       [
+        49,
+        94,
+        79
+       ]
+      ],
+      "doneAt": 181
+     },
+     "cues": [
+      {
+       "do": "lv4_boss",
+       "at": 586
+      },
+      {
+       "do": "lv4_angle",
+       "at": 646
+      },
+      {
+       "do": "lv4_stamp",
+       "at": 726
+      }
+     ],
+     "ytSubNudge": 658,
+     "ja": {
+      "from": 674,
+      "to": 714
+     }
+    }
+   ],
+   "to": 752
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "hn07_bow_angle",
+    "phase": "lv5",
+    "noSceneSfx": true,
+    "noEndHold": true
+   },
+   "start": [],
+   "from": 752,
+   "beats": [
+    {
+     "id": "lv5",
+     "from": 752,
+     "to": 940,
+     "po": "panic",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn cấp năm kịch khung trên phim là ",
+        "hl": false
+       },
+       {
+        "t": "土下座",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", quỳ rạp chạm trán xuống đất chín mươi độ, ngoài đời cực kỳ hiếm dùng!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        14,
+        11
+       ],
+       [
+        23,
+        16
+       ],
+       [
+        27,
+        22
+       ],
+       [
+        32,
+        27
+       ],
+       [
+        37,
+        32
+       ],
+       [
+        41,
+        35
+       ],
+       [
+        52,
+        37
+       ],
+       [
+        57,
+        38
+       ],
+       [
+        63,
+        39
+       ],
+       [
+        75,
+        44
+       ],
+       [
+        80,
+        48
+       ],
+       [
+        86,
+        53
+       ],
+       [
+        96,
+        58
+       ],
+       [
+        102,
+        64
+       ],
+       [
+        109,
+        68
+       ],
+       [
+        118,
+        73
+       ],
+       [
+        123,
+        78
+       ],
+       [
+        128,
+        82
+       ],
+       [
+        143,
+        88
+       ],
+       [
+        148,
+        92
+       ],
+       [
+        153,
+        96
+       ],
+       [
+        166,
+        99
+       ],
+       [
+        171,
+        104
+       ],
+       [
+        177,
+        110
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        40,
+        0
+       ],
+       [
+        40,
+        82,
+        75
+       ],
+       [
+        82,
+        110,
+        143
+       ]
+      ],
+      "doneAt": 183
+     },
+     "cues": [
+      {
+       "do": "lv5_wind",
+       "at": 752
+      },
+      {
+       "do": "lv5_angle",
+       "at": 827
+      },
+      {
+       "do": "lv5_rare",
+       "at": 905
+      }
+     ],
+     "ja": {
+      "from": 804,
+      "to": 821
+     }
+    }
+   ],
+   "to": 940
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "hn07_bow_angle",
+    "phase": "outro",
+    "noSceneSfx": true,
+    "teaser": "TẬP SAU ▸ ĐI NHÀ HÀNG NHẬT GỌI MÓN KHÔNG CẦN SỢ!"
+   },
+   "start": [],
+   "from": 940,
+   "beats": [
+    {
+     "id": "cta1",
+     "from": 940,
+     "to": 1018,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cậu hay dùng cấp mấy nhất, bình luận cho tớ biết với nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        12
+       ],
+       [
+        15,
+        16
+       ],
+       [
+        22,
+        20
+       ],
+       [
+        26,
+        26
+       ],
+       [
+        31,
+        31
+       ],
+       [
+        43,
+        36
+       ],
+       [
+        48,
+        40
+       ],
+       [
+        53,
+        43
+       ],
+       [
+        58,
+        48
+       ],
+       [
+        65,
+        52
+       ],
+       [
+        70,
+        57
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        26,
+        0
+       ],
+       [
+        26,
+        57,
+        31
+       ]
+      ],
+      "doneAt": 76
+     },
+     "cues": [
+      {
+       "do": "fan_pop",
+       "at": 971
+      }
+     ]
+    },
+    {
+     "id": "cta2",
+     "from": 1018,
+     "to": 1123,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Lưu trọn bộ năm cấp xin lỗi miễn phí trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        12,
+        11
+       ],
+       [
+        17,
+        15
+       ],
+       [
+        24,
+        19
+       ],
+       [
+        33,
+        23
+       ],
+       [
+        38,
+        27
+       ],
+       [
+        43,
+        32
+       ],
+       [
+        50,
+        36
+       ],
+       [
+        56,
+        41
+       ],
+       [
+        61,
+        52
+       ],
+       [
+        94,
+        57
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        27,
+        0
+       ],
+       [
+        27,
+        57,
+        43
+       ]
+      ],
+      "doneAt": 101
+     },
+     "cues": [
+      {
+       "do": "langoo_ping",
+       "at": 1079
+      },
+      {
+       "do": "loop_tick",
+       "at": 1112
+      }
+     ]
+    }
+   ],
+   "to": 1123
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.4,
+  "bgm": "po_comedy_bounce"
+ }
+}

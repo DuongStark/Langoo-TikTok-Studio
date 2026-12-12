@@ -1,0 +1,149 @@
+{
+  "id": "d32-bimyou",
+  "day": 32,
+  "title": "微妙 — Bạn Nhật khen món Pô nấu “vi diệu”, ai dè là chê khéo!",
+  "format": "noi-nhu-nguoi-nhat",
+  "voice": "po-f5",
+  "bgm": "po_comedy_bounce",
+  "creative": {
+    "idea": "Căn bếp chung cư nhỏ Nhật Bản buổi tối (tranh gouache kem ấm – khói tím oải hương): vung nồi cà ri bật tung khói ngay frame 0; thanh đánh giá 5 ngôi sao vàng vẽ tay nứt vỡ rơi rụng xuống còn 2 sao xám đúng lúc lật nghĩa 微妙; mở cửa sổ trời âm u cho ví dụ thời tiết",
+    "moments": [
+      "hook: nắp nồi cà ri bật nhảy lên không trung, làn khói tím mờ ám cuộn kín bếp ngay frame 0, chữ 微妙 hiện sẵn và Pô tự tin rồi sững người đúng chữ 'vi diệu'",
+      "giữa: thìa cà ri múc lên, 5 ngôi sao vàng bay lấp lánh quanh Pô tự đắc rồi 3 sao đột ngột nứt rơi thành sao xám kèm nhạc xệ và chữ manga ガッカリ…; khung bếp mở cửa sổ trời nửa nắng nửa mưa cho câu 今日の天気は微妙",
+      "kết: Pô mếu máo ôm nồi cà ri trên thẻ langoo.org, mở cầu nhá hàng sang series mới Pô đi thử việc cửa hàng tiện lợi Nhật"
+    ],
+    "different": "Bối cảnh căn bếp chung cư buổi tối khói tím và cơ chế thanh 5 ngôi sao vàng vẽ tay vỡ rụng theo vật lý thành sao xám nứt khi cú lật nghĩa rơi xuống"
+  },
+  "word": {
+    "jp": "微妙",
+    "kana": "びみょう",
+    "romaji": "bimyō",
+    "meaning": "hơi khó nói, không ổn lắm"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "d32_pot_hook",
+        "lines": [
+          { "t": "MÌNH TƯỞNG ĐƯỢC" },
+          { "t": "KHEN VI DIỆU", "accent": true },
+          { "t": "AI DÈ BỊ" },
+          { "t": "CHÊ KHÉO" }
+        ],
+        "note": "微妙"
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "say": "Mình tưởng được khen *vi diệu* ai dè bị chê khéo!",
+          "cues": [
+            { "do": "lid_pop", "on": "khen", "sfx": "boing", "vol": 0.8 },
+            { "do": "sizzle", "on": "vi diệu", "sfx": "hot_sizzle", "vol": 0.75, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "d32_taste",
+        "note": "微妙",
+        "transition": "iris",
+        "transitionColor": "#7B5EA7"
+      },
+      "beats": [
+        {
+          "id": "taste",
+          "po": "cheer",
+          "say": "Hôm qua mình đứng bếp hai tiếng nấu nồi cà ri mời bạn Nhật, bạn nếm một thìa rồi cười nhẹ bảo: {ja}.",
+          "ja": { "text": "うーん、びみょう", "kanji": "うーん、微妙", "speakers": [2] },
+          "cues": [
+            { "do": "spoon", "on": "nếm một thìa", "sfx": "slurp", "vol": 0.75 },
+            { "do": "five_stars", "on": "cười nhẹ", "sfx": "sparkle", "vol": 0.75 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "d32_stars_drop",
+        "note": "微妙",
+        "meaning": "hơi khó nói, không ổn lắm",
+        "transition": "slash",
+        "transitionColor": "#5E4B7A"
+      },
+      "beats": [
+        {
+          "id": "drop",
+          "po": "dizzy",
+          "say": "Mình đọc âm Hán Việt là vi diệu nên tưởng ngon xuất sắc, ai dè tiếng Nhật {ja} là chê khéo, nghĩa là *hơi khó nói, không ổn lắm* đó nha!",
+          "ja": { "text": "びみょう", "kanji": "微妙", "speakers": [2] },
+          "cues": [
+            { "do": "hv", "on": "vi diệu", "sfx": "pop", "vol": 0.7 },
+            { "do": "crack", "on": "hơi khó nói", "sfx": "sad_trombone", "vol": 0.8, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "d32_weather",
+        "transition": "curtain",
+        "transitionColor": "#6C7A89"
+      },
+      "beats": [
+        {
+          "id": "thoitiet",
+          "po": "think",
+          "say": "Chữ này dùng được cả lúc thời tiết dở ương, kiểu trời âm u sắp mưa thì nói: {ja}, nghĩa là *thời tiết hôm nay hơi dở ương*.",
+          "ja": { "text": "きょうのてんきは、びみょう", "kanji": "今日の天気は微妙", "speakers": [2] },
+          "cues": [
+            { "do": "clouds", "on": "âm u", "sfx": "night_wind", "vol": 0.7 },
+            { "do": "vi_weather", "on": "thời tiết hôm nay", "sfx": "jingle_reveal", "vol": 0.75 }
+          ]
+        },
+        {
+          "id": "canhbao",
+          "po": "cry",
+          "say": "Lần sau ai khen món cậu nấu mà nghe ra chữ này, đừng hí hửng múc thêm tô nữa giống Pô nha!",
+          "tts": "Lần sau ai khen món cậu nấu mà nghe ra chữ này, đừng hí hửng múc thêm tô nữa giống mình nha!",
+          "cues": [
+            { "do": "bowl", "on": "múc thêm tô", "sfx": "boing", "vol": 0.75 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "peach",
+      "props": {
+        "teaser": "TẬP SAU ▸ Pô đi thử việc cửa hàng tiện lợi Nhật!"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Mình lưu vào *langoo.org* rồi nha. Theo dõi Pô đi, tập sau mình đi thử việc cửa hàng tiện lợi Nhật luôn á.",
+          "tts": "Mình lưu vào langoo.org rồi nha. Theo dõi mình đi, tập sau mình đi thử việc cửa hàng tiện lợi Nhật luôn á.",
+          "cues": [
+            { "do": "stamp", "sfx": "jingle_langoo", "vol": 0.75 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "MÌNH TƯỞNG ĐƯỢC KHEN VI DIỆU AI DÈ BỊ CHÊ KHÉO",
+    "caption": "Nấu nồi cà ri mất 2 tiếng mà bạn Nhật nếm xong bảo 微妙 (bimyō) 🍛 Đọc Hán Việt tưởng khen “vi diệu”, ai dè người Nhật đang chê khéo kiểu “hơi khó nói, không ổn lắm” đó nha! Cậu từng nấu món nào khiến bạn bè thốt lên 微妙 chưa? Theo dõi Pô xem tập sau đi thử việc cửa hàng tiện lợi Nhật!",
+    "hashtags": ["hoctiengnhat", "tiengnhat", "noinhunguoinhat", "nhatkypo", "langoo"],
+    "pinnedComment": "微妙 (びみょう) trong từ điển gốc nghĩa là “tinh tế, mong manh khó phân biệt”, nhưng trong hội thoại đời thường giới trẻ Nhật dùng rất nhiều với nghĩa “hơi dở ương / không ổn lắm / khó khen” — từ đồ ăn (味が微妙), thời tiết (今日の天気は微妙) đến lịch hẹn (明日はちょっと微妙). Đã gom sẵn vào bộ thẻ Nhật ký Pô trên langoo.org cho cậu ôn nhé!"
+  }
+}

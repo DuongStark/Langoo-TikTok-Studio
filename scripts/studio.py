@@ -53,7 +53,7 @@ LIM, PACE, AUD = CFG["limits"], CFG["pacing"], CFG["audio"]
 
 STAGE_ELEMENTS = {
     "statement": ["sub"],
-    "hook": [],
+    "hook": ["options", "answer"],  # quiz-style sets (e.g. dango_quiz) reveal by show
     "word": ["gloss", "kana", "meaning", "note", "strike"],
     "versus": ["strike", "bottom", "row1"],
     "list": ["row0", "row1", "row2", "row3"],
@@ -131,6 +131,24 @@ def decode(path, ss=None, t=None, af=None, loop=False):
     return np.frombuffer(run(cmd).stdout, dtype=np.float32).copy()
 
 
+def decode_stereo(path, ss=None, t=None, af=None, loop=False):
+    """Any audio file -> stereo float32 (N, 2) @ SR."""
+    cmd = ["ffmpeg", "-v", "error"]
+    if loop:
+        cmd += ["-stream_loop", "-1"]
+    if ss is not None:
+        cmd += ["-ss", f"{ss}"]
+    cmd += ["-i", str(path)]
+    if t is not None:
+        cmd += ["-t", f"{t}"]
+    if af:
+        cmd += ["-af", af]
+    cmd += ["-ac", "2", "-ar", str(SR), "-f", "f32le", "-"]
+    raw = np.frombuffer(run(cmd).stdout, dtype=np.float32).copy()
+    n = len(raw) // 2
+    return raw[: n * 2].reshape(n, 2)
+
+
 def db(x):
     return 20 * math.log10(max(float(x), 1e-9))
 
@@ -144,7 +162,68 @@ def to_rms(a, target_db):
     return a * 10 ** ((target_db - rms_db(a)) / 20)
 
 
+def pan_stereo(a, pan=0.0, pan_to=None):
+    """Mono (N,) or Stereo (N, 2) -> Stereo (N, 2) with constant-power panning (or dynamic sweep pan->pan_to)."""
+    pan = float(np.clip(pan or 0.0, -1.0, 1.0))
+    if a.ndim == 2:
+        if pan == 0.0 and pan_to is None:
+            return a.astype(np.float32)
+        n = len(a)
+        p = np.linspace(pan, float(np.clip(pan_to, -1.0, 1.0)), n, dtype=np.float32) if pan_to is not None else pan
+        ang = (p + 1.0) * (math.pi / 4.0)
+        gl = np.cos(ang) * math.sqrt(2.0)
+        gr = np.sin(ang) * math.sqrt(2.0)
+        out = np.empty_like(a, dtype=np.float32)
+        out[:, 0] = a[:, 0] * gl
+        out[:, 1] = a[:, 1] * gr
+        return out
+    n = len(a)
+    p = np.linspace(pan, float(np.clip(pan_to, -1.0, 1.0)), n, dtype=np.float32) if pan_to is not None else pan
+    ang = (p + 1.0) * (math.pi / 4.0)
+    out = np.empty((n, 2), dtype=np.float32)
+    out[:, 0] = a * (np.cos(ang) * math.sqrt(2.0))
+    out[:, 1] = a * (np.sin(ang) * math.sqrt(2.0))
+    return out
+
+
+def tape_stop_stereo(seg):
+    """Realistic vinyl/tape pitch-down slowdown across a stereo segment (N, 2)."""
+    n = len(seg)
+    if n < 64:
+        return seg * 0.0
+    u = np.linspace(0.0, 1.0, n, dtype=np.float64)
+    # Decelerating speed curve: instantaneous speed ~ (1 - u)^1.6 -> integral = 1 - (1 - u)^2.6
+    pos = (1.0 - (1.0 - u) ** 2.6) * (n - 1) * 0.42
+    idx = np.arange(n, dtype=np.float64)
+    fade = np.clip((1.0 - u) / 0.18, 0.0, 1.0).astype(np.float32)
+    out = np.empty_like(seg, dtype=np.float32)
+    out[:, 0] = np.interp(pos, idx, seg[:, 0]).astype(np.float32) * fade
+    out[:, 1] = np.interp(pos, idx, seg[:, 1]).astype(np.float32) * fade
+    return out
+
+
+def lowpass_stereo(seg, cutoff_hz=480.0):
+    """Smooth FFT low-pass muffle filter for stereo BGM during freeze-frame/thought moments."""
+    n = len(seg)
+    if n < 32:
+        return seg
+    freqs = np.fft.rfftfreq(n, 1.0 / SR)
+    resp = 1.0 / np.sqrt(1.0 + (freqs / max(60.0, float(cutoff_hz))) ** 4)
+    out = np.empty_like(seg, dtype=np.float32)
+    for ch in range(2):
+        out[:, ch] = np.fft.irfft(np.fft.rfft(seg[:, ch]) * resp, n).astype(np.float32)
+    return out
+
+
 def write_wav(path, a):
+    if a.ndim == 2:
+        pcm = (np.clip(a, -1, 1) * 32767).astype("<i2")
+        with wave.open(str(path), "wb") as w:
+            w.setnchannels(2)
+            w.setsampwidth(2)
+            w.setframerate(SR)
+            w.writeframes(pcm.reshape(-1).tobytes())
+        return
     pcm = (np.clip(a, -1, 1) * 32767).astype("<i2")
     with wave.open(str(path), "wb") as w:
         w.setnchannels(2)
@@ -283,6 +362,11 @@ def script_host(script):
     return script.get("host") or CFG["series"].get(script.get("format"), {}).get("host", "po")
 
 
+def is_story_script(script):
+    return (script.get("mode") == "story"
+            or CFG["series"].get(script.get("format"), {}).get("mode") == "story")
+
+
 def tts_parts(b):
     """Vietnamese text(s) for the voice. Supports inline {ja} or one/more inline {en} markers.
     The URL is spelled phonetically; a beat can override everything with "tts" (keep the {ja}/{en} marks)."""
@@ -395,9 +479,31 @@ VOICE_EQ_AF = (
     "acompressor=threshold=-18dB:ratio=3.2:attack=5:release=65:makeup=1"
 )
 
+VOICE_EQ_V5_AF = (
+    "highpass=f=85,"
+    "lowpass=f=13500,"
+    "equalizer=f=210:t=q:w=1.1:g=1.8,"
+    "equalizer=f=2800:t=q:w=1.2:g=-1.6,"
+    "equalizer=f=4500:t=q:w=1.3:g=-1.8,"
+    "equalizer=f=8500:t=q:w=1.2:g=1.6,"
+    "acompressor=threshold=-17dB:ratio=2.5:attack=6:release=55:makeup=1"
+)
 
-def vi_clip(path):
-    a = decode(path, af=VOICE_EQ_AF)
+VOICE_FX_MAP = {
+    "outdoor": "aecho=0.8:0.7:42:0.16",
+    "room": "aecho=0.8:0.8:22:0.13",
+    "phone": "highpass=f=320,lowpass=f=3400",
+}
+
+
+def vi_clip(path, speed=1.0, v5=False, fx=None):
+    af_parts = [VOICE_EQ_V5_AF if v5 else VOICE_EQ_AF]
+    if speed and abs(float(speed) - 1.0) > 1e-3:
+        sp = float(np.clip(float(speed), 0.75, 1.35))
+        af_parts.append(f"atempo={sp:.3f}")
+    if fx and fx in VOICE_FX_MAP:
+        af_parts.append(VOICE_FX_MAP[fx])
+    a = decode(path, af=",".join(af_parts))
     thr = max(np.max(np.abs(a)) * 10 ** (-40 / 20), 1e-4)
     idx = np.where(np.abs(a) > thr)[0]
     pad = int(0.03 * SR)
@@ -469,8 +575,12 @@ def fetch_voicevox(d, text, spk):
     return out
 
 
-def ja_clip(path):
-    a = decode(path, af=f"atempo={PACE['jaTempo']},highpass=f=70")
+def ja_clip(path, fx=None, tempo=None):
+    # tempo: tùy chọn theo nhịp (ja.tempo), ví dụ 1.15 = nói nhanh như ngoài đời, 0.75 = đọc chậm để tách từng âm
+    af = f"atempo={tempo or PACE['jaTempo']},highpass=f=70"
+    if fx and fx in VOICE_FX_MAP:
+        af += "," + VOICE_FX_MAP[fx]
+    a = decode(path, af=af)
     thr = np.max(np.abs(a)) * 10 ** (-42 / 20)
     idx = np.where(np.abs(a) > thr)[0]
     pad = int(0.02 * SR)
@@ -566,12 +676,16 @@ def plan(script, d, real_audio):
                 after_gap = PACE["hookAfterVoiceSec" if sc["stage"] == "hook" else "afterVoiceSec"]
 
             voices = {}
+            v5_mode = bool(script.get("audioV5"))
+            b_speed = float(b.get("speed", 1.0))
+            b_fx = b.get("voiceFx")
+            b_pan = float(b.get("pan", 0.0))
             if real_audio:
                 for part, vp, _txt in beat_voice_files(d, b, bid, script):
                     if not vp.exists():
                         missing.append(bid if part == 0 else f"{bid}-{part + 1}")
                     else:
-                        voices[part] = vi_clip(vp)
+                        voices[part] = vi_clip(vp, speed=b_speed, v5=v5_mode, fx=b_fx)
 
             ja = None
             en_spans = []
@@ -636,10 +750,11 @@ def plan(script, d, real_audio):
                         units_b = align_units(units_b, voices[1]) if units_b else units_b
                 if b.get("ja"):
                     spk = b["ja"].get("speakers", [2])
-                    clips = [ja_clip(fetch_voicevox(d, b["ja"]["text"], s)) for s in spk] if real_audio else None
+                    ja_fx = b["ja"].get("fx")
+                    clips = [ja_clip(fetch_voicevox(d, b["ja"]["text"], s), fx=ja_fx, tempo=b["ja"].get("tempo")) for s in spk] if real_audio else None
                     ja_dur = (sum(len(c) for c in clips) / SR + PACE["jaDuoGapSec"] * (len(spk) - 1)
                               if real_audio else ja_estimate(b["ja"]["text"], spk))
-                    ja = {"start": vdur_a + PACE["jaLeadSec"], "dur": ja_dur, "clips": clips, "speakers": spk}
+                    ja = {"start": vdur_a + PACE["jaLeadSec"], "dur": ja_dur, "clips": clips, "speakers": spk, "pan": float(b["ja"].get("pan", b_pan))}
                 if inline:
                     # "…câu này: [JA], nghĩa là …" — Vietnamese, native clip, Vietnamese again, all in one beat
                     b_start = ja["start"] + ja["dur"] + PACE["jaInlineGapSec"]
@@ -681,17 +796,21 @@ def plan(script, d, real_audio):
                 cd = {"start": vdur + PACE["countdownLeadSec"], "sec": int(b["countdown"])}
                 dur = max(dur, cd["start"] + cd["sec"] + PACE["countdownTailSec"])
             dur = max(dur, PACE["beatMinSec"]) + b.get("hold", 0.0)
+            if "durationSec" in b:
+                dur = max(dur, float(b["durationSec"]))
             if bi == len(sc["beats"]) - 1 and si < len(script["scenes"]) - 1:
-                dur += PACE["sceneEndHoldSec"]  # let the last reveal sit before the page turns
+                dur += 0.0 if sc.get("props", {}).get("noEndHold") else PACE["sceneEndHoldSec"]  # let the last reveal sit before the page turns
             frames = math.ceil(dur * FPS)
             t0 = f / FPS
             full = "".join(s["t"] for s in segs)
-            chunks = say_chunks(full, units, (len(plain_a), len(plain_a) + len(jtxt)) if inline else None)
+            chunks = say_chunks(full, units, (len(plain_a), len(plain_a) + len(jtxt)) if inline else None) if full.strip() else []
             beat = {"id": bid, "from": f, "to": f + frames, "po": b["po"],
                     "zoom": bool(b.get("zoom")), "show": b.get("show", []),
                     "say": {"segs": segs, "marks": [[round(t * FPS), ce] for t, ce, _ in units],
                             "chunks": [[a, c, round(t * FPS)] for a, c, t in chunks],
                             "doneAt": round(vdur * FPS)}}
+            if b.get("voice"):
+                beat["voice"] = b["voice"]
             if b.get("stamp"):
                 beat["stamp"] = {**b["stamp"], "at": round(max(0.0, min(vdur - 0.15, dur - 0.9)) * FPS)}
             if script.get("photoMeme") and b.get("edits"):
@@ -709,12 +828,31 @@ def plan(script, d, real_audio):
             if b.get("cues"):
                 beat["cues"] = []
                 for c in b["cues"]:
-                    at = cue_frame(c.get("on"), full, units, f)
+                    if "atSec" in c:
+                        at = f + round(float(c["atSec"]) * FPS)
+                    elif c.get("afterVoice"):
+                        at = f + round((vdur + float(c.get("afterVoiceSec", 0.0))) * FPS)
+                    else:
+                        at = cue_frame(c.get("on"), full, units, f)
                     beat["cues"].append({"do": c["do"], "at": at})
                     if c.get("sfx"):
-                        events.append(("sfx", at / FPS, {"kind": c["sfx"], "vol": c.get("vol", 0.8)}))
-                    if c.get("musicBreak"):
-                        events.append(("musicBreak", at / FPS, None))
+                        events.append(("sfx", at / FPS, {"kind": c["sfx"], "vol": c.get("vol", 0.8), "pan": c.get("pan", 0.0), "panTo": c.get("panTo")}))
+                    if c.get("musicBreak") or c.get("musicBreakSec"):
+                        events.append(("musicBreak", at / FPS, c.get("musicBreakSec")))
+                    if c.get("tapeStop"):
+                        events.append(("tapeStop", at / FPS, {"drop": float(c["tapeStop"]), "hold": float(c.get("tapeStopHold", 0.32))}))
+                    if c.get("bgmLowpass"):
+                        events.append(("bgmLowpass", at / FPS, {"dur": float(c["bgmLowpass"]), "hz": float(c.get("bgmLowpassHz", 480.0))}))
+            if b.get("musicMute"):
+                events.append(("musicMute", t0, dur))
+            if b.get("ytSubNudge"):
+                nudge_spec = b["ytSubNudge"]
+                if isinstance(nudge_spec, str):
+                    matched = next((c["at"] for c in beat.get("cues", []) if c["do"] == nudge_spec), f)
+                    beat["ytSubNudge"] = matched + 12
+                else:
+                    beat["ytSubNudge"] = f + 12
+                events.append(("sfx", beat["ytSubNudge"] / FPS, {"kind": "pop", "vol": 0.35}))
             if ja:
                 beat["ja"] = {"from": f + round(ja["start"] * FPS), "to": f + round((ja["start"] + ja["dur"]) * FPS)}
             if en_spans:
@@ -727,18 +865,18 @@ def plan(script, d, real_audio):
                 events.append(("sfx", t0 + 0.02, CFG["sfx"]["correct"]))
             scene["beats"].append(beat)
             is_cta = sc["stage"] == "langoo"
-            if bi == 0 and si > 0:
+            if bi == 0 and si > 0 and not (b.get("noSceneSfx") or sc.get("props", {}).get("noSceneSfx")):
                 events.append(("sfx", t0, CFG["sfx"]["cta" if is_cta else "sceneChange"]))
             elif (beat["show"] and "answer" not in beat["show"] and not any(e.get("tick") for e in beat.get("edits", []))
                   and not any(c["do"] in beat["show"] for c in beat.get("cues", []))):
                 events.append(("sfx", t0 + 0.03, CFG["sfx"]["show"]))
             if b.get("sfx"):
-                events.append(("sfx", t0, {"kind": b["sfx"], "vol": b.get("sfxVol", 0.8)}))
+                events.append(("sfx", t0, {"kind": b["sfx"], "vol": b.get("sfxVol", 0.8), "pan": b.get("sfxPan", 0.0), "panTo": b.get("sfxPanTo")}))
             if b.get("stamp"):
                 events.append(("sfx", t0 + beat["stamp"]["at"] / FPS, CFG["sfx"]["stamp"]))
             for vt, vclip in voice_events:
                 if vclip is not None:
-                    events.append(("voice", t0 + vt, vclip))
+                    events.append(("voice", t0 + vt, {"clip": vclip, "pan": b_pan}))
             if ja:
                 events.append(("ja", t0 + ja["start"], ja))
             for et, eclip in en_audio_events:
@@ -753,7 +891,10 @@ def plan(script, d, real_audio):
     tl = {"id": script["id"], "day": script["day"], "fps": FPS, "durationInFrames": f,
           "audioSrc": f"episodes/{script['id']}/audio.m4a", "tag": CFG["series"][script["format"]]["tag"],
           "url": CFG["brand"]["url"], "host": host, "lang": lang, "ctaHint": CFG["brand"].get("ctaHint", ""),
-          "word": script["word"], "moods": CFG["shiba"]["moods"] if host == "lu" else CFG["po"]["moods"], "scenes": scenes}
+          "word": script.get("word") or {"jp": "", "kana": "", "meaning": ""},
+          "moods": CFG["shiba"]["moods"] if host == "lu" else CFG["po"]["moods"], "scenes": scenes}
+    if is_story_script(script):
+        tl["mode"] = "story"
     if script.get("photoMeme"):
         tl["photoMeme"] = CFG["photoMeme"]
     return tl, events
@@ -907,10 +1048,15 @@ def check_hook(scene, beat, rep, estimated):
 
 def check(script, tl, rep, estimated=False):
     sec = lambda fr: fr / FPS
+    is_story = is_story_script(script)
     total = sec(tl["durationInFrames"])
     lo, hi = LIM["durationSec"]
-    hi = min(hi, CFG["series"].get(script.get("format"), {}).get("maxDurationSec", hi))
-    rep.note(f"thời lượng {total:.1f}s (chuẩn {lo}–{hi}s)")
+    series_max = CFG["series"].get(script.get("format"), {}).get("maxDurationSec")
+    if is_story and series_max:
+        hi = series_max
+    elif series_max:
+        hi = min(hi, series_max)
+    rep.note(f"thời lượng {total:.1f}s (chuẩn {lo}–{hi}s)" + (" [mode: story]" if is_story else ""))
     if not lo <= total <= hi:
         # lint chỉ ước lượng (thường dài hơn thật ~10%); build đo bằng clip thật và chặn ở đó
         (rep.warn if estimated else rep.err)(f"thời lượng {total:.1f}s nằm ngoài {lo}–{hi}s" + (" — ước lượng, build sẽ đo lại bằng giọng thật" if estimated else ""))
@@ -921,41 +1067,47 @@ def check(script, tl, rep, estimated=False):
     first_sc, first_b = beats[0]
     if sec(first_b["to"] - first_b["from"]) > LIM["hookBeatMaxSec"]:
         rep.err(f"nhịp hook dài {sec(first_b['to'] - first_b['from']):.1f}s (> {LIM['hookBeatMaxSec']}s)")
-    if first_sc["stage"] not in ("hook", "statement") or not first_sc["props"].get("lines"):
-        rep.err("cảnh đầu phải là 'hook' (hoặc 'statement' của tập cũ) có 'lines' — chữ hook phải hiện ngay frame 0")
-    check_hook(first_sc, first_b, rep, estimated)
+    if not is_story:
+        if first_sc["stage"] not in ("hook", "statement") or not first_sc["props"].get("lines"):
+            rep.err("cảnh đầu phải là 'hook' (hoặc 'statement' của tập cũ) có 'lines' — chữ hook phải hiện ngay frame 0")
+        check_hook(first_sc, first_b, rep, estimated)
+    elif first_sc["stage"] != "hook":
+        rep.err("mode story: cảnh đầu phải là stage 'hook' (set kín khung)")
 
     lang = script_lang(script)
     host = script_host(script)
     valid_moods = CFG["shiba"]["moods"] if host == "lu" else CFG["po"]["moods"]
 
-    if lang == "en":
-        en_at = None
-        for sc, b in beats:
-            has_en = bool(b.get("en")) or bool(re.search(r"\b[A-Za-z]{3,}\b", json.dumps(sc["props"], ensure_ascii=False)))
-            if has_en:
-                en_at = sec(sc["from"] if sc["stage"] == "hook" else b["from"])
-                break
-        if en_at is None or en_at > LIM["firstJapaneseBySec"]:
-            rep.err(f"tiếng Anh đầu tiên xuất hiện ở {en_at}s (phải ≤ {LIM['firstJapaneseBySec']}s)")
+    if not is_story:
+        if lang == "en":
+            en_at = None
+            for sc, b in beats:
+                has_en = bool(b.get("en")) or bool(re.search(r"\b[A-Za-z]{3,}\b", json.dumps(sc["props"], ensure_ascii=False)))
+                if has_en:
+                    en_at = sec(sc["from"] if sc["stage"] == "hook" else b["from"])
+                    break
+            if en_at is None or en_at > LIM["firstJapaneseBySec"]:
+                rep.err(f"tiếng Anh đầu tiên xuất hiện ở {en_at}s (phải ≤ {LIM['firstJapaneseBySec']}s)")
+            else:
+                rep.note(f"tiếng Anh lên hình ở {en_at:.1f}s")
         else:
-            rep.note(f"tiếng Anh lên hình ở {en_at:.1f}s")
-    else:
-        jp_at = None
-        for sc, b in beats:
-            on_screen = sc["stage"] in ("word", "versus", "example") or JP_RE.search(json.dumps(sc["props"], ensure_ascii=False))
-            if on_screen or JP_RE.search("".join(s["t"] for s in b["say"]["segs"])):
-                jp_at = sec(sc["from"] if on_screen else b["from"])
-                break
-        if jp_at is None or jp_at > LIM["firstJapaneseBySec"]:
-            rep.err(f"tiếng Nhật đầu tiên xuất hiện ở {jp_at}s (phải ≤ {LIM['firstJapaneseBySec']}s)")
-        else:
-            rep.note(f"tiếng Nhật lên hình ở {jp_at:.1f}s")
+            jp_at = None
+            for sc, b in beats:
+                on_screen = sc["stage"] in ("word", "versus", "example") or JP_RE.search(json.dumps(sc["props"], ensure_ascii=False))
+                if on_screen or JP_RE.search("".join(s["t"] for s in b["say"]["segs"])):
+                    jp_at = sec(sc["from"] if on_screen else b["from"])
+                    break
+            if jp_at is None or jp_at > LIM["firstJapaneseBySec"]:
+                rep.err(f"tiếng Nhật đầu tiên xuất hiện ở {jp_at}s (phải ≤ {LIM['firstJapaneseBySec']}s)")
+            else:
+                rep.note(f"tiếng Nhật lên hình ở {jp_at:.1f}s")
 
-    for sc, b in beats:
+    raw_beats = [b for sc in script["scenes"] for b in sc["beats"]]
+    for idx_b, (sc, b) in enumerate(beats):
         dur = sec(b["to"] - b["from"])
         plain = "".join(s["t"] for s in b["say"]["segs"])
-        if not plain.strip():
+        raw_b = raw_beats[idx_b] if idx_b < len(raw_beats) else {}
+        if not plain.strip() and not (is_story and raw_b.get("durationSec")):
             rep.err(f"[{b['id']}] thiếu 'say' — nhịp nào nhân vật cũng phải nói")
         if len(plain) > LIM["sayMaxChars"]:
             rep.err(f"[{b['id']}] câu thoại {len(plain)} ký tự (> {LIM['sayMaxChars']}) — tách nhịp")
@@ -972,17 +1124,18 @@ def check(script, tl, rep, estimated=False):
         if sc["tint"] not in CFG["tints"]:
             rep.err(f"tint '{sc['tint']}' không tồn tại")
 
-    last = tl["scenes"][-1]
-    cta = sec(last["to"] - last["from"])
-    if last["stage"] != "langoo":
-        rep.err("cảnh cuối phải là stage 'langoo'")
-    elif cta > LIM["ctaMaxSec"]:
-        rep.err(f"CTA dài {cta:.1f}s (> {LIM['ctaMaxSec']}s)")
-    else:
-        rep.note(f"CTA {cta:.1f}s")
-    cta_text = " ".join("".join(s["t"] for s in b["say"]["segs"]) for b in last["beats"])
-    if CFG["brand"]["url"] not in cta_text:
-        rep.err(f"câu CTA phải nhắc '{CFG['brand']['url']}'")
+    if not is_story:
+        last = tl["scenes"][-1]
+        cta = sec(last["to"] - last["from"])
+        if last["stage"] != "langoo":
+            rep.err("cảnh cuối phải là stage 'langoo'")
+        elif cta > LIM["ctaMaxSec"]:
+            rep.err(f"CTA dài {cta:.1f}s (> {LIM['ctaMaxSec']}s)")
+        else:
+            rep.note(f"CTA {cta:.1f}s")
+        cta_text = " ".join("".join(s["t"] for s in b["say"]["segs"]) for b in last["beats"])
+        if CFG["brand"]["url"] not in cta_text:
+            rep.err(f"câu CTA phải nhắc '{CFG['brand']['url']}'")
     if any(b["po"] == "sleepy" for b in tl["scenes"][0]["beats"][:1]) and not script.get("allowSleepyHook"):
         rep.warn("Pô ngủ ở frame 0 (thumbnail) — chỉ nên dùng khi đó chính là trò đùa (đặt allowSleepyHook: true)")
 
@@ -1014,9 +1167,9 @@ def check(script, tl, rep, estimated=False):
                 rep.err(f"nghĩa “{shown}” hiện trên màn hình nhưng Pô không đọc — thêm vào câu thoại của cảnh '{sc['stage']}' (đúng nguyên văn)")
 
     for sc in script["scenes"]:
-        if sc["stage"] != "quiz":
-            continue
         pr = sc.get("props", {})
+        if not (sc["stage"] == "quiz" or (sc["stage"] == "hook" and pr.get("options"))):
+            continue
         opts, ans = pr.get("options", []), pr.get("answer")
         if not 2 <= len(opts) <= 4 or not isinstance(ans, int) or not 0 <= ans < len(opts):
             rep.err(f"quiz “{pr.get('label')}”: cần 2–4 options và answer là chỉ số (0 = A)")
@@ -1026,8 +1179,9 @@ def check(script, tl, rep, estimated=False):
         if not any("answer" in b.get("show", []) for b in sc["beats"]):
             rep.err(f"quiz “{pr.get('label')}”: thiếu nhịp có show: [\"answer\"] để lật đáp án")
         spoken = " ".join(" ".join(norm(tts_text(b))) for b in sc["beats"])
-        if " ".join(norm(opts[ans])) not in spoken:
-            rep.err(f"đáp án “{opts[ans]}” hiện trên màn hình nhưng Pô không đọc — thêm nguyên văn vào câu lật đáp án")
+        ans_text = opts[ans].get("vi", "") if isinstance(opts[ans], dict) else str(opts[ans])
+        if " ".join(norm(ans_text)) not in spoken:
+            rep.err(f"đáp án “{ans_text}” hiện trên màn hình nhưng Pô không đọc — thêm nguyên văn vào câu lật đáp án")
 
     cr = script.get("creative", {})
     lack = [k for k in ("idea", "moments", "different") if not cr.get(k)]
@@ -1051,9 +1205,10 @@ def check(script, tl, rep, estimated=False):
             rep.err(f"ảnh/clip “{src}” không có trong public/ — chạy ./scripts/studio media … hoặc tự bỏ file vào")
         elif Path(src).name not in media:
             rep.err(f"“{Path(src).name}” chưa có ghi chú nguồn trong episodes/{script['id']}/media.json (nguồn, tác giả, giấy phép)")
-    for k in ("jp", "kana", "meaning"):
-        if not script.get("word", {}).get(k):
-            rep.err(f"thiếu word.{k}")
+    if not is_story:
+        for k in ("jp", "kana", "meaning"):
+            if not script.get("word", {}).get(k):
+                rep.err(f"thiếu word.{k}")
     post = script.get("post", {})
     for k in ("caption", "pinnedComment", "hashtags"):
         if not post.get(k):
@@ -1126,18 +1281,33 @@ def cmd_voice(arg, best=1):
     todo, used = scan()
     if todo:
         todo_path.write_text(json.dumps({"voice": v_default, "items": todo}, ensure_ascii=False, indent=1), encoding="utf-8")
-        if v_default["provider"] == "vieneu":
-            default_py = Path.home() / ".venvs" / "langoo-vieneu" / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
-            py = os.environ.get("LANGOO_VIENEU_PY", str(default_py))
+        local = {"vieneu": ("langoo-vieneu", "LANGOO_VIENEU_PY", "tts_vieneu.py", "VieNeu"),
+                 "f5": ("langoo-f5", "LANGOO_F5_PY", "tts_f5.py", "F5-TTS")}
+        by_prov = {}
+        for it in todo:
+            prov = (it.get("voice") or v_default)["provider"]
+            by_prov.setdefault(prov, []).append(it)
+        ran_any = False
+        for prov, p_items in by_prov.items():
+            if prov not in local:
+                continue
+            venv, env_key, tts_script, label = local[prov]
+            default_py = Path.home() / ".venvs" / venv / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
+            py = os.environ.get(env_key, str(default_py))
             if not Path(py).exists():
-                rep.err("chưa cài VieNeu-TTS — chạy ./scripts/setup.sh")
+                rep.err(f"chưa cài {label} (thiếu {py})")
                 return rep.show()
-            print(f"\n  tạo {len(todo)} clip bằng VieNeu ({v_default['name']})" + (f" × {takes} take…" if takes > 1 else "…"), flush=True)
-            cmd = [py, str(ROOT / "scripts" / "tts_vieneu.py")]
+            sub_todo = d / "voice" / f"todo_{prov}.json"
+            sub_todo.write_text(json.dumps({"voice": v_default, "items": p_items}, ensure_ascii=False, indent=1), encoding="utf-8")
+            print(f"\n  tạo {len(p_items)} clip bằng {label}" + (f" × {takes} take…" if takes > 1 else "…"), flush=True)
+            cmd = [py, str(ROOT / "scripts" / tts_script)]
             if takes > 1:
                 cmd += ["--takes", str(takes)]
-            cmd.append(str(todo_path))
+            cmd.append(str(sub_todo))
             subprocess.run(cmd, stderr=subprocess.DEVNULL)
+            sub_todo.unlink(missing_ok=True)
+            ran_any = True
+        if ran_any:
             if takes > 1:
                 w_norm = lambda s: re.sub(r"[^\w\s]", " ", s.lower()).split()
                 for it in todo:
@@ -1185,61 +1355,175 @@ def cmd_build(arg):
         return rep.show()
 
     n = int(tl["durationInFrames"] / FPS * SR)
-    ja, sfx, voice = (np.zeros(n + SR, dtype=np.float32) for _ in range(3))
+    ja, sfx, voice = (np.zeros((n + SR, 2), dtype=np.float32) for _ in range(3))
     duck_ja = np.zeros(n + SR, dtype=np.float32)
     duck_vi = np.zeros(n + SR, dtype=np.float32)
 
-    def put(buf, t, a):
-        i = int(t * SR)
-        buf[i:i + len(a)] += a[: len(buf) - i]
+    def put_st(buf, t, a, pan=0.0, pan_to=None):
+        i = max(0, int(t * SR))
+        st = pan_stereo(a, pan=pan, pan_to=pan_to)
+        m = min(len(st), len(buf) - i)
+        if m > 0:
+            buf[i:i + m] += st[:m]
 
     for kind, t, payload in events:
         if kind == "ja":
             tt = t
+            j_pan = float(payload.get("pan", 0.0))
             for c in payload["clips"]:
-                put(ja, tt, c)
-                duck_ja[int((tt - 0.06) * SR): int(tt * SR) + len(c) + int(0.1 * SR)] = 1
+                put_st(ja, tt, c, pan=j_pan)
+                duck_ja[max(0, int((tt - 0.06) * SR)): int(tt * SR) + len(c) + int(0.1 * SR)] = 1
                 tt += len(c) / SR + PACE["jaDuoGapSec"]
         elif kind == "en":
-            put(ja, t, payload)
+            put_st(ja, t, payload, pan=0.0)
             duck_ja[max(0, int((t - 0.05) * SR)): int(t * SR) + len(payload) + int(0.08 * SR)] = 1
         elif kind == "voice":
-            put(voice, t, payload)
-            duck_vi[int(t * SR): int(t * SR) + len(payload)] = 1
+            vclip = payload["clip"] if isinstance(payload, dict) else payload
+            vpan = float(payload.get("pan", 0.0)) if isinstance(payload, dict) else 0.0
+            put_st(voice, t, vclip, pan=vpan)
+            duck_vi[max(0, int(t * SR)): int(t * SR) + len(vclip)] = 1
         elif kind == "sfx":
-            a = decode(ROOT / "public" / "audio-kit" / "sfx" / f"{payload['kind']}.wav")
-            a = a / max(1e-6, np.max(np.abs(a))) * 10 ** (AUD["sfxPeakDb"] / 20) * payload.get("vol", 1.0)
-            put(sfx, t, a)
+            sfx_path = ROOT / "public" / "audio-kit" / "sfx" / f"{payload['kind']}.wav"
+            a = decode_stereo(sfx_path)
+            if payload.get("pan", 0.0) != 0.0 or payload.get("panTo") is not None:
+                a = decode(sfx_path)
+            a = a / max(1e-6, float(np.max(np.abs(a)))) * 10 ** (AUD["sfxPeakDb"] / 20) * payload.get("vol", 1.0)
+            put_st(sfx, t, a, pan=payload.get("pan", 0.0), pan_to=payload.get("panTo"))
 
-    bgm_cfg = CFG["bgm"][script.get("bgm", "lobby_time")]
-    bgm = decode(ROOT / "public" / bgm_cfg["file"], ss=script.get("bgmStartSec", bgm_cfg["startSec"]),
-                 t=n / SR + 1, loop=True)[: n + SR]
-    bgm = np.pad(bgm, (0, n + SR - len(bgm)))
-    bgm = to_rms(bgm, AUD["bgmRmsDb"])
+    # Stereo BGM — supports single track or per-scene Multi-BGM with 0.30s equal-power crossfades
+    def load_bgm_st(key, ss_override=None, dur_sec=None, gain_db=0.0):
+        cfg = CFG["bgm"][key]
+        ss = ss_override if ss_override is not None else cfg["startSec"]
+        b = decode_stereo(ROOT / "public" / cfg["file"], ss=ss, t=(dur_sec or (n / SR + 1.0)), loop=True)
+        b = to_rms(b, AUD["bgmRmsDb"] + float(gain_db))
+        return b
+
+    has_multi_bgm = any(sc.get("bgm") or sc.get("bgmGainDb") for sc in script["scenes"])
+    if not has_multi_bgm:
+        bgm = load_bgm_st(script.get("bgm", "lobby_time"), script.get("bgmStartSec"), n / SR + 1.0)[: n + SR]
+        if len(bgm) < n + SR:
+            bgm = np.pad(bgm, ((0, n + SR - len(bgm)), (0, 0)))
+    else:
+        bgm = np.zeros((n + SR, 2), dtype=np.float32)
+        xf = int(0.30 * SR)
+        default_key = script.get("bgm", "lobby_time")
+        cache_bgm = {}
+        for si, (sc_raw, sc_tl) in enumerate(zip(script["scenes"], tl["scenes"])):
+            bkey = sc_raw.get("bgm", default_key)
+            bgain = float(sc_raw.get("bgmGainDb", 0.0))
+            bss = sc_raw.get("bgmStartSec", script.get("bgmStartSec") if bkey == default_key else None)
+            ckey = (bkey, bss, bgain)
+            if ckey not in cache_bgm:
+                cache_bgm[ckey] = load_bgm_st(bkey, bss, n / SR + 2.0, bgain)
+            track = cache_bgm[ckey]
+            s0 = int(sc_tl["from"] / FPS * SR)
+            s1 = int(sc_tl["to"] / FPS * SR) + (SR if si == len(script["scenes"]) - 1 else 0)
+            s1 = min(s1, n + SR)
+            seg_len = max(0, s1 - s0)
+            if seg_len == 0:
+                continue
+            seg = track[s0:s0 + seg_len].copy()
+            if len(seg) < seg_len:
+                seg = np.pad(seg, ((0, seg_len - len(seg)), (0, 0)))
+            if si > 0:
+                prev_key = script["scenes"][si - 1].get("bgm", default_key)
+                prev_gain = float(script["scenes"][si - 1].get("bgmGainDb", 0.0))
+                if (bkey, bgain) != (prev_key, prev_gain):
+                    fl = min(xf, seg_len // 2, s0)
+                    if fl > 8:
+                        t_xf = np.linspace(0.0, 1.0, fl, dtype=np.float32)[:, None]
+                        bgm[s0:s0 + fl] *= np.cos(t_xf * (math.pi / 2.0))
+                        seg[:fl] *= np.sin(t_xf * (math.pi / 2.0))
+                        bgm[s0:s0 + fl] += seg[:fl]
+                        bgm[s0 + fl:s1] = seg[fl:]
+                        continue
+            bgm[s0:s1] = seg
+
+    # Optional stereo Ambience bed (script.ambience)
+    amb = np.zeros((n + SR, 2), dtype=np.float32)
+    amb_spec = script.get("ambience")
+    if amb_spec:
+        if isinstance(amb_spec, str):
+            amb_path = ROOT / "public" / "audio-kit" / "ambience" / f"{amb_spec}.wav"
+            amb_db = -35.0
+        else:
+            amb_path = ROOT / "public" / amb_spec["file"]
+            amb_db = float(amb_spec.get("rmsDb", -35.0))
+        if amb_path.exists():
+            ab = decode_stereo(amb_path, t=n / SR + 1.0, loop=True)[: n + SR]
+            if len(ab) < n + SR:
+                ab = np.pad(ab, ((0, n + SR - len(ab)), (0, 0)))
+            amb = to_rms(ab, amb_db)
+
     win = (np.hanning(int(0.3 * SR)) / np.hanning(int(0.3 * SR)).sum()).astype(np.float32)
 
     def smooth(x):
         m = len(win)
         n_fft = 1 << (len(x) + m - 1).bit_length()
-        out = np.fft.irfft(np.fft.rfft(x, n_fft) * np.fft.rfft(win, n_fft), n_fft)
+        out_s = np.fft.irfft(np.fft.rfft(x, n_fft) * np.fft.rfft(win, n_fft), n_fft)
         off = (m - 1) // 2
-        return out[off: off + len(x)].astype(np.float32)
-    bgm *= 1 - (1 - 10 ** (AUD["bgmDuckVoiceDb"] / 20)) * smooth(duck_vi)
-    bgm *= 1 - (1 - 10 ** ((AUD["bgmDuckDb"] - AUD["bgmDuckVoiceDb"]) / 20)) * smooth(duck_ja)
-    for kind, t, _ in events:
+        return out_s[off: off + len(x)].astype(np.float32)
+
+    d_vi = smooth(duck_vi)
+    d_ja = smooth(duck_ja)
+    bgm_env = (1 - (1 - 10 ** (AUD["bgmDuckVoiceDb"] / 20)) * d_vi) * (1 - (1 - 10 ** ((AUD["bgmDuckDb"] - AUD["bgmDuckVoiceDb"]) / 20)) * d_ja)
+    bgm *= bgm_env[:, None]
+    amb *= (1 - (1 - 10 ** (-4.0 / 20)) * np.maximum(d_vi, d_ja))[:, None]
+
+    for kind, t, payload in events:
         if kind == "musicBreak":
             edit = CFG["photoMeme"]
+            tail_sec = float(payload) if payload is not None else edit["musicBreakTailSec"]
             start = max(0, round((t - edit["musicBreakLeadSec"]) * SR))
-            end = min(len(bgm), round((t + edit["musicBreakTailSec"]) * SR))
+            end = min(len(bgm), round((t + tail_sec) * SR))
             fade = min(round(edit["musicBreakFadeSec"] * SR), (end - start) // 2)
-            bgm[start:start + fade] *= np.linspace(1, 0, fade, endpoint=False)
+            bgm[start:start + fade] *= np.linspace(1, 0, fade, endpoint=False)[:, None]
             bgm[start + fade:end - fade] = 0
-            bgm[end - fade:end] *= np.linspace(0, 1, fade, endpoint=False)
-    fi, fo = int(0.05 * SR), int(0.7 * SR)
-    bgm[:fi] *= np.linspace(0, 1, fi)
-    bgm[n - fo:n] *= np.linspace(1, 0, fo)
+            bgm[end - fade:end] *= np.linspace(0, 1, fade, endpoint=False)[:, None]
+        elif kind == "musicMute":
+            start = max(0, round(t * SR))
+            end = min(len(bgm), round((t + float(payload)) * SR))
+            fade_o = min(int(0.10 * SR), max(1, (end - start) // 3))
+            fade_i = min(int(0.16 * SR), max(1, (end - start) // 3))
+            bgm[start:start + fade_o] *= np.linspace(1, 0, fade_o, endpoint=False)[:, None]
+            bgm[start + fade_o:end - fade_i] = 0
+            bgm[end - fade_i:end] *= np.linspace(0, 1, fade_i, endpoint=False)[:, None]
+            amb[start:start + fade_o] *= np.linspace(1, 0, fade_o, endpoint=False)[:, None]
+            amb[start + fade_o:end - fade_i] = 0
+            amb[end - fade_i:end] *= np.linspace(0, 1, fade_i, endpoint=False)[:, None]
+        elif kind == "tapeStop":
+            start = max(0, round(t * SR))
+            drop_n = int(payload["drop"] * SR)
+            hold_n = int(payload["hold"] * SR)
+            fade_in = int(0.14 * SR)
+            end_drop = min(len(bgm), start + drop_n)
+            end_hold = min(len(bgm), end_drop + hold_n)
+            end_fi = min(len(bgm), end_hold + fade_in)
+            if end_drop > start + 64:
+                bgm[start:end_drop] = tape_stop_stereo(bgm[start:end_drop])
+            bgm[end_drop:end_hold] = 0
+            if end_fi > end_hold:
+                bgm[end_hold:end_fi] *= np.linspace(0, 1, end_fi - end_hold, endpoint=False)[:, None]
+            amb[start:end_hold] *= 0.25
+        elif kind == "bgmLowpass":
+            start = max(0, round(t * SR))
+            end = min(len(bgm), round((t + payload["dur"]) * SR))
+            if end > start + 64:
+                muffled = lowpass_stereo(bgm[start:end], payload["hz"]) * 0.72
+                fl = min(int(0.08 * SR), (end - start) // 4)
+                if fl > 4:
+                    ram = np.linspace(0, 1, fl, dtype=np.float32)[:, None]
+                    muffled[:fl] = bgm[start:start + fl] * (1 - ram) + muffled[:fl] * ram
+                    muffled[-fl:] = bgm[end - fl:end] * ram + muffled[-fl:] * (1 - ram)
+                bgm[start:end] = muffled
 
-    mix = (bgm + ja + sfx + voice)[:n]
+    fi, fo = int(0.04 * SR), int(0.65 * SR)
+    bgm[:fi] *= np.linspace(0, 1, fi)[:, None]
+    bgm[n - fo:n] *= np.linspace(1, 0, fo)[:, None]
+    amb[:fi] *= np.linspace(0, 1, fi)[:, None]
+    amb[n - fo:n] *= np.linspace(1, 0, fo)[:, None]
+
+    mix = (bgm + amb + ja + sfx + voice)[:n]
     tmp = out / "mix_raw.wav"
     write_wav(tmp, mix)
     master = pub / "audio.m4a"
@@ -1431,8 +1715,11 @@ def cmd_qa(arg):
         f"đoạn dài nhất không có thay đổi thị giác: {longest:.1f}s (chuẩn ≤ {LIM['maxStaticSec']}s)")
     H = CFG["hook"]
     moving = float(change[: int(H["motionWindowSec"] * STEP)].mean() * 100)
-    (rep.note if moving >= H["motionMinPct"] else rep.warn)(
-        f"hook: trung bình {moving:.1f}% điểm ảnh đổi mỗi 0.2s trong {H['motionWindowSec']}s đầu (chuẩn ≥ {H['motionMinPct']}%)")
+    script_fmt = json.loads((d / "script.json").read_text(encoding="utf-8")).get("format")
+    series_min = CFG["series"].get(script_fmt, {}).get("hookMotionMinPct")
+    need = series_min or H["motionMinPct"]
+    (rep.note if moving >= need else (rep.err if series_min else rep.warn))(
+        f"hook: trung bình {moving:.1f}% điểm ảnh đổi mỗi 0.2s trong {H['motionWindowSec']}s đầu (chuẩn ≥ {need}%)")
     rows = fr[::STEP, :, 4:W - 4]
     blank = float(((rows.max(axis=2) - rows.min(axis=2)) < 14).mean() * 100)
     (rep.note if blank <= LIM["blankRowsWarnPct"] else rep.warn)(f"màn hình trống: {blank:.0f}% số dòng (cảnh báo > {LIM['blankRowsWarnPct']}%)")
@@ -1487,14 +1774,27 @@ def cmd_post(arg):
     deck_name = "Bẫy Từ Quen Cùng Lu" if script_lang(script) == "en" else "Nhật ký Pô"
     vi_flag = [f"- [ ] [{r['beat']}] “{r['want']}” — máy nghe “{r['heard']}” ({r['match']:.0%})"
                for r in ver if "beat" in r and (r["match"] < CFG["whisper"]["viWarnBelow"] or r.get("url") not in (None, "ok"))]
-    w = script["word"]
-    words = next((sc["props"]["words"] for sc in script["scenes"] if sc["stage"] == "langoo" and sc.get("props", {}).get("words")), [w])
+    w = script.get("word") or {"jp": "", "kana": "", "meaning": ""}
+    words = next((sc["props"]["words"] for sc in script["scenes"] if sc["stage"] == "langoo" and sc.get("props", {}).get("words")),
+                 script.get("vocab") or ([w] if w.get("jp") else []))
+    platform_note = "YouTube Shorts (bản riêng tối ưu Subscribe + Comment)" if script.get("platform") == "youtube" else "TikTok / Reels"
+    bio_item = ("- [ ] Ghim ngay **Comment ghim** (đặt câu đố ở dòng đầu để kéo bình luận) và bật phụ đề / playlist trên YouTube Studio"
+                if script.get("platform") == "youtube"
+                else "- [ ] Phần mô tả hồ sơ TikTok có ghi `langoo.org` (chưa đủ 1.000 follower thì chưa gắn được link bấm)")
+    is_story = is_story_script(script)
+    vocab_section = (
+        "## Từ vựng tiếng Nhật cài ngầm trong tập (để dẫn tự nhiên ở Comment ghim)\n"
+        + "\n".join(f"- **{x['jp']}** ({x['kana']}) — {x['meaning']}" for x in words)
+        if is_story
+        else "## Việc trên langoo.org trước khi đăng\n"
+        + "\n".join(f"- [ ] Từ **{x['jp']}** ({x['kana']}) đã có trong bộ thẻ công khai “{deck_name}” (xem PLAYBOOK §7)" for x in words)
+    )
     md = f"""# {ep_id} — {script['title']}
 
-Video: `out/{ep_id}/{ep_id}.mp4` · {qa.get('durationSec', 0):.1f}s · {qa.get('lufs', 0):.1f} LUFS
+Video: `out/{ep_id}/{ep_id}.mp4` · {qa.get('durationSec', 0):.1f}s · {qa.get('lufs', 0):.1f} LUFS · Nền tảng: **{platform_note}**
 Series: **{CFG['series'][script['format']]['playlist']}** (thêm vào playlist cùng tên) · suất đăng: **ngày thứ {script['day']} của lịch, {slot_of(script)}**
 
-## Caption (dán nguyên khối)
+## {'Tiêu đề + Mô tả YouTube Shorts' if script.get('platform') == 'youtube' else 'Caption (dán nguyên khối)'}
 
 {post['caption']}
 
@@ -1513,9 +1813,8 @@ Series: **{CFG['series'][script['format']]['playlist']}** (thêm vào playlist c
 ## Ảnh bìa
 Chọn khung ở giây 0 (`out/{ep_id}/frame0.jpg`). Chữ bìa: **{post.get('coverText', w['jp'] + ' = ?')}**
 
-## Việc trên langoo.org trước khi đăng
-{chr(10).join(f"- [ ] Từ **{x['jp']}** ({x['kana']}) đã có trong bộ thẻ công khai “{deck_name}” (xem PLAYBOOK §7)" for x in words)}
-- [ ] Phần mô tả hồ sơ TikTok có ghi `langoo.org` (chưa đủ 1.000 follower thì chưa gắn được link bấm)
+{vocab_section}
+{bio_item}
 
 ## Chỉ người mới kiểm được (máy không nghe/không cảm được)
 {chr(10).join(native_lines) if native_lines else '- (không có câu ngoại ngữ)'}
@@ -1537,6 +1836,8 @@ def cmd_plan(_arg=None):
     eps = {}
     for sp in sorted((ROOT / "episodes").glob("*/script.json")):
         sc = json.loads(sp.read_text(encoding="utf-8"))
+        if sc.get("platform") == "youtube":
+            continue
         if "day" in sc and sc.get("format") in CFG["series"]:
             eps.setdefault((sc["day"], sc["format"]), []).append(sc["id"])
     last = max([d for d, _ in eps] + [0])
@@ -1561,6 +1862,8 @@ def cmd_plan(_arg=None):
     bad = []
     print("\n  Chuỗi nhá hàng (đọc lướt xem teaser có đúng tập kế không):")
     for key, lst in by_series.items():
+        if is_extra(key):
+            continue
         lst.sort()
         for n, (day, i) in enumerate(lst):
             sc = json.loads((ROOT / "episodes" / i / "script.json").read_text(encoding="utf-8"))

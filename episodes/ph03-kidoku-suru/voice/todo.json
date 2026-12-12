@@ -1,0 +1,72 @@
+{
+ "voice": {
+  "provider": "f5",
+  "name": "Pô — F5-TTS tiếng Việt (clone mẫu B)",
+  "voiceId": "f5:po-duong-B",
+  "refAudio": "voice-refs/po-duong-B.wav",
+  "refText": "Hả? Cái gì cơ? Ai lấy bánh của tớ đấy? Thật là quá đáng. Tớ đã để dành chiếc bánh ấy từ sáng đến giờ cơ mà. Xin lỗi nha. Tớ hơi mất bình tĩnh một chút.",
+  "model": "f5-vi-6000h",
+  "ckpt": "model_last_6000h.pt",
+  "vocab": "config_6000h.json",
+  "speed": 1.0,
+  "nfe": 32,
+  "_note": "27/11: chủ kênh nghe A/B, chọn F5 hơn hẳn VieNeu. Model hynt/F5-TTS-Vietnamese-ViVoice giấy phép CC-BY-NC-SA-4.0 (phi thương mại) — đã báo chủ kênh. Chạy fp32 trên GPU (GTX 16xx lỗi fp16). Venv ~/.venvs/langoo-f5."
+ },
+ "items": [
+  {
+   "beat": "hook",
+   "file": "episodes\\ph03-kidoku-suru\\voice\\vi_hook_ef5a573f.wav",
+   "text": "Bạn Nhật đã xem rồi im luôn, ba hôm chưa trả lời!"
+  },
+  {
+   "beat": "kidoku",
+   "file": "episodes\\ph03-kidoku-suru\\voice\\vi_kidoku_5690862d.wav",
+   "text": "Trên LINE, chữ nhỏ hiện cạnh tin nhắn là"
+  },
+  {
+   "beat": "kidoku-2",
+   "file": "episodes\\ph03-kidoku-suru\\voice\\vi_kidoku-2_bdaaa006.wav",
+   "text": "nghĩa là đã đọc."
+  },
+  {
+   "beat": "suru",
+   "file": "episodes\\ph03-kidoku-suru\\voice\\vi_suru_5f1d5d0e.wav",
+   "text": "Đọc rồi mà không trả lời thì gọi là"
+  },
+  {
+   "beat": "suru-2",
+   "file": "episodes\\ph03-kidoku-suru\\voice\\vi_suru-2_6b3a8854.wav",
+   "text": "nghĩa là đã đọc rồi bơ."
+  },
+  {
+   "beat": "midoku",
+   "file": "episodes\\ph03-kidoku-suru\\voice\\vi_midoku_c8ba2c83.wav",
+   "text": "Tệ hơn nữa là"
+  },
+  {
+   "beat": "midoku-2",
+   "file": "episodes\\ph03-kidoku-suru\\voice\\vi_midoku-2_3413deef.wav",
+   "text": "chưa thèm đọc đã lờ luôn."
+  },
+  {
+   "beat": "watch",
+   "file": "episodes\\ph03-kidoku-suru\\voice\\vi_watch_d1f7faa2.wav",
+   "text": "Mình ngồi canh kính viễn vọng cả đêm, sao nào lóe lên cũng tưởng là tin nhắn tới."
+  },
+  {
+   "beat": "reply",
+   "file": "episodes\\ph03-kidoku-suru\\voice\\vi_reply_8637ab44.wav",
+   "text": "Sáng ra bạn ấy nhắn:"
+  },
+  {
+   "beat": "reply-2",
+   "file": "episodes\\ph03-kidoku-suru\\voice\\vi_reply-2_c10afa76.wav",
+   "text": "nghĩa là xin lỗi, tớ ngủ quên."
+  },
+  {
+   "beat": "cta",
+   "file": "episodes\\ph03-kidoku-suru\\voice\\vi_cta_fbfc8037.wav",
+   "text": "Mình lưu ba từ này trên lan gu chấm o rờ gờ rồi, cậu vào lưu theo, và đừng bơ tin nhắn ai nha!"
+  }
+ ]
+}

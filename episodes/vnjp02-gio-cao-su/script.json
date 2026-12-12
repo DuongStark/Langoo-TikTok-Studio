@@ -1,0 +1,246 @@
+{
+  "id": "vnjp02-gio-cao-su",
+  "day": 2,
+  "title": "Hẹn 7 giờ, mấy giờ tới? Giờ cao su Việt Nam vs đúng giờ kiểu Nhật",
+  "format": "vn-vs-nhat",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_comedy_bounce",
+  "word": {
+    "jp": "5分前行動 · 遅延証明書",
+    "kana": "ごふんまえこうどう・ちえんしょうめいしょ",
+    "romaji": "gofun-mae koudou · chien shoumeisho",
+    "meaning": "đến trước 5 phút · giấy chứng nhận tàu trễ"
+  },
+  "creative": {
+    "idea": "Cả tập diễn ra trên một sân ga lúc hoàng hôn vẽ phẳng 2D: trời cam tím, bóng cột điện và dây cáp, đường ray chạy ngang, và trên cao là một bảng giờ tàu lật chữ split-flap cỡ lớn. Mọi thông tin của tập đều đi qua tấm bảng đó: từng ô chữ lật rào rào rồi dừng ở giờ hẹn, giờ tới, cụm tiếng Nhật và nghĩa tiếng Việt. Thân bài là Pô tự tranh luận với chính mình: Pô phe Việt mặc áo thoải mái đứng mé trái sân ga, Pô phe Nhật nghiêm túc đứng mé phải ngay vạch chờ tàu, mỗi phe cãi thì nửa bảng bên phe đó lật chữ. Hoàn toàn 2D, không dùng emoji, chỉ có Pô dẫn lời.",
+    "moments": [
+      "hook: bảng split-flap lật rào rào kín khung hình rồi dừng ở hai dòng 19:30 và 18:50 ngay trong 2 giây đầu, Pô hoảng hốt đứng giữa hai mốc giờ, chữ bìa hiện đủ từ frame 0",
+      "giữa: nửa bảng phe Việt lật ra dòng trạng thái ĐANG TỚI RỒI trong khi Pô phe Việt vẫn còn mặc đồ ở nhà; máy quay quất sang phải, nửa bảng phe Nhật lật thành 5分前行動 và kim đồng hồ sân ga lùi về trước giờ hẹn năm phút; tàu vào ga trễ năm phút, máy ở cửa soát vé nhả ra tờ 遅延証明書 có con dấu đỏ; cuối cùng Pô cúi gập người trước bảng đang lật dòng 遅れてすみません",
+      "kết: hai tấm vé tàu vote PHE 1 và PHE 2 trượt ra giữa sân ga, Cún Lu thò đầu đúng 1 giây thổi còi trọng tài rồi biến mất, bảng lật về lại hai mốc 19:30 và 18:50 đúng khung hình mở đầu để video lặp liền mạch"
+    ],
+    "different": "Khác hn04-cap-chu-cua (tường biển sắt men sứ Showa, mẹo nhớ vẽ bằng mực tàu, sự cố kẹp sếp trong thang máy, dạy theo cặp chữ trái nghĩa): tập này là sân ga hoàng hôn với bảng giờ tàu split-flap làm nhân vật chính, chất liệu là ô chữ lật cơ khí, ánh đèn sân ga và vé tàu giấy; cấu trúc là một cuộc tranh luận hai phe do Pô tự đóng cả hai vai chia trái phải bằng pan âm thanh, dạy văn hóa đúng giờ qua ba cụm từ thay vì chữ Hán, và kết bằng lá phiếu vé tàu có Lu cameo thổi còi thay vì chạy về hiện trường sự cố."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "vnjp02_flap",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "HẸN 7 GIỜ, MẤY GIỜ TỚI?" },
+          { "t": "VIỆT 7 RƯỠI, NHẬT 6:50!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "pan": 0.0,
+          "speed": 1.07,
+          "gap": 0.14,
+          "say": "Hẹn 7 giờ mà tới *7 rưỡi*, còn Nhật đứng chờ từ 6 giờ 50!",
+          "tts": "Hẹn bảy giờ mà tới bảy rưỡi, còn Nhật đứng chờ từ sáu giờ năm mươi!",
+          "cues": [
+            { "do": "flap_roll", "atSec": 0.02, "sfx": "clock_fast", "vol": 0.8 },
+            { "do": "flap_vn", "on": "7 rưỡi", "sfx": "flip", "vol": 0.85 },
+            { "do": "flap_jp", "on": "6 giờ 50", "sfx": "v5_sub_boom", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "vnjp02_flap",
+        "phase": "jp1",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "jp1",
+          "po": "angry",
+          "pan": 0.35,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Phe Nhật mở màn: ở Nhật có nguyên tắc {ja}, luôn *đến trước năm phút*, trễ một phút cũng mất uy tín!",
+          "ja": {
+            "text": "ごふんまえこうどう",
+            "kanji": "5分前行動",
+            "speakers": [13],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "jp_enter", "atSec": 0.0, "sfx": "v5_whip_pan", "vol": 0.8 },
+            { "do": "jp_rule", "on": "nguyên tắc", "sfx": "flip", "vol": 0.82 },
+            { "do": "jp_five", "on": "đến trước năm phút", "sfx": "v5_debate_ding", "vol": 0.82 },
+            { "do": "jp_late", "on": "mất uy tín", "sfx": "slap", "vol": 0.82 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "vnjp02_flap",
+        "phase": "vn1",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "vn1",
+          "po": "smug",
+          "pan": -0.35,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Phe Việt cãi liền: hẹn bảy giờ thì bảy giờ mới thay đồ, nhắn *đang tới rồi* là vẫn còn ở nhà!",
+          "cues": [
+            { "do": "vn_enter", "atSec": 0.0, "sfx": "v5_whip_pan", "vol": 0.8 },
+            { "do": "vn_dress", "on": "mới thay đồ", "sfx": "tick_wood", "vol": 0.78 },
+            { "do": "vn_msg", "on": "đang tới rồi", "sfx": "pop", "vol": 0.82 },
+            { "do": "vn_home", "on": "vẫn còn ở nhà", "sfx": "v5_debate_buzzer", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "vnjp02_flap",
+        "phase": "jp2",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "jp2",
+          "po": "shock",
+          "pan": 0.35,
+          "speed": 1.05,
+          "gap": 0.14,
+          "ytSubNudge": "jp2_cert",
+          "say": "Thậm chí tàu trễ năm phút, nhà ga còn phát tờ {ja}, nghĩa là *giấy chứng nhận tàu trễ* để nộp cho sếp!",
+          "ja": {
+            "text": "ちえんしょうめいしょ",
+            "kanji": "遅延証明書",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "jp2_train", "atSec": 0.0, "sfx": "train", "vol": 0.75 },
+            { "do": "jp2_delay", "on": "trễ năm phút", "sfx": "transfer_ding", "vol": 0.78 },
+            { "do": "jp2_cert", "on": "giấy chứng nhận", "sfx": "v5_paper_rip", "vol": 0.82 },
+            { "do": "jp2_boss", "on": "nộp cho sếp", "sfx": "slap", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "sage",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.5,
+      "props": {
+        "set": "vnjp02_flap",
+        "phase": "save",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "save",
+          "po": "bow",
+          "pan": 0.0,
+          "speed": 1.05,
+          "gap": 0.14,
+          "say": "Lỡ kẹt xe hay ngủ quên ở Nhật, nhớ cúi đầu nói câu cứu mạng {ja}, nghĩa là *xin lỗi vì đến trễ* nha!",
+          "ja": {
+            "text": "おくれてすみません",
+            "kanji": "遅れてすみません",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "save_center", "atSec": 0.0, "sfx": "whoosh", "vol": 0.78 },
+            { "do": "save_bow", "on": "cúi đầu", "sfx": "pop", "vol": 0.78 },
+            { "do": "save_flap", "on": "xin lỗi vì đến trễ", "sfx": "jingle_reveal", "vol": 0.8 },
+            { "do": "save_done", "on": "nha", "sfx": "st_mission_clear", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.7,
+      "props": {
+        "set": "vnjp02_flap",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ LỆCH 1 PHÁCH BIẾN CHỒNG THÀNH TÙ NHÂN!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "point",
+          "pan": 0.0,
+          "speed": 1.06,
+          "gap": 0.06,
+          "say": "Cậu chọn phe một đúng giờ hay phe hai thoải mái, bình luận đi!",
+          "cues": [
+            { "do": "lu_whistle", "atSec": 0.0, "sfx": "v5_debate_ding", "vol": 0.85 },
+            { "do": "ticket_jp", "on": "phe một", "sfx": "v5_pop_vote", "vol": 0.85 },
+            { "do": "ticket_vn", "on": "phe hai", "sfx": "v5_pop_vote", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "cheer",
+          "pan": 0.0,
+          "speed": 1.06,
+          "pace": "tight",
+          "say": "Học văn hóa Nhật trên *langoo.org* và gắn thẻ đứa bạn hay trễ nha!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 },
+            { "do": "loop_flap", "on": "hay trễ", "sfx": "flip", "vol": 0.7 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "HẸN 7 GIỜ, MẤY GIỜ TỚI? VIỆT NAM VS NHẬT BẢN!",
+    "caption": "Hẹn 7 giờ, mấy giờ tới? Việt Nam 7 rưỡi, còn Nhật đứng chờ từ 6 giờ 50!\n\nBa cụm từ về chuyện đúng giờ ở Nhật:\n1. 5分前行動 (ごふんまえこうどう · gofun-mae koudou) = nguyên tắc đến trước 5 phút\n2. 遅延証明書 (ちえんしょうめいしょ · chien shoumeisho) = giấy chứng nhận tàu trễ\n3. 遅れてすみません (おくれてすみません · okurete sumimasen) = xin lỗi vì đến trễ\n\nCậu theo phe 1 đúng giờ kiểu Nhật hay phe 2 thoải mái kiểu Việt? Bình luận đi, và gắn thẻ đứa bạn hay trễ vào đây!\nHọc thêm văn hóa Nhật miễn phí trên langoo.org.",
+    "hashtags": [
+      "#vnvsnhat",
+      "#giocaosu",
+      "#vanhoanhat",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu theo phe 1 đúng giờ kiểu Nhật hay phe 2 thoải mái kiểu Việt? Gắn thẻ đứa bạn hay trễ vào đây nha!\n\nBảng 3 cụm từ trong tập:\n1. 5分前行動 | ごふんまえこうどう | gofun-mae koudou | hành động trước 5 phút, tức là có mặt sớm 5 phút so với giờ hẹn\n2. 遅延証明書 | ちえんしょうめいしょ | chien shoumeisho | giấy chứng nhận tàu trễ\n3. 遅れてすみません | おくれてすみません | okurete sumimasen | xin lỗi vì đến trễ\n\n(Góc văn hóa: ở Nhật, giờ hẹn được hiểu là giờ đã sẵn sàng bắt đầu chứ không phải giờ bắt đầu đi, nên học sinh và người đi làm được dạy 5分前行動 từ nhỏ; đến đúng sát giờ đã bị xem là hơi muộn. Tàu điện chạy chuẩn tới mức khi tàu trễ, thường từ khoảng 5 phút trở lên, nhà ga phát 遅延証明書 ở cửa soát vé hoặc cho tải trên trang web của hãng tàu để hành khách nộp cho công ty hay trường học, chứng minh mình trễ là do tàu. Còn nếu trễ thật thì câu đầu tiên phải nói là 遅れてすみません; với sếp hoặc khách hàng thì dùng dạng trang trọng hơn là 遅れて申し訳ございません (おくれてもうしわけございません). Xem thêm bài về văn hóa Nhật miễn phí trên langoo.org!)"
+  }
+}

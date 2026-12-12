@@ -1,0 +1,230 @@
+{
+  "id": "sn01-boncau",
+  "day": 1,
+  "title": "Pô Thử Sống Kiểu Nhật #1 — Bấm nhầm bồn cầu Nhật nước bắn lên trần",
+  "format": "po-thu-song-nhat",
+  "voice": "po-f5",
+  "bgm": "po_sneaky_cat",
+  "creative": {
+    "idea": "Bảng điều khiển bồn cầu Nhật 12 nút phóng to toàn khung biến thành buồng lái tàu vũ trụ trong mắt Pô: mỗi lần bàn chân mèo Pô bấm nhầm một nút là nút lún phát sáng thật, kích hoạt tiếng suối che ngại Otohime, Pô cúi người bấm nhầm vòi phun xịt thẳng ướt nhẹp mặt rồi vội đập nút đỏ 止, suýt ấn nút gọi bảo vệ 呼出 trước khi tìm ra nút xả 流す",
+    "moments": [
+      "hook: cận bảng nút Washlet sáng đèn, tay Pô vừa nhấn là cột nước xanh bắn vọt lên hất bay nón đỏ ướt nhẹp của Pô",
+      "giữa: nắp bồn cầu tự bật chào ghế ấm 5 sao -> đang khen xịn thì đứng dậy tìm nút xả mới tá hỏa -> buồng lái phi thuyền -> bấm 音姫 vang tiếng suối che ngại -> cúi người bấm nhầm おしり nước bắn ướt mặt vội đập đỏ 止 -> suýt bấm nút gọi bảo vệ 呼出 -> đèn sân khấu chiếu 流す / 大・小",
+      "kết: Pô ướt nhẹp bước ra gặp Cún Lu đứng chờ bên ngoài hỏi đi vệ sinh hay đi tắm, đóng dấu mộc SANG CHẤN #01 · 9/10"
+    ],
+    "different": "Tập mở màn series khám phá những thứ kỳ dị ngoài đời thật ở Nhật; lần đầu bảng nút điện tử tương tác lún thật theo tay Pô và chuyển cảnh bằng tia nước bắn kín ống kính"
+  },
+  "word": {
+    "jp": "流す",
+    "kana": "ながす",
+    "romaji": "nagasu",
+    "meaning": "xả nước (và 止 là dừng lại!)"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sn01_jet_hook",
+        "note": "流す",
+        "lines": [
+          { "t": "NƯỚC BẮN LÊN TRẦN", "accent": true },
+          { "t": "VÌ BỒN CẦU NHẬT" }
+        ]
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "pace": "dramatic",
+          "say": "Nước *bắn lên trần* vì Pô bấm nhầm bồn cầu Nhật!",
+          "tts": "Nước bắn lên trần vì mình bấm nhầm bồn cầu Nhật!",
+          "cues": [
+            { "do": "press", "sfx": "sn01_beep", "vol": 0.8 },
+            { "do": "jet", "on": "bắn lên trần", "sfx": "sn01_water_jet", "vol": 0.9, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "sn01_luxury_welcome"
+      },
+      "beats": [
+        {
+          "id": "chao1",
+          "po": "eureka",
+          "pace": "normal",
+          "say": "Vừa mở cửa nhà vệ sinh ở Nhật, nắp bồn cầu *tự bật lên chào*, ghế ngồi còn ấm rực.",
+          "cues": [
+            { "do": "lid_open", "on": "tự bật", "sfx": "sparkle", "vol": 0.8 },
+            { "do": "warm", "on": "ấm rực", "sfx": "pop", "vol": 0.65 }
+          ]
+        },
+        {
+          "id": "chao2",
+          "po": "shock",
+          "pace": "dramatic",
+          "say": "Đang khen xịn thì đứng dậy tìm nút xả mới tá hỏa!",
+          "cues": [
+            { "do": "freeze", "on": "tìm nút xả", "sfx": "record_scratch", "vol": 0.85, "musicBreak": true }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sn01_cockpit"
+      },
+      "beats": [
+        {
+          "id": "phithuyen",
+          "po": "nervous",
+          "pace": "normal",
+          "say": "Trên tường là bảng mười mấy nút chữ Nhật, nhìn hệt *buồng lái tàu vũ trụ*, không biết nút nào để xả!",
+          "cues": [
+            { "do": "panel_in", "sfx": "whoosh", "vol": 0.75 },
+            { "do": "pulse", "on": "tàu vũ trụ", "sfx": "heartbeat", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sn01_wrong_buttons"
+      },
+      "beats": [
+        {
+          "id": "nham1",
+          "po": "shock",
+          "pace": "dramatic",
+          "say": "Bấm thử nút nốt nhạc thì vang tiếng *thác nước ào ào* — hóa ra người Nhật bật tiếng suối che tiếng cho đỡ ngại!",
+          "cues": [
+            { "do": "press_music", "on": "Bấm thử", "sfx": "sn01_beep", "vol": 0.8 },
+            { "do": "waterfall", "on": "thác nước", "sfx": "sn01_otohime", "vol": 0.85 }
+          ]
+        },
+        {
+          "id": "nham2",
+          "po": "panic",
+          "pace": "dramatic",
+          "say": "Đang cúi người bấm nút xanh kế bên thì phụt, vòi rửa bắn ướt mặt! Mình vội đập nút đỏ {ja} là *dừng lại*!",
+          "ja": { "text": "とめる", "kanji": "止", "speakers": [2] },
+          "cues": [
+            { "do": "spray", "on": "thì phụt", "sfx": "sn01_water_jet", "vol": 0.9 },
+            { "do": "slam_stop", "on": "vội đập", "sfx": "slap", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sn01_alarm_miss"
+      },
+      "beats": [
+        {
+          "id": "baove",
+          "po": "dizzy",
+          "pace": "dramatic",
+          "say": "Nguy nhất là tay mình suýt ấn nút đỏ góc cuối, nút đó là *gọi bảo vệ cứu hộ* chạy thẳng vào phòng luôn đó!",
+          "cues": [
+            { "do": "hover_red", "on": "góc cuối", "sfx": "sn01_siren_warn", "vol": 0.85, "musicBreak": true },
+            { "do": "pull_back", "on": "chạy thẳng", "sfx": "swish_fast", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "sn01_flush_hero"
+      },
+      "beats": [
+        {
+          "id": "xanuoc1",
+          "po": "eureka",
+          "pace": "normal",
+          "say": "May sao thấy góc trên ghi chữ {ja} là *xả nước*, ngay cạnh nút xả mạnh xả nhẹ.",
+          "ja": { "text": "ながす", "kanji": "流す", "speakers": [2] },
+          "cues": [
+            { "do": "spotlight", "on": "góc trên", "sfx": "jingle_reveal", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "xanuoc2",
+          "po": "cheer",
+          "pace": "normal",
+          "say": "Bấm nhẹ một cái là nước xả êm ru liền!",
+          "cues": [
+            { "do": "press_flush", "on": "Bấm nhẹ", "sfx": "sn01_beep", "vol": 0.8 },
+            { "do": "flush_sound", "on": "xả êm ru", "sfx": "sn01_flush", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "sn01_hallway_twist"
+      },
+      "beats": [
+        {
+          "id": "uotnhep1",
+          "po": "cry",
+          "pace": "normal",
+          "say": "Mở cửa bước ra ướt từ đầu tới chân.",
+          "cues": [
+            { "do": "door_open", "sfx": "whoosh", "vol": 0.7 }
+          ]
+        },
+        {
+          "id": "uotnhep2",
+          "po": "cry",
+          "pace": "dramatic",
+          "say": "Cún Lu đứng chờ bên ngoài trợn mắt hỏi: ủa đi vệ sinh hay *đi tắm* vậy?",
+          "cues": [
+            { "do": "lu_laugh", "on": "đứng chờ", "sfx": "jingle_que", "vol": 0.8 },
+            { "do": "stamp_score", "on": "đi tắm", "sfx": "impact", "vol": 0.85 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "props": {
+        "set": "sn01_outro",
+        "teaser": "TẬP 2 ▸ Ngủ khách sạn con nhộng siêu bé"
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pace": "tight",
+          "say": "Lưu *langoo.org* rồi! Chấm độ sang chấn mấy trên mười — theo dõi xem tập sau ngủ *khách sạn con nhộng* nha!",
+          "tts": "Lưu lên langoo.org rồi! Chấm độ sang chấn mấy trên mười — theo dõi xem tập sau ngủ khách sạn con nhộng nha!",
+          "cues": [
+            { "do": "stamp", "sfx": "jingle_langoo", "vol": 0.7 },
+            { "do": "vote_score", "on": "mấy trên mười", "sfx": "pop", "vol": 0.6 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "NƯỚC BẮN LÊN TRẦN VÌ BỒN CẦU NHẬT",
+    "caption": "Trải nghiệm sang chấn #1 khi tới Nhật: đứng trước bảng điều khiển bồn cầu 12 nút toàn chữ Nhật như buồng lái phi thuyền 💦 Bấm nhầm 音姫 ra tiếng suối che ngại, cúi người bấm nhầm おしり ướt nhẹp mặt, suýt ấn luôn nút gọi bảo vệ 呼出! Cậu chấm độ sang chấn này mấy trên 10?",
+    "hashtags": ["nhatban", "dulichnhatban", "tiengnhat", "pothusongnhat", "meopo", "langoo"],
+    "pinnedComment": "Bình luận chấm độ sang chấn mấy/10 (hay ai ở Nhật từng bấm nhầm nút này điểm danh ngay!). Bí kíp sống sót Washlet Nhật: 流す (ながす) hoặc 大/小 = XẢ NƯỚC; 止 (とめる) = DỪNG VÒI XỊT; 音姫 (おとひめ) = tiếng suối che ngại; TUYỆT ĐỐI tránh nút đỏ 呼出 (よびだし) gọi khẩn cấp/bảo vệ! Tập 2 ngủ khách sạn con nhộng lên sóng lúc 11:30 nhé!"
+  }
+}

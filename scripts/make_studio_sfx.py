@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Tự tổng hợp 18 tiếng động anime/TikTok/hài (100% numpy, không bản quyền) -> public/audio-kit/sfx/:
+"""Tự tổng hợp 19 tiếng động anime/TikTok/hài (100% numpy, không bản quyền) -> public/audio-kit/sfx/:
    boing, record_scratch, sad_trombone, vine_boom, ding_idea, buzzer_wrong, camera_shutter,
    confetti_pop, glitch_zap, swish_fast, knock_door, heartbeat, bell_shop, slurp, snore_zzz,
-   anger_steam, level_up, drumroll_hit."""
+   anger_steam, level_up, drumroll_hit, scissor_snip."""
 import wave
 from pathlib import Path
 import numpy as np
@@ -170,4 +170,15 @@ crash = band(rng.standard_normal(len(cm)), 1800, 9000) * np.exp(-cm / 0.16) + np
 out[ci:] += 1.4 * crash
 save("drumroll_hit", out, 0.06)
 
-print("✓ 18 studio SFX created in public/audio-kit/sfx/")
+# 19. scissor_snip: crisp metallic double snip (~0.3s)
+t = np.arange(int(0.34 * SR)) / SR
+out = np.zeros_like(t)
+for onset, amp in ((0.015, 1.0), (0.17, 0.85)):
+    i = int(onset * SR)
+    m = np.arange(min(int(0.10 * SR), len(t) - i)) / SR
+    blade = band(rng.standard_normal(len(m)), 2600, 10500) * np.exp(-m / 0.013)
+    ring = np.sin(2 * np.pi * (5100 + 950 * np.exp(-m / 0.02)) * m) * np.exp(-m / 0.028) * 0.28
+    out[i:i + len(m)] += amp * (blade + ring)
+save("scissor_snip", out, 0.03)
+
+print("✓ 19 studio SFX created in public/audio-kit/sfx/")

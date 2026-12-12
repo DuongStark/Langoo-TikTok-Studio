@@ -1,0 +1,507 @@
+Reading additional input from stdin...
+OpenAI Codex v0.171.0-alpha.13.2
+--------
+workdir: C:\Users\PC\Desktop\code\Langoo-TikTok-Studio\public\episodes\sy04-zeikomi\art\raw
+model: gpt-6.2-sol
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: none
+reasoning summaries: none
+session id: 01a22640-2acb-7a33-81e3-d8c69180c1e3
+--------
+user
+To match the art style, first look at these two reference images: C:/Users/PC/Desktop/code/Langoo-TikTok-Studio/out/carousel-01-tu-choi-kheo/art/art-01.jpg and C:/Users/PC/Desktop/code/Langoo-TikTok-Studio/public/episodes/hd03-dango/art/bg-yatai.png. Use your image generation tool to create one image: a single isolated object: one generic banknote lying flat, front view, landscape rectangle, pale blue-grey and cream paper with fine ornamental guilloche border patterns and a blank empty oval in the middle, slightly worn. No portrait, no face, no person, nothing written. Flat solid #00FF00 green background, no shadow, centred, WIDE LANDSCAPE 3:2. No text, no letters, no numbers. Style: hand-drawn indie gouache illustration, warm muted palette, visible brush and paper texture, slightly wobbly dark-brown ink outlines, soft cozy lighting, Japanese setting. Save it as note.png in the current directory. Then reply with only the saved file path.
+codex
+I’ll use the imagegen and Langoo TikTok Studio skills. I’ll look at both references before generating the banknote.
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Encoding UTF8 -TotalCount 85 -LiteralPath 'C:/Users/PC/Desktop/code/Langoo-TikTok-Studio/NHAT-KY.md'" in C:\Users\PC\Desktop\code\Langoo-TikTok-Studio\public\episodes\sy04-zeikomi\art\raw
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'C:/Users/PC/.codex/skills/.system/imagegen/SKILL.md'" in C:\Users\PC\Desktop\code\Langoo-TikTok-Studio\public\episodes\sy04-zeikomi\art\raw
+ succeeded in 0ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for image generation, editing, and transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for or confirms the CLI/API/model path. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- For transparent images, ask built-in `image_gen` for a transparent background and preserve the generated alpha.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`; ask the user first unless they explicitly requested `gpt-image-1.5`.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including transparent-output requests; fallback CLI only if explicitly requested or confirmed.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, ask built-in `image_gen` for a transparent background and preserve the generated alpha channel.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Ask built-in `image_gen` for a genuinely transparent background and preserve its alpha.
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural — candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup — product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup — app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram — diagrams/infographics with structured layout and text.
+- scientific-educational — classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing — campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual — slide, chart, workflow, and data-heavy business visuals.
+- logo-brand — logo/mark exploration, vector-friendly.
+- illustration-story — comics, children’s book art, narrative scenes.
+- stylized-concept — style-driven concept art, 3D/stylized renders.
+- historical-scene — period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization — translate/replace in-image text, preserve layout.
+- identity-preserve — try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit — remove/replace a specific element (including interior swaps).
+- lighting-weather — time-of-day/season/atmosphere changes only.
+- background-extraction — transparent background / clean cutout. Ask built-in `image_gen` for actual transparency.
+- style-transfer — apply reference style while changing subject/scene.
+- compositing — multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render — drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, ask built-in `image_gen` for actual transparency and preserve its alpha.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+## Guidance by asset type
+Asset-type templates (website assets, game assets, wireframes, logo) are consolidated in `references/sample-prompts.md`.
+
+## gpt-image-2 guidance for CLI fallback
+
+The fallback CLI defaults to `gpt-image-2`.
+
+- Use `gpt-image-2` for new CLI/API workflows unless the user confirms a different model.
+- CLI `gpt-image-2` does not support `background=transparent`; ask before using `gpt-image-1.5` unless the user explicitly requested that model.
+- `gpt-image-2` always uses high fidelity for image inputs; do not set `input_fidelity` with this model.
+- `gpt-image-2` supports `quality` values `low`, `medium`, `high`, and `auto`.
+- Use `quality low` for fast drafts, thumbnails, and quick iterations. Use `medium`, `high`, or `auto` for final assets, dense text, diagrams, identity-sensitive edits, or high-resolution outputs.
+- Square images are typically fastest to generate. Use `1024x1024` for fast square drafts.
+- If the user asks for 4K-style output, use `3840x2160` for landscape or `2160x3840` for portrait.
+- `gpt-image-2` size may be `auto` or `WIDTHxHEIGHT` if all constraints hold: max edge `<= 3840px`, both edges multiples of `16px`, long-to-short ratio `<= 3:1`, total pixels between `655,360` and `8,294,400`.
+
+Popular `gpt-image-2` sizes:
+- `1024x1024` square
+- `1536x1024` landscape
+- `1024x1536` portrait
+- `2048x2048` 2K square
+- `2048x1152` 2K landscape
+- `3840x2160` 4K landscape
+- `2160x3840` 4K portrait
+- `auto`
+
+## Fallback CLI mode only
+
+### Temp and output conventions
+These conventions apply only to the CLI fallback. They do not describe built-in `image_gen` output behavior.
+- Use `tmp/imagegen/` for intermediate files (for example JSONL batches); delete them when done.
+- Write final artifacts under `output/imagegen/`.
+- Use `--out` or `--out-dir` to control output paths; keep filenames stable and descriptive.
+
+### Dependencies
+Prefer `uv` for dependency management in this repo.
+
+Required Python package:
+```bash
+uv pip install openai
+```
+
+Optional for image inspection and downscaling:
+```bash
+uv pip install pillow
+```
+
+Portability note:
+- If you are using the installed skill outside this repo, install dependencies into that environment with its package manager.
+- In uv-managed environments, `uv pip install ...` remains the preferred path.
+
+### Environment
+- `OPENAI_API_KEY` must be set for live API calls.
+- Do not ask the user for `OPENAI_API_KEY` when using the built-in `image_gen` tool.
+- Never ask the user to paste the full key in chat. Ask them to set it locally and confirm when ready.
+
+If the key is missing, give the user these steps:
+1. Create an API key in the OpenAI platform UI: https://platform.openai.com/api-keys
+2. Set `OPENAI_API_KEY` as an environment variable in their system.
+3. Offer to guide them through setting the environment variable for their OS/shell if needed.
+
+If installation is not possible in this environment, tell the user which dependency is missing and how to install it into their active environment.
+
+### Script-mode notes
+- CLI commands + examples: `references/cli.md`
+- API parameter quick reference: `references/image-api.md`
+- Network approvals / sandbox settings for CLI mode: `references/codex-network.md`
+
+## Reference map
+- `references/prompting.md`: shared prompting principles for both modes.
+- `references/sample-prompts.md`: shared copy/paste prompt recipes for both modes.
+- `references/cli.md`: fallback-only CLI usage via `scripts/image_gen.py`.
+- `references/image-api.md`: fallback-only API/CLI parameter reference.
+- `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
+- `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
+
+
+ succeeded in 0ms:
+# Nhật ký làm việc của studio
+
+File này giúp phiên làm việc sau (người hoặc AI agent) biết **đã làm gì, đang dở gì, đã quyết định gì**.
+Mỗi lần làm xong một video hoặc thay đổi gì trong studio (code, config, giọng, tài liệu, quy trình), phải **ghi thêm vào đây trước khi báo xong**.
+
+Cách ghi:
+
+* Cập nhật mục **Trạng thái hiện tại** sao cho luôn đúng với repo lúc này.
+* Thêm một mục mới lên **đầu** phần Lịch sử: `### YYYY-MM-DD — tóm tắt`, rồi vài gạch đầu dòng: đã làm gì, vì sao, file/tập nào bị ảnh hưởng, cảnh báo ⚠ còn treo, việc còn lại.
+* Quyết định của chủ kênh (chọn giọng, chê/duyệt kịch bản, đổi luật) thì ghi rõ là chủ kênh quyết định, kèm ngày.
+* Luật lâu dài thì vẫn sửa trong `AGENTS.md` / `PLAYBOOK.md` / `studio.config.json`; ở đây chỉ ghi là đã đổi và trỏ tới chỗ đó.
+
+---
+
+## Trạng thái hiện tại
+
+* **Loạt 6 tập “Pô & 3.000 yên” (`sy01-otoshi` … `sy06-ogori`, series mới `po-va-3000-yen`) — ĐANG DỰNG (29/11), chưa tập nào xong.** Chủ kênh duyệt kịch bản `briefs/sau-kich-ban-3000-yen-ban-duyet.md`, chọn series mới + giọng `po-f5`, yêu cầu **hook motion trên 40%** và cho 6 subagent dựng song song (tranh tạo bằng Codex CLI). Phiên sau: kiểm `out/sy0N-*/qa.json` để biết tập nào đã đạt; Sổ sáng tạo trong `SANG-TAO.md` chưa ghi 6 tập này.
+* **Tập quiz `hd03-dango` (Hỏi Đáp Cùng Pô #03, *“Đi khám bệnh mà bị cắt tóc”*) — bản tranh gouache, sửa theo bản chấm điểm 29/11:** **55,3s**, **−14,0 LUFS**, hook motion **35,4%**, đứng hình max **1,2s**, màn hình trống **7%**, Verify & QA **✓ ĐẠT**. Hook mới: Pô to gần kín khung, kéo khổng lồ lao vào đầu, cắt `チョキン!!` có khung chớp + lông bay. ⚠ cần nghe lại: `[a1]`/`[a2]` Whisper vẫn có lúc nghe “phách” thành “phát” (a2 92%), `scissor_snip`. Chủ kênh bảo bỏ qua chuyện giấy phép F5 (29/11). File ở `out/hd03-dango/` (75 MB). Chưa up Drive/TikTok.
+* **Tập đặc biệt `hv01-biet-san` (Giải Mã Hán Tự, *“Người Việt biết sẵn hàng trăm từ tiếng Nhật”*) — dựng 27/11 để đăng tối nay, giọng Pô mới F5-TTS (chủ kênh chọn sau khi nghe A/B):** **54,1s**, **−14,1 LUFS**, màn hình trống **28%**, Verify & QA **✓ ĐẠT** (8/8 câu Nhật 100%; câu Việt 76–100%, chỉ còn ⚠ `junbi` 67% là báo nhầm do Whisper viết “ramen” thay “ra men”). Bộ set `src/v4/sets/hanviet.tsx`. File ở `out/hv01-biet-san/`. Chủ kênh cần nghe lại `thuthach` (76%). `day: 5` trùng suất 19:30 với `d05-ooya` — chủ kênh chọn. 21 clip VieNeu cũ của tập vẫn để trong `voice/` (không dùng, xóa được). Chưa up Drive/TikTok.
+* **Giọng Pô F5-TTS (`voices.po-f5`, provider `f5`) — chủ kênh nghe A/B 27/11 và chọn F5 “ổn hơn nhiều” so với VieNeu:** model `hynt/F5-TTS-Vietnamese-ViVoice` (`model_last_6000h.pt`), clone từ cùng `voice-refs/po-duong-B.wav` + `refText`. ⚠ **Giấy phép CC-BY-NC-SA-4.0 (phi thương mại)** — đã báo chủ kênh, cần chủ kênh quyết trước khi dùng lâu dài cho kênh quảng bá langoo.org. Chạy bằng `scripts/tts_f5.py` trong venv riêng `~/.venvs/langoo-f5` (torch 2.11+cu126; ép fp32 vì GTX 1660 tính fp16 ra NaN; đọc audio bằng soundfile vì torchcodec thiếu DLL FFmpeg). Hiện chỉ bật riêng cho `hv01` qua `"voice": "po-f5"`; giọng mặc định `voice` và giọng Lu vẫn là VieNeu. Đọc chữ “Pô” vẫn hay thành “cô/bô” → trong `tts` dùng “mình”. Câu quá ngắn trước `{ja}` dễ đọc vấp → viết dài ra (≥5 tiếng).
+* **Thử nghiệm hướng mới TikTok Photo Mode (Carousel tranh vẽ tay indie tràn khung Mèo Pô — chủ kênh duyệt gu bìa 27/11):**
+  * **Bỏ hướng dựng phim truyện bằng Remotion/SVG** sau khi chủ kênh xem bản nháp `st01-tin-nhan-tuong-lai` và đánh giá không phù hợp (đồ họa SVG phẳng + sticker lặp không diễn xuất được).
+  * **Hoàn thiện bộ Carousel #1 (`out/carousel-01-tu-choi-kheo/`):** 7 ảnh PNG chuẩn toàn màn hình TikTok **`1080×1920` (tỉ lệ 9:16, chừa chuẩn vùng giao diện trên/dưới/mép phải)** chủ đề *“5 câu tiếng Nhật nghe lịch sự nhưng đang từ chối khéo”* — Ảnh 1 bìa full tranh phòng trà Kyoto + tiêu đề thẳng vào vấn đề ít chữ; Ảnh 2–6 mỗi ảnh 1 tranh vẽ tay indie Mèo Pô đúng bối cảnh đồng bộ 100% + thông tin hữu dụng (câu Nhật, nghĩa thật, cách đáp khéo để kéo Tim & Lưu); Ảnh 7 tranh ngã rẽ + câu hỏi tranh luận 2 phe (*Phe Tinh tế vs Phe Mệt mỏi*) + **thẻ logo quảng cáo `langoo.org`** nổi bật (`langoo_logo.png`). Đủ `slide-01.png`..`slide-07.png`, `sheet.jpg`, và `post.md` (Tiêu đề + Mô tả dài chuẩn SEO + Comment ghim). **Đã cập nhật đè đủ 9/9 file lên Google Drive (`muadeem12@gmail.com` → `Langoo-TikTok-Videos/carousel-01-tu-choi-kheo/`, ID `1C0zu9y1VrrUD71HDKhZKZzc5hqx05BjB`)** ngày 27/11 theo yêu cầu chủ kênh.
+* **Chuyển hướng chiến lược mới & dựng hoàn thiện Tập Pilot #1 (`st01-tin-nhan-tuong-lai`, series mới `po-va-lu` — Hoạt hình giải trí 2 tầng, chủ kênh chốt ngày 27/11):**
+  * **Định hướng mới (chủ kênh chốt 27/11):** Kênh chuyển sang **hoạt hình hài – đấu trí giải trí cho khán giả đại chúng** (DNA: *hai đứa bạn thân Pô & Lu ham ăn, thông minh một cách vô bổ*), lồng tiếng Nhật tự nhiên trong bối cảnh/đạo cụ để người học tiếng Nhật thấm ngầm mà không có cảm giác bị giảng bài, không CTA quảng cáo đọc miệng.
+  * **Nâng cấp studio (`studio.config.json`, `scripts/studio.py`, `src/v4/types.ts`, `scripts/make_story_sfx.py`):** thêm series `po-va-lu` (`mode: "story"`, trần 95s, opt-in không ảnh hưởng tập cũ), hỗ trợ nhịp hành động không thoại (`durationSec`), mốc `atSec`/`afterVoice` trong `cues`, ngắt nhạc toàn nhịp (`musicMute`), `noSceneSfx`, `musicBreakSec`, và tổng hợp thêm **9 SFX kể chuyện mới** (`light_switch`, `footsteps_away`, `curtain_slide`, `stomach_growl`, `night_wind`, `crunch_bite`, `hot_sizzle`, `gulp_milk`, `transfer_ding` — nâng tổng kho lên **49 SFX**).
+  * **Bản dựng nháp Pilot `st01-tin-nhan-tuong-lai` (*“Tin nhắn từ 5 phút sau”*):** **71,7s** (`25,2 MB`), **−14,4 LUFS** (peak −2,4 dBFS), hook motion **13,9%**, đứng hình max **2,8s**, Verify & QA **✓ ĐẠT** (**0 cảnh báo Verify**: 12/12 câu thoại Pô + Lu lọc `--best 3` khớp Whisper 78–100%, câu chốt VOICEVOX `ごゆっくりどうぞ` khớp **100%**, đã nghe kiểm tai trực tiếp `audio.m4a` và mở kiểm 2 vòng `frame0.jpg` + `sheet.jpg`). Bộ 9 set ở `src/v4/sets/future_msg.tsx`. File đầu ra ở `out/st01-tin-nhan-tuong-lai/` (chưa up Drive/TikTok, chờ chủ kênh xem thử bản nháp).
+* **Hai bản YouTube Shorts chuyên biệt cho Ngày 4 (`d04-chotto-yt`, `d04-meiwaku-yt` — lịch đăng ngày mai 26/11) đã dựng hoàn thiện (25/11, giữ nguyên 100% bản TikTok gốc):**
+  * `d04-chotto-yt` (Nói Như Người Nhật, 11:30): **46,8s** (CTA **7,9s**, nhịp `tight` tối ưu loop), **−14,0 LUFS**, hook motion **14,9%**, đứng hình max **2,0s**, Verify & QA **✓ ĐẠT** (0 cảnh báo; `[cta]` khớp Whisper 93%, đã nghe trực tiếp clip giọng sạch & rõ). Cài toast đăng ký `YtSubToast` 2,6s ở nhịp `dich` (không ngắt lời) + màn kết `Hộ chiếu #04/100` + thẻ đố 1 ký tự tập sau (`結構です`: `1. Đồng ý` / `2. Từ chối`) + nút chỉ hướng `Đăng ký ↓` & `1 HAY 2? →`. File ở `out/d04-chotto-yt/`.
+  * `d04-meiwaku-yt` (Giải Mã Hán Tự, 19:30): **44,2s** (CTA **7,7s**, nhịp `tight` tối ưu loop), **−14,1 LUFS**, hook motion **16,0%**, đứng hình max **1,6s**, Verify & QA **✓ ĐẠT** (0 cảnh báo; `[cta]` khớp Whisper 97%, 3/3 câu Nhật 100%, đã nghe trực tiếp clip giọng sạch & rõ). Cài toast đăng ký `YtSubToast` 2,6s ở nhịp `xinloi` + màn kết `Hộ chiếu #04/100` + câu đố `大家` (Hán Việt: ĐẠI GIA — nối thẳng sang `d05-ooya` ngày 27/11) + nút chỉ hướng `Đăng ký ↓` & `ĐOÁN ĐI! →`. File ở `out/d04-meiwaku-yt/`.
+  * **Mở rộng studio (tùy chọn riêng theo tập, không ảnh hưởng tập TikTok cũ):** thêm `YtSubToast` & `YtActionSideBadges` vào `src/v4/fx.tsx`, hỗ trợ `beat.ytSubNudge` trong `src/v4/PoDiary.tsx` + `src/v4/types.ts` + `scripts/studio.py`, nâng cấp `Langoo` (`src/v4/stages.tsx`) với `props.ytCta` + `riddle.choices`, và hỗ trợ `platform: "youtube"` trong `scripts/studio.py` (`post.md` tối ưu YouTube Shorts, bỏ qua khi in `studio plan`). `tsc --noEmit` ✓ 0 lỗi. **Đã tải đủ 6/6 file lên Google Drive (`Langoo-TikTok-Videos/`, ID `1yH7vBY-xRsCZrLmLHcOVUSN-6L9X-Fx4`)** ngày 26/11 theo yêu cầu chủ kênh (`d04-chotto-yt/` ID `1l-EdTe04OzrUcKlsmPtySZKLQqM8Yplf`, `d04-meiwaku-yt/` ID `1LECpLmR6G7AvfxZQfvY7ZQCjbysGT6Wt`).
+* **Tập mở màn kênh Tiếng Anh Cún Lu (`en01-pretty-petty` — series mới `Bẫy Từ Quen` cho khán giả trẻ/rộng, chủ kênh duyệt 25/11) đã dựng hoàn thiện trọn gói:** **38,2s**, **−14,1 LUFS**, hook motion **30,0%**, màn hình trống **34%**, đứng hình max **1,4s**, Verify & QA **✓ ĐẠT** (4/4 câu tiếng Anh `en-US-JennyNeural` khớp Whisper **100%**, đã tự nghe kiểm tai trực tiếp audio tổng & mở kiểm `frame0.jpg` + `sheet.jpg`). Bộ set: `src/v4/sets/pretty_petty.tsx`. Studio đã nâng cấp hỗ trợ đầy đủ **tiếng Anh bản xứ `{en}` (Edge Neural TTS)** (nhiều `{en}` trong cùng 1 beat, tự kiểm Whisper `en`) + chế độ **host Cún Lu** (`host: "lu"`, `lang: "en"`) mà không ảnh hưởng các tập Mèo Pô. File đầu ra ở `out/en01-pretty-petty/` (chưa up Drive, chờ chủ kênh xem thử).
+* **Đã tải lên Google Drive (`duongawshaha@gmail.com` → `Langoo-TikTok-Videos/`, ID `1vrbUk4DIXQoi2hLEXrLrUygwKsZ9y3g4`) đủ 12/12 file cho 4 tập Ngày 4 & Ngày 5 (25/11, theo yêu cầu chủ kênh):** mỗi tập gồm đủ `.mp4`, `frame0.jpg`, `post.md` trong thư mục riêng (`d04-chotto`, `d04-meiwaku`, `d05-betsubara`, `d05-ooya`).
+* **Hai tập Ngày 5 (`d05-betsubara`, `d05-ooya` — lịch đăng 27/11) đã hoàn thiện bản điện ảnh WOW (25/11 — phóng to chuẩn hóa Pô/Lu, hiệu ứng anime ImpactFrame/InkSplash/TransitionWipe, bỏ bố cục hộp slide):**
+  * `d05-betsubara` (Gói Gọn Một Từ, 11:30 — **cameo đầu tiên của Cún Lu**): **40,5s**, **−14,0 LUFS**, hook motion **17,2%**, màn hình trống **15%**, đứng hình max **0,8s**, Verify & QA **✓ ĐẠT** (đã tự kiểm tai trực tiếp audio tổng sạch không chói/vấp; Diagonal Manga Split-Screen đối mặt Cún Lu, ống kính X-quang chiếu trực tiếp lên bụng Pô + đồ ngọt rơi vật lý, chuyển cảnh `iris` & `dots`). Bộ set: `src/v4/sets/betsubara.tsx`. File ở `out/d05-betsubara/`.
+  * `d05-ooya` (Giải Mã Hán Tự, 19:30 — chỉ Mèo Pô): **42,5s**, **−14,1 LUFS**, hook motion **27,1%**, màn hình trống **20%**, đứng hình max **1,2s**, Verify & QA **✓ ĐẠT** (đã tự kiểm tai trực tiếp audio tổng sạch không chói/thé; ống kính mắt thần Peephole + mưa xu vàng 3D 2 lớp + `ImpactFrame` nổ vỡ danh thiếp thành 8 mảnh + mưa 14 hóa đơn đỏ & Pô chạy vụt ngang màn hình + vệt mực tàu `InkSplash` + Spotlight zoom cận mặt Pô khóc ròng, chuyển cảnh `slash` & `blinds`). Bộ set: `src/v4/sets/ooya.tsx`. File ở `out/d05-ooya/`.
+  * **Nâng cấp lõi hình ảnh (`src/v4/kit.tsx`, `fx.tsx`, `PoDiary.tsx`):** tự bù scale trong `PoSprite` (`1.18x–1.32x` cho 12 bộ `09..20`) & `LuSprite` (`1.22x` cho bộ động) để Pô & Lu luôn to rõ ngang nhau; thêm `ImpactFrame` (chớp âm bản 3 frame) & `InkSplash` vào `src/v4/fx.tsx`; nối 6 chuyển cảnh `TransitionWipe` vào `PoDiary.tsx` qua `scene.props.transition`.
+* **Hai tập Ngày 4 (`d04-meiwaku`, `d04-chotto` — lịch đăng ngày mai 26/11) đã render lại hoàn tất theo audio v4.2 mới (fix ngắt nghỉ + EQ khử thé):**
+  * `d04-meiwaku`: **44,1s**, **−14,1 LUFS**, hook motion **15,7%**, đứng hình max **1,6s**, QA **✓ ĐẠT** (`out/d04-meiwaku/`).
+  * `d04-chotto`: **47,3s**, **−14,0 LUFS**, hook motion **15,0%**, đứng hình max **2,2s**, QA **✓ ĐẠT** (`out/d04-chotto/`).
+* **3 vũ khí chiến lược mới (25/11):**
+  * **Cún Lu (chủ kênh chốt tên “Lu” + giọng mẫu ElevenLabs ngày 25/11) + bộ 10 animation WebP 24fps (0 lỗi tai, 0 mùi AI):** bản chốt vẽ tay indie chibi lùn ngang Pô (sơ mi nhàu + cà vạt đỏ + thẻ Langoo, cụp tai trái ngược chiều Pô) đã có **10 bộ animation động** (`520×520`, 96 khung @ 24fps/bộ, tổng 960 frames) + 1 dáng tĩnh `00_idle` tại `public/shiba_frames/`: `coffee` (cầm ly cà phê đá Starbucks-style logo chân chó xanh rêu đậm), `wave`, `shock`, `point`, `think`, `eureka`, `cheer`, `deadline`, `laugh`, `laptop` (gõ PawBook). Giọng chính thức `voices.lu` trong `studio.config.json`: clone offline bằng VieNeu-TTS v3 Turbo từ mẫu ElevenLabs sôi nổi trẻ trung tách biệt hẳn Mèo Pô `voice-refs/lu-eleven-B.wav` (`temperature: 0.7`), hỗ trợ tag cảm xúc `[cười]` / `[thở dài]` / `[hắng giọng]` và gán `"voice": "lu"` riêng theo từng beat. Component `LuSprite` / `ShibaSprite` tại `src/v4/kit.tsx`. Google Flow còn **700 credits**.
+  * **Fix triệt để ngắt nghỉ, khử thé giọng & nâng cấp pipeline giọng v4.2 (25/11):** thêm `VOICE_EQ_AF` (EQ giảm chói `-3,5dB @ 3,6kHz`, `-3dB @ 5,8kHz`, bù ấm `+1,8dB @ 240Hz` + `acompressor` mềm thay `np.tanh` gắt) và `compress_internal_pauses()` trong `vi_clip()` tự nén êm (crossfade 15ms) mọi khoảng lặng nội bộ `>0,30s` của VieNeu-TTS về `0,24s`; cân lại `studio.config.json → pacing` (`afterVoiceSec: 0.26`, `hookAfterVoiceSec: 0.18`, `sceneEndHoldSec: 0.16`, `jaLeadSec: 0.16`, `jaInlineGapSec: 0.18`, `jaTailSec: 0.38`, `beatMinSec: 0.9`); thêm `beat.pace` (`tight` 0,12s / `normal` 0,26s / `dramatic` 0,48s) và `beat.gap`; tích hợp `--best N` (chấm Whisper chọn take sạch nhất) và hỗ trợ Voice Blend vào `scripts/studio.py` + `scripts/tts_vieneu.py`. Đã rebuild & verify audio `d04-meiwaku` (47,6s → **44,0s**, −14,0 LUFS, sửa `"chữ mê hoặc"` hết tách từ, Verify **✓ ĐẠT**) và `d04-chotto` (51,0s → **47,3s**, −14,0 LUFS) — hai file MP4 Ngày 4 cần render lại khi duyệt xong để khớp audio mới.
+  * **Âm thanh thương hiệu độc quyền (Sonic Branding):** tạo 3 jingle qua `scripts/make_signature_jingles.py` → `jingle_reveal.wav` (lật nghĩa), `jingle_que.wav` (Pô quê xệ), `jingle_langoo.wav` (chốt thẻ/hộ chiếu) — tổng kho SFX đạt **40 tiếng**.
+  * **Chữ tượng thanh Manga Nhật (`MangaSfx`), Dấu Hộ chiếu Nhật (`PassportStamp`) & Câu đố 2 giây cuối (`riddle`):** tích hợp vào `src/v4/fx.tsx` và stage `langoo` (`src/v4/stages.tsx`), kiểm `tsc --noEmit` ✓ 0 lỗi.
+* **Kho nhạc nền độc quyền 5 bản mới (25/11):** Đã tạo 5 bản nhạc nền gốc không lời (~3 phút/bản) bằng Google Flow Music (`po_ramen_lofi`, `po_comedy_bounce`, `po_quiz_tick`, `po_sneaky_cat`, `po_sakura_cafe`), cài vào `public/audio-kit/bgm/`, đo tự động mốc vào nhịp `startSec` (7–10s) và đăng ký vào `studio.config.json → bgm` (nâng tổng kho BGM lên 8 bản).
+* **Kho hiệu ứng VFX & SFX mở rộng (24/11):** Đã xây thư viện **16 VFX anime/TikTok + 6 chuyển cảnh kín khung** tại `src/v4/fx.tsx` và tự tổng hợp thêm **18 SFX hài/anime** qua `scripts/make_studio_sfx.py` (nâng tổng kho `public/audio-kit/sfx/` lên **37 tiếng**). Đã ghi danh mục đầy đủ vào `SANG-TAO.md`.
+* **Kho animation Mèo Pô nâng từ 8 lên 20 bộ (24/11):** Đã gen thêm **12 bộ animation mới** bằng Google Flow (`Veo 3.1 - Lite`, 120 credit, còn 930 credit), tách nền phông xanh trong suốt sạch viền sang chuỗi `520×520` WebP (96 khung/bộ, 24fps) trong `public/po_frames/09_eat_happy`..`20_dizzy_faint` và đăng ký 12 mood mới trong `studio.config.json → po.moods` (`eat`, `cry`, `panic`, `bow`, `phone`, `blanket`, `smug`, `sing`, `nervous`, `study`, `angry`, `dizzy`). Script chuyển đổi: `scripts/import_po_greenscreen.py`.
+* **Hai tập Ngày 4 (`d04-meiwaku`, `d04-chotto`) đã hoàn thiện bản sạch cuối (24/11 — đều dưới 52s cho Shorts, audition 3 lượt/clip lọc giọng 95–100%, bỏ CTA giữa truyện ở `d04-chotto`):**
+  * `d04-meiwaku` (Giải Mã Hán Tự #4, 19:30): **47,6s**, **−14,0 LUFS**, hook motion **15,9%**, đứng hình max **2,0s**, Verify & QA **✓ ĐẠT** (8/10 clip 100%, 3/3 câu Nhật 100%); giữ cảnh quét ảnh `langoo.org` tự nhiên giữa truyện. File ở `out/d04-meiwaku/`.
+  * `d04-chotto` (Nói Như Người Nhật #2, 11:30): **51,0s**, **−14,1 LUFS**, hook motion **13,6%**, đứng hình max **2,4s**, Verify & QA **✓ ĐẠT** (6/9 clip 100%, 3/3 câu Nhật 93–100%); đã bỏ hẳn đoạn `langoo.org` ở giữa (thay bằng thẻ sách giáo khoa gạch đỏ) để hai tập đăng cùng ngày không bị lộ mùi quảng cáo. File ở `out/d04-chotto/`.
+  * Chủ kênh yêu cầu mọi tập **dưới 60 giây để đăng YouTube Shorts**: đã khóa `limits.durationSec` thành `[30, 59.5]` trong `studio.config.json`.
+  * Đã mở kiểm `frame0.jpg`, `sheet.jpg` của bản mới nhất. Chưa up Drive/TikTok (chờ chủ kênh nghe thử bản audition mới rồi duyệt).
+* **Giọng văn chuẩn mới (chủ kênh duyệt 24/11):** Phân tích 12 tập Doraemon lồng tiếng Việt (POPS Kids, 8.074 dòng / 57.952 từ) → `giong-van/giong-van-doraemon.md`, cập nhật `PLAYBOOK.md` (§2, §5): xưng **Pô (giữa câu) + mình (đầu câu/CTA)**, gọi **cậu**, nhịp giải thích kiểu móc bảo bối + tiểu từ vừa tay (`nè`, `nha`, `đó nha`, `luôn á`, `thì ra`).
+* **Chiến lược kéo traffic về `langoo.org` (nghiên cứu trực tiếp web ngày 24/11):** Tính năng dùng ngay **không cần đăng nhập** trên `langoo.org` là `/dictionary` (chụp ảnh OCR, vẽ nét chữ Hán, Hán Việt, phát âm, Furigana) và `/translate` (dịch câu + Furigana); còn `/collections` & `/library` đang yêu cầu đăng nhập và chưa có bộ thẻ công khai “Nhật ký Pô”. Đã cài trực tiếp `langoo.org` vào giữa mạch truyện + nâng cấp CTA cuối của 2 tập mới.
+* **Môi trường Windows đã cài xong & tối ưu:** `node_modules` (Remotion), `~/.venvs/langoo-whisper`, `~/.venvs/langoo-vieneu`. Đã cập nhật `scripts/studio.py` chạy mượt trên Windows (`Scripts/python.exe`, `npx.cmd`, `encoding="utf-8"`, `fontfile` cho `ffmpeg drawtext`, và đổi ducking `smooth()` sang FFT nhanh gấp ~100×) cùng fallback font `Yu Gothic` trong `src/v4/ui.tsx`.
+* **Hướng sáng tạo (chủ kênh duyệt 24/11):** video về sau phải động, nhiều hiệu ứng, sáng tạo theo nội dung từng tập, không theo khuôn. Làm theo `SANG-TAO.md`. Hai tập `d04-meiwaku` và `d04-chotto` đã dựng toàn bộ cả hook lẫn thân bài bằng set kín khung riêng.
+* Hai tập ngày 25/11 đã làm lại hook theo số liệu 2 giây đầu. `d03-kaidan` dài 46,8 giây, `hd02-pekopeko` dài 56,5 giây. MP4, ảnh bìa và nội dung đăng ở `out/`, đạt Verify và QA. Đã tải lên `gdrive:Langoo-TikTok-Videos/d03-kaidan/` và `hd02-pekopeko/` ngày 24/11 (`rclone check` khớp 3/3 file mỗi tập). Bản trước khi sửa (mp4, kịch bản, ảnh bìa) ở `out/ban-truoc-sua-hook/`. Còn chờ chủ kênh nghe ba tiếng động mới và duyệt lời.
+* Tập mới mở bằng cảnh `hook` (PLAYBOOK §3d, AGENTS §2). Các tập `d04`–`d28` vẫn mở bằng thẻ `statement` cũ.
+* Đã dọn `out/` theo yêu cầu của chủ kênh. Hai video mới nằm ở `out/hd02-pekopeko/` và `out/d03-kaidan/`. Các bản render tập chính và tư liệu đăng bài còn ở đường dẫn cũ.
+* Đã dựng hai video cho ngày 25/11. Giải Mã Hán Tự #3 `d03-kaidan` và Hỏi Đáp Cùng Pô #2 `hd02-pekopeko` đều đạt Verify và QA, có MP4, ảnh bìa và nội dung đăng bài trong `out/`. Dự kiến quiz lúc 11:30 và Hán tự lúc 19:30, giờ Việt Nam.
+* Chủ kênh yêu cầu mỗi video có lựa chọn sáng tạo phù hợp với tập. PLAYBOOK §3c và AGENTS §1 hướng dẫn cách chọn, triển khai và xem lại chi tiết đó khi dựng.
+* Nhánh: `night-work`, đã commit và đẩy lên `origin/night-work` ngày 24/11 và gộp vào `main` (fast-forward) theo yêu cầu của chủ kênh. File `ElevenLabs_…mp3` ở gốc repo cố ý chưa đưa lên git.
+* Đã có kịch bản + build cho `d01`–`d28` (2 tập/ngày), cùng ba tập v3 cũ `ep01`–`ep03`.
+* Giọng Pô mặc định: VieNeu-TTS **Clone mẫu B** (`voice-refs/po-duong-B.wav`), chủ kênh chọn 23/11.
+* Giọng văn mới (PLAYBOOK §5, mẫu `giong-van/giong-van-cua-chu-kenh.md`, tập chuẩn `d19-muri`). Hầu hết các tập `d02`–`d28` được viết theo giọng văn cũ, **chưa viết lại** theo giọng mới và chưa tạo lại bằng giọng Clone mẫu B.
+* Đã viết lại/tạo lại theo giọng văn mới: `d01-benkyou` (render 23/11 12:34), `d19-muri` (render 23/11 01:06). `d05-ooya`, `d06-teinei`, `d07-kufuu` có sửa kịch bản/timeline nhưng mp4 trong `out/` vẫn là bản 22/11, **chưa render lại**.
+* `d02-daijoubu` (Giải Mã Hán Tự #2) đã **dựng lại phần mở đầu** ngày 24/11 11:39 để tăng giữ chân 2 giây đầu (xem Lịch sử). MP4 mới 58,0 giây ở `out/d02-daijoubu/`, Verify và QA đạt. Đã ghi đè lên `gdrive:Langoo-TikTok-Videos/d02-daijoubu/` lúc 11:42 theo yêu cầu (`rclone check` khớp 3/3 file). Bản trong Buffer (12:00) phải do chủ kênh tự thay.
+* `d03-kaidan` (Giải Mã Hán Tự #3) đã dựng lại theo giọng văn mới, nối lời nhá hàng của `d02-daijoubu`. Verify và QA đạt. Đã xem bảng khung hình và ảnh bìa.
+* `d03-mikkabouzu` (Gói Gọn Một Từ) đã dựng lại theo góp ý của chủ kênh. Ảnh thật nằm trong khung minh họa, Pô lớn hơn, chuyển động có tăng giảm tốc. MP4 dài 43,9 giây, QA đạt. Bản MP4, ảnh bìa và nội dung đăng tại `out/d03-mikkabouzu/`. Đã tải đủ ba file lên `gdrive:Langoo-TikTok-Videos/d03-mikkabouzu/` theo yêu cầu.
+* Đã đăng: video Giải Mã Hán Tự đầu tiên (chủ kênh báo 23/11; nhiều khả năng là `d01-benkyou`, chưa rõ giờ đăng, `metrics.csv` chưa điền).
+* Series mới **Hỏi Đáp Cùng Pô** (`hoi-dap-cung-po`, series đăng thêm, chưa có giờ cố định): đã có stage `quiz`. Tập `hd01-otona` **đã render** (59.6s) và **đã up Drive** (`gdrive:Langoo-TikTok-Videos/hd01-otona/`), chờ chủ kênh đăng. Kiểu câu hỏi: `briefs/hoi-dap-cung-po-01.md`.
+* PLAYBOOK §5: không làm hàng loạt trước khi chủ kênh đọc duyệt 2–3 kịch bản đầu.
+
+## Lịch sử
+
+### 2026-11-29 (đêm) — nền chung cho loạt “Pô & 3.000 yên”, giao 6 subagent dựng song song
+
+* Chủ kênh duyệt 6 kịch bản, chọn gom vào series mới và giọng `po-f5`.
+* `studio.config.json`: thêm series `po-va-3000-yen` (`hookMotionMinPct: 40`) và suất `schedule.extra`. `scripts/studio.py` (`cmd_qa`): series có `hookMotionMinPct` thì QA **chặn** khi hook motion thấp hơn; series cũ vẫn chỉ cảnh báo theo `hook.motionMinPct`.
+* `src/v4/wallet.tsx` (mới): `WalletTag`, `WalletRoll`, `yen` cho nhãn “VÍ PÔ”. Stage `langoo` nhận tùy chọn `props.wallet {from,to}` (cue `wallet`), tập cũ không đổi.
+* `src/v4/hooks.tsx` nhận thêm bảng `SETS` từ 6 file `src/v4/sets/sy0N_*.tsx` (mỗi tập tự đăng ký set trong file của mình).
+* Công cụ mới: `scripts/hook_motion.py <mp4>` (đo hook motion bằng công thức QA, kiểm lại `hd03` ra đúng 35,4%), `scripts/with_lock.sh <gpu|render> <lệnh>` (xếp hàng việc nặng giữa các agent).
+* Codex CLI tạo ảnh được: `codex.exe exec` nằm trong thư mục cài app Codex (`WindowsApps/OpenAI.Codex_26.1120…/app/resources/`, không có trên PATH), đã thử một ảnh.
+* Trên Windows chạy studio cần `LANGOO_PY=~/.venvs/langoo-whisper/Scripts/python.exe`.
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 -LiteralPath 'C:/Users/PC/Desktop/code/Langoo-TikTok-Studio/.agents/skills/langoo-tiktok-studio/SKILL.md'" in C:\Users\PC\Desktop\code\Langoo-TikTok-Studio\public\episodes\sy04-zeikomi\art\raw
+ succeeded in 340ms:
+---
+name: langoo-tiktok-studio
+description: Use whenever planning, scripting or rendering TikTok/Reels videos for Langoo (langoo.org) starring mascot Mèo Pô — the "Nhật ký Pô" diary series. One script.json in, one video + post kit out, via ./scripts/studio in /media/duongstark/Du lieu/code/Langoo-TikTok-Studio.
+---
+
+# Langoo × Pô — “Nhật ký Pô” (studio v4)
+
+Read these files in the studio root before writing anything; this skill only orients you.
+
+- `NHAT-KY.md` — work log: current state, what is unfinished, owner decisions. Read it first.
+- `SANG-TAO.md` — creative brief the owner asked for: lively, effect-rich, inventive videos, a different idea for every episode, plus the ledger of what past episodes already used. Read before ideating.
+- `AGENTS.md` — technical SOP: `script.json` reference (stages, beats, moods), the `studio` commands and what each one blocks on.
+- `PLAYBOOK.md` — who Pô is, episode structure, the four formats, writing rules, Japanese-accuracy rules, how videos send people to langoo.org, how to read metrics.
+
+## The whole workflow
+
+1. Run `./scripts/studio plan` to see which day/series slot is missing (2 videos per day: the daily series plus one of two alternating series — PLAYBOOK §4). Pick that day number (`dNN-<slug>`) and series.
+2. Find this episode's own visual idea by following `SANG-TAO.md` (story → visible action → three real directions → check the ledger → choose), spread it across hook, body and ending, and record it in the script's `creative` block. Earlier scripts are schema references, not scenes to copy. Write `episodes/<id>/script.json`. Pô speaks in first person (“tớ”); every beat has a `say`; Japanese for VOICEVOX is kana only; any Vietnamese meaning shown on screen must also be spoken verbatim by Pô.
+3. Run `./scripts/studio all <id>` and fix whatever it blocks on. Never hand-edit `timeline.json`.
+4. Open `out/<id>/sheet.jpg` and `out/<id>/frame0.jpg` and look at them. Review the creative choice in the rendered scene. For sound, listen to the scene. Relay every `⚠` to the user — especially Japanese clips the machine could not confirm.
+5. Deliver `out/<id>/<id>.mp4` plus `out/<id>/post.md`. Do not upload or post unless asked.
+6. Add the episode to the ledger in `SANG-TAO.md`. Before reporting done, update `NHAT-KY.md` (current state + a dated entry at the top of the history). Same rule for any change to code, config, voice, scripts or docs.
+
+## Non-negotiables
+
+- Every number lives in `studio.config.json`. Change limits there, never in docs or code.
+- Do not exaggerate Japanese usage for a hook; nuance goes in the pinned comment.
+- Only claim langoo.org features that exist.
+- Legacy v3 templates and scripts are for re-rendering ep01–ep03 only.
+
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Add-Type -AssemblyName System.Drawing
+$noteImage=[System.Drawing.Bitmap]::new('"'C:/Users/PC/.codex/generated_images/01a22640-2acb-7a33-81e3-d8c69180c1e3/exec-ffa83772-3c57-4996-bf25-c908a65bef83.png')
+try { Write-Output \""'$($noteImage.Width)x$($noteImage.Height)"; foreach ($notePoint in @(@(0,0),@(20,20),@(($noteImage.Width-1),($noteImage.Height-1)))) { $noteImage.GetPixel($notePoint[0],$notePoint[1]).ToString() }; Test-Path -LiteralPath '"'note.png' } finally { "'$noteImage.Dispose() }' in C:\Users\PC\Desktop\code\Langoo-TikTok-Studio\public\episodes\sy04-zeikomi\art\raw
+ succeeded in 398ms:
+1536x1024
+Color [A=255, R=20, G=243, B=12]
+Color [A=255, R=3, G=251, B=2]
+Color [A=255, R=16, G=244, B=10]
+False
+
+exec
+"C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Add-Type -AssemblyName System.Drawing
+$noteSource = '"'C:/Users/PC/.codex/generated_images/01a22640-2acb-7a33-81e3-d8c69180c1e3/exec-ffa83772-3c57-4996-bf25-c908a65bef83.png'
+"'$noteTarget = Join-Path (Get-Location) '"'note.png'
+if (Test-Path -LiteralPath "'$noteTarget) { throw '"'note.png already exists' }
+"'$noteBitmap = [System.Drawing.Bitmap]::new($noteSource)
+try {
+    $noteGreen = [System.Drawing.Color]::FromArgb(0, 255, 0)
+    $noteCount = 0
+    for ($noteY = 0; $noteY -lt $noteBitmap.Height; $noteY++) {
+        for ($noteX = 0; $noteX -lt $noteBitmap.Width; $noteX++) {
+            $notePixel = $noteBitmap.GetPixel($noteX, $noteY)
+            if ($notePixel.G -gt 1.35 * [Math]::Max($notePixel.R, $notePixel.B) -and $notePixel.G -gt 100) {
+                $noteBitmap.SetPixel($noteX, $noteY, $noteGreen)
+                $noteCount++
+            }
+        }
+    }
+    $noteBitmap.Save($noteTarget, [System.Drawing.Imaging.ImageFormat]::Png)
+    Write-Output "$($noteBitmap.Width)x$($noteBitmap.Height), $noteCount exact-green pixels"
+    Get-Item -LiteralPath $noteTarget | Select-Object FullName, Length | Format-List
+} finally { $noteBitmap.Dispose() }' in C:\Users\PC\Desktop\code\Langoo-TikTok-Studio\public\episodes\sy04-zeikomi\art\raw
+ succeeded in 5692ms:
+1536x1024, 645600 exact-green pixels
+
+
+FullName : C:\Users\PC\Desktop\code\Langoo-TikTok-Studio\public\episodes\sy04-zeikomi\art\raw\note.png
+Length   : 2483754
+
+
+
+
+codex
+C:\Users\PC\Desktop\code\Langoo-TikTok-Studio\public\episodes\sy04-zeikomi\art\raw\note.png
+tokens used
+34,432
+C:\Users\PC\Desktop\code\Langoo-TikTok-Studio\public\episodes\sy04-zeikomi\art\raw\note.png

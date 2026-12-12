@@ -1,0 +1,319 @@
+{
+  "id": "da01-atsui",
+  "day": 3,
+  "title": "Một Âm Nhiều Chữ #1 — あつい: 暑い, 熱い hay 厚い?",
+  "format": "mot-am-nhieu-chu",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sakura_cafe",
+  "word": {
+    "jp": "暑い・熱い・厚い",
+    "kana": "あつい",
+    "romaji": "atsui",
+    "meaning": "trời nóng · đồ nóng · dày"
+  },
+  "creative": {
+    "idea": "Một phòng thí nghiệm vật lý ban đêm: tiếng あつい của Pô đi thành một tia sáng, xuyên qua lăng kính thủy tinh và tách làm ba tia màu, mỗi tia rọi vào một vật: mặt trời, chén trà bốc khói, cuốn từ điển dày cộp. Mỗi chữ Hán được nhớ bằng đúng bộ phận vẽ ra nghĩa của nó.",
+    "moments": [
+      "hook: tia sáng xuyên lăng kính tách ba; đúng lúc Pô nói trà nóng thành sách dày, chén trà bị tia sai màu rọi trúng và hóa thành cuốn từ điển, nhãn 熱い lật thành 厚い",
+      "giữa: ba nhãn chữ Hán xáo lộn lắc lư suốt 3 giây đếm ngược, rồi từng tấm bay về đúng vật; mỗi lần lật, vật phóng to thành thẻ bài học, bộ 日 / 灬 / 厂 sáng màu",
+      "kết: ba tia gom lại thành một thẻ tổng kết ba dòng, tia trắng rọi vào langoo.org"
+    ],
+    "different": "Series mới Một Âm Nhiều Chữ. Lần đầu dùng lăng kính tách sáng làm hình ảnh cho một âm đọc nhiều chữ, và dạy chữ Hán bằng bộ phận gợi nghĩa ngay trên vật thật."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "da01_prism",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          {
+            "t": "TRÀ NÓNG THÀNH"
+          },
+          {
+            "t": "SÁCH DÀY?!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Sai một chữ thôi, *trà nóng thành sách dày* luôn!",
+          "cues": [
+            {
+              "do": "beam_in",
+              "atSec": 0.0,
+              "sfx": "whoosh",
+              "vol": 0.7
+            },
+            {
+              "do": "swap",
+              "on": "thành sách dày",
+              "sfx": "glitch_zap",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "da01_prism",
+        "phase": "ask",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cả ba đều đọc là {ja}. Trời nóng, trà nóng, sách dày, cậu đoán chữ nào đi với cái nào?",
+          "ja": {
+            "text": "あつい",
+            "kanji": "あつい",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "countdown": 3,
+          "cues": [
+            {
+              "do": "chips_in",
+              "on": "Trời nóng",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "da01_prism",
+        "phase": "reveal",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "r1",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Trời nóng là chữ có *mặt trời 日* ngay trên đầu: {ja}, nghĩa là hôm nay nóng ghê.",
+          "tts": "Trời nóng là chữ có mặt trời ngay trên đầu: {ja}, nghĩa là hôm nay nóng ghê.",
+          "ja": {
+            "text": "きょうはあついですね",
+            "kanji": "今日は暑いですね",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "r1",
+              "atSec": 0.0,
+              "sfx": "jingle_reveal",
+              "vol": 0.6
+            },
+            {
+              "do": "r1_rad",
+              "on": "mặt trời",
+              "sfx": "sparkle",
+              "vol": 0.6
+            },
+            {
+              "do": "r1_mean",
+              "on": "hôm nay nóng ghê",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "po": "eat",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đồ nóng là chữ có *bốn chấm lửa 灬* ở phía dưới: {ja}, nghĩa là trà nóng quá.",
+          "tts": "Đồ nóng là chữ có bốn chấm lửa ở phía dưới: {ja}, nghĩa là trà nóng quá.",
+          "ja": {
+            "text": "おちゃがあつい",
+            "kanji": "お茶が熱い",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "r2",
+              "atSec": 0.0,
+              "sfx": "hot_sizzle",
+              "vol": 0.6
+            },
+            {
+              "do": "r2_rad",
+              "on": "bốn chấm lửa",
+              "sfx": "sparkle",
+              "vol": 0.6
+            },
+            {
+              "do": "r2_mean",
+              "on": "trà nóng quá",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "po": "study",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn dày là chữ có *vách đá 厂* trùm bên ngoài, như lớp đá dày: {ja}, nghĩa là cuốn sách dày.",
+          "tts": "Còn dày là chữ có vách đá trùm bên ngoài, như lớp đá dày: {ja}, nghĩa là cuốn sách dày.",
+          "ja": {
+            "text": "あついほん",
+            "kanji": "厚い本",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "r3",
+              "atSec": 0.0,
+              "sfx": "v5_sub_boom",
+              "vol": 0.55
+            },
+            {
+              "do": "r3_rad",
+              "on": "vách đá",
+              "sfx": "sparkle",
+              "vol": 0.6
+            },
+            {
+              "do": "r3_mean",
+              "on": "cuốn sách dày",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
+          "id": "recap",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Tóm lại nè: *mặt trời trên đầu* là trời nóng, lửa ở dưới là đồ nóng, vách đá bên ngoài là dày cộp.",
+          "cues": [
+            {
+              "do": "recap_all",
+              "atSec": 0.0,
+              "sfx": "ding_idea",
+              "vol": 0.7
+            },
+            {
+              "do": "rc1",
+              "on": "mặt trời",
+              "sfx": "pop",
+              "vol": 0.55
+            },
+            {
+              "do": "rc2",
+              "on": "lửa ở dưới",
+              "sfx": "pop",
+              "vol": 0.55
+            },
+            {
+              "do": "rc3",
+              "on": "vách đá",
+              "sfx": "pop",
+              "vol": 0.55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "props": {
+        "set": "da01_prism",
+        "phase": "outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ はやい: 早い hay 速い?"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "say": "Cậu gõ {ja} vào ô tra trên *langoo.org* là ra đủ ba chữ, lưu một chạm vào sổ tay nha!",
+          "ja": {
+            "text": "あつい",
+            "kanji": "あつい",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "sum",
+              "atSec": 0.0,
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "TRÀ NÓNG THÀNH SÁCH DÀY?! あつい = 暑い・熱い・厚い",
+    "caption": "Một Âm Nhiều Chữ #1: cùng đọc あつい mà 3 chữ, 3 nghĩa!\n\n• 暑い = trời nóng (có mặt trời 日 trên đầu) → 今日は暑いですね = Hôm nay nóng ghê.\n• 熱い = đồ vật nóng (có 4 chấm lửa 灬 dưới đáy) → お茶が熱い = Trà nóng quá.\n• 厚い = dày (có vách đá 厂 trùm ngoài) → 厚い本 = Cuốn sách dày.\n\nGõ あつい vào ô tra trên langoo.org là ra đủ 3 chữ kèm ví dụ, lưu một chạm vào sổ tay.",
+    "hashtags": [
+      "#motamnhieuchu",
+      "#kanji",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu đoán đúng mấy/3? Comment điểm cho Pô biết nha!\n(Nói đủ hơn: 熱い còn dùng cho cảm xúc nồng nhiệt, ví dụ 熱い気持ち. Trái nghĩa: 暑い ↔ 寒い (trời lạnh), 熱い ↔ 冷たい (đồ lạnh), 厚い ↔ 薄い (mỏng). Mẹo nhìn bộ 日・灬・厂 chỉ là cách nhớ cho nhanh thôi nha. Tra あつい trên langoo.org để xem thêm ví dụ.)"
+  }
+}

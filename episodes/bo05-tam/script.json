@@ -1,0 +1,332 @@
+{
+  "id": "bo05-tam",
+  "day": 15,
+  "title": "Nhìn Bộ Đoán Chữ #2 — 忄 trái tim: 情・性・快・慣・忙",
+  "format": "nhin-bo-doan-chu",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_sneaky_cat",
+  "word": {
+    "jp": "忄（りっしんべん）",
+    "kana": "りっしんべん",
+    "romaji": "risshinben",
+    "meaning": "bộ tâm đứng (trái tim)"
+  },
+  "creative": {
+    "idea": "Một màn hình máy đo nhịp tim cũ ánh xanh lục: đường nhịp tim chạy ngang, nhảy vọt lên một cái thành nét sổ của 忄, hai chấm hai bên là hai nhịp đập. Mỗi chữ hiện ra trên màn hình kèm âm Hán Việt; chữ 忙 kết bằng đường nhịp tim chạy thẳng tắp, tim mất tiêu.",
+    "moments": [
+      "hook: đường nhịp tim đập thành 忄, ghép với 亡 thành 忙 rồi đường kẻ chạy thẳng tắp bíp dài khi Pô nói tim bị mất",
+      "giữa: năm chữ trên màn hình, đếm ngược 3 giây; mỗi chữ hiện âm Hán Việt tình, tính, khoái, quán, mang",
+      "kết: màn hình tổng kết năm chữ, nhịp tim đập lại đều, langoo.org"
+    ],
+    "different": "Nhìn Bộ Đoán Chữ #2: lần đầu dạy chữ bằng âm Hán Việt kèm bộ thủ, và dùng màn hình nhịp tim làm bảng chữ."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "bo05_pulse",
+        "phase": "hook",
+        "noEndHold": true,
+        "lines": [
+          {
+            "t": "BẬN ="
+          },
+          {
+            "t": "TIM BỊ MẤT?!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "*Tim bị mất* là bận: nhìn kỹ chữ 忙 mà xem!",
+          "tts": "Tim bị mất là bận: nhìn kỹ chữ này mà xem!",
+          "cues": [
+            {
+              "do": "beat",
+              "sfx": "heartbeat",
+              "vol": 0.7,
+              "atSec": 0.0
+            },
+            {
+              "do": "flatline",
+              "sfx": "scan_beep",
+              "vol": 0.7,
+              "on": "Tim bị mất"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "bo05_pulse",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "name",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Bộ này tên là {ja}, trái tim đứng một bên, chữ nào có nó thường dính tới *cảm xúc*.",
+          "ja": {
+            "text": "りっしんべん",
+            "kanji": "りっしんべん",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "name_glow",
+              "sfx": "heartbeat",
+              "vol": 0.6,
+              "on": "trái tim"
+            }
+          ]
+        },
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Năm chữ này đều có trái tim, cậu đoán nghĩa từng chữ trong ba giây nha!",
+          "cues": [
+            {
+              "do": "grid_in",
+              "sfx": "whoosh",
+              "vol": 0.6,
+              "on": "Năm chữ"
+            }
+          ],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "props": {
+        "set": "bo05_pulse",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "k1",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chữ đầu là 情, Hán Việt là *tình*, như trong {ja}, nghĩa là cảm xúc.",
+          "tts": "Chữ đầu là chữ tình, như trong {ja}, nghĩa là cảm xúc.",
+          "ja": {
+            "text": "かんじょう",
+            "kanji": "感情",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "w1",
+              "sfx": "scan_beep",
+              "vol": 0.5,
+              "on": "tình"
+            }
+          ],
+          "pace": "tight"
+        },
+        {
+          "id": "k2",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chữ thứ hai là 性, Hán Việt là *tính*, như {ja}, nghĩa là tính cách.",
+          "tts": "Chữ thứ hai là chữ tính, như {ja}, nghĩa là tính cách.",
+          "ja": {
+            "text": "せいかく",
+            "kanji": "性格",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "w2",
+              "sfx": "scan_beep",
+              "vol": 0.5,
+              "on": "tính"
+            }
+          ],
+          "pace": "tight"
+        },
+        {
+          "id": "k3",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chữ thứ ba là 快, Hán Việt là *khoái*, như {ja}, nghĩa là dễ chịu.",
+          "tts": "Chữ thứ ba là chữ khoái, như {ja}, nghĩa là dễ chịu.",
+          "ja": {
+            "text": "かいてき",
+            "kanji": "快適",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "w3",
+              "sfx": "scan_beep",
+              "vol": 0.5,
+              "on": "khoái"
+            }
+          ],
+          "pace": "tight"
+        },
+        {
+          "id": "k4",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Chữ thứ tư là 慣, Hán Việt là *quán* như tập quán, {ja} nghĩa là quen.",
+          "tts": "Chữ thứ tư là chữ quán như tập quán, {ja} nghĩa là quen.",
+          "ja": {
+            "text": "なれる",
+            "kanji": "慣れる",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "w4",
+              "sfx": "scan_beep",
+              "vol": 0.5,
+              "on": "quán"
+            }
+          ],
+          "pace": "tight"
+        },
+        {
+          "id": "k5",
+          "po": "panic",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Còn chữ cuối là 忙, Hán Việt là *mang*, trong {ja}, nghĩa là bận.",
+          "tts": "Còn chữ cuối là chữ mang, trong {ja}, nghĩa là bận.",
+          "ja": {
+            "text": "いそがしい",
+            "kanji": "忙しい",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "w5",
+              "sfx": "scan_beep",
+              "vol": 0.5,
+              "on": "mang"
+            }
+          ]
+        },
+        {
+          "id": "tip",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Mẹo nhớ: trái tim cộng chữ 亡 là mất, bận quá thì *mất cả tâm trí*.",
+          "tts": "Mẹo nhớ: trái tim cộng chữ vong là mất, bận quá thì mất cả tâm trí.",
+          "cues": [
+            {
+              "do": "lose",
+              "sfx": "scan_beep",
+              "vol": 0.7,
+              "on": "mất cả tâm trí"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "props": {
+        "set": "bo05_pulse",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ 扌 bàn tay: 5 chữ hành động"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.06,
+          "gap": 0.12,
+          "say": "Gặp chữ lạ, cậu cứ vẽ tay vào ô tra trên *langoo.org*, xem âm Hán Việt và nó ghép từ bộ nào nha!",
+          "cues": [
+            {
+              "do": "sum",
+              "atSec": 0.0,
+              "sfx": "page_turn",
+              "vol": 0.7
+            },
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "BẬN = TIM BỊ MẤT?! 忄",
+    "caption": "Nhìn Bộ Đoán Chữ #2: 忄 (りっしんべん) = trái tim đứng\nChữ có bộ này thường dính tới cảm xúc:\n\n• 情 (tình) → 感情 = cảm xúc\n• 性 (tính) → 性格 = tính cách\n• 快 (khoái) → 快適 = dễ chịu\n• 慣 (quán) → 慣れる = quen\n• 忙 (mang) → 忙しい = bận\n\nMẹo: 忙 = 忄 + 亡 (mất) → bận đến mất cả tâm trí. Vẽ tay chữ lạ vào ô tra trên langoo.org để xem âm Hán Việt và bộ thủ.",
+    "hashtags": [
+      "#nhinbodoanchu",
+      "#kanji",
+      "#hanviet",
+      "#hoctiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu đoán đúng mấy/5? Comment điểm cho Pô nha!\n(Nói đủ hơn: 忄 là dạng đứng của 心 (tâm). Mẹo 忙 = tim + mất là cách nhớ phổ biến, còn về nguồn gốc thì 亡 ở đây chủ yếu gợi âm đọc. Âm Hán Việt giúp nhớ nghĩa, không phải cách đọc tiếng Nhật.)"
+  }
+}

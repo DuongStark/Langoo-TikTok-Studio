@@ -1,0 +1,1303 @@
+{
+ "id": "da03-au",
+ "day": 13,
+ "fps": 30,
+ "durationInFrames": 921,
+ "audioSrc": "episodes/da03-au/audio.m4a",
+ "tag": "MỘT ÂM NHIỀU CHỮ",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "会う・合う・遭う",
+  "kana": "あう",
+  "romaji": "au",
+  "meaning": "gặp người · vừa, hợp · gặp chuyện xui"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "da_prism",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "GẶP BẠN THÀNH"
+     },
+     {
+      "t": "GẶP NẠN?!",
+      "accent": true
+     }
+    ],
+    "items": [
+     {
+      "key": "r1",
+      "img": "episodes/da03-au/art/t/icon_meet.png",
+      "kanji": "会う",
+      "rad": "会",
+      "rest": "hội",
+      "color": "#F2A23A",
+      "vi": "GẶP NGƯỜI",
+      "ex": "友だちに会う",
+      "exKana": "ともだちに あう",
+      "mean": "GẶP BẠN"
+     },
+     {
+      "key": "r2",
+      "img": "episodes/da03-au/art/t/icon_fit.png",
+      "kanji": "合う",
+      "rad": "合",
+      "rest": "hợp",
+      "color": "#3FB2A8",
+      "vi": "VỪA, HỢP",
+      "ex": "サイズが合う",
+      "exKana": "サイズが あう",
+      "mean": "VỪA SIZE"
+     },
+     {
+      "key": "r3",
+      "img": "episodes/da03-au/art/t/icon_storm.png",
+      "kanji": "遭う",
+      "rad": "遭",
+      "rest": "tao",
+      "color": "#8C7BD6",
+      "vi": "GẶP CHUYỆN XUI",
+      "ex": "事故に遭う",
+      "exKana": "じこに あう",
+      "mean": "GẶP TAI NẠN"
+     }
+    ],
+    "swapFrom": 0,
+    "swapTo": 2
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 73,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Viết sai một chữ, ",
+        "hl": false
+       },
+       {
+        "t": "gặp bạn thành gặp nạn",
+        "hl": true
+       },
+       {
+        "t": " luôn!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        19,
+        17
+       ],
+       [
+        24,
+        21
+       ],
+       [
+        40,
+        25
+       ],
+       [
+        46,
+        31
+       ],
+       [
+        51,
+        35
+       ],
+       [
+        57,
+        39
+       ],
+       [
+        62,
+        45
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        45,
+        0
+       ]
+      ],
+      "doneAt": 69
+     },
+     "cues": [
+      {
+       "do": "beam_in",
+       "at": 0
+      },
+      {
+       "do": "swap",
+       "at": 51
+      }
+     ]
+    }
+   ],
+   "to": 73
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "da_prism",
+    "phase": "ask",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "items": [
+     {
+      "key": "r1",
+      "img": "episodes/da03-au/art/t/icon_meet.png",
+      "kanji": "会う",
+      "rad": "会",
+      "rest": "hội",
+      "color": "#F2A23A",
+      "vi": "GẶP NGƯỜI",
+      "ex": "友だちに会う",
+      "exKana": "ともだちに あう",
+      "mean": "GẶP BẠN"
+     },
+     {
+      "key": "r2",
+      "img": "episodes/da03-au/art/t/icon_fit.png",
+      "kanji": "合う",
+      "rad": "合",
+      "rest": "hợp",
+      "color": "#3FB2A8",
+      "vi": "VỪA, HỢP",
+      "ex": "サイズが合う",
+      "exKana": "サイズが あう",
+      "mean": "VỪA SIZE"
+     },
+     {
+      "key": "r3",
+      "img": "episodes/da03-au/art/t/icon_storm.png",
+      "kanji": "遭う",
+      "rad": "遭",
+      "rest": "tao",
+      "color": "#8C7BD6",
+      "vi": "GẶP CHUYỆN XUI",
+      "ex": "事故に遭う",
+      "exKana": "じこに あう",
+      "mean": "GẶP TAI NẠN"
+     }
+    ]
+   },
+   "start": [],
+   "from": 73,
+   "beats": [
+    {
+     "id": "ask",
+     "from": 73,
+     "to": 326,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cả ba đều đọc là ",
+        "hl": false
+       },
+       {
+        "t": "あう",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ": gặp bạn, vừa size, gặp tai nạn, cậu đoán chữ nào đi với cái nào?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        9,
+        9
+       ],
+       [
+        13,
+        13
+       ],
+       [
+        19,
+        16
+       ],
+       [
+        29,
+        18
+       ],
+       [
+        33,
+        19
+       ],
+       [
+        43,
+        24
+       ],
+       [
+        48,
+        29
+       ],
+       [
+        55,
+        33
+       ],
+       [
+        67,
+        39
+       ],
+       [
+        72,
+        43
+       ],
+       [
+        79,
+        47
+       ],
+       [
+        89,
+        52
+       ],
+       [
+        98,
+        56
+       ],
+       [
+        103,
+        61
+       ],
+       [
+        117,
+        65
+       ],
+       [
+        122,
+        69
+       ],
+       [
+        128,
+        72
+       ],
+       [
+        133,
+        76
+       ],
+       [
+        139,
+        80
+       ],
+       [
+        144,
+        85
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        39,
+        0
+       ],
+       [
+        39,
+        85,
+        72
+       ]
+      ],
+      "doneAt": 150
+     },
+     "cues": [
+      {
+       "do": "chips_in",
+       "at": 116
+      }
+     ],
+     "ja": {
+      "from": 102,
+      "to": 110
+     },
+     "countdown": {
+      "from": 231,
+      "sec": 3
+     }
+    }
+   ],
+   "to": 326
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "da_prism",
+    "phase": "reveal",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "items": [
+     {
+      "key": "r1",
+      "img": "episodes/da03-au/art/t/icon_meet.png",
+      "kanji": "会う",
+      "rad": "会",
+      "rest": "hội",
+      "color": "#F2A23A",
+      "vi": "GẶP NGƯỜI",
+      "ex": "友だちに会う",
+      "exKana": "ともだちに あう",
+      "mean": "GẶP BẠN"
+     },
+     {
+      "key": "r2",
+      "img": "episodes/da03-au/art/t/icon_fit.png",
+      "kanji": "合う",
+      "rad": "合",
+      "rest": "hợp",
+      "color": "#3FB2A8",
+      "vi": "VỪA, HỢP",
+      "ex": "サイズが合う",
+      "exKana": "サイズが あう",
+      "mean": "VỪA SIZE"
+     },
+     {
+      "key": "r3",
+      "img": "episodes/da03-au/art/t/icon_storm.png",
+      "kanji": "遭う",
+      "rad": "遭",
+      "rest": "tao",
+      "color": "#8C7BD6",
+      "vi": "GẶP CHUYỆN XUI",
+      "ex": "事故に遭う",
+      "exKana": "じこに あう",
+      "mean": "GẶP TAI NẠN"
+     }
+    ]
+   },
+   "start": [],
+   "from": 326,
+   "beats": [
+    {
+     "id": "r1",
+     "from": 326,
+     "to": 436,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Gặp người là chữ 会, Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "hội",
+        "hl": true
+       },
+       {
+        "t": " như hội họp: ",
+        "hl": false
+       },
+       {
+        "t": "友だちに会う",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là gặp bạn.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        4,
+        9
+       ],
+       [
+        9,
+        12
+       ],
+       [
+        13,
+        16
+       ],
+       [
+        16,
+        19
+       ],
+       [
+        21,
+        23
+       ],
+       [
+        24,
+        28
+       ],
+       [
+        27,
+        31
+       ],
+       [
+        31,
+        35
+       ],
+       [
+        34,
+        39
+       ],
+       [
+        37,
+        43
+       ],
+       [
+        40,
+        48
+       ],
+       [
+        50,
+        50
+       ],
+       [
+        54,
+        51
+       ],
+       [
+        59,
+        52
+       ],
+       [
+        63,
+        53
+       ],
+       [
+        68,
+        54
+       ],
+       [
+        72,
+        55
+       ],
+       [
+        83,
+        62
+       ],
+       [
+        87,
+        65
+       ],
+       [
+        91,
+        69
+       ],
+       [
+        97,
+        74
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        48,
+        0
+       ],
+       [
+        48,
+        74,
+        50
+       ]
+      ],
+      "doneAt": 106
+     },
+     "cues": [
+      {
+       "do": "r1",
+       "at": 326
+      },
+      {
+       "do": "r1_rad",
+       "at": 357
+      },
+      {
+       "do": "r1_mean",
+       "at": 417
+      }
+     ],
+     "ja": {
+      "from": 376,
+      "to": 403
+     }
+    },
+    {
+     "id": "r2",
+     "from": 436,
+     "to": 528,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Vừa vặn là chữ 合, Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "hợp",
+        "hl": true
+       },
+       {
+        "t": ": ",
+        "hl": false
+       },
+       {
+        "t": "サイズが合う",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là vừa size.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        9,
+        14
+       ],
+       [
+        11,
+        17
+       ],
+       [
+        14,
+        21
+       ],
+       [
+        18,
+        26
+       ],
+       [
+        20,
+        29
+       ],
+       [
+        23,
+        34
+       ],
+       [
+        32,
+        36
+       ],
+       [
+        36,
+        37
+       ],
+       [
+        40,
+        38
+       ],
+       [
+        45,
+        39
+       ],
+       [
+        49,
+        40
+       ],
+       [
+        53,
+        41
+       ],
+       [
+        63,
+        48
+       ],
+       [
+        69,
+        51
+       ],
+       [
+        75,
+        55
+       ],
+       [
+        81,
+        61
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        34,
+        0
+       ],
+       [
+        34,
+        61,
+        32
+       ]
+      ],
+      "doneAt": 88
+     },
+     "cues": [
+      {
+       "do": "r2",
+       "at": 436
+      },
+      {
+       "do": "r2_rad",
+       "at": 459
+      },
+      {
+       "do": "r2_mean",
+       "at": 511
+      }
+     ],
+     "ja": {
+      "from": 468,
+      "to": 493
+     }
+    },
+    {
+     "id": "r3",
+     "from": 528,
+     "to": 642,
+     "po": "panic",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Gặp chuyện xui là chữ 遭, Hán Việt là ",
+        "hl": false
+       },
+       {
+        "t": "tao",
+        "hl": true
+       },
+       {
+        "t": " trong tao ngộ: ",
+        "hl": false
+       },
+       {
+        "t": "事故に遭う",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là gặp tai nạn.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        4,
+        10
+       ],
+       [
+        10,
+        14
+       ],
+       [
+        13,
+        17
+       ],
+       [
+        16,
+        21
+       ],
+       [
+        19,
+        24
+       ],
+       [
+        24,
+        28
+       ],
+       [
+        28,
+        33
+       ],
+       [
+        32,
+        36
+       ],
+       [
+        35,
+        40
+       ],
+       [
+        39,
+        46
+       ],
+       [
+        43,
+        50
+       ],
+       [
+        46,
+        55
+       ],
+       [
+        55,
+        57
+       ],
+       [
+        60,
+        58
+       ],
+       [
+        64,
+        59
+       ],
+       [
+        68,
+        60
+       ],
+       [
+        73,
+        61
+       ],
+       [
+        83,
+        68
+       ],
+       [
+        87,
+        71
+       ],
+       [
+        91,
+        75
+       ],
+       [
+        99,
+        79
+       ],
+       [
+        103,
+        84
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        55,
+        0
+       ],
+       [
+        55,
+        84,
+        55
+       ]
+      ],
+      "doneAt": 110
+     },
+     "cues": [
+      {
+       "do": "r3",
+       "at": 528
+      },
+      {
+       "do": "r3_rad",
+       "at": 563
+      },
+      {
+       "do": "r3_mean",
+       "at": 619
+      }
+     ],
+     "ja": {
+      "from": 583,
+      "to": 605
+     }
+    },
+    {
+     "id": "recap",
+     "from": 642,
+     "to": 752,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tóm lại nè: ",
+        "hl": false
+       },
+       {
+        "t": "hội",
+        "hl": true
+       },
+       {
+        "t": " là gặp người, hợp là vừa vặn, tao là gặp chuyện xui.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        16,
+        15
+       ],
+       [
+        20,
+        18
+       ],
+       [
+        25,
+        22
+       ],
+       [
+        32,
+        29
+       ],
+       [
+        37,
+        33
+       ],
+       [
+        52,
+        36
+       ],
+       [
+        58,
+        40
+       ],
+       [
+        62,
+        45
+       ],
+       [
+        68,
+        49
+       ],
+       [
+        81,
+        52
+       ],
+       [
+        86,
+        56
+       ],
+       [
+        95,
+        63
+       ],
+       [
+        100,
+        68
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        29,
+        0
+       ],
+       [
+        29,
+        68,
+        37
+       ]
+      ],
+      "doneAt": 106
+     },
+     "cues": [
+      {
+       "do": "recap_all",
+       "at": 642
+      },
+      {
+       "do": "rc1",
+       "at": 658
+      },
+      {
+       "do": "rc2",
+       "at": 679
+      },
+      {
+       "do": "rc3",
+       "at": 710
+      }
+     ]
+    }
+   ],
+   "to": 752
+  },
+  {
+   "stage": "langoo",
+   "tint": "midnight",
+   "props": {
+    "set": "da_prism",
+    "phase": "outro",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "items": [
+     {
+      "key": "r1",
+      "img": "episodes/da03-au/art/t/icon_meet.png",
+      "kanji": "会う",
+      "rad": "会",
+      "rest": "hội",
+      "color": "#F2A23A",
+      "vi": "GẶP NGƯỜI",
+      "ex": "友だちに会う",
+      "exKana": "ともだちに あう",
+      "mean": "GẶP BẠN"
+     },
+     {
+      "key": "r2",
+      "img": "episodes/da03-au/art/t/icon_fit.png",
+      "kanji": "合う",
+      "rad": "合",
+      "rest": "hợp",
+      "color": "#3FB2A8",
+      "vi": "VỪA, HỢP",
+      "ex": "サイズが合う",
+      "exKana": "サイズが あう",
+      "mean": "VỪA SIZE"
+     },
+     {
+      "key": "r3",
+      "img": "episodes/da03-au/art/t/icon_storm.png",
+      "kanji": "遭う",
+      "rad": "遭",
+      "rest": "tao",
+      "color": "#8C7BD6",
+      "vi": "GẶP CHUYỆN XUI",
+      "ex": "事故に遭う",
+      "exKana": "じこに あう",
+      "mean": "GẶP TAI NẠN"
+     }
+    ],
+    "title": "あう = 3 CHỮ",
+    "teaser": "TẬP SAU ▸ きく: 聞く, 聴く hay 効く?"
+   },
+   "start": [],
+   "from": 752,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 752,
+     "to": 921,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cậu gõ ",
+        "hl": false
+       },
+       {
+        "t": "あう",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": " vào ô tra trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " là ra đủ ba chữ, có cả âm Hán Việt luôn nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        20,
+        8
+       ],
+       [
+        25,
+        9
+       ],
+       [
+        35,
+        13
+       ],
+       [
+        40,
+        15
+       ],
+       [
+        46,
+        19
+       ],
+       [
+        53,
+        24
+       ],
+       [
+        58,
+        35
+       ],
+       [
+        89,
+        38
+       ],
+       [
+        94,
+        41
+       ],
+       [
+        99,
+        44
+       ],
+       [
+        104,
+        47
+       ],
+       [
+        109,
+        52
+       ],
+       [
+        115,
+        55
+       ],
+       [
+        130,
+        58
+       ],
+       [
+        136,
+        61
+       ],
+       [
+        140,
+        65
+       ],
+       [
+        146,
+        70
+       ],
+       [
+        152,
+        75
+       ],
+       [
+        157,
+        80
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        52,
+        0
+       ],
+       [
+        52,
+        80,
+        115
+       ]
+      ],
+      "doneAt": 164
+     },
+     "cues": [
+      {
+       "do": "sum",
+       "at": 752
+      },
+      {
+       "do": "langoo_ping",
+       "at": 810
+      }
+     ],
+     "ja": {
+      "from": 772,
+      "to": 781
+     }
+    }
+   ],
+   "to": 921
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.4,
+  "bgm": "po_sakura_cafe"
+ }
+}

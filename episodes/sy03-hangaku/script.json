@@ -1,0 +1,209 @@
+{
+  "id": "sy03-hangaku",
+  "day": 3,
+  "title": "Pô & 3.000 yên #3 — Rình một hộp cơm suốt hai tiếng (半額)",
+  "format": "po-va-3000-yen",
+  "voice": "po-f5",
+  "bgm": "po_comedy_bounce",
+  "creative": {
+    "idea": "Cả tập là một thước phim tài liệu săn mồi quay qua ống nhòm của Pô trong siêu thị: con mồi là hộp cơm, nhãn giảm giá dán đè từng lớp lên nó theo giờ, tới nhãn 半額 đỏ thì cả siêu thị lao vào",
+    "moments": [
+      "hook: ống nhòm lia vèo qua dãy kệ hàng vẽ tay rồi giật dừng vào hộp cơm ¥600, kệ mì tiền cảnh trượt ngược chiều, đồng hồ góc khung tua 18:00 → 20:00 và đèn siêu thị ngả vàng",
+      "giữa: nhãn 2割引 rồi 3割引 dán đè lên hộp cơm, giá quay 600 → 480 → 420; nhịp lặng rồi nhãn 半額 đỏ rơi chậm đập kín nửa khung, giỏ hàng lao về tâm; chữ 半 chém đôi bảng giá ¥600, 額 hóa bảng ¥300",
+      "kết: ống nhòm hạ xuống, lần đầu thấy cảnh rộng, Pô giơ hộp cơm hỏi これ、半額ですか; mở nắp ra không có khói mà bay ra một bông tuyết; ví quay 2.100 → 1.800"
+    ],
+    "different": "Lần đầu cả tập nhìn qua một thấu kính (mặt nạ ống nhòm, vạch ngắm, đồng hồ REC) theo kiểu phim tài liệu động vật; lần đầu nhãn giảm giá dán chồng theo thời gian của câu chuyện và giá tiền quay theo từng nhãn"
+  },
+  "word": {
+    "jp": "半額",
+    "kana": "はんがく",
+    "romaji": "hangaku",
+    "meaning": "nửa giá"
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "sy03_stakeout",
+        "lines": [
+          { "t": "PÔ RÌNH MỘT HỘP CƠM" },
+          { "t": "SUỐT HAI TIẾNG ĐỒNG HỒ", "accent": true }
+        ],
+        "tag": "お弁当",
+        "price": 600
+      },
+      "beats": [
+        {
+          "id": "hook",
+          "po": "stare",
+          "say": "Pô rình một hộp cơm suốt *hai tiếng đồng hồ*!",
+          "tts": "Pô rình một hộp cơm suốt hai tiếng đồng hồ.",
+          "cues": [
+            { "do": "pan", "sfx": "swish_fast", "vol": 0.7 },
+            { "do": "clock", "on": "hai tiếng", "sfx": "clock_fast", "vol": 0.7 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "sy03_sticker",
+        "wallet": 2100,
+        "tag": "お弁当",
+        "price": 600,
+        "first": { "jp": "2割引", "vi": "giảm 20%", "price": 480 }
+      },
+      "beats": [
+        {
+          "id": "nap",
+          "po": "nervous",
+          "say": "Ví chỉ còn hai nghìn mốt nên Pô không dám mua hộp cơm *sáu trăm yên*, mình nấp sau kệ mì chờ anh nhân viên cầm cuộn nhãn dán đi ra.",
+          "tts": "Ví chỉ còn hai nghìn mốt nên Pô không dám mua hộp cơm sáu trăm yên, mình nấp sau kệ mì chờ anh nhân viên cầm cuộn nhãn dán đi ra.",
+          "cues": [
+            { "do": "price", "on": "sáu trăm", "sfx": "pop", "vol": 0.6 },
+            { "do": "hide", "on": "mình nấp", "sfx": "swish_fast", "vol": 0.5 },
+            { "do": "staff", "on": "chờ anh", "sfx": "sy03_steps", "vol": 0.8 }
+          ]
+        },
+        {
+          "id": "haiwari",
+          "po": "stare",
+          "say": "Sáu giờ, anh ấy dán nhãn đầu tiên: {ja}, nghĩa là *giảm hai mươi phần trăm*, nhưng mà Pô vẫn nhịn.",
+          "tts": "Sáu giờ, anh ấy dán nhãn đầu tiên: {ja}, nghĩa là giảm hai mươi phần trăm, nhưng mà Pô vẫn nhịn.",
+          "ja": { "text": "にわりびき", "kanji": "2割引", "speakers": [13] },
+          "cues": [
+            { "do": "reach", "on": "anh ấy dán" },
+            { "do": "slap", "on": "2割引", "sfx": "slap", "vol": 0.8 },
+            { "do": "off", "on": "giảm hai mươi", "sfx": "tick_wood", "vol": 0.6 },
+            { "do": "resist", "on": "nhưng mà", "sfx": "boing", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "sy03_hangaku",
+        "wallet": 2100,
+        "tag": "お弁当",
+        "price": 600,
+        "stickers": [
+          { "jp": "2割引", "price": 480 },
+          { "jp": "3割引", "price": 420 },
+          { "jp": "半額", "price": 300 }
+        ],
+        "parts": [
+          { "c": "半", "vi": "một nửa" },
+          { "c": "額", "vi": "số tiền" }
+        ],
+        "meaning": "nửa giá"
+      },
+      "beats": [
+        {
+          "id": "hangaku",
+          "po": "shock",
+          "say": "Đúng tám giờ, anh ấy dán đè lên cái nhãn mà cả siêu thị cùng chờ: {ja}.",
+          "tts": "Đúng tám giờ, anh ấy dán đè lên cái nhãn mà cả siêu thị cùng chờ: {ja}.",
+          "ja": { "text": "はんがく", "kanji": "半額", "speakers": [13] },
+          "cues": [
+            { "do": "clock", "sfx": "clock_fast", "vol": 0.6 },
+            { "do": "hush", "on": "mà cả siêu thị", "sfx": "drumroll_hit", "vol": 0.7, "musicBreak": true },
+            { "do": "slam", "on": "半額", "sfx": "impact", "vol": 0.9 }
+          ]
+        },
+        {
+          "id": "nghia",
+          "po": "eureka",
+          "say": "Hai chữ này nghĩa là *nửa giá*: chữ đầu là một nửa, chữ sau là số tiền, nên hộp cơm sáu trăm chỉ còn ba trăm yên thôi.",
+          "tts": "Hai chữ này nghĩa là nửa giá: chữ đầu là một nửa, chữ sau là số tiền, nên hộp cơm sáu trăm chỉ còn ba trăm yên thôi.",
+          "cues": [
+            { "do": "meaning", "on": "nửa giá", "sfx": "jingle_reveal", "vol": 0.7 },
+            { "do": "half", "on": "chữ đầu", "sfx": "rip", "vol": 0.8 },
+            { "do": "amount", "on": "chữ sau", "sfx": "pop", "vol": 0.7 },
+            { "do": "three", "on": "ba trăm", "sfx": "correct", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "peach",
+      "props": {
+        "set": "sy03_ask",
+        "wallet": 2100,
+        "jp": "これ、半額ですか。",
+        "kana": "これ、はんがくですか。",
+        "vi": "Cái này nửa giá hả anh?"
+      },
+      "beats": [
+        {
+          "id": "hoi",
+          "po": "point",
+          "say": "Chưa chắc món đó đã giảm thì cậu cứ cầm lên hỏi: {ja}, nghĩa là *Cái này nửa giá hả anh?*",
+          "tts": "Chưa chắc món đó đã giảm thì cậu cứ cầm lên hỏi: {ja}, nghĩa là cái này nửa giá hả anh?",
+          "ja": { "text": "これ、はんがくですか", "kanji": "これ、半額ですか。", "speakers": [2] },
+          "cues": [
+            { "do": "lower", "sfx": "whoosh", "vol": 0.6 },
+            { "do": "lift", "on": "cầm lên", "sfx": "pop", "vol": 0.6 },
+            { "do": "bubble", "on": "これ" },
+            { "do": "vi", "on": "Cái này", "sfx": "pop", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "props": {
+        "set": "sy03_cold",
+        "wallet": 2100
+      },
+      "beats": [
+        {
+          "id": "nguoi",
+          "po": "cheer",
+          "hold": 0.7,
+          "say": "Còn Pô thì giật được hộp cuối cùng, có điều là rình lâu quá nên cơm *nguội ngắt* mất tiêu.",
+          "tts": "Còn Pô thì giật được hộp cuối cùng, có điều là rình lâu quá nên cơm nguội ngắt mất tiêu.",
+          "cues": [
+            { "do": "run", "sfx": "swish_fast", "vol": 0.6 },
+            { "do": "open", "on": "có điều", "sfx": "flip", "vol": 0.7 },
+            { "do": "cold", "on": "nguội ngắt", "sfx": "sy03_cold", "vol": 0.8, "musicBreak": true },
+            { "do": "que", "on": "mất tiêu", "sfx": "jingle_que", "vol": 0.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "blue",
+      "props": {
+        "teaser": "TẬP SAU ▸ Tiệm 100 yên, mua 10 món, sao Pô lại thiếu tiền?",
+        "bgArt": "episodes/sy03-hangaku/art/bg-aisle.png",
+        "wallet": { "from": 2100, "to": 1800 }
+      },
+      "beats": [
+        {
+          "id": "cta",
+          "po": "proud",
+          "say": "Mình lưu hai chữ nửa giá vào thẻ ôn trên *langoo.org* rồi. Ví còn một nghìn tám, cậu theo dõi Pô nha, vì mai mình vào tiệm một trăm yên.",
+          "tts": "Mình lưu hai chữ nửa giá vào thẻ ôn trên langoo.org rồi. Ví còn một nghìn tám, cậu theo dõi Pô nha, vì mai mình vào tiệm một trăm yên.",
+          "cues": [
+            { "do": "stamp", "sfx": "jingle_langoo", "vol": 0.75 },
+            { "do": "wallet", "on": "một nghìn tám", "sfx": "transfer_ding", "vol": 0.6 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "PÔ RÌNH MỘT HỘP CƠM SUỐT HAI TIẾNG ĐỒNG HỒ",
+    "caption": "Ví còn 2.100 yên nên Pô nấp sau kệ mì, chờ anh nhân viên dán nhãn giảm giá đè từng lớp lên hộp cơm: 2割引 rồi tới 半額 (はんがく, nửa giá) mới dám ra tay. Cậu từng rình đồ giảm giá cuối ngày chưa? Theo dõi xem 1.800 yên còn lại Pô trụ được tới đâu nha!",
+    "hashtags": ["hoctiengnhat", "tiengnhat", "duhocnhatban", "cuocsongonhat", "nhatkypo", "langoo"],
+    "pinnedComment": "1割 là 10%, nên 2割引 là giảm 20%, 半額 là giảm một nửa. Giờ dán nhãn mỗi siêu thị một khác, thường là một hai tiếng trước giờ đóng cửa, không phải nơi nào cũng giảm tới 半額."
+  }
+}

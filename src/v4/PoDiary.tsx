@@ -2,7 +2,7 @@ import React from 'react';
 import { AbsoluteFill, Audio, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { STAGES } from './stages';
 import { Hook } from './hooks';
-import { TransitionWipe } from './fx';
+import { TransitionWipe, YtSubToast } from './fx';
 import { PhotoMemeDiary } from './PhotoMemeDiary';
 import { Beat, Els, Scene, Timeline } from './types';
 import { BLUE, Card, FONT, HAND, INK, L, ORANGE, PAPER, Pill, RED, GREEN, TINTS, YELLOW, loadFonts, pop, JP_SANS } from './ui';
@@ -23,6 +23,14 @@ const elsAt = (scene: Scene, f: number, isFirst: boolean): Els => {
 
 const SceneBg: React.FC<{ scene: Scene }> = ({ scene }) => {
   const tint = TINTS[scene.tint];
+  // opt-in painted backdrop for a card stage (e.g. hd03 ends on the clinic painting instead of the dotted tint)
+  if (scene.props?.bgArt)
+    return (
+      <AbsoluteFill style={{ backgroundColor: tint.bg }}>
+        <Img src={staticFile(scene.props.bgArt)} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+        <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(20,12,6,0.25), rgba(20,12,6,0.45))' }} />
+      </AbsoluteFill>
+    );
   return (
     <AbsoluteFill style={{ backgroundColor: tint.bg }}>
       <AbsoluteFill style={{ backgroundImage: `radial-gradient(${tint.dot} 2.4px, transparent 2.4px)`, backgroundSize: '40px 40px' }} />
@@ -210,11 +218,12 @@ const ClassicDiary: React.FC<Timeline> = (tl) => {
   const scene = tl.scenes[si];
   const beats = tl.scenes.flatMap((s) => s.beats);
   const bi = Math.max(0, beats.findIndex((b) => f >= b.from && f < b.to));
-  if (scene.stage === 'hook') {
+  if (scene.stage === 'hook' || (scene.stage === 'langoo' && scene.props?.set)) {
     const tr = scene.props?.transition as 'iris' | 'slash' | 'curtain' | 'blinds' | 'zoom' | 'dots' | undefined;
     const prev = si > 0 ? tl.scenes[si - 1] : undefined;
     const trDur = 11;
-    const inTr = !!tr && !!prev && prev.stage === 'hook' && f - scene.from < trDur;
+    const inTr = !!tr && !!prev && (prev.stage === 'hook' || !!prev.props?.set) && f - scene.from < trDur;
+    const activeNudge = scene.beats.find((b) => b.ytSubNudge !== undefined && f >= b.ytSubNudge && f <= b.ytSubNudge + Math.round(2.6 * fps))?.ytSubNudge;
     return (
       <AbsoluteFill>
         <Audio src={staticFile(tl.audioSrc)} />
@@ -226,6 +235,7 @@ const ClassicDiary: React.FC<Timeline> = (tl) => {
         ) : (
           <Hook tl={tl} scene={scene} f={f} fps={fps} />
         )}
+        {activeNudge !== undefined && <YtSubToast f={f} fps={fps} at={activeNudge} />}
       </AbsoluteFill>
     );
   }

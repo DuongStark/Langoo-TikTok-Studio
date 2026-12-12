@@ -1,0 +1,206 @@
+{
+  "id": "stjp01-taudien",
+  "day": 1,
+  "title": "Tàu Nhật im phăng phắc thì điện thoại nổ chuông: chọn A, B hay C để sống sót?",
+  "format": "sinh-ton-nhat",
+  "voice": "po-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "ambience": "train_ambience",
+  "word": {
+    "jp": "マナーモード",
+    "kana": "まなーもーど",
+    "romaji": "manā mōdo",
+    "meaning": "chế độ im lặng"
+  },
+  "creative": {
+    "idea": "Game tương tác POV sinh tồn Cyber-Arcade 3 lựa chọn A/B/C ngay trong toa tàu điện Nhật im phăng phắc khi điện thoại bất ngờ nổ chuông max loa — A và B đều Game Over mất tim HP, chỉ cửa C mới Mission Clear.",
+    "moments": [
+      "hook: Đèn đường hầm chạy vù qua cửa sổ tàu + màn hình điện thoại rung báo cuộc gọi max volume + 3 nút chọn A/B/C nhấp nháy ngay 0–2s",
+      "giữa: Cửa A bấm lún → Glitch đỏ GAME OVER #1 mất tim + luật tàu Nhật マナーモード; Cửa B bấm lún → mũi tên chỉ thẳng túi quần đang reo → GAME OVER #2 Cún Lu cười xỉu; Cửa C sáng xanh neon MISSION CLEAR + cúi đầu すみません",
+      "kết: Bảng điểm sinh tồn Arcade HP + kêu gọi thả tim/comment cửa đã chọn + băng game tập 2 cởi giày lộ tất thủng ở nhà bạn Nhật"
+    ],
+    "different": "Ngôn ngữ hình ảnh Cyber-Arcade POV Game hoàn toàn mới (khung HUD HP ♥♥♥, scanline CRT, nút chọn bấm lún có âm thanh arcade, hiệu ứng glitch Game Over & Mission Clear) + ambience toa tàu điện Stereo."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_quiz_tick",
+      "bgmGainDb": 0.6,
+      "props": {
+        "set": "stjp01_hook",
+        "noEndHold": true,
+        "lines": [
+          { "t": "TRÊN TÀU NHẬT MÀ" },
+          { "t": "ĐIỆN THOẠI NỔ CHUÔNG!", "accent": true }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "panic",
+          "pan": -0.18,
+          "speed": 1.05,
+          "gap": 0.90,
+          "say": "Trên tàu Nhật mà *điện thoại nổ chuông* max loa — chọn A, B hay C để thoát?!",
+          "tts": "Trên tàu Nhật mà điện thoại nổ chuông mắc loa — chọn a, bê hay xê để thoát?!",
+          "cues": [
+            { "do": "ring", "atSec": 0.02, "sfx": "st_ringtone", "vol": 0.88, "pan": 0.15 },
+            { "do": "alert", "on": "nổ chuông", "sfx": "v5_sub_boom", "vol": 0.82 },
+            { "do": "choices_in", "on": "chọn", "sfx": "st_arcade_select", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_sneaky_cat",
+      "bgmGainDb": 0.8,
+      "props": {
+        "set": "stjp01_choice_a",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "choice_a",
+          "po": "dizzy",
+          "pan": -0.20,
+          "speed": 1.02,
+          "gap": 0.85,
+          "say": "Chọn A, bắt máy nói nhỏ? *Toang ngay!* Trên tàu Nhật phải bật {ja}, tuyệt đối cấm nghe gọi trong toa!",
+          "tts": "Chọn a, bắt máy nói nhỏ? Toang ngay! Trên tàu Nhật phải bật {ja}, tuyệt đối cấm nghe gọi trong toa!",
+          "ja": {
+            "text": "まなーもーど",
+            "kanji": "マナーモード",
+            "speakers": [2],
+            "pan": 0.22
+          },
+          "cues": [
+            { "do": "pick_a", "atSec": 0.0, "sfx": "st_arcade_select", "vol": 0.85, "pan": -0.3 },
+            { "do": "fail_a", "on": "Toang ngay", "sfx": "st_gameover", "vol": 0.9, "tapeStop": 0.30, "tapeStopHold": 0.25 },
+            { "do": "heart_a", "on": "cấm nghe gọi", "sfx": "st_heart_lost", "vol": 0.82 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "midnight",
+      "bgm": "po_sneaky_cat",
+      "bgmGainDb": 1.0,
+      "props": {
+        "set": "stjp01_choice_b",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "choice_b",
+          "po": "nervous",
+          "voice": "lu",
+          "pan": 0.24,
+          "speed": 1.02,
+          "gap": 0.85,
+          "ytSubNudge": "fail_b",
+          "say": "Chọn B, giả điếc coi như không phải máy mình? *Càng quê xệ hơn*, chuông đang reo inh ỏi ngay trong túi cậu kìa!",
+          "tts": "Chọn bê, giả điếc coi như không phải máy mình? Càng quê xệ hơn, chuông đang reo inh ỏi ngay trong túi cậu kìa!",
+          "cues": [
+            { "do": "pick_b", "atSec": 0.0, "sfx": "st_arcade_select", "vol": 0.85, "pan": 0.3 },
+            { "do": "fail_b", "on": "Càng quê xệ", "sfx": "st_gameover", "vol": 0.9 },
+            { "do": "pocket_ring", "on": "chuông đang reo", "sfx": "st_ringtone", "vol": 0.72, "pan": -0.4 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "blue",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.9,
+      "props": {
+        "set": "stjp01_choice_c",
+        "noSceneSfx": true,
+        "noEndHold": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "choice_c",
+          "po": "bow",
+          "pan": -0.15,
+          "speed": 1.01,
+          "gap": 0.85,
+          "say": "Chỉ có cửa C mới *sống sót*: bấm tắt chuông liền tay, cúi đầu nói {ja}, rồi gạt sang chế độ im lặng!",
+          "tts": "Chỉ có cửa xê mới sống sót: bấm tắt chuông liền tay, cúi đầu nói {ja}, rồi gạt sang chế độ im lặng!",
+          "ja": {
+            "text": "すみません",
+            "kanji": "すみません",
+            "speakers": [2],
+            "pan": 0.0
+          },
+          "cues": [
+            { "do": "pick_c", "atSec": 0.0, "sfx": "st_arcade_select", "vol": 0.85 },
+            { "do": "win_c", "on": "sống sót", "sfx": "st_mission_clear", "vol": 0.92 },
+            { "do": "mute_ok", "on": "im lặng", "sfx": "v5_debate_ding", "vol": 0.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "midnight",
+      "bgm": "po_comedy_bounce",
+      "bgmGainDb": 0.8,
+      "props": {
+        "set": "stjp01_outro",
+        "noSceneSfx": true,
+        "teaser": "TẬP SAU ▸ VÀO NHÀ BẠN NHẬT LỘ TẤT THỦNG NGÓN CÁI?!"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta1",
+          "po": "cheer",
+          "pan": -0.20,
+          "speed": 1.06,
+          "gap": 0.06,
+          "say": "Cậu sống sót cửa C hay *toang ngay*, bình luận A, B hay C đi!",
+          "tts": "Cậu sống sót cửa xê hay toang ngay, bình luận a, bê hay xê đi!",
+          "cues": [
+            { "do": "score_pop", "on": "cửa C", "sfx": "v5_pop_vote", "vol": 0.88 }
+          ]
+        },
+        {
+          "id": "cta2",
+          "po": "point",
+          "voice": "lu",
+          "pan": 0.20,
+          "speed": 1.06,
+          "pace": "tight",
+          "say": "Lưu từ trên *langoo.org* nha, tập sau thử *lộ tất thủng* ở nhà bạn Nhật!",
+          "cues": [
+            { "do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.78 }
+          ]
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "TRÊN TÀU NHẬT MÀ ĐIỆN THOẠI NỔ CHUÔNG!",
+    "caption": "Thử thách sinh tồn 30 giây ở Nhật 🎮🇯🇵\nĐang đứng trên tàu điện Tokyo im phăng phắc thì điện thoại nổ chuông max loa — cậu chọn cửa nào?\n\n🅰️ Bắt máy nói nhỏ → GAME OVER! (Tàu Nhật cấm gọi điện, phải bật マナーモード)\n🅱️ Giả điếc không phải máy mình → QUÊ XỆ ×2!\n🅲 Tắt chuông liền tay + cúi đầu nói すみません (Sumimasen) + gạt rung → SỐNG SÓT! ✓\n\nCậu thoát hay toang ngay từ đầu? Bình luận A, B hay C bên dưới nha! 👇\nTừ マナーモード (chế độ im lặng) mình lưu sẵn trên langoo.org rồi đó.",
+    "hashtags": [
+      "#sinhton30s",
+      "#nhatban",
+      "#tiengnhat",
+      "#meopo",
+      "#langoo"
+    ],
+    "pinnedComment": "Thật lòng đi: cậu chọn A, B hay C? 🎮👇\n(Mẹo thật khi đi tàu Nhật: gần ghế ưu tiên 優先席 còn có quy định tắt nguồn điện thoại khi đông khách vì máy trợ tim, còn bình thường chỉ cần gạt sang マナーモード — chế độ rung/im lặng là chuẩn chỉnh! Lưu bộ thẻ miễn phí tại langoo.org nha.)"
+  }
+}
