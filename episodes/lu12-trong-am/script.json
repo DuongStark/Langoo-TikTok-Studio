@@ -291,6 +291,45 @@
       ]
     },
     {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "listen",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "list": true,
+        "enChoice": [
+          0,
+          1,
+          2
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "repeat",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Giờ cậu đọc theo người bản xứ một lượt nha, đọc to lên.",
+          "en": [
+            {
+              "text": "hotel"
+            },
+            {
+              "text": "event"
+            },
+            {
+              "text": "develop"
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
       "stage": "langoo",
       "tint": "cream",
       "props": {

@@ -90,6 +90,8 @@ def pron(id, day, title, word, creative, q, lines, hook, ask, words, summary, po
     for i, (say, tts, ew, cues) in enumerate(words):
         scenes.append(scene("why", [beat(f"w{i}", ["eureka", "point", "cheer"][i % 3], say, tts=tts, en_=en(ew),
                                          cues=([CUE_REVEAL] if i == 0 else []) + cues)], word=i))
+    scenes.append(scene("listen", [beat("repeat", "cheer", "Giờ cậu đọc theo người bản xứ một lượt nha, đọc to lên.", en_=en(*[w["w"] for w in q["pron"]]))],
+                        list=True, enChoice=list(range(len(q["pron"])))))
     scenes.append(cta("Từ nào không chắc cách đọc, cậu tra trên *langoo.org*, bấm loa nghe và xem phiên âm nha!",
                       "Từ nào không chắc cách đọc, cậu tra trên langoo.org, bấm loa nghe và xem phiên âm nha!",
                       summary, "Từ điển › bấm loa · xem IPA"))
