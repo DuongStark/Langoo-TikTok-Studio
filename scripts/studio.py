@@ -1304,7 +1304,9 @@ def cmd_voice(arg, best=1):
             if takes > 1:
                 cmd += ["--takes", str(takes)]
             cmd.append(str(sub_todo))
-            subprocess.run(cmd, stderr=subprocess.DEVNULL)
+            env = dict(os.environ)  # thư viện CUDA của Whisper (LD_LIBRARY_PATH, Colab) làm torch của F5 nạp nhầm cuDNN
+            env["LD_LIBRARY_PATH"] = ":".join(x for x in env.get("LD_LIBRARY_PATH", "").split(":") if "langoo-whisper" not in x)
+            subprocess.run(cmd, stderr=subprocess.DEVNULL, env=env)
             sub_todo.unlink(missing_ok=True)
             ran_any = True
         if ran_any:
