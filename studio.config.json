@@ -459,6 +459,51 @@
       "idea": "Từ tiếng Anh quen hoặc lệch 1 chữ cái/1 âm làm đổi nghĩa hoàn toàn — Cún Lu dùng nhầm rồi gỡ bẫy + kéo qua langoo.org học trọn bộ",
       "goal": "lưu bộ thẻ ôn, tag bạn, ghé langoo.org"
     },
+    "bay-toeic-p5": {
+      "tag": "BẪY TOEIC · PART 5",
+      "playlist": "Bẫy TOEIC Part 5 Cùng Lu",
+      "lang": "en",
+      "host": "lu",
+      "idea": "Một câu Part 5 hay bẫy người Việt: đề hiện ngay giây 0, đếm ngược, lật đáp án, một dòng mẹo",
+      "goal": "comment đáp án, lưu video, vào langoo.org luyện riêng Part 5",
+      "maxDurationSec": 50
+    },
+    "bay-toeic-nghe": {
+      "tag": "BẪY TOEIC · NGHE PART 2",
+      "playlist": "Bẫy TOEIC Nghe Cùng Lu",
+      "lang": "en",
+      "host": "lu",
+      "idea": "Một câu Part 2 (hỏi–đáp): giọng bản xứ đọc câu hỏi và 3 đáp án, đếm ngược, lật đáp án, phát lại chậm chỗ bẫy",
+      "goal": "comment đáp án, vào langoo.org luyện riêng Part 2",
+      "maxDurationSec": 50
+    },
+    "bay-toeic-tranh": {
+      "tag": "BẪY TOEIC · TRANH PART 1",
+      "playlist": "Bẫy TOEIC Tranh Cùng Lu",
+      "lang": "en",
+      "host": "lu",
+      "idea": "Một bức tranh Part 1: giọng bản xứ đọc các câu mô tả, đếm ngược, khoanh chỗ trong tranh làm câu sai bị loại",
+      "goal": "comment đáp án, vào langoo.org luyện riêng Part 1",
+      "maxDurationSec": 50
+    },
+    "tu-vung-toeic": {
+      "tag": "TỪ VỰNG TOEIC HAY NHẦM",
+      "playlist": "Từ Vựng TOEIC Hay Nhầm",
+      "lang": "en",
+      "host": "lu",
+      "idea": "Hai từ TOEIC chỉ lệch một chữ: đố chọn từ, lật đáp án, mẹo nhớ bằng chính chữ cái bị lệch",
+      "goal": "lưu video, vào langoo.org học bộ từ TOEIC",
+      "maxDurationSec": 50
+    },
+    "doc-sai": {
+      "tag": "NGƯỜI VIỆT HAY ĐỌC SAI",
+      "playlist": "Người Việt Hay Đọc Sai",
+      "lang": "en",
+      "host": "lu",
+      "idea": "Lỗi phát âm phổ biến của người Việt: giọng bản xứ đọc chuẩn, chỉ đúng chỗ sai, đọc theo",
+      "goal": "đọc theo, comment, vào langoo.org tra từ bật loa xem IPA",
+      "maxDurationSec": 50
+    },
     "po-va-lu": {
       "tag": "PÔ & LU",
       "playlist": "Pô & Lu — Hoạt Hình Ngắn",
@@ -569,6 +614,11 @@
     "extra": {
       "hoi-dap-cung-po": "tự chọn giờ (series đăng thêm, chưa có suất cố định)",
       "bay-tu-quen": "kênh Tiếng Anh Cún Lu (19:30 hằng ngày)",
+      "bay-toeic-p5": "kênh Tiếng Anh Cún Lu: lịch 15/12/2026 → 3/1/2027, mỗi ngày 1 video lúc 19:30 (briefs/cun-lu-20-tap-dau.md); day = số thứ tự trong lịch này",
+      "bay-toeic-nghe": "kênh Tiếng Anh Cún Lu: lịch 15/12/2026 → 3/1/2027, mỗi ngày 1 video lúc 19:30 (briefs/cun-lu-20-tap-dau.md); day = số thứ tự trong lịch này",
+      "bay-toeic-tranh": "kênh Tiếng Anh Cún Lu: lịch 15/12/2026 → 3/1/2027, mỗi ngày 1 video lúc 19:30 (briefs/cun-lu-20-tap-dau.md); day = số thứ tự trong lịch này",
+      "tu-vung-toeic": "kênh Tiếng Anh Cún Lu: lịch 15/12/2026 → 3/1/2027, mỗi ngày 1 video lúc 19:30 (briefs/cun-lu-20-tap-dau.md); day = số thứ tự trong lịch này",
+      "doc-sai": "kênh Tiếng Anh Cún Lu: lịch 15/12/2026 → 3/1/2027, mỗi ngày 1 video lúc 19:30 (briefs/cun-lu-20-tap-dau.md); day = số thứ tự trong lịch này",
       "po-va-lu": "series hoạt hình giải trí (19:30)",
       "po-va-3000-yen": "loạt 6 tập liền mạch (đăng theo thứ tự 1→6)",
       "po-tra-no-6500": "Mùa 2 nối sau sy06-ogori (11:30 hằng ngày)",

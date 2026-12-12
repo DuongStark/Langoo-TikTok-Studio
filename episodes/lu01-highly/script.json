@@ -1,0 +1,288 @@
+{
+  "id": "lu01-highly",
+  "day": 1,
+  "title": "Bẫy TOEIC Part 5 #1 — highly ____: chọn effectively là mất điểm",
+  "format": "bay-toeic-p5",
+  "lang": "en",
+  "host": "lu",
+  "voice": "lu-f5",
+  "audioV5": true,
+  "bgm": "po_quiz_tick",
+  "word": {
+    "jp": "highly effective",
+    "kana": "/ˈhaɪli ɪˈfektɪv/",
+    "meaning": "rất hiệu quả"
+  },
+  "creative": {
+    "idea": "Đề Part 5 hiện ngay trên màn hình máy tính của Lu; đáp án bẫy effectively bị gạch X đỏ ngay giây đầu, rồi chữ highly được khoanh và nối sang chỗ trống để thấy trạng từ cần tính từ đứng sau.",
+    "moments": [
+      "hook: câu đề + 4 lựa chọn hiện ngay frame 0, X đỏ đập lên effectively khi Lu nói mất điểm",
+      "giữa: đếm ngược 3 giây, 4 ô sáng lần lượt; lật đáp án effective xanh, chỗ trống tự điền; khoanh highly",
+      "kết: thẻ tóm tắt highly + tính từ, langoo.org › Part 5"
+    ],
+    "different": "Tập mở kênh Lu: một màn hình, một câu đề, một mẹo — không thanh, không nhãn trang trí."
+  },
+  "scenes": [
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "hook",
+        "noEndHold": true,
+        "q": {
+          "mode": "p5",
+          "sentence": "The new system is highly ____.",
+          "choices": [
+            "effect",
+            "effective",
+            "effectively",
+            "effectiveness"
+          ],
+          "answer": 1,
+          "clue": "highly",
+          "trap": 2
+        },
+        "lines": [
+          {
+            "t": "CHỌN effectively"
+          },
+          {
+            "t": "LÀ MẤT ĐIỂM!",
+            "accent": true
+          }
+        ]
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "hook",
+          "po": "shock",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.1,
+          "say": "Chọn {en} là *mất điểm* đó!",
+          "tts": "Chọn {en} là mất điểm đó!",
+          "en": [
+            {
+              "text": "effectively"
+            }
+          ],
+          "cues": [
+            {
+              "do": "trap",
+              "on": "mất điểm",
+              "sfx": "buzzer_wrong",
+              "vol": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "ask",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "ask",
+          "po": "think",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Vậy chỗ trống phải điền gì? Cho cậu ba giây, dừng video lại mà chọn nha!",
+          "cues": [],
+          "countdown": 3
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "reveal",
+        "noEndHold": true,
+        "noSceneSfx": true
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "reveal",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Đáp án là *B*, {en}.",
+          "tts": "Đáp án là câu bê, {en}.",
+          "en": [
+            {
+              "text": "effective"
+            }
+          ],
+          "cues": [
+            {
+              "do": "reveal",
+              "atSec": 0.0,
+              "sfx": "correct",
+              "vol": 0.75,
+              "musicBreak": true
+            }
+          ]
+        },
+        {
+          "id": "read",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cả câu là {en}, nghĩa là hệ thống mới *rất hiệu quả*.",
+          "en": [
+            {
+              "text": "The new system is highly effective."
+            }
+          ],
+          "cues": []
+        }
+      ]
+    },
+    {
+      "stage": "hook",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "why",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "note": "TRẠNG TỪ + TÍNH TỪ",
+        "note2": "extremely important"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "rule",
+          "po": "eureka",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Mẹo nè: {en} là trạng từ, mà sau trạng từ chỉ mức độ phải là *tính từ*.",
+          "en": [
+            {
+              "text": "highly"
+            }
+          ],
+          "cues": [
+            {
+              "do": "mark",
+              "on": "là trạng từ",
+              "sfx": "pop",
+              "vol": 0.7
+            },
+            {
+              "do": "note",
+              "on": "tính từ",
+              "sfx": "tick_wood",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
+          "id": "trap2",
+          "po": "laugh",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Thấy {en} có đuôi li rồi chọn luôn {en} cho giống vần là dính bẫy.",
+          "en": [
+            {
+              "text": "highly"
+            },
+            {
+              "text": "effectively"
+            }
+          ],
+          "cues": []
+        },
+        {
+          "id": "more",
+          "po": "point",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Giống vậy luôn: {en}, nghĩa là *cực kỳ quan trọng*.",
+          "en": [
+            {
+              "text": "extremely important"
+            }
+          ],
+          "cues": [
+            {
+              "do": "note2",
+              "on": "Giống vậy",
+              "sfx": "pop",
+              "vol": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "langoo",
+      "tint": "cream",
+      "props": {
+        "set": "lu_toeic",
+        "phase": "outro",
+        "noEndHold": true,
+        "noSceneSfx": true,
+        "summary": {
+          "title": "highly + TÍNH TỪ",
+          "rows": [
+            "highly effective = rất hiệu quả",
+            "extremely important = cực kỳ quan trọng"
+          ]
+        },
+        "path": "Luyện thi › TOEIC › Part 5"
+      },
+      "start": [],
+      "beats": [
+        {
+          "id": "cta",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.07,
+          "gap": 0.12,
+          "say": "Cậu chọn đúng không? Part 5 có ba trăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 5 nha!",
+          "tts": "Cậu chọn đúng không? Pát năm có ba trăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát năm nha!",
+          "cues": [
+            {
+              "do": "langoo_ping",
+              "on": "langoo.org",
+              "sfx": "jingle_langoo",
+              "vol": 0.75
+            }
+          ],
+          "pace": "tight"
+        }
+      ]
+    }
+  ],
+  "post": {
+    "coverText": "CHỌN effectively LÀ MẤT ĐIỂM! highly ____",
+    "caption": "Bẫy TOEIC Part 5 #1: The new system is highly ____.\n(A) effect (B) effective (C) effectively (D) effectiveness\n\nĐáp án: (B) effective.\nhighly là trạng từ chỉ mức độ → phía sau cần TÍNH TỪ. Đừng chọn effectively chỉ vì nghe giống vần với highly.\n• extremely important = cực kỳ quan trọng\n\nLuyện riêng Part 5 (300 câu) ở mục Luyện thi › TOEIC trên langoo.org.",
+    "hashtags": [
+      "#toeic",
+      "#luyenthitoeic",
+      "#hoctienganh",
+      "#tienganh",
+      "#cunlu",
+      "#langoo"
+    ],
+    "pinnedComment": "Cậu chọn câu nào? Comment đáp án cho Lu nha!\n(Nói đủ hơn: trạng từ như highly, extremely, very bổ nghĩa cho tính từ đứng sau nó: highly effective, extremely important. Sau động từ to be mà không có trạng từ thì cũng cần tính từ: The system is effective.)"
+  }
+}

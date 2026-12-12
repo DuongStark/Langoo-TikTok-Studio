@@ -66,6 +66,7 @@ import { SETS as ph03 } from './sets/ph03_observatory';
 import { SETS as ph06 } from './sets/ph06_kyoto';
 import { SETS as jl05 } from './sets/jl05_gift';
 import { SETS as ph09 } from './sets/ph09_concert';
+import { SETS as luToeic } from './sets/lu_toeic';
 
 const SETS: Record<string, React.FC<SetProps>> = {
   station: Station,
@@ -146,6 +147,7 @@ const SETS: Record<string, React.FC<SetProps>> = {
   ...ph06,
   ...jl05,
   ...ph09,
+  ...luToeic,
 };
 
 export const Hook: React.FC<SetProps> = (p) => {
