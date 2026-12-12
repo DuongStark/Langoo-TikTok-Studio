@@ -141,7 +141,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Cả câu đọc là {en}, nghĩa là mặc dù mưa to, sự kiện *vẫn diễn ra*.",
+          "say": "Đọc nguyên cả câu cho cậu nghe nè: {en}, nghĩa là mặc dù mưa to, sự kiện *vẫn diễn ra*.",
           "en": [
             {
               "text": "Despite the heavy rain, the event went on."
@@ -197,11 +197,8 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Muốn dùng {en} thì phía sau phải là *cả một câu*: {en}",
+          "say": "Còn muốn dùng từ kia thì phía sau phải là *cả một câu*, ví dụ: {en}",
           "en": [
-            {
-              "text": "Although"
-            },
             {
               "text": "Although it rained, the event went on."
             }

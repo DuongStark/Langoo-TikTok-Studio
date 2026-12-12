@@ -61,13 +61,11 @@
           "pan": -0.1,
           "speed": 1.07,
           "gap": 0.1,
-          "say": "{en} hay {en}? *Khác một chữ* thôi mà sai là mất điểm!",
+          "say": "{en} *Khác một chữ* thôi mà sai là mất điểm!",
           "en": [
             {
-              "text": "affect"
-            },
-            {
-              "text": "effect"
+              "text": "affect, or effect?",
+              "show": "affect hay effect?"
             }
           ],
           "cues": [
@@ -121,13 +119,10 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Đáp án là {en}, vì sau {en} cần một *động từ*.",
+          "say": "Trước chỗ trống là trợ động từ, nên phải điền một *động từ*. Đáp án là {en}",
           "en": [
             {
               "text": "affect"
-            },
-            {
-              "text": "will"
             }
           ],
           "cues": [
@@ -140,7 +135,7 @@
             },
             {
               "do": "mark",
-              "on": "cần một",
+              "on": "trợ động từ",
               "sfx": "pop",
               "vol": 0.65
             }
@@ -167,12 +162,9 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Mẹo nhớ: chữ A trong {en} là {en}, *hành động*, nên nó là động từ.",
-          "tts": "Mẹo nhớ: chữ a trong {en} là {en}, hành động, nên nó là động từ.",
+          "say": "Mẹo nhớ nè, chữ A đứng đầu là chữ đầu của {en}, nghĩa là *hành động*, nên từ này là động từ.",
+          "tts": "Mẹo nhớ nè, chữ a đứng đầu là chữ đầu của {en}, nghĩa là hành động, nên từ này là động từ.",
           "en": [
-            {
-              "text": "affect"
-            },
             {
               "text": "Action"
             }
@@ -198,17 +190,11 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Còn chữ E trong {en} là {en}, *kết quả*, nên nó là danh từ: {en}.",
-          "tts": "Còn chữ e trong {en} là {en}, kết quả, nên nó là danh từ: {en}.",
+          "say": "Còn chữ E đứng đầu là chữ đầu của {en}, nghĩa là *kết quả*, nên từ này là danh từ.",
+          "tts": "Còn chữ e đứng đầu là chữ đầu của {en}, nghĩa là kết quả, nên từ này là danh từ.",
           "en": [
             {
-              "text": "effect"
-            },
-            {
               "text": "End result"
-            },
-            {
-              "text": "a big effect on sales"
             }
           ],
           "cues": [

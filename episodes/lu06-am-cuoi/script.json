@@ -204,7 +204,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Từ thứ hai là {en}, nghĩa là *tăng lên*, cuối từ rung nhẹ như tiếng con ong.",
+          "say": "Từ thứ hai mình vừa nghe là {en}, nghĩa là *tăng lên*, cuối từ rung nhẹ như tiếng con ong.",
           "en": [
             {
               "text": "rise"
@@ -239,7 +239,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Còn {en} nghĩa là *đúng*, cuối từ chặn hơi lại, nghe gọn như chữ tờ.",
+          "say": "Còn từ cuối cùng là {en}, nghĩa là *đúng*, cuối từ chặn hơi lại, nghe gọn như chữ tờ.",
           "en": [
             {
               "text": "right"
@@ -248,7 +248,7 @@
           "cues": [
             {
               "do": "trap",
-              "on": "Còn",
+              "on": "Còn từ",
               "sfx": "pop",
               "vol": 0.65
             }

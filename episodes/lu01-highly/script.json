@@ -61,8 +61,8 @@
           "pan": -0.1,
           "speed": 1.07,
           "gap": 0.1,
-          "say": "Chọn {en} là *mất điểm* đó!",
-          "tts": "Chọn {en} là mất điểm đó!",
+          "say": "*Mất điểm* liền nếu cậu chọn đáp án {en}",
+          "tts": "Mất điểm liền nếu cậu chọn đáp án {en}",
           "en": [
             {
               "text": "effectively"
@@ -71,7 +71,7 @@
           "cues": [
             {
               "do": "trap",
-              "on": "mất điểm",
+              "on": "Mất điểm",
               "sfx": "buzzer_wrong",
               "vol": 0.7
             }
@@ -142,7 +142,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Cả câu là {en}, nghĩa là hệ thống mới *rất hiệu quả*.",
+          "say": "Đọc nguyên cả câu cho cậu nghe nè: {en}, nghĩa là hệ thống mới *rất hiệu quả*.",
           "en": [
             {
               "text": "The new system is highly effective."
@@ -171,7 +171,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Mẹo nè: {en} là trạng từ, mà sau trạng từ chỉ mức độ phải là *tính từ*.",
+          "say": "Mẹo nằm ở chữ đứng ngay trước chỗ trống: {en}. Nó là trạng từ, mà sau trạng từ chỉ mức độ phải là *tính từ*.",
           "en": [
             {
               "text": "highly"
@@ -198,15 +198,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Thấy {en} có đuôi li rồi chọn luôn {en} cho giống vần là dính bẫy.",
-          "en": [
-            {
-              "text": "highly"
-            },
-            {
-              "text": "effectively"
-            }
-          ],
+          "say": "Nhiều bạn thấy chữ đứng trước có đuôi li, rồi chọn luôn đáp án cũng có đuôi li cho giống vần, thế là dính bẫy.",
           "cues": []
         },
         {
@@ -215,7 +207,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Giống vậy luôn: {en}, nghĩa là *cực kỳ quan trọng*.",
+          "say": "Ví dụ khác cũng y như vậy nè: {en}, nghĩa là *cực kỳ quan trọng*.",
           "en": [
             {
               "text": "extremely important"
@@ -224,7 +216,7 @@
           "cues": [
             {
               "do": "note2",
-              "on": "Giống vậy",
+              "on": "Ví dụ khác",
               "sfx": "pop",
               "vol": 0.6
             }

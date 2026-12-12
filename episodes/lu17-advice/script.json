@@ -61,14 +61,12 @@
           "pan": -0.1,
           "speed": 1.07,
           "gap": 0.1,
-          "say": "*C hay S*? {en} hay {en}?",
-          "tts": "Xê hay ét? {en} hay {en}?",
+          "say": "*C hay S*, cậu chọn đúng không: {en}",
+          "tts": "Xê hay ét, cậu chọn đúng không: {en}",
           "en": [
             {
-              "text": "advice"
-            },
-            {
-              "text": "advise"
+              "text": "advice, or advise?",
+              "show": "advice hay advise?"
             }
           ],
           "cues": [
@@ -122,13 +120,10 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Đáp án là {en}, vì sau {en} cần một *danh từ*.",
+          "say": "Trước chỗ trống là từ chỉ số lượng, nên phải điền một *danh từ*. Đáp án là {en}",
           "en": [
             {
               "text": "advice"
-            },
-            {
-              "text": "some"
             }
           ],
           "cues": [
@@ -141,7 +136,7 @@
             },
             {
               "do": "mark",
-              "on": "cần một",
+              "on": "chỉ số lượng",
               "sfx": "pop",
               "vol": 0.65
             }
@@ -196,8 +191,8 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Còn {en} với chữ S là *khuyên*, động từ, đọc cuối rung: {en}",
-          "tts": "Còn {en} với chữ ét là khuyên, động từ, đọc cuối rung: {en}",
+          "say": "Còn từ viết bằng chữ S là {en}, nghĩa là *khuyên*, là động từ, đọc cuối rung, ví dụ: {en}",
+          "tts": "Còn từ viết bằng chữ ét là {en}, nghĩa là khuyên, là động từ, đọc cuối rung, ví dụ: {en}",
           "en": [
             {
               "text": "advise"

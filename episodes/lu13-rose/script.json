@@ -61,7 +61,7 @@
           "pan": -0.1,
           "speed": 1.07,
           "gap": 0.1,
-          "say": "Chọn {en} là *sai* đó!",
+          "say": "*Sai* liền nếu cậu chọn đáp án {en}",
           "en": [
             {
               "text": "raised"
@@ -70,7 +70,7 @@
           "cues": [
             {
               "do": "trap",
-              "on": "sai",
+              "on": "Sai",
               "sfx": "buzzer_wrong",
               "vol": 0.7
             }
@@ -141,7 +141,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Cả câu đọc là {en}, nghĩa là doanh số *tăng mười phần trăm* quý trước.",
+          "say": "Đọc nguyên cả câu cho cậu nghe nè: {en}, nghĩa là doanh số *tăng mười phần trăm* quý trước.",
           "en": [
             {
               "text": "Sales rose by 10% last quarter."
@@ -170,13 +170,10 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "{en} là *tự tăng*, phía sau không cần cái gì cả. Ở đây sau chỗ trống là {en} luôn.",
+          "say": "{en} nghĩa là *tự tăng*, phía sau không cần tân ngữ. Mà ở đây sau chỗ trống không có tân ngữ nào cả.",
           "en": [
             {
               "text": "rise"
-            },
-            {
-              "text": "by"
             }
           ],
           "cues": [
@@ -200,7 +197,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Còn {en} là *nâng một cái gì đó lên*: {en}",
+          "say": "Còn từ bẫy kia là {en}, nghĩa là *nâng một cái gì đó lên*, ví dụ: {en}",
           "en": [
             {
               "text": "raise"

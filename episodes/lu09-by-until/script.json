@@ -61,7 +61,7 @@
           "pan": -0.1,
           "speed": 1.07,
           "gap": 0.1,
-          "say": "*Trễ hạn* chỉ vì chọn {en} đó!",
+          "say": "*Trễ hạn* chỉ vì lỡ chọn đáp án {en}",
           "en": [
             {
               "text": "until"
@@ -70,7 +70,7 @@
           "cues": [
             {
               "do": "trap",
-              "on": "chọn",
+              "on": "lỡ chọn",
               "sfx": "buzzer_wrong",
               "vol": 0.7
             }
@@ -141,7 +141,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Cả câu đọc là {en}, nghĩa là vui lòng nộp báo cáo *trước thứ Sáu*.",
+          "say": "Đọc nguyên cả câu cho cậu nghe nè: {en}, nghĩa là vui lòng nộp báo cáo *trước thứ Sáu*.",
           "en": [
             {
               "text": "Please submit the report by Friday."
@@ -170,7 +170,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "{en} là nộp, làm *một lần* là xong, nên cần {en}, nghĩa là *hạn chót*.",
+          "say": "{en} là nộp, làm *một lần* là xong, nên cần {en}, nghĩa là phải nộp trước *hạn chót*.",
           "en": [
             {
               "text": "submit"
@@ -200,7 +200,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Còn {en} dùng cho việc *kéo dài liên tục* tới lúc đó: {en}",
+          "say": "Còn chữ đáp án bẫy là {en}, dùng cho việc *kéo dài liên tục* tới lúc đó, ví dụ: {en}",
           "en": [
             {
               "text": "until"

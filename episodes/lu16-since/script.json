@@ -61,13 +61,11 @@
           "pan": -0.1,
           "speed": 1.07,
           "gap": 0.1,
-          "say": "{en} hay {en}? *Nhìn con số* phía sau là biết!",
+          "say": "{en} *Nhìn con số* phía sau là biết liền!",
           "en": [
             {
-              "text": "for"
-            },
-            {
-              "text": "since"
+              "text": "for, or since?",
+              "show": "for hay since?"
             }
           ],
           "cues": [
@@ -144,7 +142,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Cả câu đọc là {en}, nghĩa là cô ấy làm ở đây *từ năm hai không mười chín*.",
+          "say": "Đọc nguyên cả câu cho cậu nghe nè: {en}, nghĩa là cô ấy làm ở đây *từ năm hai không mười chín*.",
           "en": [
             {
               "text": "She has worked here since 2019."
@@ -173,7 +171,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "{en} là *một mốc*, một năm cụ thể, nên dùng {en}.",
+          "say": "{en} là *một mốc*, một năm cụ thể, nên đáp án phải là {en}",
           "en": [
             {
               "text": "twenty nineteen"
@@ -203,7 +201,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Còn {en} đi với *một khoảng* thời gian: {en}",
+          "say": "Còn đáp án bẫy là {en}, chỉ đi với *một khoảng* thời gian, ví dụ: {en}",
           "en": [
             {
               "text": "for"

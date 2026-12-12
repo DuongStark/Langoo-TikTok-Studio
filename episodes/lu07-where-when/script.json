@@ -203,7 +203,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Chữ đầu tiên là {en}, hỏi *khi nào*, nên phải trả lời thời gian.",
+          "say": "Chữ đầu tiên của câu hỏi là {en}, hỏi *khi nào*, nên phải trả lời thời gian.",
           "en": [
             {
               "text": "When"
@@ -230,8 +230,8 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Ai nghe nhầm thành {en}, hỏi ở đâu, là chọn ngay câu A, phòng số ba.",
-          "tts": "Ai nghe nhầm thành {en}, hỏi ở đâu, là chọn ngay câu a, phòng số ba.",
+          "say": "Bạn nào lỡ nghe nhầm thành {en}, hỏi ở đâu, là chọn ngay câu A, phòng số ba.",
+          "tts": "Bạn nào lỡ nghe nhầm thành {en}, hỏi ở đâu, là chọn ngay câu a, phòng số ba.",
           "en": [
             {
               "text": "Where"

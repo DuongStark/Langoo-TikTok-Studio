@@ -1561,7 +1561,9 @@ def whisper(lang):
     name = CFG["whisper"][lang]
     if name not in _models:
         from faster_whisper import WhisperModel
-        _models[name] = WhisperModel(name, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4)
+        dev = os.environ.get("LANGOO_WHISPER_DEVICE", "cpu")  # máy Colab GPU: LANGOO_WHISPER_DEVICE=cuda
+        _models[name] = (WhisperModel(name, device="cuda", compute_type="float16") if dev == "cuda"
+                         else WhisperModel(name, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4))
     return _models[name]
 
 

@@ -235,7 +235,8 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Còn {en} là *đã xếp xong* rồi, đúng y như tranh.",
+          "say": "Còn đáp án đúng là câu B: {en}, nghĩa là *đã xếp xong* rồi, đúng y như tranh.",
+          "tts": "Còn đáp án đúng là câu bê: {en}, nghĩa là đã xếp xong rồi, đúng y như tranh.",
           "en": [
             {
               "text": "have been stacked"

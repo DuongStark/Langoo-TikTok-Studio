@@ -204,32 +204,29 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Câu A có chữ {en}, nghe giống {en} trong câu hỏi, nên nhiều bạn chọn theo tai.",
-          "tts": "Câu a có chữ {en}, nghe giống {en} trong câu hỏi, nên nhiều bạn chọn theo tai.",
+          "say": "Đáp án A nghe có âm rất giống câu hỏi: {en}, nên nhiều bạn chọn theo tai là dính bẫy.",
+          "tts": "Đáp án a nghe có âm rất giống câu hỏi: {en}, nên nhiều bạn chọn theo tai là dính bẫy.",
           "en": [
             {
               "text": "copies"
-            },
-            {
-              "text": "copy"
             }
           ],
           "cues": [
             {
               "do": "note",
-              "on": "Câu A",
+              "on": "Đáp án A",
               "sfx": "tick_wood",
               "vol": 0.65
             },
             {
               "do": "mark",
-              "on": "nghe giống",
+              "on": "rất giống",
               "sfx": "pop",
               "vol": 0.65
             },
             {
               "do": "trap",
-              "on": "chọn theo tai",
+              "on": "dính bẫy",
               "sfx": "buzzer_wrong",
               "vol": 0.6
             }

@@ -63,14 +63,12 @@
           "pan": -0.1,
           "speed": 1.07,
           "gap": 0.1,
-          "say": "*Thêm một chữ n* là khác hẳn nghĩa: {en} hay {en}?",
-          "tts": "Thêm một chữ en nờ là khác hẳn nghĩa: {en} hay {en}?",
+          "say": "*Thêm một chữ n* là khác hẳn nghĩa: {en}",
+          "tts": "Thêm một chữ en nờ là khác hẳn nghĩa: {en}",
           "en": [
             {
-              "text": "personal"
-            },
-            {
-              "text": "personnel"
+              "text": "personal, or personnel?",
+              "show": "personal hay personnel?"
             }
           ],
           "cues": [
@@ -124,7 +122,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Đáp án là {en}, phòng *nhân sự*.",
+          "say": "Đáp án đúng là phòng *nhân sự*, tức là {en}",
           "en": [
             {
               "text": "personnel"
@@ -167,17 +165,12 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Mẹo nhớ: {en} có thêm chữ n, như thêm *nhiều nhân viên*, nên là nhân sự.",
-          "tts": "Mẹo nhớ: {en} có thêm chữ en nờ, như thêm nhiều nhân viên, nên là nhân sự.",
-          "en": [
-            {
-              "text": "personnel"
-            }
-          ],
+          "say": "Mẹo nhớ nè, từ đúng có thêm một chữ n, như thêm *nhiều nhân viên*, nên là nhân sự.",
+          "tts": "Mẹo nhớ nè, từ đúng có thêm một chữ en nờ, như thêm nhiều nhân viên, nên là nhân sự.",
           "cues": [
             {
               "do": "flip",
-              "on": "thêm chữ",
+              "on": "thêm một chữ",
               "sfx": "boing",
               "vol": 0.6
             },
@@ -195,11 +188,8 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Còn {en} là *cá nhân*, ví dụ {en}, đồ dùng cá nhân.",
+          "say": "Còn từ còn lại nghĩa là *cá nhân*, ví dụ như: {en}",
           "en": [
-            {
-              "text": "personal"
-            },
             {
               "text": "personal items"
             }
@@ -219,7 +209,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Đọc cũng khác nha: {en} nhấn cuối, còn {en} nhấn đầu.",
+          "say": "Hai từ này đọc cũng khác nhau nha, nghe nè: {en} {en}",
           "en": [
             {
               "text": "personnel"
