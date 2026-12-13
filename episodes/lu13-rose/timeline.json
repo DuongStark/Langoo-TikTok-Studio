@@ -1,0 +1,1082 @@
+{
+ "id": "lu13-rose",
+ "day": 13,
+ "fps": 30,
+ "durationInFrames": 962,
+ "audioSrc": "episodes/lu13-rose/audio.m4a",
+ "tag": "BẪY TOEIC · PART 5",
+ "url": "langoo.org",
+ "host": "lu",
+ "lang": "en",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "Sales rose by 10%.",
+  "kana": "/roʊz/",
+  "meaning": "doanh số tăng 10%"
+ },
+ "moods": {
+  "idle": {
+   "emotion": "00_idle",
+   "a": 0,
+   "b": 0
+  },
+  "coffee": {
+   "emotion": "01_idle_coffee",
+   "a": 6,
+   "b": 92
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 4,
+   "b": 72
+  },
+  "shock": {
+   "emotion": "03_shock_hook",
+   "a": 10,
+   "b": 82
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 12,
+   "b": 90
+  },
+  "think": {
+   "emotion": "05_think_confused",
+   "a": 10,
+   "b": 88
+  },
+  "eureka": {
+   "emotion": "06_eureka_idea",
+   "a": 12,
+   "b": 88
+  },
+  "cheer": {
+   "emotion": "07_happy_cheer",
+   "a": 18,
+   "b": 88
+  },
+  "deadline": {
+   "emotion": "08_deadline_tired",
+   "a": 12,
+   "b": 90
+  },
+  "laugh": {
+   "emotion": "09_laugh_tease",
+   "a": 12,
+   "b": 88
+  },
+  "laptop": {
+   "emotion": "10_laptop_type",
+   "a": 10,
+   "b": 90
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "hook",
+    "noEndHold": true,
+    "q": {
+     "mode": "p5",
+     "sentence": "Sales ____ by 10% last quarter.",
+     "choices": [
+      "rose",
+      "raised",
+      "risen",
+      "raising"
+     ],
+     "answer": 0,
+     "clue": "by",
+     "trap": 1,
+     "bg": "episodes/lu-toeic/art/bg_lu13.png",
+     "props": [
+      {
+       "img": "mg_chart_up",
+       "x": 600,
+       "y": 1020,
+       "w": 400,
+       "motion": "rise",
+       "idle": "float",
+       "when": "reveal"
+      },
+      {
+       "img": "prop_pricetag",
+       "x": 420,
+       "y": 1180,
+       "w": 240,
+       "motion": "pop",
+       "idle": "swing",
+       "when": "ra"
+      }
+     ]
+    },
+    "lines": [
+     {
+      "t": "CHỌN raised"
+     },
+     {
+      "t": "LÀ SAI!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 62,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Sai",
+        "hl": true
+       },
+       {
+        "t": " liền nếu cậu chọn đáp án ",
+        "hl": false
+       },
+       {
+        "t": "raised",
+        "hl": false,
+        "en": true
+       }
+      ],
+      "marks": [
+       [
+        2,
+        3
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        9,
+        12
+       ],
+       [
+        14,
+        16
+       ],
+       [
+        19,
+        21
+       ],
+       [
+        22,
+        25
+       ],
+       [
+        27,
+        28
+       ],
+       [
+        39,
+        35
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        35,
+        0
+       ]
+      ],
+      "doneAt": 54
+     },
+     "cues": [
+      {
+       "do": "trap",
+       "at": 2
+      }
+     ],
+     "en": [
+      {
+       "from": 39,
+       "to": 54
+      }
+     ]
+    }
+   ],
+   "to": 62
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "ask",
+    "noEndHold": true,
+    "noSceneSfx": true
+   },
+   "start": [],
+   "from": 62,
+   "beats": [
+    {
+     "id": "ask",
+     "from": 62,
+     "to": 246,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Chỗ trống điền gì mới đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        9
+       ],
+       [
+        11,
+        14
+       ],
+       [
+        15,
+        17
+       ],
+       [
+        22,
+        21
+       ],
+       [
+        26,
+        27
+       ],
+       [
+        30,
+        31
+       ],
+       [
+        35,
+        35
+       ],
+       [
+        39,
+        38
+       ],
+       [
+        47,
+        44
+       ],
+       [
+        52,
+        49
+       ],
+       [
+        56,
+        55
+       ],
+       [
+        60,
+        59
+       ],
+       [
+        65,
+        62
+       ],
+       [
+        70,
+        67
+       ],
+       [
+        74,
+        72
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        27,
+        0
+       ],
+       [
+        27,
+        72,
+        30
+       ]
+      ],
+      "doneAt": 81
+     },
+     "countdown": {
+      "from": 151,
+      "sec": 3
+     }
+    }
+   ],
+   "to": 246
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "reveal",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "zoom",
+    "transitionColor": "#F2B53A"
+   },
+   "start": [],
+   "from": 246,
+   "beats": [
+    {
+     "id": "reveal",
+     "from": 246,
+     "to": 324,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Rồi, đáp án đúng của câu này là ",
+        "hl": false
+       },
+       {
+        "t": "A",
+        "hl": true
+       },
+       {
+        "t": ": ",
+        "hl": false
+       },
+       {
+        "t": "rose",
+        "hl": false,
+        "en": true
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        17,
+        16
+       ],
+       [
+        22,
+        20
+       ],
+       [
+        26,
+        24
+       ],
+       [
+        33,
+        28
+       ],
+       [
+        37,
+        31
+       ],
+       [
+        41,
+        34
+       ],
+       [
+        52,
+        39
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        39,
+        0
+       ]
+      ],
+      "doneAt": 68
+     },
+     "cues": [
+      {
+       "do": "reveal",
+       "at": 246
+      }
+     ],
+     "en": [
+      {
+       "from": 298,
+       "to": 314
+      }
+     ]
+    },
+    {
+     "id": "read",
+     "from": 324,
+     "to": 505,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đọc nguyên cả câu cho cậu nghe nè: ",
+        "hl": false
+       },
+       {
+        "t": "Sales rose by 10% last quarter.",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ", nghĩa là doanh số ",
+        "hl": false
+       },
+       {
+        "t": "tăng mười phần trăm",
+        "hl": true
+       },
+       {
+        "t": " quý trước.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        10
+       ],
+       [
+        10,
+        13
+       ],
+       [
+        16,
+        17
+       ],
+       [
+        22,
+        21
+       ],
+       [
+        25,
+        25
+       ],
+       [
+        29,
+        30
+       ],
+       [
+        34,
+        34
+       ],
+       [
+        44,
+        40
+       ],
+       [
+        56,
+        45
+       ],
+       [
+        68,
+        48
+       ],
+       [
+        79,
+        52
+       ],
+       [
+        91,
+        57
+       ],
+       [
+        102,
+        66
+       ],
+       [
+        120,
+        73
+       ],
+       [
+        124,
+        76
+       ],
+       [
+        129,
+        82
+       ],
+       [
+        133,
+        85
+       ],
+       [
+        139,
+        90
+       ],
+       [
+        143,
+        95
+       ],
+       [
+        148,
+        100
+       ],
+       [
+        152,
+        105
+       ],
+       [
+        158,
+        109
+       ],
+       [
+        163,
+        116
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        34,
+        0
+       ],
+       [
+        34,
+        67,
+        44
+       ],
+       [
+        67,
+        116,
+        120
+       ]
+      ],
+      "doneAt": 171
+     },
+     "en": [
+      {
+       "from": 368,
+       "to": 438
+      }
+     ]
+    }
+   ],
+   "to": 505
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "why",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "slash",
+    "transitionColor": "#F2B53A",
+    "note": "rise = TỰ TĂNG",
+    "note2": "raise + CÁI GÌ ĐÓ"
+   },
+   "start": [],
+   "from": 505,
+   "beats": [
+    {
+     "id": "rule",
+     "from": 505,
+     "to": 655,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "rise",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": " nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "tự tăng",
+        "hl": true
+       },
+       {
+        "t": ", phía sau không cần tân ngữ. Mà ở đây sau chỗ trống không có tân ngữ nào cả.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        0,
+        4
+       ],
+       [
+        25,
+        10
+       ],
+       [
+        29,
+        13
+       ],
+       [
+        35,
+        16
+       ],
+       [
+        41,
+        22
+       ],
+       [
+        45,
+        27
+       ],
+       [
+        51,
+        31
+       ],
+       [
+        55,
+        37
+       ],
+       [
+        61,
+        41
+       ],
+       [
+        65,
+        45
+       ],
+       [
+        70,
+        50
+       ],
+       [
+        74,
+        53
+       ],
+       [
+        86,
+        55
+       ],
+       [
+        91,
+        59
+       ],
+       [
+        95,
+        63
+       ],
+       [
+        100,
+        67
+       ],
+       [
+        104,
+        73
+       ],
+       [
+        110,
+        79
+       ],
+       [
+        115,
+        82
+       ],
+       [
+        120,
+        86
+       ],
+       [
+        124,
+        90
+       ],
+       [
+        128,
+        94
+       ],
+       [
+        134,
+        98
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        50,
+        0
+       ],
+       [
+        50,
+        98,
+        74
+       ]
+      ],
+      "doneAt": 140
+     },
+     "cues": [
+      {
+       "do": "note",
+       "at": 540
+      },
+      {
+       "do": "mark",
+       "at": 600
+      }
+     ],
+     "en": [
+      {
+       "from": 505,
+       "to": 524
+      }
+     ]
+    },
+    {
+     "id": "ra",
+     "from": 655,
+     "to": 813,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn từ bẫy kia là ",
+        "hl": false
+       },
+       {
+        "t": "raise",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "nâng một cái gì đó lên",
+        "hl": true
+       },
+       {
+        "t": ", ví dụ: ",
+        "hl": false
+       },
+       {
+        "t": "The company raised prices.",
+        "hl": false,
+        "en": true
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        4,
+        6
+       ],
+       [
+        9,
+        10
+       ],
+       [
+        12,
+        14
+       ],
+       [
+        16,
+        17
+       ],
+       [
+        25,
+        23
+       ],
+       [
+        47,
+        30
+       ],
+       [
+        52,
+        33
+       ],
+       [
+        56,
+        38
+       ],
+       [
+        60,
+        42
+       ],
+       [
+        65,
+        46
+       ],
+       [
+        70,
+        49
+       ],
+       [
+        74,
+        52
+       ],
+       [
+        79,
+        57
+       ],
+       [
+        83,
+        60
+       ],
+       [
+        87,
+        64
+       ],
+       [
+        98,
+        68
+       ],
+       [
+        111,
+        76
+       ],
+       [
+        123,
+        83
+       ],
+       [
+        135,
+        91
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        24,
+        0
+       ],
+       [
+        24,
+        57,
+        47
+       ],
+       [
+        57,
+        91,
+        83
+       ]
+      ],
+      "doneAt": 148
+     },
+     "cues": [
+      {
+       "do": "note2",
+       "at": 711
+      }
+     ],
+     "en": [
+      {
+       "from": 680,
+       "to": 696
+      },
+      {
+       "from": 753,
+       "to": 803
+      }
+     ]
+    }
+   ],
+   "to": 813
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "outro",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "iris",
+    "transitionColor": "#F2B53A",
+    "summary": {
+     "title": "rise ≠ raise",
+     "rows": [
+      "Sales rose. = Doanh số tăng.",
+      "They raised prices. = Họ tăng giá."
+     ]
+    },
+    "path": "Luyện thi › TOEIC › Part 5"
+   },
+   "start": [],
+   "from": 813,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 813,
+     "to": 962,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cậu chọn đúng không? Part 5 có ba trăm câu như vậy trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ", mục Luyện thi, chọn TOEIC Part 5 nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        10,
+        13
+       ],
+       [
+        14,
+        20
+       ],
+       [
+        19,
+        25
+       ],
+       [
+        30,
+        27
+       ],
+       [
+        35,
+        30
+       ],
+       [
+        41,
+        33
+       ],
+       [
+        47,
+        38
+       ],
+       [
+        51,
+        42
+       ],
+       [
+        55,
+        46
+       ],
+       [
+        61,
+        50
+       ],
+       [
+        65,
+        55
+       ],
+       [
+        70,
+        67
+       ],
+       [
+        96,
+        71
+       ],
+       [
+        100,
+        77
+       ],
+       [
+        104,
+        82
+       ],
+       [
+        113,
+        87
+       ],
+       [
+        118,
+        93
+       ],
+       [
+        124,
+        98
+       ],
+       [
+        129,
+        100
+       ],
+       [
+        133,
+        105
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        20,
+        0
+       ],
+       [
+        20,
+        67,
+        19
+       ],
+       [
+        67,
+        105,
+        96
+       ]
+      ],
+      "doneAt": 140
+     },
+     "cues": [
+      {
+       "do": "langoo_ping",
+       "at": 883
+      }
+     ]
+    }
+   ],
+   "to": 962
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.4,
+  "bgm": "po_quiz_tick"
+ }
+}

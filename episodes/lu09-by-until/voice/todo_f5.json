@@ -1,0 +1,67 @@
+{
+ "voice": {
+  "provider": "f5",
+  "name": "Cún Lu — F5-TTS tiếng Việt (clone ElevenLabs lu-eleven-B)",
+  "voiceId": "f5:lu-eleven-B",
+  "refAudio": "voice-refs/lu-eleven-B.wav",
+  "refText": "Ê cậu ơi, mình là Lu đây! Sáng nay vừa uống xong cốc cà phê nóng hổi là đã tỉnh táo hẳn, sẵn sàng cày hết đống bài luôn nha! Cậu cứ yên tâm đi theo mình, mấy chỗ khó nhằn nhất cũng xử gọn trong đúng một nốt nhạc. Bắt đầu ngay thôi nào!",
+  "model": "f5-vi-6000h",
+  "ckpt": "model_last_6000h.pt",
+  "vocab": "config_6000h.json",
+  "speed": 1.0,
+  "nfe": 32,
+  "_note": "13/12: chủ kênh chọn F5 làm giọng chính của Lu cho tập mới (tập cũ giữ khóa 'lu' = VieNeu để không phải tạo lại clip). refText do Whisper chép từ lu-eleven-B.wav rồi sửa tay — cần chủ kênh nghe đối chiếu lại. Model CC-BY-NC-SA-4.0."
+ },
+ "items": [
+  {
+   "beat": "hook",
+   "file": "episodes/lu09-by-until/voice/vi_hook_0dac8301.wav",
+   "text": "Trễ hạn chỉ vì lỡ chọn đáp án"
+  },
+  {
+   "beat": "ask",
+   "file": "episodes/lu09-by-until/voice/vi_ask_b92266d7.wav",
+   "text": "Chỗ trống điền gì mới đúng? Cho cậu ba giây, dừng video lại mà chọn nha!"
+  },
+  {
+   "beat": "reveal",
+   "file": "episodes/lu09-by-until/voice/vi_reveal_16a7cbdb.wav",
+   "text": "Rồi, đáp án đúng của câu này là câu a:"
+  },
+  {
+   "beat": "read",
+   "file": "episodes/lu09-by-until/voice/vi_read_9787994f.wav",
+   "text": "Đọc nguyên cả câu cho cậu nghe nè:"
+  },
+  {
+   "beat": "read-2",
+   "file": "episodes/lu09-by-until/voice/vi_read-2_9f7504d3.wav",
+   "text": "nghĩa là vui lòng nộp báo cáo trước thứ Sáu."
+  },
+  {
+   "beat": "rule-2",
+   "file": "episodes/lu09-by-until/voice/vi_rule-2_6cb9fcdb.wav",
+   "text": "là nộp, làm một lần là xong, nên cần"
+  },
+  {
+   "beat": "rule-3",
+   "file": "episodes/lu09-by-until/voice/vi_rule-3_2eea9434.wav",
+   "text": "nghĩa là phải nộp trước hạn chót."
+  },
+  {
+   "beat": "un",
+   "file": "episodes/lu09-by-until/voice/vi_un_0bbb94aa.wav",
+   "text": "Còn chữ đáp án bẫy là"
+  },
+  {
+   "beat": "un-2",
+   "file": "episodes/lu09-by-until/voice/vi_un-2_f571f084.wav",
+   "text": "dùng cho việc kéo dài liên tục tới lúc đó, ví dụ:"
+  },
+  {
+   "beat": "cta",
+   "file": "episodes/lu09-by-until/voice/vi_cta_7a26371d.wav",
+   "text": "Cậu chọn đúng không? Pát năm có ba trăm câu như vậy trên lan gu chấm o rờ gờ, mục Luyện thi, chọn tô ích pát năm nha!"
+  }
+ ]
+}

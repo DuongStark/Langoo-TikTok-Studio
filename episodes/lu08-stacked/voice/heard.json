@@ -1,0 +1,17 @@
+{
+ "en_c1b1c8cae3.wav|large-v3-turbo|-": "A. Some chairs are being stacked.",
+ "en_c5a129503e.wav|large-v3-turbo|-": "B. Some chairs have been stacked.",
+ "en_6cc24deabe.wav|large-v3-turbo|-": "See, some people are sitting at a table.",
+ "en_4d58fa21e2.wav|large-v3-turbo|-": "Some chairs have been stacked.",
+ "en_47fe7bc426.wav|large-v3-turbo|-": "are being stacked.",
+ "en_ed4e4821ac.wav|large-v3-turbo|-": "have been stacked.",
+ "vi_hook_b49e90b8.wav|large-v3-turbo|-": "Phòng này không có ai cả, vậy chọn cô nào",
+ "vi_listen_3ede4c99.wav|large-v3-turbo|-": "Giờ tới 3 đáp án nè, cậu nghe thật kỹ nha",
+ "vi_ask_9b55603c.wav|large-v3-turbo|-": "Cho cậu 3 giây, dừng video lại mà chọn nha",
+ "vi_reveal_c0f528ff.wav|large-v3-turbo|-": "Rồi đáp án đúng của câu này là câu B",
+ "vi_rule-2_52b40590.wav|large-v3-turbo|-": "Nghĩa là đang có người xếp mà trong tranh không có ai hết",
+ "vi_done_f08318a1.wav|large-v3-turbo|-": "Còn đáp án đúng là câu B",
+ "vi_done-2_4ee1b33b.wav|large-v3-turbo|-": "Nghĩa là đã xếp xong rồi, đúng y như chân",
+ "vi_c_756f1a47.wav|large-v3-turbo|-": "Câu C cũng sai luôn Phòng trống thì lấy đâu ra người ngồi",
+ "vi_cta_ba30abd5.wav|large-v3-turbo|-": "Cậu chọn đúng không? Bác mà có 50 tranh như vậy trên langgu.rg Một luyện thi Chọn tôi ít bác một nha"
+}

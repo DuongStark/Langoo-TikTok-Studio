@@ -1,0 +1,1209 @@
+{
+ "id": "lu01-highly",
+ "day": 1,
+ "fps": 30,
+ "durationInFrames": 1102,
+ "audioSrc": "episodes/lu01-highly/audio.m4a",
+ "tag": "BẪY TOEIC · PART 5",
+ "url": "langoo.org",
+ "host": "lu",
+ "lang": "en",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "highly effective",
+  "kana": "/ˈhaɪli ɪˈfektɪv/",
+  "meaning": "rất hiệu quả"
+ },
+ "moods": {
+  "idle": {
+   "emotion": "00_idle",
+   "a": 0,
+   "b": 0
+  },
+  "coffee": {
+   "emotion": "01_idle_coffee",
+   "a": 6,
+   "b": 92
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 4,
+   "b": 72
+  },
+  "shock": {
+   "emotion": "03_shock_hook",
+   "a": 10,
+   "b": 82
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 12,
+   "b": 90
+  },
+  "think": {
+   "emotion": "05_think_confused",
+   "a": 10,
+   "b": 88
+  },
+  "eureka": {
+   "emotion": "06_eureka_idea",
+   "a": 12,
+   "b": 88
+  },
+  "cheer": {
+   "emotion": "07_happy_cheer",
+   "a": 18,
+   "b": 88
+  },
+  "deadline": {
+   "emotion": "08_deadline_tired",
+   "a": 12,
+   "b": 90
+  },
+  "laugh": {
+   "emotion": "09_laugh_tease",
+   "a": 12,
+   "b": 88
+  },
+  "laptop": {
+   "emotion": "10_laptop_type",
+   "a": 10,
+   "b": 90
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "hook",
+    "noEndHold": true,
+    "q": {
+     "mode": "p5",
+     "sentence": "The new system is highly ____.",
+     "choices": [
+      "effect",
+      "effective",
+      "effectively",
+      "effectiveness"
+     ],
+     "answer": 1,
+     "clue": "highly",
+     "trap": 2,
+     "bg": "episodes/lu-toeic/art/bg_lu01.png",
+     "props": [
+      {
+       "img": "mg_gauge",
+       "x": 640,
+       "y": 930,
+       "w": 330,
+       "motion": "pop",
+       "idle": "none"
+      },
+      {
+       "img": "prop_report",
+       "x": 560,
+       "y": 1210,
+       "w": 360,
+       "motion": "drop",
+       "idle": "shake",
+       "when": "trap",
+       "rot": -8
+      }
+     ],
+     "needle": {
+      "x": 805,
+      "y": 1110,
+      "len": 120,
+      "from": -70,
+      "to": 62,
+      "at": "reveal"
+     }
+    },
+    "lines": [
+     {
+      "t": "CHỌN effectively"
+     },
+     {
+      "t": "LÀ MẤT ĐIỂM!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 78,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mất điểm",
+        "hl": true
+       },
+       {
+        "t": " liền nếu cậu chọn đáp án ",
+        "hl": false
+       },
+       {
+        "t": "effectively",
+        "hl": false,
+        "en": true
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        10,
+        13
+       ],
+       [
+        14,
+        17
+       ],
+       [
+        19,
+        21
+       ],
+       [
+        24,
+        26
+       ],
+       [
+        28,
+        30
+       ],
+       [
+        33,
+        33
+       ],
+       [
+        45,
+        45
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        45,
+        0
+       ]
+      ],
+      "doneAt": 70
+     },
+     "cues": [
+      {
+       "do": "trap",
+       "at": 1
+      }
+     ],
+     "en": [
+      {
+       "from": 45,
+       "to": 70
+      }
+     ]
+    }
+   ],
+   "to": 78
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "ask",
+    "noEndHold": true,
+    "noSceneSfx": true
+   },
+   "start": [],
+   "from": 78,
+   "beats": [
+    {
+     "id": "ask",
+     "from": 78,
+     "to": 268,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Vậy chỗ trống phải điền gì? Cho cậu ba giây, dừng video lại mà chọn nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        18,
+        18
+       ],
+       [
+        22,
+        23
+       ],
+       [
+        26,
+        27
+       ],
+       [
+        34,
+        31
+       ],
+       [
+        38,
+        35
+       ],
+       [
+        43,
+        38
+       ],
+       [
+        53,
+        44
+       ],
+       [
+        57,
+        49
+       ],
+       [
+        62,
+        55
+       ],
+       [
+        66,
+        59
+       ],
+       [
+        70,
+        62
+       ],
+       [
+        76,
+        67
+       ],
+       [
+        80,
+        72
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        27,
+        0
+       ],
+       [
+        27,
+        72,
+        34
+       ]
+      ],
+      "doneAt": 88
+     },
+     "countdown": {
+      "from": 173,
+      "sec": 3
+     }
+    }
+   ],
+   "to": 268
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "reveal",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "zoom",
+    "transitionColor": "#F2B53A"
+   },
+   "start": [],
+   "from": 268,
+   "beats": [
+    {
+     "id": "reveal",
+     "from": 268,
+     "to": 354,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Rồi, đáp án đúng của câu này là ",
+        "hl": false
+       },
+       {
+        "t": "B",
+        "hl": true
+       },
+       {
+        "t": ": ",
+        "hl": false
+       },
+       {
+        "t": "effective",
+        "hl": false,
+        "en": true
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        20,
+        20
+       ],
+       [
+        25,
+        24
+       ],
+       [
+        30,
+        28
+       ],
+       [
+        37,
+        31
+       ],
+       [
+        41,
+        34
+       ],
+       [
+        53,
+        44
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        44,
+        0
+       ]
+      ],
+      "doneAt": 76
+     },
+     "cues": [
+      {
+       "do": "reveal",
+       "at": 268
+      }
+     ],
+     "en": [
+      {
+       "from": 321,
+       "to": 344
+      }
+     ]
+    },
+    {
+     "id": "read",
+     "from": 354,
+     "to": 516,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đọc nguyên cả câu cho cậu nghe nè: ",
+        "hl": false
+       },
+       {
+        "t": "The new system is highly effective.",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ", nghĩa là hệ thống mới ",
+        "hl": false
+       },
+       {
+        "t": "rất hiệu quả",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        12,
+        13
+       ],
+       [
+        18,
+        17
+       ],
+       [
+        22,
+        21
+       ],
+       [
+        27,
+        25
+       ],
+       [
+        31,
+        30
+       ],
+       [
+        35,
+        34
+       ],
+       [
+        46,
+        38
+       ],
+       [
+        56,
+        42
+       ],
+       [
+        66,
+        49
+       ],
+       [
+        76,
+        52
+       ],
+       [
+        85,
+        59
+       ],
+       [
+        95,
+        70
+       ],
+       [
+        112,
+        77
+       ],
+       [
+        116,
+        80
+       ],
+       [
+        121,
+        83
+       ],
+       [
+        126,
+        89
+       ],
+       [
+        130,
+        93
+       ],
+       [
+        136,
+        97
+       ],
+       [
+        141,
+        102
+       ],
+       [
+        145,
+        107
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        34,
+        0
+       ],
+       [
+        34,
+        71,
+        46
+       ],
+       [
+        71,
+        107,
+        112
+       ]
+      ],
+      "doneAt": 152
+     },
+     "en": [
+      {
+       "from": 400,
+       "to": 459
+      }
+     ]
+    }
+   ],
+   "to": 516
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "why",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "slash",
+    "transitionColor": "#F2B53A",
+    "note": "TRẠNG TỪ + TÍNH TỪ",
+    "note2": "extremely important"
+   },
+   "start": [],
+   "from": 516,
+   "beats": [
+    {
+     "id": "rule",
+     "from": 516,
+     "to": 680,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Mẹo nằm ở chữ đứng ngay trước chỗ trống: ",
+        "hl": false
+       },
+       {
+        "t": "highly",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ". Nó là trạng từ, mà sau trạng từ chỉ mức độ phải là ",
+        "hl": false
+       },
+       {
+        "t": "tính từ",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        11,
+        9
+       ],
+       [
+        17,
+        13
+       ],
+       [
+        22,
+        18
+       ],
+       [
+        26,
+        23
+       ],
+       [
+        32,
+        29
+       ],
+       [
+        40,
+        33
+       ],
+       [
+        44,
+        40
+       ],
+       [
+        56,
+        47
+       ],
+       [
+        79,
+        51
+       ],
+       [
+        83,
+        54
+       ],
+       [
+        87,
+        60
+       ],
+       [
+        93,
+        64
+       ],
+       [
+        97,
+        67
+       ],
+       [
+        101,
+        71
+       ],
+       [
+        106,
+        77
+       ],
+       [
+        111,
+        80
+       ],
+       [
+        115,
+        84
+       ],
+       [
+        121,
+        88
+       ],
+       [
+        125,
+        91
+       ],
+       [
+        131,
+        96
+       ],
+       [
+        137,
+        99
+       ],
+       [
+        143,
+        104
+       ],
+       [
+        148,
+        108
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        40,
+        0
+       ],
+       [
+        40,
+        64,
+        56
+       ],
+       [
+        64,
+        108,
+        97
+       ]
+      ],
+      "doneAt": 154
+     },
+     "cues": [
+      {
+       "do": "mark",
+       "at": 599
+      },
+      {
+       "do": "note",
+       "at": 659
+      }
+     ],
+     "en": [
+      {
+       "from": 572,
+       "to": 588
+      }
+     ]
+    },
+    {
+     "id": "trap2",
+     "from": 680,
+     "to": 826,
+     "po": "laugh",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nhiều bạn thấy chữ đứng trước có đuôi li, rồi chọn luôn đáp án cũng có đuôi li cho giống vần, thế là dính bẫy.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        5,
+        9
+       ],
+       [
+        10,
+        14
+       ],
+       [
+        14,
+        18
+       ],
+       [
+        21,
+        23
+       ],
+       [
+        26,
+        29
+       ],
+       [
+        32,
+        32
+       ],
+       [
+        37,
+        37
+       ],
+       [
+        41,
+        41
+       ],
+       [
+        51,
+        45
+       ],
+       [
+        56,
+        50
+       ],
+       [
+        61,
+        55
+       ],
+       [
+        67,
+        59
+       ],
+       [
+        71,
+        62
+       ],
+       [
+        76,
+        67
+       ],
+       [
+        82,
+        70
+       ],
+       [
+        86,
+        75
+       ],
+       [
+        90,
+        78
+       ],
+       [
+        95,
+        82
+       ],
+       [
+        100,
+        88
+       ],
+       [
+        104,
+        93
+       ],
+       [
+        117,
+        97
+       ],
+       [
+        122,
+        100
+       ],
+       [
+        126,
+        105
+       ],
+       [
+        130,
+        110
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        41,
+        0
+       ],
+       [
+        41,
+        93,
+        51
+       ],
+       [
+        93,
+        110,
+        117
+       ]
+      ],
+      "doneAt": 136
+     }
+    },
+    {
+     "id": "more",
+     "from": 826,
+     "to": 952,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ví dụ khác cũng y như vậy nè: ",
+        "hl": false
+       },
+       {
+        "t": "extremely important",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "cực kỳ quan trọng",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        16,
+        15
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        23,
+        21
+       ],
+       [
+        27,
+        25
+       ],
+       [
+        31,
+        29
+       ],
+       [
+        41,
+        39
+       ],
+       [
+        61,
+        49
+       ],
+       [
+        87,
+        56
+       ],
+       [
+        90,
+        59
+       ],
+       [
+        96,
+        63
+       ],
+       [
+        102,
+        66
+       ],
+       [
+        106,
+        71
+       ],
+       [
+        110,
+        78
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        29,
+        0
+       ],
+       [
+        29,
+        78,
+        41
+       ]
+      ],
+      "doneAt": 116
+     },
+     "cues": [
+      {
+       "do": "note2",
+       "at": 827
+      }
+     ],
+     "en": [
+      {
+       "from": 867,
+       "to": 906
+      }
+     ]
+    }
+   ],
+   "to": 952
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "outro",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "iris",
+    "transitionColor": "#F2B53A",
+    "summary": {
+     "title": "highly + TÍNH TỪ",
+     "rows": [
+      "highly effective = rất hiệu quả",
+      "extremely important = cực kỳ quan trọng"
+     ]
+    },
+    "path": "Luyện thi › TOEIC › Part 5"
+   },
+   "start": [],
+   "from": 952,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 952,
+     "to": 1102,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cậu chọn đúng không? Part 5 có ba trăm câu như vậy trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ", mục Luyện thi, chọn TOEIC Part 5 nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        10,
+        13
+       ],
+       [
+        14,
+        20
+       ],
+       [
+        18,
+        25
+       ],
+       [
+        28,
+        27
+       ],
+       [
+        34,
+        30
+       ],
+       [
+        40,
+        33
+       ],
+       [
+        45,
+        38
+       ],
+       [
+        50,
+        42
+       ],
+       [
+        54,
+        46
+       ],
+       [
+        59,
+        50
+       ],
+       [
+        64,
+        55
+       ],
+       [
+        68,
+        67
+       ],
+       [
+        94,
+        71
+       ],
+       [
+        98,
+        77
+       ],
+       [
+        102,
+        82
+       ],
+       [
+        110,
+        87
+       ],
+       [
+        115,
+        93
+       ],
+       [
+        122,
+        98
+       ],
+       [
+        128,
+        100
+       ],
+       [
+        133,
+        105
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        20,
+        0
+       ],
+       [
+        20,
+        67,
+        18
+       ],
+       [
+        67,
+        105,
+        94
+       ]
+      ],
+      "doneAt": 140
+     },
+     "cues": [
+      {
+       "do": "langoo_ping",
+       "at": 1020
+      }
+     ]
+    }
+   ],
+   "to": 1102
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.4,
+  "bgm": "po_quiz_tick"
+ }
+}

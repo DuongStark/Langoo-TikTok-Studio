@@ -1,0 +1,62 @@
+{
+ "voice": {
+  "provider": "f5",
+  "name": "Cún Lu — F5-TTS tiếng Việt (clone ElevenLabs lu-eleven-B)",
+  "voiceId": "f5:lu-eleven-B",
+  "refAudio": "voice-refs/lu-eleven-B.wav",
+  "refText": "Ê cậu ơi, mình là Lu đây! Sáng nay vừa uống xong cốc cà phê nóng hổi là đã tỉnh táo hẳn, sẵn sàng cày hết đống bài luôn nha! Cậu cứ yên tâm đi theo mình, mấy chỗ khó nhằn nhất cũng xử gọn trong đúng một nốt nhạc. Bắt đầu ngay thôi nào!",
+  "model": "f5-vi-6000h",
+  "ckpt": "model_last_6000h.pt",
+  "vocab": "config_6000h.json",
+  "speed": 1.0,
+  "nfe": 32,
+  "_note": "13/12: chủ kênh chọn F5 làm giọng chính của Lu cho tập mới (tập cũ giữ khóa 'lu' = VieNeu để không phải tạo lại clip). refText do Whisper chép từ lu-eleven-B.wav rồi sửa tay — cần chủ kênh nghe đối chiếu lại. Model CC-BY-NC-SA-4.0."
+ },
+ "items": [
+  {
+   "beat": "hook-2",
+   "file": "episodes/lu05-despite/voice/vi_hook-2_aaf6206b.wav",
+   "text": "? Bẫy kinh điển đó!"
+  },
+  {
+   "beat": "ask",
+   "file": "episodes/lu05-despite/voice/vi_ask_b92266d7.wav",
+   "text": "Chỗ trống điền gì mới đúng? Cho cậu ba giây, dừng video lại mà chọn nha!"
+  },
+  {
+   "beat": "reveal",
+   "file": "episodes/lu05-despite/voice/vi_reveal_c0f528ff.wav",
+   "text": "Rồi, đáp án đúng của câu này là câu bê:"
+  },
+  {
+   "beat": "read",
+   "file": "episodes/lu05-despite/voice/vi_read_9787994f.wav",
+   "text": "Đọc nguyên cả câu cho cậu nghe nè:"
+  },
+  {
+   "beat": "read-2",
+   "file": "episodes/lu05-despite/voice/vi_read-2_0de90833.wav",
+   "text": "nghĩa là mặc dù mưa to, sự kiện vẫn diễn ra."
+  },
+  {
+   "beat": "rule",
+   "file": "episodes/lu05-despite/voice/vi_rule_26b9e66b.wav",
+   "text": "Hai từ đều nghĩa là mặc dù, nhưng nhìn phía sau:"
+  },
+  {
+   "beat": "rule-2",
+   "file": "episodes/lu05-despite/voice/vi_rule-2_6ca9ac37.wav",
+   "text": "chỉ là cụm danh từ, không có động từ."
+  },
+  {
+   "beat": "al",
+   "file": "episodes/lu05-despite/voice/vi_al_d2857293.wav",
+   "text": "Còn muốn dùng từ kia thì phía sau phải là cả một câu, ví dụ:"
+  },
+  {
+   "beat": "cta",
+   "file": "episodes/lu05-despite/voice/vi_cta_7a26371d.wav",
+   "text": "Cậu chọn đúng không? Pát năm có ba trăm câu như vậy trên lan gu chấm o rờ gờ, mục Luyện thi, chọn tô ích pát năm nha!"
+  }
+ ]
+}

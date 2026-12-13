@@ -1,0 +1,16 @@
+{
+ "en_131dfe6057.wav|large-v3-turbo|-": "Who's in charge of the budget?",
+ "en_6f64723417.wav|large-v3-turbo|-": "A. It's in my office.",
+ "en_791f54fea0.wav|large-v3-turbo|-": "B. Ask Tom in Finance",
+ "en_fcb65ebb4b.wav|large-v3-turbo|-": "See about $10,000.",
+ "en_5743b996d3.wav|large-v3-turbo|-": "Ask Tom in Finance.",
+ "en_2253b9a099.wav|large-v3-turbo|-": "Budget",
+ "vi_hook_990fff35.wav|large-v3-turbo|-": "Câu này đáp án lại là câu vòng gió nhất",
+ "vi_listen_3ede4c99.wav|large-v3-turbo|-": "Giờ tới 3 đáp án nè, cậu nghe thật kỹ nha",
+ "vi_ask_9b55603c.wav|large-v3-turbo|-": "Cho cậu 3 giây, dừng video lại mà chọn nha",
+ "vi_reveal_c0f528ff.wav|large-v3-turbo|-": "Rồi đáp án đúng của câu này là câu B",
+ "vi_rule_aee902da.wav|large-v3-turbo|-": "Hỏi ai phụ trách trả lời hỏi toàn bên tài chính Vẫn là chỉ ra một người",
+ "vi_trap_8ff24af6.wav|large-v3-turbo|-": "Câu C nhắc tới tiền vì nghe nhau",
+ "vi_trap-2_35fdda94.wav|large-v3-turbo|-": "Nhưng câu hỏi đâu có hỏi bao nhiêu",
+ "vi_cta_84262505.wav|large-v3-turbo|-": "Cậu chọn đúng không? Bác 2 có 215 câu như vậy trên langgu.org Một luyện thi, chọn tối ích bác 2 nha"
+}

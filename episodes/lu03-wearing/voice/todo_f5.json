@@ -1,0 +1,62 @@
+{
+ "voice": {
+  "provider": "f5",
+  "name": "Cún Lu — F5-TTS tiếng Việt (clone ElevenLabs lu-eleven-B)",
+  "voiceId": "f5:lu-eleven-B",
+  "refAudio": "voice-refs/lu-eleven-B.wav",
+  "refText": "Ê cậu ơi, mình là Lu đây! Sáng nay vừa uống xong cốc cà phê nóng hổi là đã tỉnh táo hẳn, sẵn sàng cày hết đống bài luôn nha! Cậu cứ yên tâm đi theo mình, mấy chỗ khó nhằn nhất cũng xử gọn trong đúng một nốt nhạc. Bắt đầu ngay thôi nào!",
+  "model": "f5-vi-6000h",
+  "ckpt": "model_last_6000h.pt",
+  "vocab": "config_6000h.json",
+  "speed": 1.0,
+  "nfe": 32,
+  "_note": "13/12: chủ kênh chọn F5 làm giọng chính của Lu cho tập mới (tập cũ giữ khóa 'lu' = VieNeu để không phải tạo lại clip). refText do Whisper chép từ lu-eleven-B.wav rồi sửa tay — cần chủ kênh nghe đối chiếu lại. Model CC-BY-NC-SA-4.0."
+ },
+ "items": [
+  {
+   "beat": "hook",
+   "file": "episodes/lu03-wearing/voice/vi_hook_d7cb7d12.wav",
+   "text": "Nhìn tranh nè, bẫy nằm ở đúng một chữ!"
+  },
+  {
+   "beat": "listen",
+   "file": "episodes/lu03-wearing/voice/vi_listen_3ede4c99.wav",
+   "text": "Giờ tới ba đáp án nè, cậu nghe thật kỹ nha."
+  },
+  {
+   "beat": "ask",
+   "file": "episodes/lu03-wearing/voice/vi_ask_9b55603c.wav",
+   "text": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!"
+  },
+  {
+   "beat": "reveal",
+   "file": "episodes/lu03-wearing/voice/vi_reveal_c0f528ff.wav",
+   "text": "Rồi, đáp án đúng của câu này là câu bê:"
+  },
+  {
+   "beat": "rule-2",
+   "file": "episodes/lu03-wearing/voice/vi_rule-2_26785e0d.wav",
+   "text": "là đang đeo sẵn trên mặt, còn"
+  },
+  {
+   "beat": "rule-3",
+   "file": "episodes/lu03-wearing/voice/vi_rule-3_f0373eef.wav",
+   "text": "là đang làm động tác đeo vào."
+  },
+  {
+   "beat": "trap",
+   "file": "episodes/lu03-wearing/voice/vi_trap_7e0663ca.wav",
+   "text": "Tay anh ấy đang cầm tờ giấy, đâu có chạm vào kính, nên câu a sai."
+  },
+  {
+   "beat": "cup",
+   "file": "episodes/lu03-wearing/voice/vi_cup_3fbf7c74.wav",
+   "text": "Còn câu xê, ly cà phê có trên bàn nhưng anh ấy không uống."
+  },
+  {
+   "beat": "cta",
+   "file": "episodes/lu03-wearing/voice/vi_cta_ba30abd5.wav",
+   "text": "Cậu chọn đúng không? Pát một có năm mươi tư tranh như vậy trên lan gu chấm o rờ gờ, mục Luyện thi, chọn tô ích pát một nha!"
+  }
+ ]
+}

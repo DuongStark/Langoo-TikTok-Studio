@@ -1,0 +1,925 @@
+{
+ "id": "lu17-advice",
+ "day": 17,
+ "fps": 30,
+ "durationInFrames": 816,
+ "audioSrc": "episodes/lu17-advice/audio.m4a",
+ "tag": "TỪ VỰNG TOEIC HAY NHẦM",
+ "url": "langoo.org",
+ "host": "lu",
+ "lang": "en",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "advice / advise",
+  "kana": "/ədˈvaɪs/ · /ədˈvaɪz/",
+  "meaning": "lời khuyên (danh từ) / khuyên (động từ)"
+ },
+ "moods": {
+  "idle": {
+   "emotion": "00_idle",
+   "a": 0,
+   "b": 0
+  },
+  "coffee": {
+   "emotion": "01_idle_coffee",
+   "a": 6,
+   "b": 92
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 4,
+   "b": 72
+  },
+  "shock": {
+   "emotion": "03_shock_hook",
+   "a": 10,
+   "b": 82
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 12,
+   "b": 90
+  },
+  "think": {
+   "emotion": "05_think_confused",
+   "a": 10,
+   "b": 88
+  },
+  "eureka": {
+   "emotion": "06_eureka_idea",
+   "a": 12,
+   "b": 88
+  },
+  "cheer": {
+   "emotion": "07_happy_cheer",
+   "a": 18,
+   "b": 88
+  },
+  "deadline": {
+   "emotion": "08_deadline_tired",
+   "a": 12,
+   "b": 90
+  },
+  "laugh": {
+   "emotion": "09_laugh_tease",
+   "a": 12,
+   "b": 88
+  },
+  "laptop": {
+   "emotion": "10_laptop_type",
+   "a": 10,
+   "b": 90
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "hook",
+    "noEndHold": true,
+    "q": {
+     "mode": "vocab",
+     "sentence": "Can you give me some ____?",
+     "words": [
+      "advice",
+      "advise"
+     ],
+     "answer": 0,
+     "diff": [
+      4
+     ],
+     "clue": "some",
+     "bg": "episodes/lu-toeic/art/bg_lu17.png",
+     "props": [
+      {
+       "img": "prop_tea",
+       "x": 680,
+       "y": 1130,
+       "w": 300,
+       "motion": "pop",
+       "idle": "float"
+      },
+      {
+       "img": "prop_bulb",
+       "x": 700,
+       "y": 900,
+       "w": 220,
+       "motion": "pop",
+       "idle": "swing",
+       "when": "c"
+      }
+     ]
+    },
+    "lines": [
+     {
+      "t": "C HAY S?"
+     },
+     {
+      "t": "advice HAY advise?",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 97,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "C hay S",
+        "hl": true
+       },
+       {
+        "t": ", cậu chọn đúng không: ",
+        "hl": false
+       },
+       {
+        "t": "advice hay advise?",
+        "hl": false,
+        "en": true
+       }
+      ],
+      "marks": [
+       [
+        2,
+        1
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        10,
+        8
+       ],
+       [
+        17,
+        12
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        25,
+        22
+       ],
+       [
+        29,
+        29
+       ],
+       [
+        41,
+        36
+       ],
+       [
+        57,
+        40
+       ],
+       [
+        73,
+        48
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        48,
+        0
+       ]
+      ],
+      "doneAt": 89
+     },
+     "cues": [
+      {
+       "do": "tiles",
+       "at": 0
+      }
+     ],
+     "en": [
+      {
+       "from": 41,
+       "to": 89
+      }
+     ]
+    }
+   ],
+   "to": 97
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "ask",
+    "noEndHold": true,
+    "noSceneSfx": true
+   },
+   "start": [],
+   "from": 97,
+   "beats": [
+    {
+     "id": "ask",
+     "from": 97,
+     "to": 274,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Câu này điền từ nào? Cho cậu ba giây, dừng video lại mà chọn nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        12
+       ],
+       [
+        14,
+        15
+       ],
+       [
+        19,
+        20
+       ],
+       [
+        23,
+        24
+       ],
+       [
+        27,
+        28
+       ],
+       [
+        31,
+        31
+       ],
+       [
+        43,
+        37
+       ],
+       [
+        47,
+        42
+       ],
+       [
+        51,
+        48
+       ],
+       [
+        55,
+        52
+       ],
+       [
+        59,
+        55
+       ],
+       [
+        64,
+        60
+       ],
+       [
+        68,
+        65
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        37,
+        0
+       ],
+       [
+        37,
+        65,
+        47
+       ]
+      ],
+      "doneAt": 75
+     },
+     "countdown": {
+      "from": 179,
+      "sec": 3
+     }
+    }
+   ],
+   "to": 274
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "reveal",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "zoom",
+    "transitionColor": "#F2B53A"
+   },
+   "start": [],
+   "from": 274,
+   "beats": [
+    {
+     "id": "reveal",
+     "from": 274,
+     "to": 405,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Trước chỗ trống là từ chỉ số lượng, nên phải điền một ",
+        "hl": false
+       },
+       {
+        "t": "danh từ",
+        "hl": true
+       },
+       {
+        "t": ". Đáp án là ",
+        "hl": false
+       },
+       {
+        "t": "advice",
+        "hl": false,
+        "en": true
+       }
+      ],
+      "marks": [
+       [
+        1,
+        5
+       ],
+       [
+        7,
+        9
+       ],
+       [
+        13,
+        15
+       ],
+       [
+        17,
+        18
+       ],
+       [
+        23,
+        21
+       ],
+       [
+        28,
+        25
+       ],
+       [
+        33,
+        28
+       ],
+       [
+        37,
+        35
+       ],
+       [
+        49,
+        39
+       ],
+       [
+        53,
+        44
+       ],
+       [
+        58,
+        49
+       ],
+       [
+        62,
+        53
+       ],
+       [
+        67,
+        58
+       ],
+       [
+        72,
+        62
+       ],
+       [
+        80,
+        66
+       ],
+       [
+        85,
+        69
+       ],
+       [
+        90,
+        72
+       ],
+       [
+        102,
+        79
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        35,
+        0
+       ],
+       [
+        35,
+        79,
+        49
+       ]
+      ],
+      "doneAt": 121
+     },
+     "cues": [
+      {
+       "do": "reveal",
+       "at": 274
+      },
+      {
+       "do": "mark",
+       "at": 302
+      }
+     ],
+     "en": [
+      {
+       "from": 376,
+       "to": 395
+      }
+     ]
+    }
+   ],
+   "to": 405
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "why",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "slash",
+    "transitionColor": "#F2B53A",
+    "note": "advice = LỜI KHUYÊN (danh từ)",
+    "note2": "advise = KHUYÊN (động từ)"
+   },
+   "start": [],
+   "from": 405,
+   "beats": [
+    {
+     "id": "c",
+     "from": 405,
+     "to": 505,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "advice",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": " với chữ C là ",
+        "hl": false
+       },
+       {
+        "t": "lời khuyên",
+        "hl": true
+       },
+       {
+        "t": ", danh từ, đọc cuối gió nhẹ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        0,
+        6
+       ],
+       [
+        26,
+        10
+       ],
+       [
+        32,
+        14
+       ],
+       [
+        36,
+        16
+       ],
+       [
+        40,
+        19
+       ],
+       [
+        44,
+        23
+       ],
+       [
+        50,
+        31
+       ],
+       [
+        54,
+        36
+       ],
+       [
+        59,
+        40
+       ],
+       [
+        68,
+        44
+       ],
+       [
+        75,
+        49
+       ],
+       [
+        79,
+        53
+       ],
+       [
+        83,
+        58
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        31,
+        0
+       ],
+       [
+        31,
+        58,
+        54
+       ]
+      ],
+      "doneAt": 90
+     },
+     "cues": [
+      {
+       "do": "flip",
+       "at": 437
+      },
+      {
+       "do": "note",
+       "at": 449
+      }
+     ],
+     "en": [
+      {
+       "from": 405,
+       "to": 425
+      }
+     ]
+    },
+    {
+     "id": "s",
+     "from": 505,
+     "to": 689,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn từ viết bằng chữ S là ",
+        "hl": false
+       },
+       {
+        "t": "advise",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "khuyên",
+        "hl": true
+       },
+       {
+        "t": ", là động từ, đọc cuối rung, ví dụ: ",
+        "hl": false
+       },
+       {
+        "t": "I advise you to rest.",
+        "hl": false,
+        "en": true
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        20,
+        20
+       ],
+       [
+        26,
+        22
+       ],
+       [
+        30,
+        25
+       ],
+       [
+        39,
+        32
+       ],
+       [
+        67,
+        39
+       ],
+       [
+        71,
+        42
+       ],
+       [
+        77,
+        50
+       ],
+       [
+        82,
+        53
+       ],
+       [
+        86,
+        58
+       ],
+       [
+        91,
+        62
+       ],
+       [
+        97,
+        66
+       ],
+       [
+        104,
+        71
+       ],
+       [
+        109,
+        77
+       ],
+       [
+        115,
+        80
+       ],
+       [
+        119,
+        84
+       ],
+       [
+        131,
+        86
+       ],
+       [
+        140,
+        93
+       ],
+       [
+        148,
+        97
+       ],
+       [
+        157,
+        100
+       ],
+       [
+        165,
+        106
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        50,
+        0
+       ],
+       [
+        50,
+        106,
+        82
+       ]
+      ],
+      "doneAt": 174
+     },
+     "cues": [
+      {
+       "do": "note2",
+       "at": 582
+      }
+     ],
+     "en": [
+      {
+       "from": 544,
+       "to": 565
+      },
+      {
+       "from": 636,
+       "to": 679
+      }
+     ]
+    }
+   ],
+   "to": 689
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "outro",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "iris",
+    "transitionColor": "#F2B53A",
+    "summary": {
+     "title": "advice (n) · advise (v)",
+     "rows": [
+      "some advice = vài lời khuyên",
+      "I advise you to rest. = Tôi khuyên bạn nghỉ ngơi."
+     ]
+    },
+    "path": "Từ điển › Lưu vào sổ tay"
+   },
+   "start": [],
+   "from": 689,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 689,
+     "to": 816,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Gặp từ nào hay nhầm, cậu tra trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ", bấm lưu vào sổ tay để được nhắc ôn nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        22,
+        20
+       ],
+       [
+        27,
+        24
+       ],
+       [
+        31,
+        28
+       ],
+       [
+        35,
+        33
+       ],
+       [
+        41,
+        45
+       ],
+       [
+        70,
+        49
+       ],
+       [
+        74,
+        53
+       ],
+       [
+        79,
+        57
+       ],
+       [
+        83,
+        60
+       ],
+       [
+        88,
+        64
+       ],
+       [
+        92,
+        67
+       ],
+       [
+        97,
+        72
+       ],
+       [
+        103,
+        77
+       ],
+       [
+        107,
+        80
+       ],
+       [
+        111,
+        85
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        45,
+        0
+       ],
+       [
+        45,
+        85,
+        70
+       ]
+      ],
+      "doneAt": 118
+     },
+     "cues": [
+      {
+       "do": "langoo_ping",
+       "at": 730
+      }
+     ]
+    }
+   ],
+   "to": 816
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.4,
+  "bgm": "po_quiz_tick"
+ }
+}

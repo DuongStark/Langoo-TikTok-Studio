@@ -1,0 +1,14 @@
+{
+ "en_4b1686fb86.wav|large-v3-turbo|-": "A. She's typing on a laptop.",
+ "en_f71ad542e8.wav|large-v3-turbo|-": "B. She's holding a cup.",
+ "en_a6efaf6a12.wav|large-v3-turbo|-": "See, she's closing a laptop.",
+ "en_0fd9220ef9.wav|large-v3-turbo|-": "She's holding a cup.",
+ "vi_hook_750e4a9e.wav|large-v3-turbo|-": "Tranh có laptop hẳn hoi mà chọn có laptop vẫn sai",
+ "vi_listen_3ede4c99.wav|large-v3-turbo|-": "Giờ tới 3 đáp án nè, cậu nghe thật kỹ nha",
+ "vi_ask_9b55603c.wav|large-v3-turbo|-": "Cho cậu 3 giây dừng video lại mà chọn nha",
+ "vi_reveal_c0f528ff.wav|large-v3-turbo|-": "Rồi đáp án đúng của câu này là câu B",
+ "vi_rule_8ce0a1d9.wav|large-v3-turbo|-": "Laptop đang tay cô ấy ôm cốc Nên câu A gõ phím là sai",
+ "vi_c_1b7603c9.wav|large-v3-turbo|-": "Câu C nó có ai đang laptop Mà laptop gặp sẵn rồi Có ai đang gặp đâu",
+ "vi_rule2_c5ff33dd.wav|large-v3-turbo|-": "Nhớ nhà có đồ vật trong tranh chưa chắc đúng hành động",
+ "vi_cta_ba30abd5.wav|large-v3-turbo|-": "Cậu chọn đúng không? Bác một có 50 tư tranh như vậy trên langgui.org một luyện thi Chọn tôi ít bác một nha"
+}

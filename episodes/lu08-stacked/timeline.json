@@ -1,0 +1,1091 @@
+{
+ "id": "lu08-stacked",
+ "day": 8,
+ "fps": 30,
+ "durationInFrames": 1075,
+ "audioSrc": "episodes/lu08-stacked/audio.m4a",
+ "tag": "BẪY TOEIC · TRANH PART 1",
+ "url": "langoo.org",
+ "host": "lu",
+ "lang": "en",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "Some chairs have been stacked.",
+  "kana": "Part 1",
+  "meaning": "ghế đã được xếp chồng lên"
+ },
+ "moods": {
+  "idle": {
+   "emotion": "00_idle",
+   "a": 0,
+   "b": 0
+  },
+  "coffee": {
+   "emotion": "01_idle_coffee",
+   "a": 6,
+   "b": 92
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 4,
+   "b": 72
+  },
+  "shock": {
+   "emotion": "03_shock_hook",
+   "a": 10,
+   "b": 82
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 12,
+   "b": 90
+  },
+  "think": {
+   "emotion": "05_think_confused",
+   "a": 10,
+   "b": 88
+  },
+  "eureka": {
+   "emotion": "06_eureka_idea",
+   "a": 12,
+   "b": 88
+  },
+  "cheer": {
+   "emotion": "07_happy_cheer",
+   "a": 18,
+   "b": 88
+  },
+  "deadline": {
+   "emotion": "08_deadline_tired",
+   "a": 12,
+   "b": 90
+  },
+  "laugh": {
+   "emotion": "09_laugh_tease",
+   "a": 12,
+   "b": 88
+  },
+  "laptop": {
+   "emotion": "10_laptop_type",
+   "a": 10,
+   "b": 90
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "hook",
+    "noEndHold": true,
+    "enChoice": [
+     -1
+    ],
+    "q": {
+     "mode": "p1",
+     "photo": "episodes/lu-toeic/art/photo_chairs.png",
+     "choices": [
+      "Some chairs are being stacked.",
+      "Some chairs have been stacked.",
+      "Some people are sitting at a table."
+     ],
+     "answer": 1,
+     "trap": 0,
+     "marks": [
+      {
+       "x": 0.85,
+       "y": 0.55,
+       "r": 0.11
+      }
+     ],
+     "bg": "episodes/lu-toeic/art/bg_test.png",
+     "props": [
+      {
+       "img": "prop_magnifier",
+       "x": 760,
+       "y": 492,
+       "w": 300,
+       "motion": "slideR",
+       "idle": "none",
+       "when": "mark",
+       "front": true
+      }
+     ]
+    },
+    "lines": [
+     {
+      "t": "PHÒNG KHÔNG CÓ AI,"
+     },
+     {
+      "t": "CHỌN CÂU NÀO?",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 58,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Phòng này không có ai cả, vậy ",
+        "hl": false
+       },
+       {
+        "t": "chọn câu nào",
+        "hl": true
+       },
+       {
+        "t": "?",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        5
+       ],
+       [
+        5,
+        9
+       ],
+       [
+        10,
+        15
+       ],
+       [
+        14,
+        18
+       ],
+       [
+        18,
+        21
+       ],
+       [
+        23,
+        25
+       ],
+       [
+        31,
+        29
+       ],
+       [
+        35,
+        34
+       ],
+       [
+        40,
+        38
+       ],
+       [
+        43,
+        43
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        43,
+        0
+       ]
+      ],
+      "doneAt": 50
+     },
+     "cues": [
+      {
+       "do": "hook_hit",
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "to": 58
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "listen",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "enChoice": [
+     0,
+     1,
+     2
+    ]
+   },
+   "start": [],
+   "from": 58,
+   "beats": [
+    {
+     "id": "listen",
+     "from": 58,
+     "to": 320,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Giờ tới ba đáp án nè, cậu nghe thật kỹ nha.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        18,
+        17
+       ],
+       [
+        22,
+        21
+       ],
+       [
+        29,
+        25
+       ],
+       [
+        34,
+        30
+       ],
+       [
+        40,
+        35
+       ],
+       [
+        43,
+        38
+       ],
+       [
+        47,
+        43
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        43,
+        0
+       ]
+      ],
+      "doneAt": 53
+     },
+     "en": [
+      {
+       "from": 116,
+       "to": 175
+      },
+      {
+       "from": 182,
+       "to": 237
+      },
+      {
+       "from": 244,
+       "to": 308
+      }
+     ]
+    }
+   ],
+   "to": 320
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "ask",
+    "noEndHold": true,
+    "noSceneSfx": true
+   },
+   "start": [],
+   "from": 320,
+   "beats": [
+    {
+     "id": "ask",
+     "from": 320,
+     "to": 485,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        10,
+        13
+       ],
+       [
+        14,
+        17
+       ],
+       [
+        18,
+        21
+       ],
+       [
+        28,
+        24
+       ],
+       [
+        32,
+        30
+       ],
+       [
+        36,
+        35
+       ],
+       [
+        40,
+        41
+       ],
+       [
+        44,
+        45
+       ],
+       [
+        49,
+        48
+       ],
+       [
+        53,
+        53
+       ],
+       [
+        56,
+        58
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        30,
+        0
+       ],
+       [
+        30,
+        58,
+        36
+       ]
+      ],
+      "doneAt": 63
+     },
+     "countdown": {
+      "from": 390,
+      "sec": 3
+     }
+    }
+   ],
+   "to": 485
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "reveal",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "zoom",
+    "transitionColor": "#F2B53A"
+   },
+   "start": [],
+   "from": 485,
+   "beats": [
+    {
+     "id": "reveal",
+     "from": 485,
+     "to": 594,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Rồi, đáp án đúng của câu này là ",
+        "hl": false
+       },
+       {
+        "t": "B",
+        "hl": true
+       },
+       {
+        "t": ": ",
+        "hl": false
+       },
+       {
+        "t": "Some chairs have been stacked.",
+        "hl": false,
+        "en": true
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        16,
+        16
+       ],
+       [
+        20,
+        20
+       ],
+       [
+        25,
+        24
+       ],
+       [
+        30,
+        28
+       ],
+       [
+        37,
+        31
+       ],
+       [
+        41,
+        34
+       ],
+       [
+        53,
+        39
+       ],
+       [
+        62,
+        46
+       ],
+       [
+        71,
+        51
+       ],
+       [
+        81,
+        56
+       ],
+       [
+        90,
+        65
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        34,
+        0
+       ],
+       [
+        34,
+        65,
+        53
+       ]
+      ],
+      "doneAt": 99
+     },
+     "cues": [
+      {
+       "do": "reveal",
+       "at": 485
+      }
+     ],
+     "en": [
+      {
+       "from": 538,
+       "to": 584
+      }
+     ]
+    }
+   ],
+   "to": 594
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "why",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "slash",
+    "transitionColor": "#F2B53A",
+    "zoomMark": 0,
+    "note": "being + V3 = ĐANG CÓ NGƯỜI LÀM",
+    "note2": "have been + V3 = ĐÃ XONG"
+   },
+   "start": [],
+   "from": 594,
+   "beats": [
+    {
+     "id": "rule",
+     "from": 594,
+     "to": 706,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "are being stacked",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": " nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "đang có người xếp",
+        "hl": true
+       },
+       {
+        "t": ", mà trong tranh không có ai hết.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        0,
+        3
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        20,
+        17
+       ],
+       [
+        36,
+        23
+       ],
+       [
+        40,
+        26
+       ],
+       [
+        44,
+        31
+       ],
+       [
+        48,
+        34
+       ],
+       [
+        53,
+        40
+       ],
+       [
+        57,
+        45
+       ],
+       [
+        60,
+        48
+       ],
+       [
+        72,
+        54
+       ],
+       [
+        76,
+        60
+       ],
+       [
+        81,
+        66
+       ],
+       [
+        85,
+        69
+       ],
+       [
+        90,
+        72
+       ],
+       [
+        94,
+        77
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        45,
+        0
+       ],
+       [
+        45,
+        77,
+        60
+       ]
+      ],
+      "doneAt": 102
+     },
+     "cues": [
+      {
+       "do": "mark",
+       "at": 638
+      },
+      {
+       "do": "note",
+       "at": 638
+      },
+      {
+       "do": "trap",
+       "at": 675
+      }
+     ],
+     "en": [
+      {
+       "from": 594,
+       "to": 624
+      }
+     ]
+    },
+    {
+     "id": "done",
+     "from": 706,
+     "to": 838,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn đáp án đúng là câu B: ",
+        "hl": false
+       },
+       {
+        "t": "have been stacked",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "đã xếp xong",
+        "hl": true
+       },
+       {
+        "t": " rồi, đúng y như tranh.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        4,
+        7
+       ],
+       [
+        9,
+        10
+       ],
+       [
+        13,
+        15
+       ],
+       [
+        17,
+        18
+       ],
+       [
+        22,
+        22
+       ],
+       [
+        26,
+        25
+       ],
+       [
+        37,
+        30
+       ],
+       [
+        47,
+        35
+       ],
+       [
+        57,
+        43
+       ],
+       [
+        74,
+        50
+       ],
+       [
+        78,
+        53
+       ],
+       [
+        82,
+        56
+       ],
+       [
+        87,
+        60
+       ],
+       [
+        91,
+        65
+       ],
+       [
+        96,
+        70
+       ],
+       [
+        102,
+        75
+       ],
+       [
+        106,
+        77
+       ],
+       [
+        111,
+        81
+       ],
+       [
+        115,
+        88
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        44,
+        0
+       ],
+       [
+        44,
+        88,
+        74
+       ]
+      ],
+      "doneAt": 122
+     },
+     "cues": [
+      {
+       "do": "note2",
+       "at": 788
+      }
+     ],
+     "en": [
+      {
+       "from": 743,
+       "to": 773
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "from": 838,
+     "to": 919,
+     "po": "laugh",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Câu C cũng sai luôn, phòng trống thì lấy đâu ra người ngồi.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        21,
+        20
+       ],
+       [
+        26,
+        26
+       ],
+       [
+        36,
+        32
+       ],
+       [
+        40,
+        36
+       ],
+       [
+        45,
+        40
+       ],
+       [
+        50,
+        44
+       ],
+       [
+        55,
+        47
+       ],
+       [
+        59,
+        53
+       ],
+       [
+        64,
+        59
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        20,
+        0
+       ],
+       [
+        20,
+        59,
+        26
+       ]
+      ],
+      "doneAt": 71
+     }
+    }
+   ],
+   "to": 919
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "outro",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "iris",
+    "transitionColor": "#F2B53A",
+    "summary": {
+     "title": "Tranh không có người?",
+     "rows": [
+      "have been stacked = đã xếp xong",
+      "are being stacked = đang có người xếp"
+     ]
+    },
+    "path": "Luyện thi › TOEIC › Part 1"
+   },
+   "start": [],
+   "from": 919,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 919,
+     "to": 1075,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cậu chọn đúng không? Part 1 có năm mươi tư tranh như vậy trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ", mục Luyện thi, chọn TOEIC Part 1 nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        8
+       ],
+       [
+        11,
+        13
+       ],
+       [
+        15,
+        20
+       ],
+       [
+        19,
+        25
+       ],
+       [
+        30,
+        27
+       ],
+       [
+        35,
+        30
+       ],
+       [
+        40,
+        34
+       ],
+       [
+        44,
+        39
+       ],
+       [
+        49,
+        42
+       ],
+       [
+        53,
+        48
+       ],
+       [
+        57,
+        52
+       ],
+       [
+        62,
+        56
+       ],
+       [
+        66,
+        61
+       ],
+       [
+        71,
+        73
+       ],
+       [
+        101,
+        77
+       ],
+       [
+        105,
+        83
+       ],
+       [
+        109,
+        88
+       ],
+       [
+        118,
+        93
+       ],
+       [
+        123,
+        99
+       ],
+       [
+        130,
+        104
+       ],
+       [
+        134,
+        106
+       ],
+       [
+        139,
+        111
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        20,
+        0
+       ],
+       [
+        20,
+        73,
+        19
+       ],
+       [
+        73,
+        111,
+        101
+       ]
+      ],
+      "doneAt": 147
+     },
+     "cues": [
+      {
+       "do": "langoo_ping",
+       "at": 990
+      }
+     ]
+    }
+   ],
+   "to": 1075
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "po_quiz_tick"
+ }
+}

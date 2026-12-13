@@ -1,0 +1,1179 @@
+{
+ "id": "lu06-am-cuoi",
+ "day": 6,
+ "fps": 30,
+ "durationInFrames": 1031,
+ "audioSrc": "episodes/lu06-am-cuoi/audio.m4a",
+ "tag": "NGƯỜI VIỆT HAY ĐỌC SAI",
+ "url": "langoo.org",
+ "host": "lu",
+ "lang": "en",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "rice · rise · right",
+  "kana": "/raɪs/ · /raɪz/ · /raɪt/",
+  "meaning": "gạo · tăng lên · đúng"
+ },
+ "moods": {
+  "idle": {
+   "emotion": "00_idle",
+   "a": 0,
+   "b": 0
+  },
+  "coffee": {
+   "emotion": "01_idle_coffee",
+   "a": 6,
+   "b": 92
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 4,
+   "b": 72
+  },
+  "shock": {
+   "emotion": "03_shock_hook",
+   "a": 10,
+   "b": 82
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 12,
+   "b": 90
+  },
+  "think": {
+   "emotion": "05_think_confused",
+   "a": 10,
+   "b": 88
+  },
+  "eureka": {
+   "emotion": "06_eureka_idea",
+   "a": 12,
+   "b": 88
+  },
+  "cheer": {
+   "emotion": "07_happy_cheer",
+   "a": 18,
+   "b": 88
+  },
+  "deadline": {
+   "emotion": "08_deadline_tired",
+   "a": 12,
+   "b": 90
+  },
+  "laugh": {
+   "emotion": "09_laugh_tease",
+   "a": 12,
+   "b": 88
+  },
+  "laptop": {
+   "emotion": "10_laptop_type",
+   "a": 10,
+   "b": 90
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "hook",
+    "noEndHold": true,
+    "list": true,
+    "q": {
+     "mode": "pron",
+     "pron": [
+      {
+       "w": "rice",
+       "ipa": "/raɪs/",
+       "vi": "rai"
+      },
+      {
+       "w": "rise",
+       "ipa": "/raɪz/",
+       "vi": "rai"
+      },
+      {
+       "w": "right",
+       "ipa": "/raɪt/",
+       "vi": "rai"
+      }
+     ],
+     "bg": "episodes/lu-toeic/art/bg_lu06.png",
+     "props": [
+      {
+       "img": "prop_rice",
+       "x": 640,
+       "y": 960,
+       "w": 330,
+       "motion": "drop",
+       "idle": "float",
+       "when": "w0",
+       "until": "w1"
+      },
+      {
+       "img": "mg_arrow_up",
+       "x": 680,
+       "y": 930,
+       "w": 260,
+       "motion": "rise",
+       "idle": "float",
+       "when": "w1",
+       "until": "w2"
+      },
+      {
+       "img": "prop_check",
+       "x": 660,
+       "y": 960,
+       "w": 300,
+       "motion": "pop",
+       "idle": "swing",
+       "when": "w2",
+       "until": "repeat"
+      }
+     ]
+    },
+    "lines": [
+     {
+      "t": "BA TỪ NÀY"
+     },
+     {
+      "t": "ĐỌC Y HỆT?",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 72,
+     "po": "shock",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ba từ này mà ",
+        "hl": false
+       },
+       {
+        "t": "đọc y hệt nhau",
+        "hl": true
+       },
+       {
+        "t": " là người nghe hiểu sai đó!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        14,
+        12
+       ],
+       [
+        18,
+        16
+       ],
+       [
+        23,
+        18
+       ],
+       [
+        27,
+        22
+       ],
+       [
+        33,
+        27
+       ],
+       [
+        37,
+        30
+       ],
+       [
+        41,
+        36
+       ],
+       [
+        45,
+        41
+       ],
+       [
+        49,
+        46
+       ],
+       [
+        53,
+        50
+       ],
+       [
+        57,
+        54
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        54,
+        0
+       ]
+      ],
+      "doneAt": 64
+     },
+     "cues": [
+      {
+       "do": "hook_hit",
+       "at": 18
+      }
+     ]
+    }
+   ],
+   "to": 72
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "listen",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "list": true,
+    "enChoice": [
+     0,
+     1,
+     2
+    ]
+   },
+   "start": [],
+   "from": 72,
+   "beats": [
+    {
+     "id": "listen",
+     "from": 72,
+     "to": 202,
+     "po": "think",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Cậu nghe người bản xứ đọc ba từ này nè.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        10,
+        14
+       ],
+       [
+        14,
+        18
+       ],
+       [
+        18,
+        21
+       ],
+       [
+        22,
+        25
+       ],
+       [
+        28,
+        28
+       ],
+       [
+        33,
+        31
+       ],
+       [
+        37,
+        35
+       ],
+       [
+        41,
+        39
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        39,
+        0
+       ]
+      ],
+      "doneAt": 48
+     },
+     "en": [
+      {
+       "from": 125,
+       "to": 142
+      },
+      {
+       "from": 149,
+       "to": 167
+      },
+      {
+       "from": 174,
+       "to": 190
+      }
+     ]
+    }
+   ],
+   "to": 202
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "ask",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "list": true
+   },
+   "start": [],
+   "from": 202,
+   "beats": [
+    {
+     "id": "ask",
+     "from": 202,
+     "to": 366,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Ba từ này khác nhau ở chỗ nào? Cho cậu ba giây nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        19,
+        19
+       ],
+       [
+        24,
+        21
+       ],
+       [
+        28,
+        25
+       ],
+       [
+        32,
+        30
+       ],
+       [
+        38,
+        34
+       ],
+       [
+        42,
+        38
+       ],
+       [
+        46,
+        41
+       ],
+       [
+        50,
+        46
+       ],
+       [
+        54,
+        51
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        51,
+        0
+       ]
+      ],
+      "doneAt": 61
+     },
+     "countdown": {
+      "from": 271,
+      "sec": 3
+     }
+    }
+   ],
+   "to": 366
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "why",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "slash",
+    "transitionColor": "#F2B53A",
+    "word": 0
+   },
+   "start": [],
+   "from": 366,
+   "beats": [
+    {
+     "id": "w0",
+     "from": 366,
+     "to": 491,
+     "po": "eureka",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Khác nhau ở ",
+        "hl": false
+       },
+       {
+        "t": "âm cuối",
+        "hl": true
+       },
+       {
+        "t": ". Từ đầu là ",
+        "hl": false
+       },
+       {
+        "t": "rice",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ", nghĩa là gạo, cuối từ có hơi gió xì nhẹ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        9
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        14,
+        14
+       ],
+       [
+        20,
+        20
+       ],
+       [
+        25,
+        23
+       ],
+       [
+        29,
+        27
+       ],
+       [
+        33,
+        30
+       ],
+       [
+        43,
+        35
+       ],
+       [
+        67,
+        42
+       ],
+       [
+        71,
+        45
+       ],
+       [
+        75,
+        50
+       ],
+       [
+        79,
+        55
+       ],
+       [
+        86,
+        58
+       ],
+       [
+        91,
+        61
+       ],
+       [
+        96,
+        65
+       ],
+       [
+        100,
+        69
+       ],
+       [
+        104,
+        72
+       ],
+       [
+        108,
+        77
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        36,
+        0
+       ],
+       [
+        36,
+        77,
+        67
+       ]
+      ],
+      "doneAt": 115
+     },
+     "cues": [
+      {
+       "do": "reveal",
+       "at": 366
+      },
+      {
+       "do": "trap",
+       "at": 380
+      }
+     ],
+     "en": [
+      {
+       "from": 409,
+       "to": 427
+      }
+     ]
+    }
+   ],
+   "to": 491
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "why",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "slash",
+    "transitionColor": "#F2B53A",
+    "word": 1
+   },
+   "start": [],
+   "from": 491,
+   "beats": [
+    {
+     "id": "w1",
+     "from": 491,
+     "to": 625,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Từ thứ hai mình vừa nghe là ",
+        "hl": false
+       },
+       {
+        "t": "rise",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "tăng lên",
+        "hl": true
+       },
+       {
+        "t": ", cuối từ rung nhẹ như tiếng con ong.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        9,
+        10
+       ],
+       [
+        13,
+        15
+       ],
+       [
+        18,
+        19
+       ],
+       [
+        22,
+        24
+       ],
+       [
+        26,
+        27
+       ],
+       [
+        38,
+        32
+       ],
+       [
+        63,
+        39
+       ],
+       [
+        67,
+        42
+       ],
+       [
+        72,
+        47
+       ],
+       [
+        77,
+        52
+       ],
+       [
+        81,
+        57
+       ],
+       [
+        90,
+        60
+       ],
+       [
+        95,
+        65
+       ],
+       [
+        99,
+        69
+       ],
+       [
+        104,
+        73
+       ],
+       [
+        108,
+        79
+       ],
+       [
+        113,
+        83
+       ],
+       [
+        117,
+        88
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        52,
+        0
+       ],
+       [
+        52,
+        88,
+        81
+       ]
+      ],
+      "doneAt": 124
+     },
+     "cues": [
+      {
+       "do": "trap",
+       "at": 492
+      }
+     ],
+     "en": [
+      {
+       "from": 529,
+       "to": 548
+      }
+     ]
+    }
+   ],
+   "to": 625
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "why",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "slash",
+    "transitionColor": "#F2B53A",
+    "word": 2
+   },
+   "start": [],
+   "from": 625,
+   "beats": [
+    {
+     "id": "w2",
+     "from": 625,
+     "to": 760,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Còn từ cuối cùng là ",
+        "hl": false
+       },
+       {
+        "t": "right",
+        "hl": false,
+        "en": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "đúng",
+        "hl": true
+       },
+       {
+        "t": ", cuối từ chặn hơi lại, nghe gọn như chữ tờ.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        15,
+        16
+       ],
+       [
+        19,
+        19
+       ],
+       [
+        29,
+        25
+       ],
+       [
+        52,
+        32
+       ],
+       [
+        56,
+        35
+       ],
+       [
+        60,
+        41
+       ],
+       [
+        65,
+        46
+       ],
+       [
+        73,
+        49
+       ],
+       [
+        79,
+        54
+       ],
+       [
+        84,
+        58
+       ],
+       [
+        88,
+        63
+       ],
+       [
+        93,
+        68
+       ],
+       [
+        102,
+        72
+       ],
+       [
+        106,
+        76
+       ],
+       [
+        111,
+        80
+       ],
+       [
+        117,
+        84
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        41,
+        0
+       ],
+       [
+        41,
+        84,
+        65
+       ]
+      ],
+      "doneAt": 125
+     },
+     "cues": [
+      {
+       "do": "trap",
+       "at": 626
+      }
+     ],
+     "en": [
+      {
+       "from": 654,
+       "to": 670
+      }
+     ]
+    }
+   ],
+   "to": 760
+  },
+  {
+   "stage": "hook",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "listen",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "list": true,
+    "enChoice": [
+     0,
+     1,
+     2
+    ]
+   },
+   "start": [],
+   "from": 760,
+   "beats": [
+    {
+     "id": "repeat",
+     "from": 760,
+     "to": 913,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Giờ cậu đọc theo người bản xứ một lượt nha, đọc to lên.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        11
+       ],
+       [
+        17,
+        16
+       ],
+       [
+        22,
+        22
+       ],
+       [
+        26,
+        26
+       ],
+       [
+        31,
+        29
+       ],
+       [
+        35,
+        33
+       ],
+       [
+        39,
+        38
+       ],
+       [
+        44,
+        43
+       ],
+       [
+        53,
+        47
+       ],
+       [
+        60,
+        50
+       ],
+       [
+        64,
+        55
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        55,
+        0
+       ]
+      ],
+      "doneAt": 71
+     },
+     "en": [
+      {
+       "from": 836,
+       "to": 853
+      },
+      {
+       "from": 860,
+       "to": 879
+      },
+      {
+       "from": 885,
+       "to": 901
+      }
+     ]
+    }
+   ],
+   "to": 913
+  },
+  {
+   "stage": "langoo",
+   "tint": "cream",
+   "props": {
+    "set": "lu_toeic",
+    "phase": "outro",
+    "noEndHold": true,
+    "noSceneSfx": true,
+    "transition": "iris",
+    "transitionColor": "#F2B53A",
+    "summary": {
+     "title": "Đừng nuốt âm cuối!",
+     "rows": [
+      "rice /raɪs/ = gạo",
+      "rise /raɪz/ = tăng lên",
+      "right /raɪt/ = đúng"
+     ]
+    },
+    "path": "Từ điển › bấm loa · xem IPA"
+   },
+   "start": [],
+   "from": 913,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 913,
+     "to": 1031,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Từ nào không chắc cách đọc, cậu tra trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": ", bấm loa nghe và xem phiên âm nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        9,
+        12
+       ],
+       [
+        15,
+        17
+       ],
+       [
+        21,
+        22
+       ],
+       [
+        27,
+        27
+       ],
+       [
+        31,
+        31
+       ],
+       [
+        35,
+        35
+       ],
+       [
+        40,
+        40
+       ],
+       [
+        44,
+        52
+       ],
+       [
+        72,
+        56
+       ],
+       [
+        76,
+        60
+       ],
+       [
+        80,
+        65
+       ],
+       [
+        84,
+        68
+       ],
+       [
+        88,
+        72
+       ],
+       [
+        94,
+        78
+       ],
+       [
+        98,
+        81
+       ],
+       [
+        102,
+        86
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        52,
+        0
+       ],
+       [
+        52,
+        86,
+        72
+       ]
+      ],
+      "doneAt": 109
+     },
+     "cues": [
+      {
+       "do": "langoo_ping",
+       "at": 957
+      }
+     ]
+    }
+   ],
+   "to": 1031
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.5,
+  "bgm": "po_ramen_lofi"
+ }
+}
