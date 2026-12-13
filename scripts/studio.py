@@ -496,7 +496,7 @@ VOICE_FX_MAP = {
 }
 
 
-def vi_clip(path, speed=1.0, v5=False, fx=None):
+def vi_clip(path, speed=1.0, v5=False, fx=None, max_pause=None):
     af_parts = [VOICE_EQ_V5_AF if v5 else VOICE_EQ_AF]
     if speed and abs(float(speed) - 1.0) > 1e-3:
         sp = float(np.clip(float(speed), 0.75, 1.35))
@@ -508,7 +508,7 @@ def vi_clip(path, speed=1.0, v5=False, fx=None):
     idx = np.where(np.abs(a) > thr)[0]
     pad = int(0.03 * SR)
     a = a[max(0, idx[0] - pad): idx[-1] + pad]
-    a = compress_internal_pauses(a, PACE.get("maxInternalPauseSec", 0.24))
+    a = compress_internal_pauses(a, PACE.get("maxInternalPauseSec", 0.24) if max_pause is None else max_pause)
     a = to_rms(a, AUD["viRmsDb"])
     return np.clip(a, -0.95, 0.95).astype(np.float32)
 
@@ -685,7 +685,7 @@ def plan(script, d, real_audio):
                     if not vp.exists():
                         missing.append(bid if part == 0 else f"{bid}-{part + 1}")
                     else:
-                        voices[part] = vi_clip(vp, speed=b_speed, v5=v5_mode, fx=b_fx)
+                        voices[part] = vi_clip(vp, speed=b_speed, v5=v5_mode, fx=b_fx, max_pause=b.get("maxPauseSec", script.get("maxPauseSec")))
 
             ja = None
             en_spans = []
@@ -1226,6 +1226,12 @@ def cmd_lint(arg):
     try:
         tl, _ = plan(script, d, real_audio=False)
         check(script, tl, rep, estimated=True)
+        # F5 hay đọc hỏng câu Việt quá ngắn đứng ngay trước {ja} (ví dụ “Chữ {ja}…”, “Lúc cụng ly {ja}…”)
+        for sc in script["scenes"]:
+            for b in sc["beats"]:
+                parts = tts_parts(b)
+                if b.get("ja") and len(parts) == 2 and parts[0] and len(parts[0].split()) < 4:
+                    rep.warn(f"[{b['id']}] câu trước {{ja}} chỉ có {len(parts[0].split())} tiếng (“{parts[0]}”) — giọng F5 dễ đọc hỏng, viết dài ra ≥ 4 tiếng")
     except KeyError as e:
         rep.err(f"kịch bản thiếu trường {e}")
     return rep.show()

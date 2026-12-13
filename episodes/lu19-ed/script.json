@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_ramen_lofi",
   "word": {
     "jp": "worked · played · wanted",
@@ -54,6 +55,39 @@
               ],
               "stress": 1
             }
+          ],
+          "bg": "episodes/lu-toeic/art/bg_lu19.png",
+          "props": [
+            {
+              "img": "prop_briefcase",
+              "x": 660,
+              "y": 980,
+              "w": 320,
+              "motion": "drop",
+              "idle": "shake",
+              "when": "w0",
+              "until": "w1"
+            },
+            {
+              "img": "prop_gamepad",
+              "x": 650,
+              "y": 1000,
+              "w": 340,
+              "motion": "pop",
+              "idle": "swing",
+              "when": "w1",
+              "until": "w2"
+            },
+            {
+              "img": "prop_gift",
+              "x": 680,
+              "y": 960,
+              "w": 300,
+              "motion": "rise",
+              "idle": "float",
+              "when": "w2",
+              "until": "repeat"
+            }
           ]
         },
         "lines": [
@@ -72,8 +106,8 @@
           "id": "hook",
           "po": "shock",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "Đuôi ed mà cứ *đọc thành ét* là sai rồi!",
           "tts": "Đuôi e đê mà cứ đọc thành ét là sai rồi!",
           "cues": [
@@ -108,8 +142,8 @@
           "id": "listen",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Cậu nghe người bản xứ đọc ba từ này nè.",
           "en": [
             {
@@ -142,8 +176,8 @@
           "id": "ask",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Ba từ này đuôi ed đọc giống nhau không? Cho cậu ba giây nha!",
           "cues": [],
           "countdown": 3
@@ -158,6 +192,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "word": 0
       },
       "start": [],
@@ -166,8 +202,8 @@
           "id": "w0",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "{en} đọc cuối là *tờ* nhẹ, vì trước đó là âm k không rung.",
           "tts": "{en} đọc cuối là tờ nhẹ, vì trước đó là âm ca không rung.",
           "en": [
@@ -201,6 +237,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "word": 1
       },
       "start": [],
@@ -209,8 +247,8 @@
           "id": "w1",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "{en} đọc cuối là *đờ* nhẹ, nối liền luôn, không thêm ét.",
           "en": [
             {
@@ -236,6 +274,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "word": 2
       },
       "start": [],
@@ -244,8 +284,8 @@
           "id": "w2",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Chỉ khi trước đó là t hoặc d, như {en}, mới đọc thêm *một âm ít*.",
           "tts": "Chỉ khi trước đó là tê hoặc đê, như {en}, mới đọc thêm một âm ít.",
           "en": [
@@ -291,8 +331,8 @@
           "id": "repeat",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Giờ cậu đọc theo người bản xứ một lượt nha, đọc to lên.",
           "en": [
             {
@@ -317,6 +357,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "-ed có ba cách đọc",
           "rows": [
@@ -333,8 +375,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Từ nào không chắc cách đọc, cậu tra trên *langoo.org*, bấm loa nghe và xem phiên âm nha!",
           "tts": "Từ nào không chắc cách đọc, cậu tra trên langoo.org, bấm loa nghe và xem phiên âm nha!",
           "cues": [
@@ -344,8 +386,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

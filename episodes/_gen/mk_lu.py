@@ -19,7 +19,7 @@ def en(*items):
 
 
 def beat(id, po, say, tts=None, en_=None, cues=None, **kw):
-    b = {"id": id, "po": po, "pan": -0.1, "speed": 1.05, "gap": 0.12, "say": say}
+    b = {"id": id, "po": po, "pan": -0.1, "speed": 0.98, "gap": 0.32, "say": say}
     if tts:
         b["tts"] = tts
     if en_:
@@ -33,21 +33,32 @@ def scene(phase, beats, **props):
     p = {"set": "lu_toeic", "phase": phase, "noEndHold": True}
     if phase != "hook":
         p["noSceneSfx"] = True
+    tr = {"reveal": "zoom", "why": "slash", "outro": "iris"}.get(phase)
+    if tr:
+        p["transition"] = tr
+        p["transitionColor"] = "#F2B53A"
     p.update(props)
     return {"stage": "langoo" if phase == "outro" else "hook", "tint": "cream", "props": p, "start": [], "beats": beats}
 
 
 def cta(say, tts, summary, path):
-    return scene("outro", [beat("cta", "cheer", say, tts=tts, speed=1.07, pace="tight",
+    return scene("outro", [beat("cta", "cheer", say, tts=tts, speed=1.0, gap=0.3,
                                 cues=[{"do": "langoo_ping", "on": "langoo.org", "sfx": "jingle_langoo", "vol": 0.75}])],
                  summary=summary, path=path)
 
 
 def ep(id, day, fmt, title, word, creative, q, lines, scenes, post, bgm="po_quiz_tick"):
+    sys.path.insert(0, os.path.dirname(__file__))
+    from lu_scene import SCENE
+    q = {**q, **SCENE.get(id, {})}
     scenes[0]["props"]["q"] = q
     scenes[0]["props"]["lines"] = lines
+    for sc in scenes:
+        for b in sc["beats"]:
+            if b["id"] == "hook":
+                b["speed"], b["gap"] = 1.0, 0.25
     return {"id": id, "day": day, "title": title, "format": fmt, "lang": "en", "host": "lu", "voice": "lu-f5",
-            "audioV5": True, "bgm": bgm, "word": word, "creative": creative, "scenes": scenes, "post": post}
+            "audioV5": True, "maxPauseSec": 0.42, "bgm": bgm, "word": word, "creative": creative, "scenes": scenes, "post": post}
 
 
 EPS = {}

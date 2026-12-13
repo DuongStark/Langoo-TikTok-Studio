@@ -88,7 +88,7 @@ ng03 = {
     },
 }
 
-EX4 = {"img": "episodes/ng04-tte/art/t/prop_cup_phone.png", "x": 420, "y": 1250, "w": 560, "motion": "swing"}
+EX4 = {"img": "episodes/ng04-tte/art/t/prop_cup_phone.png", "x": 110, "y": 1240, "w": 900, "motion": "swing"}
 ng04 = {
     "id": "ng04-tte", "day": 17, "title": "Nghe Ra Không? #3 — 明日休みだって: って là “nghe nói”", "format": "nghe-ra-khong",
     "voice": "po-f5", "audioV5": True, "bgm": "po_comedy_bounce",

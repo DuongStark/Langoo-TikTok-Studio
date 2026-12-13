@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_ramen_lofi",
   "word": {
     "jp": "hotel · event · develop",
@@ -65,6 +66,39 @@
               ],
               "stress": 1
             }
+          ],
+          "bg": "episodes/lu-toeic/art/bg_lu12.png",
+          "props": [
+            {
+              "img": "prop_bell",
+              "x": 660,
+              "y": 980,
+              "w": 300,
+              "motion": "drop",
+              "idle": "shake",
+              "when": "w0",
+              "until": "w1"
+            },
+            {
+              "img": "prop_ticket",
+              "x": 600,
+              "y": 1000,
+              "w": 400,
+              "motion": "slideR",
+              "idle": "float",
+              "when": "w1",
+              "until": "w2"
+            },
+            {
+              "img": "mg_sprout",
+              "x": 680,
+              "y": 940,
+              "w": 280,
+              "motion": "rise",
+              "idle": "swing",
+              "when": "w2",
+              "until": "repeat"
+            }
           ]
         },
         "lines": [
@@ -83,8 +117,8 @@
           "id": "hook",
           "po": "shock",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "Ba từ quen thế này mà rất nhiều bạn *nhấn sai* đó!",
           "cues": [
             {
@@ -118,8 +152,8 @@
           "id": "listen",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Cậu nghe người bản xứ đọc ba từ này nè.",
           "en": [
             {
@@ -152,8 +186,8 @@
           "id": "ask",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Cậu nghĩ mỗi từ nhấn vào âm nào? Cho cậu ba giây nha!",
           "cues": [],
           "countdown": 3
@@ -168,6 +202,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "word": 0
       },
       "start": [],
@@ -176,8 +212,8 @@
           "id": "w0",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "{en} nhấn vào *âm sau*, đừng đọc nặng ở đầu thành hô tồ.",
           "en": [
             {
@@ -216,6 +252,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "word": 1
       },
       "start": [],
@@ -224,8 +262,8 @@
           "id": "w1",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "{en} cũng nhấn *âm sau*, âm đầu đọc nhẹ thôi.",
           "en": [
             {
@@ -257,6 +295,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "word": 2
       },
       "start": [],
@@ -265,8 +305,8 @@
           "id": "w2",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Còn từ cuối cùng là {en}, nhấn vào *âm giữa*, ba âm mà nhấn âm thứ hai.",
           "en": [
             {
@@ -311,8 +351,8 @@
           "id": "repeat",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Giờ cậu đọc theo người bản xứ một lượt nha, đọc to lên.",
           "en": [
             {
@@ -337,6 +377,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "Nhấn đúng chỗ",
           "rows": [
@@ -353,8 +395,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Từ nào không chắc cách đọc, cậu tra trên *langoo.org*, bấm loa nghe và xem phiên âm nha!",
           "tts": "Từ nào không chắc cách đọc, cậu tra trên langoo.org, bấm loa nghe và xem phiên âm nha!",
           "cues": [
@@ -364,8 +406,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

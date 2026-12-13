@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "She's standing next to a window.",
@@ -49,6 +50,28 @@
               "y": 0.45,
               "r": 0.2
             }
+          ],
+          "bg": "episodes/lu-toeic/art/bg_test.png",
+          "props": [
+            {
+              "img": "prop_magnifier",
+              "x": 640,
+              "y": 300,
+              "w": 320,
+              "motion": "slideR",
+              "idle": "float",
+              "when": "mark",
+              "front": true
+            },
+            {
+              "img": "mg_wateringcan",
+              "x": 760,
+              "y": 1360,
+              "w": 230,
+              "motion": "pop",
+              "idle": "shake",
+              "when": "c"
+            }
           ]
         },
         "lines": [
@@ -67,8 +90,8 @@
           "id": "hook",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "Câu này sai đúng *một giới từ* là mất điểm!",
           "cues": [
             {
@@ -101,8 +124,8 @@
           "id": "listen",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Giờ tới ba đáp án nè, cậu nghe thật kỹ nha.",
           "en": [
             {
@@ -137,8 +160,8 @@
           "id": "ask",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -152,7 +175,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -160,8 +185,8 @@
           "id": "reveal",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Rồi, đáp án đúng của câu này là *B*: {en}",
           "tts": "Rồi, đáp án đúng của câu này là câu bê: {en}",
           "en": [
@@ -190,6 +215,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "zoomMark": 0,
         "note": "next to = BÊN CẠNH",
         "note2": "in front of = PHÍA TRƯỚC"
@@ -200,8 +227,8 @@
           "id": "rule",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Cô ấy đứng *bên cạnh* cửa sổ, nên là {en}.",
           "en": [
             {
@@ -227,8 +254,8 @@
           "id": "trap",
           "po": "laugh",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "{en} là đứng *phía trước*, chắn luôn cửa sổ, tranh đâu có vậy.",
           "en": [
             {
@@ -254,8 +281,8 @@
           "id": "c",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Có chậu cây nhưng cô ấy *không tưới*, nên câu C cũng sai.",
           "tts": "Có chậu cây nhưng cô ấy không tưới, nên câu xê cũng sai.",
           "cues": []
@@ -270,6 +297,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "next to ≠ in front of",
           "rows": [
@@ -285,8 +314,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Cậu chọn đúng không? Part 1 có năm mươi tư tranh như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 1 nha!",
           "tts": "Cậu chọn đúng không? Pát một có năm mươi tư tranh như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát một nha!",
           "cues": [
@@ -296,8 +325,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

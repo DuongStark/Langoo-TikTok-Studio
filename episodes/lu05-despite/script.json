@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "Despite the heavy rain",
@@ -41,7 +42,22 @@
           ],
           "answer": 1,
           "clue": "rain",
-          "trap": 0
+          "trap": 0,
+          "bg": "episodes/lu-toeic/art/bg_lu05.png",
+          "fx": [
+            "rain"
+          ],
+          "props": [
+            {
+              "img": "prop_umbrella",
+              "x": 640,
+              "y": 1000,
+              "w": 380,
+              "motion": "pop",
+              "idle": "swing",
+              "when": "reveal"
+            }
+          ]
         },
         "lines": [
           {
@@ -59,8 +75,8 @@
           "id": "hook",
           "po": "shock",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "{en}? *Bẫy kinh điển* đó!",
           "en": [
             {
@@ -93,8 +109,8 @@
           "id": "ask",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Chỗ trống điền gì mới đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -108,7 +124,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -116,8 +134,8 @@
           "id": "reveal",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Rồi, đáp án đúng của câu này là *B*: {en}",
           "tts": "Rồi, đáp án đúng của câu này là câu bê: {en}",
           "en": [
@@ -139,8 +157,8 @@
           "id": "read",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Đọc nguyên cả câu cho cậu nghe nè: {en}, nghĩa là mặc dù mưa to, sự kiện *vẫn diễn ra*.",
           "en": [
             {
@@ -159,6 +177,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "note": "Despite + CỤM DANH TỪ",
         "note2": "Although + CẢ CÂU"
       },
@@ -168,8 +188,8 @@
           "id": "rule",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Hai từ đều nghĩa là mặc dù, nhưng nhìn phía sau: {en} chỉ là *cụm danh từ*, không có động từ.",
           "en": [
             {
@@ -195,8 +215,8 @@
           "id": "al",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Còn muốn dùng từ kia thì phía sau phải là *cả một câu*, ví dụ: {en}",
           "en": [
             {
@@ -222,6 +242,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "Cùng nghĩa “mặc dù”",
           "rows": [
@@ -237,8 +259,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Cậu chọn đúng không? Part 5 có ba trăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 5 nha!",
           "tts": "Cậu chọn đúng không? Pát năm có ba trăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát năm nha!",
           "cues": [
@@ -248,8 +270,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

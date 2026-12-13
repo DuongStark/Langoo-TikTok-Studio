@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "affect / effect",
@@ -41,7 +42,28 @@
           "diff": [
             0
           ],
-          "clue": "will"
+          "clue": "will",
+          "bg": "episodes/lu-toeic/art/bg_lu04.png",
+          "props": [
+            {
+              "img": "prop_rulebook",
+              "x": 790,
+              "y": 1110,
+              "w": 220,
+              "motion": "pop",
+              "idle": "none",
+              "rot": 6
+            },
+            {
+              "img": "prop_chart",
+              "x": 560,
+              "y": 1150,
+              "w": 260,
+              "motion": "rise",
+              "idle": "shake",
+              "when": "reveal"
+            }
+          ]
         },
         "lines": [
           {
@@ -59,8 +81,8 @@
           "id": "hook",
           "po": "shock",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "{en} *Khác một chữ* thôi mà sai là mất điểm!",
           "en": [
             {
@@ -94,8 +116,8 @@
           "id": "ask",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu này điền từ nào? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -109,7 +131,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -117,8 +141,8 @@
           "id": "reveal",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Trước chỗ trống là trợ động từ, nên phải điền một *động từ*. Đáp án là {en}",
           "en": [
             {
@@ -151,6 +175,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "note": "A = Action → ĐỘNG TỪ",
         "note2": "E = End result → DANH TỪ"
       },
@@ -160,8 +186,8 @@
           "id": "a",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Mẹo nhớ nè, chữ A đứng đầu là chữ đầu của {en}, nghĩa là *hành động*, nên từ này là động từ.",
           "tts": "Mẹo nhớ nè, chữ a đứng đầu là chữ đầu của {en}, nghĩa là hành động, nên từ này là động từ.",
           "en": [
@@ -188,8 +214,8 @@
           "id": "e",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Còn chữ E đứng đầu là chữ đầu của {en}, nghĩa là *kết quả*, nên từ này là danh từ.",
           "tts": "Còn chữ e đứng đầu là chữ đầu của {en}, nghĩa là kết quả, nên từ này là danh từ.",
           "en": [
@@ -216,6 +242,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "affect = động từ · effect = danh từ",
           "rows": [
@@ -231,8 +259,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Gặp từ nào hay nhầm, cậu tra trên *langoo.org*, bấm lưu vào sổ tay để được nhắc ôn nha!",
           "tts": "Gặp từ nào hay nhầm, cậu tra trên langoo.org, bấm lưu vào sổ tay để được nhắc ôn nha!",
           "cues": [
@@ -242,8 +270,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

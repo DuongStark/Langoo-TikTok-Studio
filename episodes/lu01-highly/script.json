@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "highly effective",
@@ -41,7 +42,36 @@
           ],
           "answer": 1,
           "clue": "highly",
-          "trap": 2
+          "trap": 2,
+          "bg": "episodes/lu-toeic/art/bg_lu01.png",
+          "props": [
+            {
+              "img": "mg_gauge",
+              "x": 640,
+              "y": 930,
+              "w": 330,
+              "motion": "pop",
+              "idle": "none"
+            },
+            {
+              "img": "prop_report",
+              "x": 560,
+              "y": 1210,
+              "w": 360,
+              "motion": "drop",
+              "idle": "shake",
+              "when": "trap",
+              "rot": -8
+            }
+          ],
+          "needle": {
+            "x": 805,
+            "y": 1110,
+            "len": 120,
+            "from": -70,
+            "to": 62,
+            "at": "reveal"
+          }
         },
         "lines": [
           {
@@ -59,8 +89,8 @@
           "id": "hook",
           "po": "shock",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "*Mất điểm* liền nếu cậu chọn đáp án {en}",
           "tts": "Mất điểm liền nếu cậu chọn đáp án {en}",
           "en": [
@@ -94,8 +124,8 @@
           "id": "ask",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Vậy chỗ trống phải điền gì? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -109,7 +139,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -117,8 +149,8 @@
           "id": "reveal",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Rồi, đáp án đúng của câu này là *B*: {en}",
           "tts": "Rồi, đáp án đúng của câu này là câu bê: {en}",
           "en": [
@@ -140,8 +172,8 @@
           "id": "read",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Đọc nguyên cả câu cho cậu nghe nè: {en}, nghĩa là hệ thống mới *rất hiệu quả*.",
           "en": [
             {
@@ -160,6 +192,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "note": "TRẠNG TỪ + TÍNH TỪ",
         "note2": "extremely important"
       },
@@ -169,8 +203,8 @@
           "id": "rule",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Mẹo nằm ở chữ đứng ngay trước chỗ trống: {en}. Nó là trạng từ, mà sau trạng từ chỉ mức độ phải là *tính từ*.",
           "en": [
             {
@@ -196,8 +230,8 @@
           "id": "trap2",
           "po": "laugh",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Nhiều bạn thấy chữ đứng trước có đuôi li, rồi chọn luôn đáp án cũng có đuôi li cho giống vần, thế là dính bẫy.",
           "cues": []
         },
@@ -205,8 +239,8 @@
           "id": "more",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Ví dụ khác cũng y như vậy nè: {en}, nghĩa là *cực kỳ quan trọng*.",
           "en": [
             {
@@ -232,6 +266,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "highly + TÍNH TỪ",
           "rows": [
@@ -247,8 +283,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Cậu chọn đúng không? Part 5 có ba trăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 5 nha!",
           "tts": "Cậu chọn đúng không? Pát năm có ba trăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát năm nha!",
           "cues": [
@@ -258,8 +294,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

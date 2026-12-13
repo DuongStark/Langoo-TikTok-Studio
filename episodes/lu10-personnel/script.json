@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "personal / personnel",
@@ -43,7 +44,28 @@
             7,
             8
           ],
-          "clue": "department"
+          "clue": "department",
+          "bg": "episodes/lu-toeic/art/bg_lu10.png",
+          "props": [
+            {
+              "img": "prop_cv",
+              "x": 620,
+              "y": 1110,
+              "w": 330,
+              "motion": "slideR",
+              "idle": "float",
+              "rot": -6
+            },
+            {
+              "img": "prop_badges",
+              "x": 360,
+              "y": 1180,
+              "w": 300,
+              "motion": "pop",
+              "idle": "swing",
+              "when": "note"
+            }
+          ]
         },
         "lines": [
           {
@@ -61,8 +83,8 @@
           "id": "hook",
           "po": "shock",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "*Thêm một chữ n* là khác hẳn nghĩa: {en}",
           "tts": "Thêm một chữ en nờ là khác hẳn nghĩa: {en}",
           "en": [
@@ -97,8 +119,8 @@
           "id": "ask",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu này điền từ nào? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -112,7 +134,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -120,8 +144,8 @@
           "id": "reveal",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Đáp án đúng là phòng *nhân sự*, tức là {en}",
           "en": [
             {
@@ -154,6 +178,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "note": "personnel = NHÂN SỰ",
         "note2": "personal = CÁ NHÂN"
       },
@@ -163,8 +189,8 @@
           "id": "n",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Mẹo nhớ nè, từ đúng có thêm một chữ n, như thêm *nhiều nhân viên*, nên là nhân sự.",
           "tts": "Mẹo nhớ nè, từ đúng có thêm một chữ en nờ, như thêm nhiều nhân viên, nên là nhân sự.",
           "cues": [
@@ -186,8 +212,8 @@
           "id": "p",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Còn từ còn lại nghĩa là *cá nhân*, ví dụ như: {en}",
           "en": [
             {
@@ -207,8 +233,8 @@
           "id": "stress",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Hai từ này đọc cũng khác nhau nha, nghe nè: {en} {en}",
           "en": [
             {
@@ -230,6 +256,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "personnel = nhân sự",
           "rows": [
@@ -245,8 +273,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Gặp từ nào hay nhầm, cậu tra trên *langoo.org*, bấm lưu vào sổ tay để được nhắc ôn nha!",
           "tts": "Gặp từ nào hay nhầm, cậu tra trên langoo.org, bấm lưu vào sổ tay để được nhắc ôn nha!",
           "cues": [
@@ -256,8 +284,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

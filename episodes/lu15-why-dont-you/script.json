@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "Why don't you join us for lunch?",
@@ -45,6 +46,26 @@
           "trap": 0,
           "trapWords": [
             "Why"
+          ],
+          "bg": "episodes/lu-toeic/art/bg_lu15.png",
+          "props": [
+            {
+              "img": "prop_phone",
+              "x": 770,
+              "y": 190,
+              "w": 270,
+              "motion": "pop",
+              "idle": "ring"
+            },
+            {
+              "img": "mg_lunch",
+              "x": 560,
+              "y": 1130,
+              "w": 420,
+              "motion": "slideR",
+              "idle": "float",
+              "when": "reveal"
+            }
           ]
         },
         "lines": [
@@ -63,8 +84,8 @@
           "id": "hook",
           "po": "shock",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "Hỏi why mà *đừng trả lời because*!",
           "tts": "Hỏi quai mà đừng trả lời bi cốt!",
           "en": [
@@ -104,8 +125,8 @@
           "id": "listen",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Giờ tới ba đáp án nè, cậu nghe thật kỹ nha.",
           "en": [
             {
@@ -140,8 +161,8 @@
           "id": "ask",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -155,7 +176,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -163,8 +186,8 @@
           "id": "reveal",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Rồi, đáp án đúng của câu này là *B*: {en}",
           "tts": "Rồi, đáp án đúng của câu này là câu bê: {en}",
           "en": [
@@ -193,6 +216,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "note": "Why don't you…? = LỜI MỜI",
         "note2": "Because… = BẪY"
       },
@@ -202,8 +227,8 @@
           "id": "rule",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "{en} là *lời mời*, nghĩa là sao cậu không đi cùng tụi mình nhỉ.",
           "en": [
             {
@@ -229,8 +254,8 @@
           "id": "trap",
           "po": "laugh",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Nên ai chọn câu A có chữ {en} là dính bẫy, mời đi ăn chứ đâu có hỏi lý do.",
           "tts": "Nên ai chọn câu a có chữ {en} là dính bẫy, mời đi ăn chứ đâu có hỏi lý do.",
           "en": [
@@ -263,6 +288,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "Why don't you…? = lời mời",
           "rows": [
@@ -278,8 +305,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Cậu chọn đúng không? Part 2 có hai trăm hai mươi lăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 2 nha!",
           "tts": "Cậu chọn đúng không? Pát hai có hai trăm hai mươi lăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát hai nha!",
           "cues": [
@@ -289,8 +316,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

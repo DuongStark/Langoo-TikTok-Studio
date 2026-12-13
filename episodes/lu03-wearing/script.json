@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "He's wearing glasses.",
@@ -49,6 +50,28 @@
               "y": 0.25,
               "r": 0.11
             }
+          ],
+          "bg": "episodes/lu-toeic/art/bg_test.png",
+          "props": [
+            {
+              "img": "prop_magnifier",
+              "x": 600,
+              "y": 120,
+              "w": 300,
+              "motion": "slideR",
+              "idle": "float",
+              "when": "mark",
+              "front": true
+            },
+            {
+              "img": "prop_glasses",
+              "x": 700,
+              "y": 1340,
+              "w": 300,
+              "motion": "pop",
+              "idle": "swing",
+              "when": "rule"
+            }
           ]
         },
         "lines": [
@@ -67,8 +90,8 @@
           "id": "hook",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "Nhìn tranh nè, *bẫy* nằm ở đúng một chữ!",
           "cues": [
             {
@@ -101,8 +124,8 @@
           "id": "listen",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Giờ tới ba đáp án nè, cậu nghe thật kỹ nha.",
           "en": [
             {
@@ -137,8 +160,8 @@
           "id": "ask",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -152,7 +175,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -160,8 +185,8 @@
           "id": "reveal",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Rồi, đáp án đúng của câu này là *B*: {en}",
           "tts": "Rồi, đáp án đúng của câu này là câu bê: {en}",
           "en": [
@@ -190,6 +215,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "zoomMark": 0,
         "note": "wearing = ĐEO SẴN",
         "note2": "putting on = ĐANG ĐEO VÀO"
@@ -200,8 +227,8 @@
           "id": "rule",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "{en} là *đang đeo sẵn* trên mặt, còn {en} là đang làm động tác đeo vào.",
           "en": [
             {
@@ -236,8 +263,8 @@
           "id": "trap",
           "po": "laugh",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Tay anh ấy đang cầm tờ giấy, đâu có chạm vào kính, nên câu A sai.",
           "tts": "Tay anh ấy đang cầm tờ giấy, đâu có chạm vào kính, nên câu a sai.",
           "cues": [
@@ -253,8 +280,8 @@
           "id": "cup",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Còn câu C, ly cà phê có trên bàn nhưng anh ấy *không uống*.",
           "tts": "Còn câu xê, ly cà phê có trên bàn nhưng anh ấy không uống.",
           "cues": []
@@ -269,6 +296,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "wearing ≠ putting on",
           "rows": [
@@ -284,8 +313,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Cậu chọn đúng không? Part 1 có năm mươi tư tranh như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 1 nha!",
           "tts": "Cậu chọn đúng không? Pát một có năm mươi tư tranh như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát một nha!",
           "cues": [
@@ -295,8 +324,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

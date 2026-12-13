@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "When is the meeting?",
@@ -45,6 +46,36 @@
           "trap": 0,
           "trapWords": [
             "When"
+          ],
+          "bg": "episodes/lu-toeic/art/bg_lu07.png",
+          "props": [
+            {
+              "img": "prop_phone",
+              "x": 770,
+              "y": 190,
+              "w": 270,
+              "motion": "pop",
+              "idle": "ring"
+            },
+            {
+              "img": "prop_clock",
+              "x": 640,
+              "y": 1120,
+              "w": 300,
+              "motion": "pop",
+              "idle": "swing",
+              "when": "rule"
+            },
+            {
+              "img": "prop_door",
+              "x": 380,
+              "y": 1080,
+              "w": 230,
+              "motion": "slideR",
+              "idle": "none",
+              "when": "trap",
+              "until": "@outro"
+            }
           ]
         },
         "lines": [
@@ -63,8 +94,8 @@
           "id": "hook",
           "po": "shock",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "Nghe nhầm một chữ đầu tiên là *mất điểm* luôn!",
           "en": [
             {
@@ -103,8 +134,8 @@
           "id": "listen",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Giờ tới ba đáp án nè, cậu nghe thật kỹ nha.",
           "en": [
             {
@@ -139,8 +170,8 @@
           "id": "ask",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -154,7 +185,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -162,8 +195,8 @@
           "id": "reveal",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Rồi, đáp án đúng của câu này là *B*: {en}",
           "tts": "Rồi, đáp án đúng của câu này là câu bê: {en}",
           "en": [
@@ -192,6 +225,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "note": "When = KHI NÀO → GIỜ",
         "note2": "Where = Ở ĐÂU → NƠI"
       },
@@ -201,8 +236,8 @@
           "id": "rule",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Chữ đầu tiên của câu hỏi là {en}, hỏi *khi nào*, nên phải trả lời thời gian.",
           "en": [
             {
@@ -228,8 +263,8 @@
           "id": "trap",
           "po": "laugh",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Bạn nào lỡ nghe nhầm thành {en}, hỏi ở đâu, là chọn ngay câu A, phòng số ba.",
           "tts": "Bạn nào lỡ nghe nhầm thành {en}, hỏi ở đâu, là chọn ngay câu a, phòng số ba.",
           "en": [
@@ -262,6 +297,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "Nghe kỹ chữ đầu tiên",
           "rows": [
@@ -277,8 +314,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Cậu chọn đúng không? Part 2 có hai trăm hai mươi lăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 2 nha!",
           "tts": "Cậu chọn đúng không? Pát hai có hai trăm hai mươi lăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát hai nha!",
           "cues": [
@@ -288,8 +325,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "Who's in charge of the budget?",
@@ -45,6 +46,35 @@
           "trap": 2,
           "trapWords": [
             "budget"
+          ],
+          "bg": "episodes/lu-toeic/art/bg_lu11.png",
+          "props": [
+            {
+              "img": "prop_phone",
+              "x": 770,
+              "y": 190,
+              "w": 270,
+              "motion": "pop",
+              "idle": "ring"
+            },
+            {
+              "img": "mg_coins",
+              "x": 620,
+              "y": 1160,
+              "w": 340,
+              "motion": "drop",
+              "idle": "shake",
+              "when": "trap"
+            },
+            {
+              "img": "mg_folder",
+              "x": 420,
+              "y": 1150,
+              "w": 220,
+              "motion": "pop",
+              "idle": "none",
+              "when": "rule"
+            }
           ]
         },
         "lines": [
@@ -63,8 +93,8 @@
           "id": "hook",
           "po": "laugh",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "Câu này đáp án lại là *câu vòng vo* nhất!",
           "en": [
             {
@@ -103,8 +133,8 @@
           "id": "listen",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Giờ tới ba đáp án nè, cậu nghe thật kỹ nha.",
           "en": [
             {
@@ -139,8 +169,8 @@
           "id": "ask",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -154,7 +184,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -162,8 +194,8 @@
           "id": "reveal",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Rồi, đáp án đúng của câu này là *B*: {en}",
           "tts": "Rồi, đáp án đúng của câu này là câu bê: {en}",
           "en": [
@@ -192,6 +224,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "note": "TRẢ LỜI GIÁN TIẾP VẪN ĐÚNG",
         "note2": "CÙNG CHỦ ĐỀ ≠ ĐÚNG"
       },
@@ -201,8 +235,8 @@
           "id": "rule",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Hỏi ai phụ trách, trả lời *hỏi Tom bên tài chính*, vẫn là chỉ ra một người.",
           "cues": [
             {
@@ -217,8 +251,8 @@
           "id": "trap",
           "po": "laugh",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu C nhắc tới tiền vì nghe chữ {en}, nhưng câu hỏi đâu có hỏi *bao nhiêu*.",
           "tts": "Câu xê nhắc tới tiền vì nghe chữ {en}, nhưng câu hỏi đâu có hỏi bao nhiêu.",
           "en": [
@@ -257,6 +291,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "Part 2: câu vòng vo vẫn đúng",
           "rows": [
@@ -272,8 +308,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Cậu chọn đúng không? Part 2 có hai trăm hai mươi lăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 2 nha!",
           "tts": "Cậu chọn đúng không? Pát hai có hai trăm hai mươi lăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát hai nha!",
           "cues": [
@@ -283,8 +319,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

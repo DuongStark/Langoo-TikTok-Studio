@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "Some chairs have been stacked.",
@@ -49,6 +50,19 @@
               "y": 0.55,
               "r": 0.11
             }
+          ],
+          "bg": "episodes/lu-toeic/art/bg_test.png",
+          "props": [
+            {
+              "img": "prop_magnifier",
+              "x": 700,
+              "y": 300,
+              "w": 300,
+              "motion": "slideR",
+              "idle": "float",
+              "when": "mark",
+              "front": true
+            }
           ]
         },
         "lines": [
@@ -67,8 +81,8 @@
           "id": "hook",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "Phòng này không có ai cả, vậy *chọn câu nào*?",
           "cues": [
             {
@@ -101,8 +115,8 @@
           "id": "listen",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Giờ tới ba đáp án nè, cậu nghe thật kỹ nha.",
           "en": [
             {
@@ -137,8 +151,8 @@
           "id": "ask",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -152,7 +166,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -160,8 +176,8 @@
           "id": "reveal",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Rồi, đáp án đúng của câu này là *B*: {en}",
           "tts": "Rồi, đáp án đúng của câu này là câu bê: {en}",
           "en": [
@@ -190,6 +206,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "zoomMark": 0,
         "note": "being + V3 = ĐANG CÓ NGƯỜI LÀM",
         "note2": "have been + V3 = ĐÃ XONG"
@@ -200,8 +218,8 @@
           "id": "rule",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "{en} nghĩa là *đang có người xếp*, mà trong tranh không có ai hết.",
           "en": [
             {
@@ -233,8 +251,8 @@
           "id": "done",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Còn đáp án đúng là câu B: {en}, nghĩa là *đã xếp xong* rồi, đúng y như tranh.",
           "tts": "Còn đáp án đúng là câu bê: {en}, nghĩa là đã xếp xong rồi, đúng y như tranh.",
           "en": [
@@ -255,8 +273,8 @@
           "id": "c",
           "po": "laugh",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu C cũng sai luôn, phòng trống thì lấy đâu ra người ngồi.",
           "tts": "Câu xê cũng sai luôn, phòng trống thì lấy đâu ra người ngồi.",
           "cues": []
@@ -271,6 +289,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "Tranh không có người?",
           "rows": [
@@ -286,8 +306,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Cậu chọn đúng không? Part 1 có năm mươi tư tranh như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 1 nha!",
           "tts": "Cậu chọn đúng không? Pát một có năm mươi tư tranh như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát một nha!",
           "cues": [
@@ -297,8 +317,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

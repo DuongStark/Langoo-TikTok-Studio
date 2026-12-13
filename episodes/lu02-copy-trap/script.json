@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "Where's the copy machine?",
@@ -45,6 +46,27 @@
           "trap": 0,
           "trapWords": [
             "copy"
+          ],
+          "bg": "episodes/lu-toeic/art/bg_lu02.png",
+          "props": [
+            {
+              "img": "prop_phone",
+              "x": 770,
+              "y": 190,
+              "w": 270,
+              "motion": "pop",
+              "idle": "ring"
+            },
+            {
+              "img": "prop_copies",
+              "x": 520,
+              "y": 1120,
+              "w": 460,
+              "motion": "fly",
+              "idle": "float",
+              "when": "trap",
+              "front": true
+            }
           ]
         },
         "lines": [
@@ -63,8 +85,8 @@
           "id": "hook",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "Nghe kỹ nha, câu TOEIC này *bẫy ở đâu*?",
           "tts": "Nghe kỹ nha, câu tô ích này bẫy ở đâu?",
           "en": [
@@ -104,8 +126,8 @@
           "id": "listen",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Giờ tới ba đáp án nè, cậu nghe thật kỹ nha.",
           "en": [
             {
@@ -140,8 +162,8 @@
           "id": "ask",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -155,7 +177,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -163,8 +187,8 @@
           "id": "reveal",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Rồi, đáp án đúng của câu này là *B*: {en}",
           "tts": "Rồi, đáp án đúng của câu này là câu bê: {en}",
           "en": [
@@ -193,6 +217,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "note": "ÂM GIỐNG CÂU HỎI = BẪY",
         "note2": "Where → NƠI CHỐN"
       },
@@ -202,8 +228,8 @@
           "id": "trap",
           "po": "laugh",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Đáp án A nghe có âm rất giống câu hỏi: {en}, nên nhiều bạn chọn theo tai là dính bẫy.",
           "tts": "Đáp án a nghe có âm rất giống câu hỏi: {en}, nên nhiều bạn chọn theo tai là dính bẫy.",
           "en": [
@@ -236,8 +262,8 @@
           "id": "rule",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Nhưng câu hỏi bắt đầu bằng {en}, tức là hỏi *ở đâu*, nên phải trả lời một nơi chốn.",
           "en": [
             {
@@ -263,6 +289,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "Part 2: đừng chọn theo âm giống",
           "rows": [
@@ -278,8 +306,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Cậu chọn đúng không? Part 2 có hai trăm hai mươi lăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 2 nha!",
           "tts": "Cậu chọn đúng không? Pát hai có hai trăm hai mươi lăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát hai nha!",
           "cues": [
@@ -289,8 +317,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

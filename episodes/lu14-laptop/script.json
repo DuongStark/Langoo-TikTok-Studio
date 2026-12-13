@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "She's holding a cup.",
@@ -49,6 +50,28 @@
               "y": 0.82,
               "r": 0.13
             }
+          ],
+          "bg": "episodes/lu-toeic/art/bg_test.png",
+          "props": [
+            {
+              "img": "prop_magnifier",
+              "x": 380,
+              "y": 520,
+              "w": 300,
+              "motion": "slideR",
+              "idle": "float",
+              "when": "mark",
+              "front": true
+            },
+            {
+              "img": "prop_mug",
+              "x": 760,
+              "y": 1360,
+              "w": 220,
+              "motion": "pop",
+              "idle": "float",
+              "when": "rule2"
+            }
           ]
         },
         "lines": [
@@ -67,8 +90,8 @@
           "id": "hook",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "Tranh có laptop hẳn hoi mà chọn câu laptop vẫn *sai*?",
           "tts": "Tranh có láp tóp hẳn hoi mà chọn câu láp tóp vẫn sai?",
           "cues": [
@@ -102,8 +125,8 @@
           "id": "listen",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Giờ tới ba đáp án nè, cậu nghe thật kỹ nha.",
           "en": [
             {
@@ -138,8 +161,8 @@
           "id": "ask",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu nào đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -153,7 +176,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -161,8 +186,8 @@
           "id": "reveal",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Rồi, đáp án đúng của câu này là *B*: {en}",
           "tts": "Rồi, đáp án đúng của câu này là câu bê: {en}",
           "en": [
@@ -191,6 +216,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "zoomMark": 0,
         "note": "closing = ĐANG GẬP",
         "note2": "CÓ ĐỒ VẬT ≠ ĐÚNG HÀNH ĐỘNG"
@@ -201,8 +228,8 @@
           "id": "rule",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Laptop đang *gập lại*, tay cô ấy ôm cốc, nên câu A gõ phím là sai.",
           "tts": "Láp tóp đang gập lại, tay cô ấy ôm cốc, nên câu a gõ phím là sai.",
           "cues": [
@@ -224,8 +251,8 @@
           "id": "c",
           "po": "laugh",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu C nói cô ấy *đang gập* laptop, mà laptop gập sẵn rồi, có ai đang gập đâu.",
           "tts": "Câu xê nói cô ấy đang gập láp tóp, mà láp tóp gập sẵn rồi, có ai đang gập đâu.",
           "cues": [
@@ -241,8 +268,8 @@
           "id": "rule2",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Nhớ nha: có đồ vật trong tranh *chưa chắc* đúng hành động.",
           "cues": [
             {
@@ -263,6 +290,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "Nhìn hành động, không chỉ đồ vật",
           "rows": [
@@ -278,8 +307,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Cậu chọn đúng không? Part 1 có năm mươi tư tranh như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 1 nha!",
           "tts": "Cậu chọn đúng không? Pát một có năm mươi tư tranh như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát một nha!",
           "cues": [
@@ -289,8 +318,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

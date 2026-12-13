@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "attend the training session",
@@ -41,7 +42,27 @@
           ],
           "answer": 0,
           "clue": "session",
-          "trap": 2
+          "trap": 2,
+          "bg": "episodes/lu-toeic/art/bg_lu20.png",
+          "props": [
+            {
+              "img": "prop_lanyard",
+              "x": 700,
+              "y": 1080,
+              "w": 260,
+              "motion": "pop",
+              "idle": "swing"
+            },
+            {
+              "img": "prop_clipboard",
+              "x": 470,
+              "y": 1060,
+              "w": 250,
+              "motion": "slideR",
+              "idle": "float",
+              "when": "to"
+            }
+          ]
         },
         "lines": [
           {
@@ -59,8 +80,8 @@
           "id": "hook",
           "po": "shock",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "{en}? Dịch từng chữ là *sai* đó!",
           "en": [
             {
@@ -93,8 +114,8 @@
           "id": "ask",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Chỗ trống điền gì mới đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -108,7 +129,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -116,8 +139,8 @@
           "id": "reveal",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Rồi, đáp án đúng của câu này là *A*: {en}",
           "tts": "Rồi, đáp án đúng của câu này là câu a: {en}",
           "en": [
@@ -139,8 +162,8 @@
           "id": "read",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Đọc nguyên cả câu cho cậu nghe nè: {en}, nghĩa là toàn bộ nhân viên phải *tham dự buổi đào tạo*.",
           "en": [
             {
@@ -159,6 +182,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "note": "attend + SỰ KIỆN",
         "note2": "attend to = XỬ LÝ, LO LIỆU"
       },
@@ -168,8 +193,8 @@
           "id": "rule",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "{en} đi thẳng với sự kiện, *không cần giới từ*: {en}",
           "en": [
             {
@@ -198,8 +223,8 @@
           "id": "to",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Còn nếu thêm chữ to thành {en}, lại là nghĩa khác hẳn, *xử lý, lo liệu*, ví dụ: {en}",
           "tts": "Còn nếu thêm chữ tu thành {en}, lại là nghĩa khác hẳn, xử lý, lo liệu, ví dụ: {en}",
           "en": [
@@ -229,6 +254,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "attend + sự kiện",
           "rows": [
@@ -244,8 +271,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Cậu chọn đúng không? Part 5 có ba trăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 5 nha!",
           "tts": "Cậu chọn đúng không? Pát năm có ba trăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát năm nha!",
           "cues": [
@@ -255,8 +282,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

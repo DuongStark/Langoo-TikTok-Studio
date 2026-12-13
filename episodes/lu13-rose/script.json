@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "Sales rose by 10%.",
@@ -41,7 +42,28 @@
           ],
           "answer": 0,
           "clue": "by",
-          "trap": 1
+          "trap": 1,
+          "bg": "episodes/lu-toeic/art/bg_lu13.png",
+          "props": [
+            {
+              "img": "mg_chart_up",
+              "x": 600,
+              "y": 1020,
+              "w": 400,
+              "motion": "rise",
+              "idle": "float",
+              "when": "reveal"
+            },
+            {
+              "img": "prop_pricetag",
+              "x": 420,
+              "y": 1180,
+              "w": 240,
+              "motion": "pop",
+              "idle": "swing",
+              "when": "ra"
+            }
+          ]
         },
         "lines": [
           {
@@ -59,8 +81,8 @@
           "id": "hook",
           "po": "shock",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "*Sai* liền nếu cậu chọn đáp án {en}",
           "en": [
             {
@@ -93,8 +115,8 @@
           "id": "ask",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Chỗ trống điền gì mới đúng? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -108,7 +130,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -116,8 +140,8 @@
           "id": "reveal",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Rồi, đáp án đúng của câu này là *A*: {en}",
           "tts": "Rồi, đáp án đúng của câu này là câu a: {en}",
           "en": [
@@ -139,8 +163,8 @@
           "id": "read",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Đọc nguyên cả câu cho cậu nghe nè: {en}, nghĩa là doanh số *tăng mười phần trăm* quý trước.",
           "en": [
             {
@@ -159,6 +183,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "note": "rise = TỰ TĂNG",
         "note2": "raise + CÁI GÌ ĐÓ"
       },
@@ -168,8 +194,8 @@
           "id": "rule",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "{en} nghĩa là *tự tăng*, phía sau không cần tân ngữ. Mà ở đây sau chỗ trống không có tân ngữ nào cả.",
           "en": [
             {
@@ -195,8 +221,8 @@
           "id": "ra",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Còn từ bẫy kia là {en}, nghĩa là *nâng một cái gì đó lên*, ví dụ: {en}",
           "en": [
             {
@@ -225,6 +251,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "rise ≠ raise",
           "rows": [
@@ -240,8 +268,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Cậu chọn đúng không? Part 5 có ba trăm câu như vậy trên *langoo.org*, mục Luyện thi, chọn TOEIC Part 5 nha!",
           "tts": "Cậu chọn đúng không? Pát năm có ba trăm câu như vậy trên langoo.org, mục Luyện thi, chọn tô ích pát năm nha!",
           "cues": [
@@ -251,8 +279,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

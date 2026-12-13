@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_quiz_tick",
   "word": {
     "jp": "advice / advise",
@@ -41,7 +42,27 @@
           "diff": [
             4
           ],
-          "clue": "some"
+          "clue": "some",
+          "bg": "episodes/lu-toeic/art/bg_lu17.png",
+          "props": [
+            {
+              "img": "prop_tea",
+              "x": 680,
+              "y": 1130,
+              "w": 300,
+              "motion": "pop",
+              "idle": "float"
+            },
+            {
+              "img": "prop_bulb",
+              "x": 700,
+              "y": 900,
+              "w": 220,
+              "motion": "pop",
+              "idle": "swing",
+              "when": "c"
+            }
+          ]
         },
         "lines": [
           {
@@ -59,8 +80,8 @@
           "id": "hook",
           "po": "shock",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "*C hay S*, cậu chọn đúng không: {en}",
           "tts": "Xê hay ét, cậu chọn đúng không: {en}",
           "en": [
@@ -95,8 +116,8 @@
           "id": "ask",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Câu này điền từ nào? Cho cậu ba giây, dừng video lại mà chọn nha!",
           "cues": [],
           "countdown": 3
@@ -110,7 +131,9 @@
         "set": "lu_toeic",
         "phase": "reveal",
         "noEndHold": true,
-        "noSceneSfx": true
+        "noSceneSfx": true,
+        "transition": "zoom",
+        "transitionColor": "#F2B53A"
       },
       "start": [],
       "beats": [
@@ -118,8 +141,8 @@
           "id": "reveal",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Trước chỗ trống là từ chỉ số lượng, nên phải điền một *danh từ*. Đáp án là {en}",
           "en": [
             {
@@ -152,6 +175,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "note": "advice = LỜI KHUYÊN (danh từ)",
         "note2": "advise = KHUYÊN (động từ)"
       },
@@ -161,8 +186,8 @@
           "id": "c",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "{en} với chữ C là *lời khuyên*, danh từ, đọc cuối gió nhẹ.",
           "tts": "{en} với chữ xê là lời khuyên, danh từ, đọc cuối gió nhẹ.",
           "en": [
@@ -189,8 +214,8 @@
           "id": "s",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Còn từ viết bằng chữ S là {en}, nghĩa là *khuyên*, là động từ, đọc cuối rung, ví dụ: {en}",
           "tts": "Còn từ viết bằng chữ ét là {en}, nghĩa là khuyên, là động từ, đọc cuối rung, ví dụ: {en}",
           "en": [
@@ -220,6 +245,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "advice (n) · advise (v)",
           "rows": [
@@ -235,8 +262,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Gặp từ nào hay nhầm, cậu tra trên *langoo.org*, bấm lưu vào sổ tay để được nhắc ôn nha!",
           "tts": "Gặp từ nào hay nhầm, cậu tra trên langoo.org, bấm lưu vào sổ tay để được nhắc ôn nha!",
           "cues": [
@@ -246,8 +273,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }

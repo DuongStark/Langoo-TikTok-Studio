@@ -7,6 +7,7 @@
   "host": "lu",
   "voice": "lu-f5",
   "audioV5": true,
+  "maxPauseSec": 0.42,
   "bgm": "po_ramen_lofi",
   "word": {
     "jp": "rice · rise · right",
@@ -49,6 +50,39 @@
               "ipa": "/raɪt/",
               "vi": "rai"
             }
+          ],
+          "bg": "episodes/lu-toeic/art/bg_lu06.png",
+          "props": [
+            {
+              "img": "prop_rice",
+              "x": 640,
+              "y": 960,
+              "w": 330,
+              "motion": "drop",
+              "idle": "float",
+              "when": "w0",
+              "until": "w1"
+            },
+            {
+              "img": "mg_arrow_up",
+              "x": 680,
+              "y": 930,
+              "w": 260,
+              "motion": "rise",
+              "idle": "float",
+              "when": "w1",
+              "until": "w2"
+            },
+            {
+              "img": "prop_check",
+              "x": 660,
+              "y": 960,
+              "w": 300,
+              "motion": "pop",
+              "idle": "swing",
+              "when": "w2",
+              "until": "repeat"
+            }
           ]
         },
         "lines": [
@@ -67,8 +101,8 @@
           "id": "hook",
           "po": "shock",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.1,
+          "speed": 1.0,
+          "gap": 0.25,
           "say": "Ba từ này mà *đọc y hệt nhau* là người nghe hiểu sai đó!",
           "cues": [
             {
@@ -102,8 +136,8 @@
           "id": "listen",
           "po": "think",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Cậu nghe người bản xứ đọc ba từ này nè.",
           "en": [
             {
@@ -136,8 +170,8 @@
           "id": "ask",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Ba từ này khác nhau ở chỗ nào? Cho cậu ba giây nha!",
           "cues": [],
           "countdown": 3
@@ -152,6 +186,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "word": 0
       },
       "start": [],
@@ -160,8 +196,8 @@
           "id": "w0",
           "po": "eureka",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Khác nhau ở *âm cuối*. Từ đầu là {en}, nghĩa là gạo, cuối từ có hơi gió xì nhẹ.",
           "en": [
             {
@@ -194,6 +230,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "word": 1
       },
       "start": [],
@@ -202,8 +240,8 @@
           "id": "w1",
           "po": "point",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Từ thứ hai mình vừa nghe là {en}, nghĩa là *tăng lên*, cuối từ rung nhẹ như tiếng con ong.",
           "en": [
             {
@@ -229,6 +267,8 @@
         "phase": "why",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "slash",
+        "transitionColor": "#F2B53A",
         "word": 2
       },
       "start": [],
@@ -237,8 +277,8 @@
           "id": "w2",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Còn từ cuối cùng là {en}, nghĩa là *đúng*, cuối từ chặn hơi lại, nghe gọn như chữ tờ.",
           "en": [
             {
@@ -277,8 +317,8 @@
           "id": "repeat",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.05,
-          "gap": 0.12,
+          "speed": 0.98,
+          "gap": 0.32,
           "say": "Giờ cậu đọc theo người bản xứ một lượt nha, đọc to lên.",
           "en": [
             {
@@ -303,6 +343,8 @@
         "phase": "outro",
         "noEndHold": true,
         "noSceneSfx": true,
+        "transition": "iris",
+        "transitionColor": "#F2B53A",
         "summary": {
           "title": "Đừng nuốt âm cuối!",
           "rows": [
@@ -319,8 +361,8 @@
           "id": "cta",
           "po": "cheer",
           "pan": -0.1,
-          "speed": 1.07,
-          "gap": 0.12,
+          "speed": 1.0,
+          "gap": 0.3,
           "say": "Từ nào không chắc cách đọc, cậu tra trên *langoo.org*, bấm loa nghe và xem phiên âm nha!",
           "tts": "Từ nào không chắc cách đọc, cậu tra trên langoo.org, bấm loa nghe và xem phiên âm nha!",
           "cues": [
@@ -330,8 +372,7 @@
               "sfx": "jingle_langoo",
               "vol": 0.75
             }
-          ],
-          "pace": "tight"
+          ]
         }
       ]
     }
