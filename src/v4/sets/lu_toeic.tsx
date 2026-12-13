@@ -381,7 +381,7 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
       const letters = [...w];
       const x0 = 540 - (letters.length * (s + 8)) / 2;
       return letters.map((c, i) => {
-        const drop = phase === 'hook' ? sp(f, scene.from + wi * 6 + i * 2, fps, 300, 13) : 1;
+        const drop = 1;
         const hot = (q.diff ?? []).includes(i) && f >= C.at('flip') ? Math.min(1, sp(f, C.at('flip'), fps, 260, 12)) : 0;
         return <Tile key={`${wi}-${i}`} c={c} x={x0 + i * (s + 8)} y={racks[wi]} s={s} hot={hot} drop={drop} f={f} />;
       });
@@ -405,7 +405,8 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
       </>
     );
     cdPos = { x: 960, y: 300 };
-    noteY = 1110;
+    noteY = 730;
+    luPos = { left: -100, top: phase === 'hook' ? 1150 : 1090, size: 560, flip: false };
   } else if (mode === 'pron') {
     const words = q.pron ?? [];
     const wi: number = scene.props?.word ?? 0;
@@ -418,13 +419,13 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
     body = (
       <>
         {showList ? (
-          <div style={{ position: 'absolute', left: 60, right: 60, top: 260, display: 'flex', flexDirection: 'column', gap: 26, alignItems: 'center' }}>
+          <div style={{ position: 'absolute', left: 60, right: 60, top: 190, display: 'flex', flexDirection: 'column', gap: 10, alignItems: 'center' }}>
             {words.map((x, i) => {
-              const p = sp(f, scene.from + i * 8, fps, 280, 14);
+              const p = phase === 'hook' ? 1 : sp(f, scene.from + i * 8, fps, 280, 14);
               const hot = (beat.en ?? []).some((e, k) => enChoice[k] === i && f >= e.from && f < e.to);
               return (
                 <div key={i} style={{ display: 'flex', alignItems: 'baseline', gap: 30, opacity: Math.min(1, p * 2), transform: `scale(${hot ? 1.08 : 1})` }}>
-                  <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 110, color: hot ? AMBER : '#FFFFFF', WebkitTextStroke: `8px ${INK}`, paintOrder: 'stroke fill' }}>{x.w}</div>
+                  <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 104, color: hot ? AMBER : '#FFFFFF', WebkitTextStroke: `8px ${INK}`, paintOrder: 'stroke fill' }}>{x.w}</div>
                   <div style={{ fontFamily: '"Noto Sans", sans-serif', fontWeight: 700, fontSize: 52, color: CREAM }}>{x.ipa}</div>
                 </div>
               );
@@ -445,7 +446,7 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
             </div>
             <div style={{ marginTop: 30, display: 'inline-block', backgroundColor: CREAM, border: `5px solid ${INK}`, borderRadius: 16, padding: '8px 34px 4px', fontFamily: '"Noto Sans", sans-serif', fontWeight: 700, fontSize: 66, color: BLUE }}>{w.ipa}</div>
             {w.vi && (
-              <div style={{ marginTop: 34, fontFamily: FONT, fontWeight: 800, fontSize: 64, color: CREAM, opacity: sp(f, C.at('trap'), fps, 260, 14) }}>
+              <div style={{ marginTop: 34, fontFamily: FONT, fontWeight: 800, fontSize: 76, color: '#FFD9CF', opacity: sp(f, C.at('trap'), fps, 260, 14) }}>
                 <span style={{ textDecoration: `line-through 7px ${RED}` }}>{w.vi}</span>
               </div>
             )}
@@ -460,7 +461,7 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
   }
 
   const lines = tl.scenes[0].props?.lines ?? [];
-  const hookY = mode === 'p5' ? 120 : mode === 'p1' ? 990 : mode === 'pron' ? 760 : mode === 'vocab' ? 1100 : 660;
+  const hookY = mode === 'p5' ? 120 : mode === 'p1' ? 990 : mode === 'pron' ? 770 : mode === 'vocab' ? 1035 : 660;
   const showHookTitle = phase === 'hook' && lines.length > 0;
 
   return (
