@@ -55,11 +55,11 @@
           "props": [
             {
               "img": "prop_magnifier",
-              "x": 700,
-              "y": 300,
+              "x": 760,
+              "y": 492,
               "w": 300,
               "motion": "slideR",
-              "idle": "float",
+              "idle": "none",
               "when": "mark",
               "front": true
             }

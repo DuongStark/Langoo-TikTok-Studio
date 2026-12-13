@@ -562,7 +562,7 @@ const LuToeic: React.FC<SetProps> = ({ tl, scene, f, fps }) => {
   }
 
   const lines = tl.scenes[0].props?.lines ?? [];
-  const hookY = mode === 'p5' ? 940 : mode === 'p1' ? 990 : mode === 'pron' ? 770 : mode === 'vocab' ? 1035 : 660;
+  const hookY = mode === 'p5' ? 940 : mode === 'p1' ? 990 : mode === 'pron' ? 770 : mode === 'vocab' ? 1075 : 660;
   const showHookTitle = phase === 'hook' && lines.length > 0;
   const fx = q.fx ?? [];
   const nd = q.needle;

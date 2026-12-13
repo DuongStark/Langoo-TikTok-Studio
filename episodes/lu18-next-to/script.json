@@ -55,22 +55,23 @@
           "props": [
             {
               "img": "prop_magnifier",
-              "x": 640,
-              "y": 300,
-              "w": 320,
+              "x": 675,
+              "y": 425,
+              "w": 300,
               "motion": "slideR",
-              "idle": "float",
+              "idle": "none",
               "when": "mark",
               "front": true
             },
             {
               "img": "mg_wateringcan",
-              "x": 760,
-              "y": 1360,
-              "w": 230,
+              "x": 820,
+              "y": 150,
+              "w": 220,
               "motion": "pop",
               "idle": "shake",
-              "when": "c"
+              "when": "c",
+              "front": true
             }
           ]
         },

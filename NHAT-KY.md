@@ -14,9 +14,10 @@ Cách ghi:
 
 ## Trạng thái hiện tại
 
+* **Mở rộng quốc tế (TikTok + Instagram Reels, chủ kênh quyết 13/12):** nhắm người nói tiếng Anh học tiếng Nhật, lập tài khoản riêng, web langoo.org đã/sắp có bản tiếng Anh. Kế hoạch bản 1 ở `briefs/quoc-te.md` (3 series `en-*`, chọn giọng Pô tiếng Anh, khác biệt TikTok/IG, giờ đăng, việc phía web, studio cần sửa) — **chờ chủ kênh duyệt**, chưa sửa code/config.
 * **Kênh Cún Lu — đang dựng 20 tập đầu (lịch 15/12/2026 → 3/1/2027, 19:30 mỗi ngày, `briefs/cun-lu-20-tap-dau.md` bản 3):** 5 series mới (`bay-toeic-p5`, `bay-toeic-nghe`, `bay-toeic-tranh`, `tu-vung-toeic`, `doc-sai`, `minDurationSec: 24`). Kịch bản `episodes/lu01-highly` … `lu20-attend` sinh bằng `episodes/_gen/mk_lu.py` + `mk_lu_more.py` (sửa ở đó rồi chạy lại, đừng sửa tay script.json). Set chung `src/v4/sets/lu_toeic.tsx` (5 kiểu: màn hình máy tính P5, điện thoại bàn P2, tranh P1, chữ gỗ từ vựng, góc thu âm phát âm), không thanh/nhãn trên đỉnh theo yêu cầu chủ kênh. Tranh `public/episodes/lu-toeic/art/` vẽ bằng `gpt-6-luna` trên máy chính (`episodes/_gen/lu_art.json`). Giọng + build + render chạy trên Colab T4 (`. /content/lu_env.sh` trước lệnh studio: Whisper chạy CUDA, F5 fp16). Tài khoản langoo.org của studio: `~/.config/langoo-studio/account.json` (ngoài repo).
 * **Giọng Cún Lu chuyển sang F5-TTS (chủ kênh quyết 13/12):** tập Lu mới đặt `"voice": "lu-f5"` (khóa mới trong `studio.config.json → voices`, ref `voice-refs/lu-eleven-B.wav`; `shiba.voice` đã trỏ sang `lu-f5`). Khóa cũ `lu` (VieNeu) giữ nguyên cho 14 tập đã dựng để không phải tạo lại clip. ⚠ `refText` do Whisper chép rồi sửa tay (“nóng hổi”, “cày hết đống bài luôn”, “một nốt nhạc” là đoán) — chủ kênh cần nghe đối chiếu. Các tập Lu dựng trên **Colab T4** (phiên `lu`, SSH `colab-lu`, repo ở `/content/studio`, đồng bộ qua git remote `colab` → `colab-lu:/content/studio.git`; repo GitHub private nên không đưa token lên Colab). Dựng lại môi trường: `scripts/colab_setup.sh`. Phiên Colab mất ổ đĩa khi bị thu hồi — kéo `out/<id>/` về bằng `scp` ngay sau mỗi tập. Tắt máy: `colab stop lu`.
-* **Đang dựng 20 tập lịch 14/12/2026 → 2/1/2027 (mỗi ngày 1 video 11:30, `briefs/tuan-14-20-12-chu-de.md` bản 3).** Xong 16/20, đủ `out/<id>/`: jl01-ga-wa, ph01-neko-kaburu, da01-atsui, ph07-nengajo, ng02-chau, ph08-kamiza, bo01-thuy, ph05-kotatsumuri, jl03-aku-akeru, ph04-dotakyan, ng03-nakya, ph02-kusa, da03-au, ph10-yoiotoshi, bo05-tam, ph03-kidoku-suru, ng04-tte (= 17 kể cả ng04). Còn: `ph06-ikezu` (31/12), `jl05-kureru` (1/1), `ph09-oshi` (2/1) — kịch bản (episodes/_gen/mk_rest.py, đã sửa thêm nhịp trực tiếp trong script.json), tranh, set đã có; đang tạo giọng rồi build/render/qa/post. Set dùng chung: `ng_series`, `da_prism`, `storykit.tsx`, `cap.tsx`. Chưa up Drive.
+* **Đã dựng xong 20/20 tập lịch 14/12/2026 → 2/1/2027 (mỗi ngày 1 video 11:30, `briefs/tuan-14-20-12-chu-de.md` bản 3).** Đủ `out/<id>/` (mp4, sheet.jpg, frame0.jpg, post.md), qua Lint/Verify/QA: jl01-ga-wa, ph01-neko-kaburu, da01-atsui, ph07-nengajo (phải lên trước 20/12), ng02-chau, ph08-kamiza, bo01-thuy, ph05-kotatsumuri, jl03-aku-akeru, ph04-dotakyan, ng03-nakya, ph02-kusa, da03-au, ph10-yoiotoshi, bo05-tam, ph03-kidoku-suru, ng04-tte, ph06-ikezu, jl05-kureru, ph09-oshi. Việc còn lại cho chủ kênh: nghe lại các câu ⚠ ghi trong Lịch sử (nhiều nhất là tên miền “langgu.rg” và phiên âm Nhật), duyệt rồi mới up Drive / đăng. Chưa commit, chưa up Drive.
 * **Đổi hướng (chủ kênh quyết 12/12):** tệp khán giả TikTok đã đúng người học tiếng Nhật, nên mục tiêu chính chuyển sang **kéo người vào học trên langoo.org**, vẫn phải giữ chân người xem và vẫn giữ Pô. Trong giai đoạn chuyển đổi, tuần 14–20/12 làm **20 tập mới, không nối series cũ: 10 tập dạy trực diện (4 series, CTA chỉ đúng `/practice` hoặc `/dictionary`) + 10 tập hoạt hình cài tiếng Nhật** (猫をかぶる, 草, 既読スルー, ドタキャン/クリぼっち, こたつむり, Kyoto いけず, 年賀状, 上座, 推し, よいお年を). Kế hoạch ở `briefs/tuan-14-20-12-chu-de.md` (bản 3). **Chủ kênh đã duyệt danh sách 10 + 10 và chốt lịch: mỗi ngày 1 video lúc 11:30**, 20 tập chạy từ 14/12/2026 tới 2/1/2027 (bảng ngày trong brief). Việc kế tiếp: đăng ký series, sửa `schedule` trong `studio.config.json` và PLAYBOOK §4/§8 (đang ghi 2 video/ngày), viết kịch bản theo thứ tự ngày đăng. Tập thiệp Tết `ph07-nengajo` phải lên 17/12.
 * **Marathon Thuần 2D (Fable 5.2 `high`/`medium` + Gemini 2D + Carbon — 0% emoji, 0% AI slop, không Blender, Cún Lu chỉ cameo 1s duy nhất ở `vnjp02`, chủ kênh kích `/goal` sáng 06/12):**
   * **Tập #1 `d34-sayonara` (`noi-nhu-nguoi-nhat`, `day: 34`, *“Đừng nói Sayonara với sếp!”* — HOÀN THÀNH 2 VÒNG & ĐÃ UP DRIVE 3/3):** Trang truyện Manga đen trắng screentone Shonen Jump + đỏ son Vermilion + Mèo Pô nguyên màu (`src/v4/sets/d34_sayonara.tsx`, 3 tranh Gemini 2D trong `public/episodes/d34-sayonara/art/`). **36,8s** (`71,7 MB`), **−14,1 LUFS** (peak −2,4 dBFS), **hook motion `42,8%`** (≥ 12%), **đứng hình max `1,2s`**, **màn hình trống `15%`**, **5/5 giọng Nhật VOICEVOX 100%** (⚠ giữ nhắc nghe kiểm tai `[cta2]` `"langgu.rg"`), `Lint / Verify / QA / Post` **✓ ĐẠT**, đã soi 2 vòng `frame0.jpg` + `sheet.jpg` (Vòng 2 Fable `high` sửa giọt mồ hôi, làm mềm spotlight, thêm panel `why`, nâng cấp bóng đồng nghiệp ngược sáng manga, thay crossfade bằng cú quét trang chéo manga giữ `langoo.org` nét 100%). **Đã tải đủ 3/3 file lên Google Drive (`duongawshaha@gmail.com` → `Langoo-TikTok-Videos/d34-sayonara/`, ID `1rZwWJ5IQ3WusxZTJDiR1EWQmtyKhwWvA`)**.
@@ -117,6 +118,21 @@ Cách ghi:
 
 ## Lịch sử
 
+### 2026-12-13 (chiều) — Kênh Cún Lu: dựng 20 tập, làm lại theo kiểu Pô, chuyển render về máy chính
+
+* Chủ kênh duyệt bản 3 (`briefs/cun-lu-20-tap-dau.md`), đăng từ 15/12/2026, 19:30 mỗi ngày. Agent tạo tài khoản langoo.org (thông tin ở `~/.config/langoo-studio/account.json`, ngoài repo) và đọc API: TOEIC luyện riêng từng Part (Part 1: 54, Part 2: 225, Part 5: 300 câu, có audio), 18 đề đầy đủ, bộ từ mẫu tiếng Anh (TOEIC 450+/650+/800+…).
+* Chủ kênh dặn (13/12): giữ chân người xem; hiệu ứng đẹp nhưng không phân tâm; **không thanh trạng thái/nhãn thừa trên đỉnh video**; sau đó muốn video **động, đặc sắc, nhiều tranh như Pô** và chê bản đầu (một nền dùng chung cho cả series) chất lượng kém; chê **Lu nói nhanh, gấp**.
+* Làm lại: mỗi tập có nền vẽ riêng + 2–3 đạo cụ phản ứng theo lời (`episodes/_gen/lu_scene.py`, tranh `gpt-6-luna` qua `episodes/_gen/lu_art2.json`, đạo cụ màu xanh lá vẽ nền hồng `lu_art3.json` + `scripts/key_art.py --magenta`), máy quay kéo lùi ở hook và đẩy vào ở cú lật/khoanh, Lu trượt vào mỗi cảnh, nhảy khi lật đáp án; chuyển cảnh zoom/slash/iris. Nhịp: tốc độ 0,98–1,0, nghỉ 0,3s giữa nhịp, `maxPauseSec` 0,42 (tùy chọn mới theo tập trong `scripts/studio.py`).
+* Studio: `minDurationSec` theo series (Lu: 24s), `LANGOO_WHISPER_DEVICE=cuda`, `LANGOO_F5_FP16=1`, tiến trình TTS không nhận `LD_LIBRARY_PATH` của Whisper, Remotion concurrency = min(4, số CPU), `scripts/colab_setup.sh`.
+* Colab T4 bị thu hồi 3 lần trong ngày (mất một lượt giọng 20 tập). Chủ kênh quyết **render trên máy chính**, không dùng Colab nữa. Đã dừng hết phiên Colab (0 CU/giờ). Dựng ở máy chính bằng `out/lu_local.sh`, xếp hàng với việc của Pô qua `scripts/with_lock.sh`.
+* ⚠ Cần chủ kênh nghe: tên miền cuối tập (Whisper nghe “langgu.org”), “pát năm / tô ích”, `refText` của giọng `lu-f5`.
+
+### 2026-12-13 — Kế hoạch mở rộng quốc tế TikTok + IG (chờ duyệt)
+
+* Chủ kênh chốt: khán giả nói tiếng Anh học tiếng Nhật, tài khoản riêng, web đã/sắp có bản tiếng Anh, bước đầu chỉ viết kế hoạch.
+* Viết `briefs/quoc-te.md`. Kiểm trang chủ langoo.org lúc này vẫn `lang="vi"`, mô tả “Anh–Việt, Nhật–Việt” → ghi thành điều kiện phía web (trang `/en`, tra Nhật–Anh, utm) trước khi video nhắc web.
+* Chưa sửa code, config, chưa có kịch bản. Việc kế tiếp: chủ kênh duyệt series/giờ đăng, chọn giọng Pô tiếng Anh (A/B Kokoro vs ElevenLabs), trả lời các câu hỏi mở cuối brief.
+
 ### 2026-12-13 — Kế hoạch 20 tập đầu kênh Cún Lu (chờ duyệt)
 
 * Chủ kênh quyết: kênh Lu dạy trực diện kiểu hỏi đáp ngay từ đầu, tệp sinh viên + người đi làm, 1 tập/ngày 19:30, **bỏ `en01-pretty-petty`** làm 20 tập mới. langoo.org chỉ có hơn 30 bộ từ mẫu cố định — câu kết không được hứa bộ từ riêng từng tập.
@@ -131,6 +147,21 @@ Cách ghi:
 * Chạy thử trên Colab: `lint en01-pretty-petty` ✓; F5 giọng Lu chạy trên CUDA (~15 s/câu, file thử `out/lutest/lu_f5_test.wav` ở máy chính); Remotion render 90 khung en01 trong 78 s, khung hình khớp bản máy chính.
 * `remotion.config.ts`: concurrency = min(4, số CPU) vì Colab chỉ 2 vCPU (máy chính không đổi).
 * Việc còn lại: nghe đối chiếu `refText` và file thử giọng; Whisper verify vẫn chạy CPU (`studio.py` ép `device="cpu"`).
+
+### 2026-12-13 — Rà lại 20 tập: tên miền ở CTA, câu đọc hỏng, ảnh bìa
+
+* **Tên miền:** thử 6 cách viết `brand.urlSpoken` cho giọng F5. Cách hiện tại (“lan gu chấm o rờ gờ”) vẫn được máy nghe thành langgu.org; lỗi “langgu.rg” xảy ra khi ngay sau tên miền là chữ “rồi”, “nha”, “lưu”. Viết lại CTA của `ph04-dotakyan`, `ph05-kotatsumuri`, `ph09-oshi` để tên miền đứng trước “mà” hoặc dấu phẩy, tạo lại với 4 lần thử → cả 20 tập Verify không còn cảnh báo tên miền.
+* **Câu đọc hỏng:** “nghĩa y hệt” F5 luôn đọc thành “nghĩ y hệt” → đổi thành “ý nghĩa giống hệt” (`ng03-nakya`, `ng04-tte`); `jl05-kureru` đổi “nghĩa là bà cho tớ…” thành “tức là…”; CTA `da01-atsui`, `da03-au` đổi “Cậu gõ {ja}” thành “Cậu gõ chữ đọc là {ja}”. `da01-atsui` hạ âm lượng SFX vì peak −0,9 dBFS vượt chuẩn.
+* **Lint mới:** `studio lint` cảnh báo khi câu Việt đứng trước `{ja}` dưới 4 tiếng (F5 hay đọc hỏng).
+* **Ảnh bìa:** `ph09-oshi` cho chiếc taiyaki hiện rõ ngay khung đầu; `ng04-tte` phóng to điện thoại lon thành sợi dây nối từ tay Pô.
+* Cảnh báo còn lại đều là Whisper viết phiên âm Nhật (Doaga, Agemasita, yoyo to xì ô, double lưu) hoặc từ quá ngắn (あう) — giọng đúng, chỉ cần nghe lại một lượt.
+
+### 2026-12-13 — Xong 3 tập cuối: `ph06-ikezu` (31/12), `jl05-kureru` (1/1), `ph09-oshi` (2/1) → đủ 20/20 tập
+
+* `ph06-ikezu`: phố nhà gỗ Kyoto chạng vạng, thiệp washi 2 lớp nghĩa, kính lúp tròng đỏ quét qua lộ nghĩa thật (お上手にならはったなあ → ồn quá; ぶぶ漬けでもどうどす → về đi), có nhịp nhắc đây chỉ là kiểu nói đùa nổi tiếng. Set `ph06_kyoto.tsx`. 30,8s, hook motion 28,1%.
+* `jl05-kureru` (Bẫy Đề #3): tờ đề N4 + hộp quà bay theo 3 mũi tên くれる / あげる / もらう, kết bằng お年玉 cho mùng 1. Set `jl05_gift.tsx`. 35,5s, hook motion 18,3%. ⚠ `[ask]` 58% (phiên âm), `[otoshidama-2]` “nghĩ là… tới tiền ly xì” 62% → nghe lại.
+* `ph09-oshi`: khán đài concert, ngôi sao là chiếc taiyaki; 推し, 推し活, うちわ, 尊い. Set `ph09_concert.tsx`. 32,8s, hook motion 28,5%. ⚠ `[cta]` tên miền nghe thành “langgu.rg”.
+* Sự cố: chạy 3 tiến trình F5-TTS cùng lúc trên GTX 1660 (6 GB) làm cả ba treo (GPU 5,7 GB, không tiến triển 10 phút) → phải kill và chạy tuần tự. Về sau chỉ chạy tối đa 2 tiến trình giọng một lúc.
 
 ### 2026-12-12 — Tập 16 `ph03-kidoku-suru` (Chuyện Của Pô, đăng 29/12)
 

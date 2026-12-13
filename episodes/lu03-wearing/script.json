@@ -55,22 +55,23 @@
           "props": [
             {
               "img": "prop_magnifier",
-              "x": 600,
-              "y": 120,
+              "x": 415,
+              "y": 292,
               "w": 300,
               "motion": "slideR",
-              "idle": "float",
+              "idle": "none",
               "when": "mark",
               "front": true
             },
             {
               "img": "prop_glasses",
-              "x": 700,
-              "y": 1340,
-              "w": 300,
+              "x": 800,
+              "y": 150,
+              "w": 230,
               "motion": "pop",
               "idle": "swing",
-              "when": "rule"
+              "when": "trap",
+              "front": true
             }
           ]
         },
