@@ -24,13 +24,13 @@ const Ph09Concert: React.FC<SetProps> = (p) => {
   const reveal = C.at('reveal_star', 40);
   const bite = C.at('bite');
   const jx = shake(f, [reveal, bite], 6);
-  const starP = phase === 'hook' ? sp(f, reveal - 6, fps, 220, 12) : 1;
-  const bites = phase === 'story' && (beat.id === 'toutoi' || beat.id === 'payoff') && f >= bite ? 1 : 0;
+  const starP = phase === 'hook' ? Math.max(0.85, sp(f, reveal - 6, fps, 220, 12)) : 1;
+  const bites = phase === 'story' && (beat.id === 'toutoi' || beat.id === 'payoff' || beat.id === 'happy') && f >= bite ? 1 : 0;
   const confettiAt = C.at('toutoi_stamp');
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#0E0A1E', overflow: 'hidden' }}>
-      <Bg src={ART + 'bg_concert.png'} zoom={phase === 'hook' ? hookZoom(local, 1.5) : 1.04} dx={jx * 0.5} filter={phase === 'outro' ? 'brightness(0.55)' : undefined} />
+      <Bg src={ART + 'bg_concert.png'} zoom={phase === 'hook' ? hookZoom(local, 2.2) : 1.04} dx={jx * 0.5 + (phase === 'hook' ? Math.sin(local * 0.3) * 40 * Math.max(0, 1 - local / 60) : 0)} filter={phase === 'outro' ? 'brightness(0.55)' : undefined} />
       {/* sweeping spotlights */}
       <svg width="1080" height="1920" style={{ position: 'absolute', left: 0, top: 0, mixBlendMode: 'screen' }}>
         {[0, 1, 2].map((i) => {
@@ -53,14 +53,16 @@ const Ph09Concert: React.FC<SetProps> = (p) => {
       {phase === 'hook' && f >= reveal && <div style={{ position: 'absolute', left: 380, top: 400, fontFamily: HAND, fontWeight: 800, fontSize: 80, color: GOLD, WebkitTextStroke: `4px ${INK}`, paintOrder: 'stroke fill', transform: `rotate(-6deg) scale(${sp(f, reveal, fps, 320, 12)})` }}>IDOL?!</div>}
       {beat.id === 'oshi' && <WordCard p={sp(f, beat.ja?.from ?? beat.from, fps, 300, 14)} jp="推し" kana="おし" vi="NGƯỜI MÌNH MÊ NHẤT" glow={ja} color={PINK} ink={INK} bg={CREAM} size={130} />}
       {beat.id === 'katsu' && <WordCard p={sp(f, beat.ja?.from ?? beat.from, fps, 300, 14)} jp="推し活" kana="おしかつ" vi="ĐU IDOL" glow={ja} color={PINK} ink={INK} bg={CREAM} size={120} />}
+      {beat.id === 'fan' && <WordCard p={sp(f, C.at('fan_card'), fps, 300, 14)} jp="うちわ" vi="QUẠT CỔ VŨ" glow={ja} color={PINK} ink={INK} bg={CREAM} size={120} />}
+      {beat.id === 'happy' && <Note p={sp(f, C.at('happy_note'), fps, 300, 14)} text="HẾT TIỀN NHƯNG HẠNH PHÚC" left={160} top={340} />}
       {beat.id === 'taiyaki' && <Note p={sp(f, C.at('star_close'), fps, 300, 14)} text="たい焼き · BÁNH CÁ NƯỚNG" left={200} top={340} />}
       {beat.id === 'toutoi' && <Stamp p={sp(f, confettiAt, fps, 340, 11)} text="尊い！" left={360} top={330} color={PINK} size={96} />}
       {beat.id === 'toutoi' && f >= confettiAt + 10 && <Note p={sp(f, confettiAt + 10, fps, 300, 14)} text="QUÁ ĐỈNH, XÚC ĐỘNG MUỐN KHÓC" left={120} top={1020} />}
       {beat.id === 'payoff' && <Note p={sp(f, C.at('wallet'), fps, 300, 14)} text="VÍ: ¥0" left={640} top={1060} bg="#FFD1C2" size={56} />}
-      {phase !== 'outro' && (beat.id === 'katsu' || beat.id === 'payoff' || phase === 'hook') && (
+      {phase !== 'outro' && (beat.id === 'katsu' || beat.id === 'fan' || beat.id === 'payoff' || beat.id === 'happy' || phase === 'hook') && (
         <Img src={staticFile(ART + 't/prop_uchiwa.png')} style={{ position: 'absolute', left: 360, top: 900, width: 220, transformOrigin: '50% 100%', transform: `rotate(${Math.sin(f * 0.5) * 18}deg)` }} />
       )}
-      {phase !== 'outro' && (beat.id === 'katsu' || beat.id === 'payoff' || phase === 'hook') && (
+      {phase !== 'outro' && (beat.id === 'katsu' || beat.id === 'fan' || beat.id === 'payoff' || beat.id === 'happy' || phase === 'hook') && (
         <div style={{ position: 'absolute', left: 395, top: 960, width: 150, textAlign: 'center', fontFamily: JP_SERIF, fontWeight: 900, fontSize: 50, color: PINK, transformOrigin: '50% 160%', transform: `rotate(${Math.sin(f * 0.5) * 18}deg)` }}>推し</div>
       )}
       {phase === 'outro' && (

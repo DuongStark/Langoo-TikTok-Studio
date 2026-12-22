@@ -126,6 +126,31 @@
           ]
         },
         {
+          "id": "fan",
+          "po": "sing",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Cái quạt cổ vũ có ghi tên 推し thì gọi là {ja}.",
+          "tts": "Cái quạt cổ vũ có ghi tên ô shi thì gọi là {ja}.",
+          "ja": {
+            "text": "うちわ",
+            "kanji": "うちわ",
+            "speakers": [
+              13
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "fan_card",
+              "on": "Cái quạt",
+              "sfx": "swish_fast",
+              "vol": 0.6
+            }
+          ]
+        },
+        {
           "id": "taiyaki",
           "po": "eat",
           "pan": -0.1,
@@ -203,6 +228,22 @@
               "on": "giơ quạt"
             }
           ]
+        },
+        {
+          "id": "happy",
+          "po": "proud",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Thì ra đu idol là vậy: hết tiền mà vẫn *hạnh phúc*.",
+          "cues": [
+            {
+              "do": "happy_note",
+              "on": "hạnh phúc",
+              "sfx": "confetti_pop",
+              "vol": 0.6
+            }
+          ]
         }
       ]
     },
@@ -223,8 +264,8 @@
           "pan": -0.1,
           "speed": 1.06,
           "gap": 0.12,
-          "say": "Cậu vào *langoo.org* lưu ba từ này, rồi comment 推し của cậu là ai nha!",
-          "tts": "Cậu vào langoo.org lưu ba từ này, rồi comment ô shi của cậu là ai nha!",
+          "say": "Ba từ này có sẵn trên *langoo.org*, còn 推し của cậu là ai thì comment cho Pô biết đi!",
+          "tts": "Ba từ này có sẵn trên langoo.org, còn ô shi của cậu là ai thì comment cho mình biết đi!",
           "cues": [
             {
               "do": "sum",

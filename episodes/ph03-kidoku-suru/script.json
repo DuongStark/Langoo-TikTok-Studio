@@ -149,6 +149,30 @@
           ]
         },
         {
+          "id": "ex",
+          "po": "nervous",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Nên bạn Nhật hay dặn nhau {ja}, nghĩa là *nhớ trả lời nha*.",
+          "ja": {
+            "text": "へんじしてね",
+            "kanji": "返事してね",
+            "speakers": [
+              2
+            ],
+            "pan": 0.0
+          },
+          "cues": [
+            {
+              "do": "ex_card",
+              "on": "hay dặn",
+              "sfx": "pop",
+              "vol": 0.7
+            }
+          ]
+        },
+        {
           "id": "watch",
           "po": "sleepy",
           "pan": -0.1,
@@ -192,6 +216,23 @@
               "sfx": "pop",
               "vol": 0.6,
               "on": "xin lỗi"
+            }
+          ]
+        },
+        {
+          "id": "relief",
+          "po": "cheer",
+          "pan": -0.1,
+          "speed": 1.05,
+          "gap": 0.12,
+          "say": "Thì ra bạn ấy không bơ Pô, chỉ là *ngủ quên* thôi.",
+          "tts": "Thì ra bạn ấy không bơ mình, chỉ là ngủ quên thôi.",
+          "cues": [
+            {
+              "do": "relief_note",
+              "on": "ngủ quên",
+              "sfx": "sparkle",
+              "vol": 0.6
             }
           ]
         }

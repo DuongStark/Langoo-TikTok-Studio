@@ -302,8 +302,8 @@
           "po": "proud",
           "pan": -0.1,
           "speed": 1.06,
-          "say": "Pô lưu ba từ mùa đông này trên *langoo.org* rồi, cậu vào lưu theo để ôn nha!",
-          "tts": "Mình lưu ba từ mùa đông này trên langoo.org rồi, cậu vào lưu theo để ôn nha!",
+          "say": "Ba từ mùa đông này Pô lưu sẵn rồi, cậu vào *langoo.org* mà ôn theo nha!",
+          "tts": "Ba từ mùa đông này mình lưu sẵn rồi, cậu vào langoo.org mà ôn theo nha!",
           "cues": [
             {
               "do": "sum",

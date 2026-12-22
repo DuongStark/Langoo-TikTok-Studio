@@ -24,17 +24,17 @@ const Ph03Observatory: React.FC<SetProps> = (p) => {
   const seen = C.at('seen', 0);
   const days = C.at('days', 30);
   const dawn = C.at('dawn');
-  const morning = phase === 'story' && beat.id === 'reply' ? interpolate(f, [dawn, dawn + 20], [0, 1], CLAMP) : 0;
+  const morning = phase === 'story' && (beat.id === 'reply' || beat.id === 'relief') ? interpolate(f, [dawn, dawn + 20], [0, 1], CLAMP) : 0;
   const jx = shake(f, [days], 5);
   // stars: each 既読 shoots up and fades
   const starAt = [C.at('star1'), C.at('star_out'), C.at('shoot')];
   const dayCount = phase === 'hook' ? 1 + Math.min(2, Math.floor(Math.max(0, f - days) / 10)) : 3;
-  const showPhone = phase === 'hook' || beat.id === 'kidoku' || beat.id === 'reply';
+  const showPhone = phase === 'hook' || beat.id === 'kidoku' || beat.id === 'reply' || beat.id === 'relief';
   const phoneH = (PHONE.w * 1200) / 678;
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#140F2A', overflow: 'hidden' }}>
-      <Bg src={ART + 'bg_observatory.png'} zoom={phase === 'hook' ? hookZoom(local, 1.5) : 1.04} dx={jx * 0.5} filter={morning > 0 ? `brightness(${1 + morning * 0.35}) sepia(${morning * 0.3})` : phase === 'outro' ? 'brightness(0.55)' : undefined} />
+      <Bg src={ART + 'bg_observatory.png'} zoom={phase === 'hook' ? hookZoom(local, 2.4) : 1.04} dx={jx * 0.5 + (phase === 'hook' ? Math.sin(local * 0.3) * 50 * Math.max(0, 1 - local / 60) : 0)} filter={morning > 0 ? `brightness(${1 + morning * 0.35}) sepia(${morning * 0.3})` : phase === 'outro' ? 'brightness(0.55)' : undefined} />
       <svg width="1080" height="1920" style={{ position: 'absolute', left: 0, top: 0 }}>
         {Array.from({ length: 40 }, (_, i) => (
           <circle key={i} cx={(i * 211) % 1080} cy={(i * 97) % 600} r={1.5 + (i % 3)} fill="#FFFFFF" opacity={0.3 + 0.5 * Math.abs(Math.sin(f * 0.07 + i))} />
@@ -56,7 +56,7 @@ const Ph03Observatory: React.FC<SetProps> = (p) => {
           <div style={{ position: 'absolute', left: 40, right: 40, top: 120, display: 'flex', flexDirection: 'column', gap: 16 }}>
             <div style={{ alignSelf: 'flex-end', backgroundColor: '#8DE08A', borderRadius: 20, padding: '10px 16px 4px', fontFamily: FONT, fontWeight: 800, fontSize: 30, color: INK, transform: `scale(${sp(f, seen, fps, 300, 14) || 1})` }}>Mai đi ăn ramen không?</div>
             <div style={{ alignSelf: 'flex-end', fontFamily: JP_SERIF, fontWeight: 900, fontSize: 24, color: '#666' }}>既読</div>
-            {beat.id === 'reply' && f >= dawn && (
+            {(beat.id === 'reply' || beat.id === 'relief') && f >= dawn && (
               <div style={{ alignSelf: 'flex-start', backgroundColor: '#FFFFFF', border: `3px solid ${INK}`, borderRadius: 20, padding: '10px 16px 4px', fontFamily: JP_SERIF, fontWeight: 900, fontSize: 34, color: INK, transform: `scale(${sp(f, dawn, fps, 300, 13)})` }}>ごめん、寝てた</div>
             )}
           </div>
@@ -70,6 +70,8 @@ const Ph03Observatory: React.FC<SetProps> = (p) => {
       {phase === 'story' && beat.id === 'kidoku' && <WordCard p={sp(f, beat.ja?.from ?? beat.from, fps, 300, 14)} jp="既読" kana="きどく" vi="ĐÃ ĐỌC" glow={ja} color="#7A5CD6" ink={INK} bg={CREAM} size={130} />}
       {phase === 'story' && beat.id === 'suru' && <WordCard p={sp(f, beat.ja?.from ?? beat.from, fps, 300, 14)} jp="既読スルー" kana="きどくスルー" vi="ĐÃ ĐỌC RỒI BƠ" glow={ja} color="#7A5CD6" ink={INK} bg={CREAM} />}
       {phase === 'story' && beat.id === 'midoku' && <WordCard p={sp(f, beat.ja?.from ?? beat.from, fps, 300, 14)} jp="未読スルー" kana="みどくスルー" vi="CHƯA ĐỌC ĐÃ LỜ" glow={ja} color="#C8372D" ink={INK} bg={CREAM} />}
+      {phase === 'story' && beat.id === 'ex' && <WordCard p={sp(f, C.at('ex_card'), fps, 300, 14)} jp="返事してね" kana="へんじしてね" vi="NHỚ TRẢ LỜI NHA" glow={ja} color="#2E8B57" ink={INK} bg={CREAM} />}
+      {phase === 'story' && beat.id === 'relief' && <Note p={sp(f, C.at('relief_note'), fps, 300, 14)} text="KHÔNG BƠ, CHỈ NGỦ QUÊN!" left={150} top={360} />}
       {phase === 'story' && beat.id === 'watch' && <Note p={sp(f, C.at('shoot'), fps, 300, 14)} text="TIN NHẮN TỚI?!… À, SAO BĂNG" left={120} top={360} />}
       {phase === 'story' && beat.id === 'reply' && f >= C.at('reply_mean') && <Note p={sp(f, C.at('reply_mean'), fps, 300, 14)} text="XIN LỖI, TỚ NGỦ QUÊN" left={150} top={360} />}
       {phase === 'outro' && (

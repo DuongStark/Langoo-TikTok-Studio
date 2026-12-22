@@ -2,7 +2,7 @@
  "id": "ph05-kotatsumuri",
  "day": 8,
  "fps": 30,
- "durationInFrames": 992,
+ "durationInFrames": 987,
  "audioSrc": "episodes/ph05-kotatsumuri/audio.m4a",
  "tag": "CHUYỆN CỦA PÔ",
  "url": "langoo.org",
@@ -1176,14 +1176,14 @@
     {
      "id": "cta",
      "from": 853,
-     "to": 992,
+     "to": 987,
      "po": "proud",
      "zoom": false,
      "show": [],
      "say": {
       "segs": [
        {
-        "t": "Pô lưu ba từ mùa đông này trên ",
+        "t": "Ba từ mùa đông này Pô lưu sẵn rồi, cậu vào ",
         "hl": false
        },
        {
@@ -1191,7 +1191,7 @@
         "hl": true
        },
        {
-        "t": " rồi, cậu vào lưu theo để ôn nha!",
+        "t": " mà ôn theo nha!",
         "hl": false
        }
       ],
@@ -1201,83 +1201,79 @@
         2
        ],
        [
-        6,
-        6
+        7,
+        5
        ],
        [
-        11,
+        13,
         9
        ],
        [
-        16,
-        12
+        18,
+        14
        ],
        [
         23,
-        16
+        18
        ],
        [
-        28,
+        29,
         21
        ],
        [
-        33,
+        34,
         25
        ],
        [
-        38,
-        30
+        40,
+        29
        ],
        [
-        45,
-        41
+        44,
+        34
        ],
        [
-        77,
-        46
+        59,
+        38
        ],
        [
-        82,
-        50
+        64,
+        42
        ],
        [
-        97,
-        54
+        70,
+        53
        ],
        [
         102,
-        58
+        56
        ],
        [
         107,
-        63
+        59
        ],
        [
         113,
-        66
+        64
        ],
        [
         118,
         69
-       ],
-       [
-        124,
-        74
        ]
       ],
       "chunks": [
        [
         0,
-        46,
+        34,
         0
        ],
        [
-        46,
-        74,
-        82
+        34,
+        69,
+        59
        ]
       ],
-      "doneAt": 130
+      "doneAt": 125
      },
      "cues": [
       {
@@ -1286,12 +1282,12 @@
       },
       {
        "do": "langoo_ping",
-       "at": 898
+       "at": 923
       }
      ]
     }
    ],
-   "to": 992
+   "to": 987
   }
  ],
  "audio": {

@@ -59,7 +59,7 @@
               "do": "swap",
               "on": "thành sách dày",
               "sfx": "glitch_zap",
-              "vol": 0.7
+              "vol": 0.5
             }
           ]
         }
@@ -135,7 +135,7 @@
               "do": "r1",
               "atSec": 0.0,
               "sfx": "jingle_reveal",
-              "vol": 0.6
+              "vol": 0.5
             },
             {
               "do": "r1_rad",
@@ -172,7 +172,7 @@
               "do": "r2",
               "atSec": 0.0,
               "sfx": "hot_sizzle",
-              "vol": 0.6
+              "vol": 0.5
             },
             {
               "do": "r2_rad",
@@ -209,7 +209,7 @@
               "do": "r3",
               "atSec": 0.0,
               "sfx": "v5_sub_boom",
-              "vol": 0.55
+              "vol": 0.5
             },
             {
               "do": "r3_rad",
@@ -277,7 +277,7 @@
           "po": "proud",
           "pan": -0.1,
           "speed": 1.06,
-          "say": "Cậu gõ {ja} vào ô tra trên *langoo.org* là ra đủ ba chữ, lưu một chạm vào sổ tay nha!",
+          "say": "Cậu gõ chữ đọc là {ja} vào ô tra trên *langoo.org* là ra đủ ba chữ, lưu một chạm vào sổ tay nha!",
           "ja": {
             "text": "あつい",
             "kanji": "あつい",
@@ -297,7 +297,7 @@
               "do": "langoo_ping",
               "on": "langoo.org",
               "sfx": "jingle_langoo",
-              "vol": 0.75
+              "vol": 0.5
             }
           ]
         }

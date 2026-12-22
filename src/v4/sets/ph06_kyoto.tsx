@@ -21,7 +21,7 @@ const DecoderCard: React.FC<{ f: number; inP: number; jp: string; kana: string; 
   const lx = CARD.x - 120 + lens * (CARD.w + 40);
   return (
     <>
-      <div style={{ position: 'absolute', left: CARD.x, top: CARD.y, width: CARD.w, height: h, transform: `scale(${inP}) rotate(-1.5deg)`, opacity: Math.min(1, inP * 2) }}>
+      <div style={{ position: 'absolute', left: CARD.x, top: CARD.y, width: CARD.w, height: h, transform: `scale(${inP}) rotate(${-1.5 + Math.sin(f * 0.3) * 2.5 * Math.max(0, 1 - f / 60)}deg) translateY(${Math.sin(f * 0.25) * 20 * Math.max(0, 1 - f / 60)}px)`, opacity: Math.min(1, inP * 2) }}>
         <Img src={staticFile(ART + 't/prop_card.png')} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }} />
         <div style={{ position: 'absolute', left: 0, right: 0, top: h * 0.2, textAlign: 'center' }}>
           <div style={{ fontFamily: JP_SERIF, fontWeight: 900, fontSize: jp.length > 10 ? 54 : 66, color: INK, whiteSpace: 'nowrap' }}>{jp}</div>
@@ -54,7 +54,7 @@ const Ph06Kyoto: React.FC<SetProps> = (p) => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#2A1E24', overflow: 'hidden' }}>
-      <Bg src={ART + 'bg_kyoto_street.png'} zoom={phase === 'hook' ? hookZoom(local, 1.55) : 1.04} dx={jx * 0.5} filter={phase === 'outro' ? 'brightness(0.55)' : undefined} />
+      <Bg src={ART + 'bg_kyoto_street.png'} zoom={phase === 'hook' ? hookZoom(local, 2.4) : 1.04} dx={jx * 0.5 + (phase === 'hook' ? Math.sin(local * 0.3) * 50 * Math.max(0, 1 - local / 60) : 0)} filter={phase === 'outro' ? 'brightness(0.55)' : undefined} />
       {card}
       {phase === 'hook' && (
         <svg width="1080" height="1920" style={{ position: 'absolute', left: 0, top: 0 }}>

@@ -40,9 +40,9 @@
         ],
         "extra": {
           "img": "episodes/ng04-tte/art/t/prop_cup_phone.png",
-          "x": 420,
-          "y": 1250,
-          "w": 560,
+          "x": 110,
+          "y": 1240,
+          "w": 900,
           "motion": "swing"
         },
         "rows": {
@@ -101,9 +101,9 @@
         "noSceneSfx": true,
         "extra": {
           "img": "episodes/ng04-tte/art/t/prop_cup_phone.png",
-          "x": 420,
-          "y": 1250,
-          "w": 560,
+          "x": 110,
+          "y": 1240,
+          "w": 900,
           "motion": "swing"
         },
         "rows": {
@@ -149,9 +149,9 @@
         "noSceneSfx": true,
         "extra": {
           "img": "episodes/ng04-tte/art/t/prop_cup_phone.png",
-          "x": 420,
-          "y": 1250,
-          "w": 560,
+          "x": 110,
+          "y": 1240,
+          "w": 900,
           "motion": "swing"
         },
         "rows": {
@@ -345,7 +345,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Dạng đầy đủ là {ja}, nghĩa y hệt.",
+          "say": "Dạng đầy đủ là {ja}, ý nghĩa giống hệt.",
           "ja": {
             "text": "あしたはやすみだといっていました",
             "kanji": "明日は休みだと言っていました",

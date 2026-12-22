@@ -1,0 +1,1236 @@
+{
+ "id": "ph03-kidoku-suru",
+ "day": 16,
+ "fps": 30,
+ "durationInFrames": 967,
+ "audioSrc": "episodes/ph03-kidoku-suru/audio.m4a",
+ "tag": "CHUYỆN CỦA PÔ",
+ "url": "langoo.org",
+ "host": "po",
+ "lang": "ja",
+ "ctaHint": "miễn phí\ngõ vào trình duyệt",
+ "word": {
+  "jp": "既読スルー",
+  "kana": "きどくスルー",
+  "romaji": "kidoku surū",
+  "meaning": "đã đọc rồi bơ"
+ },
+ "moods": {
+  "sleepy": {
+   "emotion": "01_idle_drool",
+   "a": 0,
+   "b": 95
+  },
+  "wave": {
+   "emotion": "02_wave_hello",
+   "a": 28,
+   "b": 93
+  },
+  "shock": {
+   "emotion": "03_wake_up_hook",
+   "a": 28,
+   "b": 52
+  },
+  "stare": {
+   "emotion": "03_wake_up_hook",
+   "a": 66,
+   "b": 93
+  },
+  "point": {
+   "emotion": "04_point_explain",
+   "a": 40,
+   "b": 93
+  },
+  "think": {
+   "emotion": "05_thinking_confused",
+   "a": 16,
+   "b": 84
+  },
+  "eureka": {
+   "emotion": "06_eureka_excited",
+   "a": 34,
+   "b": 93
+  },
+  "cheer": {
+   "emotion": "07_happy_celebrate",
+   "a": 16,
+   "b": 93
+  },
+  "proud": {
+   "emotion": "08_cta_logo_outro",
+   "a": 8,
+   "b": 93
+  },
+  "eat": {
+   "emotion": "09_eat_happy",
+   "a": 28,
+   "b": 94
+  },
+  "cry": {
+   "emotion": "10_cry_embarrassed",
+   "a": 42,
+   "b": 94
+  },
+  "panic": {
+   "emotion": "11_run_panic",
+   "a": 24,
+   "b": 92
+  },
+  "bow": {
+   "emotion": "12_bow_sorry",
+   "a": 10,
+   "b": 92
+  },
+  "phone": {
+   "emotion": "13_phone_type",
+   "a": 28,
+   "b": 94
+  },
+  "blanket": {
+   "emotion": "14_lazy_blanket",
+   "a": 24,
+   "b": 94
+  },
+  "smug": {
+   "emotion": "15_smug_grin",
+   "a": 10,
+   "b": 92
+  },
+  "sing": {
+   "emotion": "16_sing_mic",
+   "a": 14,
+   "b": 88
+  },
+  "nervous": {
+   "emotion": "17_sweat_nervous",
+   "a": 12,
+   "b": 92
+  },
+  "study": {
+   "emotion": "18_study_book",
+   "a": 10,
+   "b": 94
+  },
+  "angry": {
+   "emotion": "19_angry_pout",
+   "a": 26,
+   "b": 94
+  },
+  "dizzy": {
+   "emotion": "20_dizzy_faint",
+   "a": 12,
+   "b": 94
+  }
+ },
+ "scenes": [
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "ph03_observatory",
+    "phase": "hook",
+    "noEndHold": true,
+    "lines": [
+     {
+      "t": "ĐÃ XEM RỒI"
+     },
+     {
+      "t": "IM LUÔN!",
+      "accent": true
+     }
+    ]
+   },
+   "start": [],
+   "from": 0,
+   "beats": [
+    {
+     "id": "hook",
+     "from": 0,
+     "to": 78,
+     "po": "phone",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Bạn Nhật ",
+        "hl": false
+       },
+       {
+        "t": "đã xem rồi im luôn",
+        "hl": true
+       },
+       {
+        "t": ", ba hôm chưa trả lời!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        13,
+        11
+       ],
+       [
+        19,
+        15
+       ],
+       [
+        24,
+        19
+       ],
+       [
+        29,
+        22
+       ],
+       [
+        34,
+        28
+       ],
+       [
+        46,
+        31
+       ],
+       [
+        51,
+        35
+       ],
+       [
+        57,
+        40
+       ],
+       [
+        62,
+        44
+       ],
+       [
+        67,
+        49
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        49,
+        0
+       ]
+      ],
+      "doneAt": 74
+     },
+     "cues": [
+      {
+       "do": "seen",
+       "at": 0
+      },
+      {
+       "do": "days",
+       "at": 29
+      }
+     ]
+    }
+   ],
+   "to": 78
+  },
+  {
+   "stage": "hook",
+   "tint": "midnight",
+   "props": {
+    "set": "ph03_observatory",
+    "phase": "story",
+    "noEndHold": true,
+    "noSceneSfx": true
+   },
+   "start": [],
+   "from": 78,
+   "beats": [
+    {
+     "id": "kidoku",
+     "from": 78,
+     "to": 187,
+     "po": "point",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Trên LINE, chữ nhỏ hiện cạnh tin nhắn là ",
+        "hl": false
+       },
+       {
+        "t": "既読",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "đã đọc",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        4
+       ],
+       [
+        6,
+        10
+       ],
+       [
+        11,
+        14
+       ],
+       [
+        25,
+        18
+       ],
+       [
+        31,
+        23
+       ],
+       [
+        36,
+        28
+       ],
+       [
+        43,
+        32
+       ],
+       [
+        48,
+        37
+       ],
+       [
+        53,
+        40
+       ],
+       [
+        65,
+        42
+       ],
+       [
+        73,
+        43
+       ],
+       [
+        87,
+        50
+       ],
+       [
+        92,
+        53
+       ],
+       [
+        96,
+        56
+       ],
+       [
+        100,
+        61
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        44,
+        0
+       ],
+       [
+        44,
+        61,
+        87
+       ]
+      ],
+      "doneAt": 105
+     },
+     "cues": [
+      {
+       "do": "star1",
+       "at": 89
+      }
+     ],
+     "ja": {
+      "from": 143,
+      "to": 159
+     }
+    },
+    {
+     "id": "suru",
+     "from": 187,
+     "to": 301,
+     "po": "cry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Đọc rồi mà không trả lời thì gọi là ",
+        "hl": false
+       },
+       {
+        "t": "既読スルー",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "đã đọc rồi bơ",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        8,
+        7
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        18,
+        16
+       ],
+       [
+        23,
+        20
+       ],
+       [
+        28,
+        24
+       ],
+       [
+        32,
+        28
+       ],
+       [
+        37,
+        32
+       ],
+       [
+        41,
+        35
+       ],
+       [
+        53,
+        37
+       ],
+       [
+        57,
+        38
+       ],
+       [
+        61,
+        39
+       ],
+       [
+        66,
+        40
+       ],
+       [
+        70,
+        41
+       ],
+       [
+        80,
+        48
+       ],
+       [
+        84,
+        51
+       ],
+       [
+        89,
+        54
+       ],
+       [
+        94,
+        58
+       ],
+       [
+        99,
+        62
+       ],
+       [
+        104,
+        66
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        42,
+        0
+       ],
+       [
+        42,
+        66,
+        80
+       ]
+      ],
+      "doneAt": 110
+     },
+     "cues": [
+      {
+       "do": "star_out",
+       "at": 205
+      }
+     ],
+     "ja": {
+      "from": 240,
+      "to": 261
+     }
+    },
+    {
+     "id": "midoku",
+     "from": 301,
+     "to": 397,
+     "po": "angry",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Tệ hơn nữa là ",
+        "hl": false
+       },
+       {
+        "t": "未読スルー",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", ",
+        "hl": false
+       },
+       {
+        "t": "chưa thèm đọc",
+        "hl": true
+       },
+       {
+        "t": " đã lờ luôn.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        28,
+        15
+       ],
+       [
+        32,
+        16
+       ],
+       [
+        37,
+        17
+       ],
+       [
+        42,
+        18
+       ],
+       [
+        47,
+        19
+       ],
+       [
+        59,
+        25
+       ],
+       [
+        64,
+        30
+       ],
+       [
+        69,
+        34
+       ],
+       [
+        75,
+        37
+       ],
+       [
+        80,
+        40
+       ],
+       [
+        85,
+        46
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        46,
+        0
+       ]
+      ],
+      "doneAt": 92
+     },
+     "cues": [
+      {
+       "do": "dark_star",
+       "at": 360
+      }
+     ],
+     "ja": {
+      "from": 329,
+      "to": 352
+     }
+    },
+    {
+     "id": "ex",
+     "from": 397,
+     "to": 502,
+     "po": "nervous",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Nên bạn Nhật hay dặn nhau ",
+        "hl": false
+       },
+       {
+        "t": "返事してね",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "nhớ trả lời nha",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        7
+       ],
+       [
+        10,
+        12
+       ],
+       [
+        17,
+        16
+       ],
+       [
+        22,
+        20
+       ],
+       [
+        26,
+        25
+       ],
+       [
+        37,
+        27
+       ],
+       [
+        43,
+        28
+       ],
+       [
+        48,
+        29
+       ],
+       [
+        53,
+        30
+       ],
+       [
+        58,
+        31
+       ],
+       [
+        70,
+        38
+       ],
+       [
+        74,
+        41
+       ],
+       [
+        79,
+        45
+       ],
+       [
+        85,
+        49
+       ],
+       [
+        90,
+        53
+       ],
+       [
+        95,
+        58
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        32,
+        0
+       ],
+       [
+        32,
+        58,
+        70
+       ]
+      ],
+      "doneAt": 101
+     },
+     "cues": [
+      {
+       "do": "ex_card",
+       "at": 414
+      }
+     ],
+     "ja": {
+      "from": 434,
+      "to": 461
+     }
+    },
+    {
+     "id": "watch",
+     "from": 502,
+     "to": 626,
+     "po": "sleepy",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Pô ngồi canh kính viễn vọng cả đêm, sao nào lóe lên cũng tưởng là ",
+        "hl": false
+       },
+       {
+        "t": "tin nhắn tới",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        6,
+        7
+       ],
+       [
+        13,
+        12
+       ],
+       [
+        19,
+        17
+       ],
+       [
+        25,
+        22
+       ],
+       [
+        30,
+        27
+       ],
+       [
+        36,
+        30
+       ],
+       [
+        41,
+        35
+       ],
+       [
+        58,
+        39
+       ],
+       [
+        63,
+        43
+       ],
+       [
+        68,
+        47
+       ],
+       [
+        73,
+        51
+       ],
+       [
+        79,
+        56
+       ],
+       [
+        85,
+        62
+       ],
+       [
+        92,
+        65
+       ],
+       [
+        100,
+        69
+       ],
+       [
+        104,
+        74
+       ],
+       [
+        110,
+        79
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        35,
+        0
+       ],
+       [
+        35,
+        79,
+        58
+       ]
+      ],
+      "doneAt": 120
+     },
+     "cues": [
+      {
+       "do": "shoot",
+       "at": 570
+      }
+     ]
+    },
+    {
+     "id": "reply",
+     "from": 626,
+     "to": 747,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Sáng ra bạn ấy nhắn: ",
+        "hl": false
+       },
+       {
+        "t": "ごめん、寝てた",
+        "hl": false,
+        "jp": true
+       },
+       {
+        "t": ", nghĩa là ",
+        "hl": false
+       },
+       {
+        "t": "xin lỗi, tớ ngủ quên",
+        "hl": true
+       },
+       {
+        "t": ".",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        2,
+        4
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        11,
+        11
+       ],
+       [
+        16,
+        14
+       ],
+       [
+        21,
+        20
+       ],
+       [
+        33,
+        22
+       ],
+       [
+        39,
+        23
+       ],
+       [
+        45,
+        24
+       ],
+       [
+        50,
+        26
+       ],
+       [
+        56,
+        27
+       ],
+       [
+        61,
+        28
+       ],
+       [
+        73,
+        35
+       ],
+       [
+        78,
+        38
+       ],
+       [
+        85,
+        42
+       ],
+       [
+        90,
+        47
+       ],
+       [
+        95,
+        50
+       ],
+       [
+        103,
+        54
+       ],
+       [
+        110,
+        60
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        29,
+        0
+       ],
+       [
+        29,
+        60,
+        73
+       ]
+      ],
+      "doneAt": 117
+     },
+     "cues": [
+      {
+       "do": "dawn",
+       "at": 628
+      },
+      {
+       "do": "reply_mean",
+       "at": 711
+      }
+     ],
+     "ja": {
+      "from": 659,
+      "to": 693
+     }
+    },
+    {
+     "id": "relief",
+     "from": 747,
+     "to": 822,
+     "po": "cheer",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Thì ra bạn ấy không bơ Pô, chỉ là ",
+        "hl": false
+       },
+       {
+        "t": "ngủ quên",
+        "hl": true
+       },
+       {
+        "t": " thôi.",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        3
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        22,
+        19
+       ],
+       [
+        26,
+        22
+       ],
+       [
+        31,
+        26
+       ],
+       [
+        44,
+        30
+       ],
+       [
+        49,
+        33
+       ],
+       [
+        54,
+        37
+       ],
+       [
+        60,
+        42
+       ],
+       [
+        65,
+        48
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        48,
+        0
+       ]
+      ],
+      "doneAt": 71
+     },
+     "cues": [
+      {
+       "do": "relief_note",
+       "at": 801
+      }
+     ]
+    }
+   ],
+   "to": 822
+  },
+  {
+   "stage": "langoo",
+   "tint": "midnight",
+   "props": {
+    "set": "ph03_observatory",
+    "phase": "outro",
+    "noEndHold": true,
+    "noSceneSfx": true
+   },
+   "start": [],
+   "from": 822,
+   "beats": [
+    {
+     "id": "cta",
+     "from": 822,
+     "to": 967,
+     "po": "proud",
+     "zoom": false,
+     "show": [],
+     "say": {
+      "segs": [
+       {
+        "t": "Pô lưu ba từ này trên ",
+        "hl": false
+       },
+       {
+        "t": "langoo.org",
+        "hl": true
+       },
+       {
+        "t": " rồi, cậu vào lưu theo, và đừng bơ tin nhắn ai nha!",
+        "hl": false
+       }
+      ],
+      "marks": [
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        16,
+        12
+       ],
+       [
+        20,
+        16
+       ],
+       [
+        26,
+        21
+       ],
+       [
+        31,
+        32
+       ],
+       [
+        61,
+        37
+       ],
+       [
+        74,
+        41
+       ],
+       [
+        79,
+        45
+       ],
+       [
+        84,
+        49
+       ],
+       [
+        90,
+        55
+       ],
+       [
+        95,
+        58
+       ],
+       [
+        109,
+        63
+       ],
+       [
+        113,
+        66
+       ],
+       [
+        119,
+        70
+       ],
+       [
+        124,
+        75
+       ],
+       [
+        129,
+        78
+       ],
+       [
+        134,
+        83
+       ]
+      ],
+      "chunks": [
+       [
+        0,
+        37,
+        0
+       ],
+       [
+        37,
+        83,
+        74
+       ]
+      ],
+      "doneAt": 141
+     },
+     "cues": [
+      {
+       "do": "sum",
+       "at": 822
+      },
+      {
+       "do": "langoo_ping",
+       "at": 853
+      }
+     ]
+    }
+   ],
+   "to": 967
+  }
+ ],
+ "audio": {
+  "lufs": -14.1,
+  "truePeakDb": -2.3,
+  "bgm": "po_sneaky_cat"
+ }
+}

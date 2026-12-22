@@ -352,7 +352,7 @@
           "pan": -0.1,
           "speed": 1.05,
           "gap": 0.12,
-          "say": "Dạng đầy đủ, lịch sự là {ja}, nghĩa y hệt.",
+          "say": "Dạng đầy đủ, lịch sự là {ja}, ý nghĩa giống hệt.",
           "ja": {
             "text": "もういかなければなりません",
             "kanji": "もう行かなければなりません",

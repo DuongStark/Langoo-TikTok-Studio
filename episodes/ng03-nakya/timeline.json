@@ -2,7 +2,7 @@
  "id": "ng03-nakya",
  "day": 11,
  "fps": 30,
- "durationInFrames": 1087,
+ "durationInFrames": 1093,
  "audioSrc": "episodes/ng03-nakya/audio.m4a",
  "tag": "NGHE RA KHÔNG?",
  "url": "langoo.org",
@@ -897,7 +897,7 @@
     {
      "id": "full",
      "from": 552,
-     "to": 676,
+     "to": 682,
      "po": "study",
      "zoom": false,
      "show": [],
@@ -913,7 +913,7 @@
         "jp": true
        },
        {
-        "t": ", nghĩa y hệt.",
+        "t": ", ý nghĩa giống hệt.",
         "hl": false
        }
       ],
@@ -996,7 +996,7 @@
        ],
        [
         104,
-        44
+        40
        ],
        [
         109,
@@ -1004,22 +1004,26 @@
        ],
        [
         114,
-        51
+        52
+       ],
+       [
+        119,
+        57
        ]
       ],
       "chunks": [
        [
         0,
-        12,
+        38,
         0
        ],
        [
-        12,
-        51,
-        18
+        38,
+        57,
+        104
        ]
       ],
-      "doneAt": 120
+      "doneAt": 126
      },
      "cues": [
       {
@@ -1034,8 +1038,8 @@
     },
     {
      "id": "kucha",
-     "from": 676,
-     "to": 811,
+     "from": 682,
+     "to": 817,
      "po": "eat",
      "zoom": false,
      "show": [],
@@ -1182,22 +1186,22 @@
      "cues": [
       {
        "do": "twin",
-       "at": 677
+       "at": 683
       },
       {
        "do": "study_mean",
-       "at": 789
+       "at": 795
       }
      ],
      "ja": {
-      "from": 744,
-      "to": 775
+      "from": 750,
+      "to": 781
      }
     },
     {
      "id": "polite",
-     "from": 811,
-     "to": 909,
+     "from": 817,
+     "to": 915,
      "po": "bow",
      "zoom": false,
      "show": [],
@@ -1295,12 +1299,12 @@
      "cues": [
       {
        "do": "boss",
-       "at": 857
+       "at": 863
       }
      ]
     }
    ],
-   "to": 909
+   "to": 915
   },
   {
    "stage": "langoo",
@@ -1327,12 +1331,12 @@
     }
    },
    "start": [],
-   "from": 909,
+   "from": 915,
    "beats": [
     {
      "id": "cta",
-     "from": 909,
-     "to": 1087,
+     "from": 915,
+     "to": 1093,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -1454,16 +1458,16 @@
      "cues": [
       {
        "do": "sum",
-       "at": 909
+       "at": 915
       },
       {
        "do": "langoo_ping",
-       "at": 1000
+       "at": 1006
       }
      ]
     }
    ],
-   "to": 1087
+   "to": 1093
   }
  ],
  "audio": {

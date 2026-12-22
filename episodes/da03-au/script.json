@@ -434,7 +434,7 @@
           "pan": -0.1,
           "speed": 1.06,
           "gap": 0.12,
-          "say": "Cậu gõ {ja} vào ô tra trên *langoo.org* là ra đủ ba chữ, có cả âm Hán Việt luôn nha!",
+          "say": "Cậu gõ chữ đọc là {ja} vào ô tra trên *langoo.org* là ra đủ ba chữ, có cả âm Hán Việt luôn nha!",
           "ja": {
             "text": "あう",
             "kanji": "あう",

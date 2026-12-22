@@ -45,9 +45,9 @@ const Jl05Gift: React.FC<SetProps> = (p) => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#C99A5B', overflow: 'hidden' }}>
-      <Bg src={DESK + 'bg_exam_desk.png'} zoom={phase === 'hook' ? hookZoom(local, 1.45) : 1.04} dx={jx * 0.5} top={-60} />
+      <Bg src={DESK + 'bg_exam_desk.png'} zoom={phase === 'hook' ? hookZoom(local, 2.4) : 1.04} dx={jx * 0.5 + (phase === 'hook' ? Math.sin(local * 0.3) * 50 * Math.max(0, 1 - local / 60) : 0)} top={-60} />
       {phase !== 'outro' && (
-        <div style={{ position: 'absolute', left: 40, top: 290, width: 900, height: 330, backgroundColor: PAPER, borderRadius: 8, boxShadow: '10px 14px 0 rgba(42,30,22,0.22)', transform: 'rotate(-1deg)' }}>
+        <div style={{ position: 'absolute', left: 40, top: 290, width: 900, height: 330, backgroundColor: PAPER, borderRadius: 8, boxShadow: '10px 14px 0 rgba(42,30,22,0.22)', transform: phase === 'hook' ? `rotate(${-1 + Math.sin(local * 0.35) * 3}deg) translateY(${Math.sin(local * 0.27) * 24}px) scale(${interpolate(local, [0, 20], [1.15, 1], CLAMP)})` : 'rotate(-1deg)' }}>
           <div style={{ position: 'absolute', left: 28, top: 18, display: 'flex', alignItems: 'center', gap: 14 }}>
             <div style={{ border: `3px solid ${INK}`, padding: '2px 12px 0', fontFamily: JP_SERIF, fontWeight: 700, fontSize: 30, color: INK }}>もんだい３</div>
             <div style={{ fontFamily: JP_SERIF, fontSize: 28, color: INK }}>（　）に 何を 入れますか。</div>

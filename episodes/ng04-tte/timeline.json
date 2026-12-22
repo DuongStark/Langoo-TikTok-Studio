@@ -2,7 +2,7 @@
  "id": "ng04-tte",
  "day": 17,
  "fps": 30,
- "durationInFrames": 1144,
+ "durationInFrames": 1150,
  "audioSrc": "episodes/ng04-tte/audio.m4a",
  "tag": "NGHE RA KHÔNG?",
  "url": "langoo.org",
@@ -141,9 +141,9 @@
     ],
     "extra": {
      "img": "episodes/ng04-tte/art/t/prop_cup_phone.png",
-     "x": 420,
-     "y": 1250,
-     "w": 560,
+     "x": 110,
+     "y": 1240,
+     "w": 900,
      "motion": "swing"
     },
     "rows": {
@@ -298,9 +298,9 @@
     "noSceneSfx": true,
     "extra": {
      "img": "episodes/ng04-tte/art/t/prop_cup_phone.png",
-     "x": 420,
-     "y": 1250,
-     "w": 560,
+     "x": 110,
+     "y": 1240,
+     "w": 900,
      "motion": "swing"
     },
     "rows": {
@@ -439,9 +439,9 @@
     "noSceneSfx": true,
     "extra": {
      "img": "episodes/ng04-tte/art/t/prop_cup_phone.png",
-     "x": 420,
-     "y": 1250,
-     "w": 560,
+     "x": 110,
+     "y": 1240,
+     "w": 900,
      "motion": "swing"
     },
     "rows": {
@@ -927,7 +927,7 @@
     {
      "id": "full",
      "from": 627,
-     "to": 744,
+     "to": 750,
      "po": "study",
      "zoom": false,
      "show": [],
@@ -943,7 +943,7 @@
         "jp": true
        },
        {
-        "t": ", nghĩa y hệt.",
+        "t": ", ý nghĩa giống hệt.",
         "hl": false
        }
       ],
@@ -1022,7 +1022,7 @@
        ],
        [
         97,
-        36
+        32
        ],
        [
         102,
@@ -1030,7 +1030,11 @@
        ],
        [
         107,
-        43
+        44
+       ],
+       [
+        112,
+        49
        ]
       ],
       "chunks": [
@@ -1041,11 +1045,11 @@
        ],
        [
         30,
-        43,
+        49,
         97
        ]
       ],
-      "doneAt": 113
+      "doneAt": 119
      },
      "cues": [
       {
@@ -1060,8 +1064,8 @@
     },
     {
      "id": "ex2",
-     "from": 744,
-     "to": 871,
+     "from": 750,
+     "to": 877,
      "po": "nervous",
      "zoom": false,
      "show": [],
@@ -1188,18 +1192,18 @@
      "cues": [
       {
        "do": "ex_mean",
-       "at": 833
+       "at": 839
       }
      ],
      "ja": {
-      "from": 769,
-      "to": 816
+      "from": 775,
+      "to": 822
      }
     },
     {
      "id": "polite",
-     "from": 871,
-     "to": 980,
+     "from": 877,
+     "to": 986,
      "po": "bow",
      "zoom": false,
      "show": [],
@@ -1305,12 +1309,12 @@
      "cues": [
       {
        "do": "boss",
-       "at": 921
+       "at": 927
       }
      ]
     }
    ],
-   "to": 980
+   "to": 986
   },
   {
    "stage": "langoo",
@@ -1336,12 +1340,12 @@
     }
    },
    "start": [],
-   "from": 980,
+   "from": 986,
    "beats": [
     {
      "id": "cta",
-     "from": 980,
-     "to": 1144,
+     "from": 986,
+     "to": 1150,
      "po": "proud",
      "zoom": false,
      "show": [],
@@ -1459,21 +1463,21 @@
      "cues": [
       {
        "do": "sum",
-       "at": 980
+       "at": 986
       },
       {
        "do": "langoo_ping",
-       "at": 1062
+       "at": 1068
       }
      ]
     }
    ],
-   "to": 1144
+   "to": 1150
   }
  ],
  "audio": {
   "lufs": -14.1,
-  "truePeakDb": -2.3,
+  "truePeakDb": -2.4,
   "bgm": "po_comedy_bounce"
  }
 }
